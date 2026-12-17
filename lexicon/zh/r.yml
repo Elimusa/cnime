@@ -1,0 +1,12775 @@
+# cnime 中文词库 - 拼音首字母 r
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+
+ran:
+  然: 97100000
+  燃: 52600000
+  染: 44900000
+
+ran bing:
+  染病: 114
+
+ran bo:
+  染发: 10
+
+ran bu:
+  染布: 11
+
+ran cheng:
+  染成: 156
+
+ran chi:
+  蚺蛇: 2
+
+ran deng:
+  燃灯: 12
+
+ran dian:
+  燃点: 8
+
+ran er:
+  然而: 10434
+
+ran fa:
+  染发: 10
+
+ran fang:
+  染坊: 31
+  燃放: 26
+
+ran fang yan hua:
+  燃放烟花: 2
+
+ran fang yin hua:
+  燃放烟花: 2
+
+ran feng xi su:
+  染风习俗: 0
+
+ran fou:
+  然否: 46
+
+ran gang:
+  染缸: 11
+
+ran gu:
+  然谷: 3
+
+ran han:
+  染翰: 0
+
+ran han cao zhi:
+  染翰操纸: 0
+
+ran hao:
+  燃耗: 1
+
+ran hong:
+  染缸: 11
+
+ran hou:
+  然后: 19484
+
+ran huan:
+  染患: 3
+
+ran kang zhao xin:
+  然糠照薪: 0
+
+ran kang zi zhao:
+  燃糠自照: 0
+
+ran kou:
+  髯口: 2
+
+ran liao:
+  燃料: 216
+  染料: 39
+
+ran liao cang:
+  燃料舱: 0
+
+ran liao gong ye:
+  燃料工业: 1
+
+ran liao ku:
+  燃料库: 2
+
+ran liao you:
+  燃料油: 1
+
+ran lu:
+  然谷: 3
+
+ran mao:
+  燃耗: 1
+
+ran mei zhi ji:
+  燃眉之急: 17
+
+ran neng:
+  然而: 10434
+
+ran nuo:
+  然诺: 6
+
+ran pi:
+  然否: 46
+
+ran qi:
+  燃起: 265
+  燃气: 36
+
+ran qi lun ji:
+  燃气轮机: 3
+
+ran ran:
+  冉冉: 118
+
+ran ran bu jue:
+  冉冉不绝: 0
+
+ran ran fou jue:
+  冉冉不绝: 0
+
+ran ran sheng qi:
+  冉冉升起: 50
+
+ran se:
+  染色: 139
+
+ran se ben:
+  染色体: 98
+
+ran se lao du:
+  染色牢度: 0
+
+ran se lao duo:
+  染色牢度: 0
+
+ran se lou du:
+  染色牢度: 0
+
+ran se lou duo:
+  染色牢度: 0
+
+ran se ti:
+  染色体: 98
+
+ran se zhi:
+  染色质: 0
+
+ran shai:
+  染色: 139
+
+ran shai ben:
+  染色体: 98
+
+ran shai lao du:
+  染色牢度: 0
+
+ran shai lao duo:
+  染色牢度: 0
+
+ran shai lou du:
+  染色牢度: 0
+
+ran shai lou duo:
+  染色牢度: 0
+
+ran shai ti:
+  染色体: 98
+
+ran shai zhi:
+  染色质: 0
+
+ran shang:
+  染上: 342
+
+ran shang wen yi:
+  染上瘟疫: 0
+
+ran shang wo yi:
+  染上瘟疫: 0
+
+ran shang yun yi:
+  染上瘟疫: 0
+
+ran shao:
+  燃烧: 1192
+
+ran shao dan:
+  燃烧弹: 21
+
+ran shao shi:
+  燃烧室: 2
+
+ran shao tan:
+  燃烧弹: 21
+
+ran she:
+  蚺蛇: 2
+
+ran song dou shu:
+  燃松读书: 0
+
+ran song du shu:
+  燃松读书: 0
+
+ran su shui:
+  燃素说: 3
+
+ran su shuo:
+  燃素说: 3
+
+ran su tuo:
+  燃素说: 3
+
+ran su yue:
+  燃素说: 3
+
+ran tuo:
+  蚺蛇: 2
+
+ran wa:
+  染污: 5
+
+ran wu:
+  染污: 5
+
+ran xiang:
+  燃香: 24
+
+ran ye:
+  然也: 2106
+
+ran yi:
+  蚺蛇: 2
+
+ran you:
+  燃油: 37
+  染有: 10
+
+ran yu:
+  染污: 5
+  然谷: 3
+
+ran ze:
+  然则: 87
+
+ran zheng:
+  染整: 2
+
+ran zhi:
+  染指: 45
+
+ran zhi chui dian:
+  染指垂涎: 0
+
+ran zhi chui xian:
+  染指垂涎: 0
+
+ran zhi chui yan:
+  染指垂涎: 0
+
+ran zhi xu ding:
+  染指于鼎: 0
+
+ran zhi xu zhen:
+  染指于鼎: 0
+
+ran zhi yu ding:
+  染指于鼎: 0
+
+ran zhi yu zhen:
+  染指于鼎: 0
+
+rang:
+  让: 694000000
+  讓: 190000000
+
+rang bao dan:
+  镶宝石: 3
+
+rang bao shi:
+  镶宝石: 3
+
+rang bei:
+  攘臂: 1
+
+rang bei er qi:
+  攘臂而起: 0
+
+rang bei neng qi:
+  攘臂而起: 0
+
+rang bi:
+  攘臂: 1
+
+rang bi er qi:
+  攘臂而起: 0
+
+rang bi neng qi:
+  攘臂而起: 0
+
+rang bu:
+  让步: 486
+
+rang cha:
+  让茶: 10
+
+rang chu:
+  让出: 145
+  攘除: 0
+
+rang dao:
+  让道: 24
+
+rang du:
+  让渡: 1
+
+rang duo:
+  攘夺: 0
+
+rang gei:
+  让给: 281
+
+rang huang qi:
+  镶黄旗: 18
+
+rang ji:
+  让给: 281
+
+rang jin:
+  镶金: 37
+
+rang kai:
+  让开: 157
+
+rang lai xi wang:
+  攘来熙往: 0
+
+rang lai yi wang:
+  攘来熙往: 0
+
+rang li:
+  让利: 14
+
+rang lu:
+  让路: 63
+
+rang luo:
+  让路: 63
+
+rang ni:
+  让你: 3555
+
+rang qian:
+  镶嵌: 95
+
+rang rang:
+  嚷嚷: 354
+  穰穰: 0
+
+rang rang man gu:
+  穰穰满家: 0
+
+rang rang man jia:
+  穰穰满家: 0
+
+rang rang man jie:
+  穰穰满家: 0
+
+rang rang men gu:
+  穰穰满家: 0
+
+rang rang men jia:
+  穰穰满家: 0
+
+rang rang men jie:
+  穰穰满家: 0
+
+rang ren:
+  让人: 4650
+
+rang reng:
+  穰穰: 0
+
+rang reng man gu:
+  穰穰满家: 0
+
+rang reng man jia:
+  穰穰满家: 0
+
+rang reng man jie:
+  穰穰满家: 0
+
+rang reng men gu:
+  穰穰满家: 0
+
+rang reng men jia:
+  穰穰满家: 0
+
+rang reng men jie:
+  穰穰满家: 0
+
+rang ru:
+  镶入: 4
+
+rang shu:
+  攘除: 0
+
+rang si:
+  壤驷: 0
+
+rang ta:
+  让他: 6064
+  让它: 995
+
+rang tang:
+  壤塘: 0
+
+rang tang xian:
+  壤塘县: 0
+
+rang tang xuan:
+  壤塘县: 0
+
+rang tu:
+  壤土: 1
+
+rang tuo:
+  让它: 995
+
+rang wai:
+  攘外: 40
+
+rang wai an nei:
+  攘外安内: 4
+
+rang wei:
+  让位: 85
+
+rang wei xu:
+  让位于: 30
+
+rang wei yu:
+  让位于: 30
+
+rang wo:
+  让我: 12263
+
+rang wo men:
+  让我们: 2024
+
+rang xian:
+  让贤: 17
+
+rang ya:
+  镶牙: 2
+
+rang yin:
+  镶银: 6
+
+rang yu:
+  让与: 16
+  镶玉: 11
+
+rang zao tui li:
+  让枣推梨: 0
+
+rang zhu:
+  攘除: 0
+
+rang zi:
+  瓤子: 8
+
+rang zuo:
+  让座: 69
+
+rao:
+  绕: 33000000
+  扰: 22000000
+  饶: 16500000
+
+rao bo zi:
+  绕脖子: 6
+
+rao chong:
+  蛲虫: 1
+
+rao chong bing:
+  蛲虫病: 0
+
+rao dao:
+  绕道: 83
+
+rao dao er hang:
+  绕道而行: 8
+
+rao dao er heng:
+  绕道而行: 8
+
+rao dao er xing:
+  绕道而行: 8
+
+rao dao neng hang:
+  绕道而行: 8
+
+rao dao neng heng:
+  绕道而行: 8
+
+rao dao neng xing:
+  绕道而行: 8
+
+rao dong:
+  扰动: 143
+
+rao gua:
+  饶舌: 114
+  绕舌: 5
+
+rao gua diao chun:
+  饶舌调唇: 0
+
+rao gua tiao chun:
+  饶舌调唇: 0
+
+rao gua zhou chun:
+  饶舌调唇: 0
+
+rao guo:
+  绕过: 346
+
+rao hang:
+  绕行: 24
+
+rao he:
+  饶河: 0
+
+rao he xian:
+  饶河县: 0
+
+rao he xuan:
+  饶河县: 0
+
+rao heng:
+  绕行: 24
+
+rao hui:
+  蛲虫: 1
+
+rao hui bing:
+  蛲虫病: 0
+
+rao juan zi:
+  绕圈子: 29
+
+rao kai:
+  绕开: 55
+
+rao kou ling:
+  绕口令: 8
+
+rao liang san mi:
+  绕梁三日: 3
+
+rao liang san ri:
+  绕梁三日: 3
+
+rao liang zhi yin:
+  绕梁之音: 0
+
+rao lu:
+  绕路: 13
+
+rao luan:
+  扰乱: 201
+
+rao luan chi an:
+  扰乱治安: 3
+
+rao luan xing:
+  扰乱性: 0
+
+rao luan yi an:
+  扰乱治安: 3
+
+rao luan zhi an:
+  扰乱治安: 3
+
+rao luo:
+  绕路: 13
+
+rao min:
+  扰民: 26
+
+rao ming:
+  饶命: 66
+
+rao ping:
+  饶平: 0
+
+rao ping xian:
+  饶平县: 0
+
+rao ping xuan:
+  饶平县: 0
+
+rao quan zi:
+  绕圈子: 29
+
+rao ren:
+  饶人: 63
+  扰人: 29
+
+rao she:
+  饶舌: 114
+  绕舌: 5
+
+rao she diao chun:
+  饶舌调唇: 0
+
+rao she tiao chun:
+  饶舌调唇: 0
+
+rao she zhou chun:
+  饶舌调唇: 0
+
+rao shu:
+  饶恕: 165
+
+rao wan:
+  绕弯: 18
+
+rao wan er:
+  绕弯儿: 0
+
+rao wan zi:
+  绕弯子: 8
+
+rao wo:
+  饶沃: 0
+
+rao xian:
+  绕线: 2
+
+rao xing:
+  绕行: 24
+
+rao yang:
+  饶阳: 5
+  扰痒: 0
+
+rao yang xian:
+  饶阳县: 0
+
+rao yang xuan:
+  饶阳县: 0
+
+rao you:
+  饶有: 142
+
+rao you feng cou:
+  饶有风趣: 2
+
+rao you feng cu:
+  饶有风趣: 2
+
+rao you feng qu:
+  饶有风趣: 2
+
+rao you feng zou:
+  饶有风趣: 2
+
+rao you xing cou:
+  饶有兴趣: 47
+
+rao you xing cu:
+  饶有兴趣: 47
+
+rao you xing qu:
+  饶有兴趣: 47
+
+rao you xing wei:
+  饶有兴味: 35
+
+rao you xing zhi:
+  饶有兴致: 31
+
+rao you xing zhui:
+  饶有兴致: 31
+
+rao you xing zou:
+  饶有兴趣: 47
+
+rao yuan:
+  绕远: 9
+
+rao yuan er:
+  绕远儿: 0
+
+rao yue:
+  绕月: 2
+
+rao zhi rou:
+  绕指柔: 3
+
+rao zhi rou chang:
+  绕指柔肠: 0
+
+rao zhou:
+  饶州: 0
+
+rao zhuan:
+  绕转: 8
+
+rao zu:
+  绕组: 1
+
+rao zui:
+  绕嘴: 8
+
+re:
+  热: 335000000
+  熱: 74900000
+  惹: 63300000
+
+re ai:
+  热爱: 790
+
+re ai gong zuo:
+  热爱工作: 0
+
+re ai ji ben:
+  热爱集体: 2
+
+re ai ji ti:
+  热爱集体: 2
+
+re ai jie guo:
+  热爱祖国: 12
+
+re ai lao dong:
+  热爱劳动: 2
+
+re ai ren min:
+  热爱人民: 6
+
+re ai sheng guo:
+  热爱生活: 46
+
+re ai sheng huo:
+  热爱生活: 46
+
+re ai zu guo:
+  热爱祖国: 12
+
+re ao fan bing:
+  热熬翻饼: 0
+
+re ao gui nei:
+  若敖鬼馁: 0
+
+re bing:
+  热病: 122
+
+re bu:
+  若不: 831
+
+re bu de:
+  惹不得: 6
+
+re bu dei:
+  惹不得: 6
+
+re bu qi:
+  惹不起: 63
+
+re cao dian hua:
+  惹草拈花: 0
+
+re cao nian hua:
+  惹草拈花: 0
+
+re chao:
+  热潮: 109
+
+re chen:
+  热忱: 147
+
+re chen bi wu:
+  热忱服务: 0
+
+re chen de:
+  热忱地: 6
+
+re chen di:
+  热忱地: 6
+
+re chen fu wu:
+  热忱服务: 0
+
+re cheng:
+  热诚: 73
+
+re cheng ceng:
+  热成层: 0
+
+re chong:
+  若虫: 0
+
+re chu li:
+  热处理: 1
+
+re dai:
+  热带: 304
+
+re dai bing:
+  热带病: 1
+
+re dai cong lin:
+  热带丛林: 19
+
+re dai de ou:
+  热带地区: 11
+
+re dai de qu:
+  热带地区: 11
+
+re dai di ou:
+  热带地区: 11
+
+re dai di qu:
+  热带地区: 11
+
+re dai feng bao:
+  热带风暴: 8
+
+re dai feng bo:
+  热带风暴: 8
+
+re dai feng pu:
+  热带风暴: 8
+
+re dai yu:
+  热带鱼: 28
+
+re dai yu lin:
+  热带雨林: 15
+
+re dai zhi wu:
+  热带植物: 8
+
+re dang liang:
+  热当量: 1
+
+re dao:
+  热岛: 0
+
+re de:
+  热地: 251
+  惹得: 215
+
+re de de:
+  热得得: 0
+
+re de dei:
+  热得得: 0
+
+re de kuai:
+  热得快: 5
+
+re dei:
+  惹得: 215
+
+re dei de:
+  热得得: 0
+
+re dei dei:
+  热得得: 0
+
+re dei kuai:
+  热得快: 5
+
+re di:
+  热地: 251
+
+re dian:
+  热点: 270
+  热电: 38
+
+re dian an:
+  热电厂: 2
+
+re dian chang:
+  热电厂: 2
+
+re dian han:
+  热电厂: 2
+
+re dian ou:
+  热电偶: 0
+
+re dian wen di:
+  热点问题: 18
+
+re dian wen ti:
+  热点问题: 18
+
+re dian zhan:
+  热电站: 6
+
+re dian zi de:
+  热电子的: 1
+
+re dian zi di:
+  热电子的: 1
+
+re ding xing:
+  热定型: 0
+
+re du:
+  热度: 69
+
+re duo:
+  热度: 69
+
+re er gai:
+  若尔盖: 0
+
+re er gai xian:
+  若尔盖县: 0
+
+re er gai xuan:
+  若尔盖县: 0
+
+re er ge:
+  若尔盖: 0
+
+re er ge xian:
+  若尔盖县: 0
+
+re er ge xuan:
+  若尔盖县: 0
+
+re er he:
+  若尔盖: 0
+
+re er he xian:
+  若尔盖县: 0
+
+re er he xuan:
+  若尔盖县: 0
+
+re fan:
+  热饭: 21
+
+re fan ying dui:
+  热反应堆: 0
+
+re fei:
+  若非: 83
+
+re feng:
+  热风: 92
+
+re feng lu:
+  热风炉: 0
+
+re fou:
+  若不: 831
+
+re fou de:
+  惹不得: 6
+
+re fou dei:
+  惹不得: 6
+
+re fou qi:
+  惹不起: 63
+
+re fu:
+  若夫: 8
+  热敷: 7
+
+re fu she:
+  热辐射: 27
+
+re fu ye:
+  热辐射: 27
+
+re fu yi:
+  热辐射: 27
+
+re gan:
+  若干: 1177
+
+re gan mian:
+  热干面: 142
+
+re gan wen di:
+  若干问题: 74
+
+re gan wen ti:
+  若干问题: 74
+
+re gan yi jian:
+  若干意见: 13
+
+re gan yi xian:
+  若干意见: 13
+
+re gong dang liang:
+  热功当量: 1
+
+re gou:
+  热狗: 21
+
+re gu xing:
+  热固性: 1
+
+re gun gun:
+  热滚滚: 3
+
+re guo:
+  热锅: 81
+
+re guo ma yi:
+  热锅蚂蚁: 11
+
+re han:
+  若干: 1177
+
+re han mian:
+  热干面: 142
+
+re han wen di:
+  若干问题: 74
+
+re han wen ti:
+  若干问题: 74
+
+re han yi jian:
+  若干意见: 13
+
+re han yi xian:
+  若干意见: 13
+
+re hang:
+  热炕: 40
+
+re he:
+  若何: 126
+  热和: 88
+  热核: 42
+
+re he de:
+  热核的: 0
+
+re he di:
+  热核的: 0
+
+re he fan ying:
+  热核反应: 3
+
+re hong hong:
+  热烘烘: 83
+
+re hu:
+  热乎: 165
+  热核: 42
+
+re hu de:
+  热核的: 0
+
+re hu di:
+  热核的: 0
+
+re hu fan ying:
+  热核反应: 3
+
+re hu hu:
+  热乎乎: 106
+
+re hu jin:
+  热乎劲: 5
+
+re hu jing:
+  热乎劲: 5
+
+re hua:
+  热化: 65
+
+re hui:
+  若虫: 0
+
+re huo:
+  热火: 93
+  热和: 88
+  惹祸: 56
+  惹火: 31
+
+re huo chao tian:
+  热火朝天: 60
+
+re huo qiao yang:
+  惹祸招殃: 0
+
+re huo qiao zai:
+  惹祸招灾: 0
+
+re huo shang juan:
+  惹祸上身: 11
+
+re huo shang shen:
+  惹祸上身: 11
+
+re huo shang yuan:
+  惹祸上身: 11
+
+re huo shao juan:
+  惹火烧身: 4
+
+re huo shao shen:
+  惹火烧身: 4
+
+re huo shao yang:
+  惹祸招殃: 0
+
+re huo shao yuan:
+  惹火烧身: 4
+
+re huo shao zai:
+  惹祸招灾: 0
+
+re huo zhao tian:
+  热火朝天: 60
+
+re huo zhao yang:
+  惹祸招殃: 0
+
+re huo zhao zai:
+  惹祸招灾: 0
+
+re huo zhu tian:
+  热火朝天: 60
+
+re ji:
+  热寂: 43
+  热机: 15
+
+re ji re chi:
+  若即若离: 85
+
+re ji re li:
+  若即若离: 85
+
+re ji ruo chi:
+  若即若离: 85
+
+re ji ruo li:
+  若即若离: 85
+
+re jia:
+  热加: 4
+
+re jia gong:
+  热加工: 1
+
+re jian:
+  热键: 6
+
+re jiao huan:
+  热交换: 7
+
+re jiao huan qi:
+  热交换器: 0
+
+re juan:
+  热身: 42
+
+re juan sai:
+  热身赛: 11
+
+re jue:
+  热狂: 4
+
+re ka:
+  热卡: 0
+
+re kang:
+  热炕: 40
+
+re kuang:
+  热狂: 4
+
+re la la:
+  热辣辣: 64
+
+re lai:
+  惹来: 71
+
+re lang:
+  热浪: 80
+
+re lei:
+  热泪: 298
+
+re lei ying kuang:
+  热泪盈眶: 105
+
+re li:
+  热力: 410
+
+re li guo cheng:
+  热力过程: 0
+
+re li xue:
+  热力学: 316
+
+re li xun huan:
+  热力循环: 0
+
+re lian:
+  热恋: 155
+
+re liang:
+  热量: 200
+
+re liang ji:
+  热量计: 0
+
+re lie:
+  热烈: 1104
+
+re lie ben fang:
+  热烈奔放: 6
+
+re lie chu he:
+  热烈祝贺: 21
+
+re lie de:
+  热烈地: 168
+
+re lie di:
+  热烈地: 168
+
+re lie gu zhang:
+  热烈鼓掌: 29
+
+re lie huan ying:
+  热烈欢迎: 69
+
+re lie qing chu:
+  热烈庆祝: 21
+
+re lie qing zhou:
+  热烈庆祝: 21
+
+re lie qing zhu:
+  热烈庆祝: 21
+
+re lie xiang ying:
+  热烈响应: 15
+
+re lie zhou he:
+  热烈祝贺: 21
+
+re lie zhu he:
+  热烈祝贺: 21
+
+re liu:
+  热流: 49
+
+re luan zi:
+  惹乱子: 2
+
+re ma fan:
+  惹麻烦: 48
+
+re mai:
+  热卖: 8
+
+re mao zi ma:
+  热毛子马: 0
+
+re mei ping sheng:
+  若昧平生: 0
+
+re men:
+  热门: 169
+
+re men hua di:
+  热门话题: 43
+
+re men hua ti:
+  热门话题: 43
+
+re men huo:
+  热门货: 5
+
+re min:
+  热敏: 0
+
+re min dian zhu:
+  热敏电阻: 0
+
+re min dian zu:
+  热敏电阻: 0
+
+re ming re an:
+  若明若暗: 19
+
+re ming ruo an:
+  若明若暗: 19
+
+re mo:
+  若无: 807
+
+re mo ji shi:
+  若无其事: 336
+
+re mo qi shi:
+  若无其事: 336
+
+re na ya:
+  热那亚: 18
+
+re nai:
+  若能: 199
+  热能: 50
+
+re nao:
+  热闹: 1975
+  惹恼: 46
+
+re nao fei fan:
+  热闹非凡: 56
+
+re ne ya:
+  热那亚: 18
+
+re nei ya:
+  热那亚: 18
+
+re neng:
+  若能: 199
+  热能: 50
+
+re ni:
+  惹你: 62
+
+re nuo ya:
+  热那亚: 18
+
+re peng zhang:
+  热膨胀: 23
+
+re ping heng:
+  热平衡: 13
+
+re qi:
+  热气: 562
+  热切: 228
+  惹气: 13
+
+re qi de:
+  热切地: 79
+  热切的: 55
+
+re qi di:
+  热切地: 79
+  热切的: 55
+
+re qi dong:
+  热启动: 2
+
+re qi ji wang:
+  热切期望: 1
+
+re qi qi wang:
+  热切期望: 1
+
+re qi qiu:
+  热气球: 16
+
+re qi teng teng:
+  热气腾腾: 117
+
+re qia:
+  热卡: 0
+
+re qiang:
+  若羌: 3
+
+re qie:
+  热切: 228
+
+re qie de:
+  热切地: 79
+  热切的: 55
+
+re qie di:
+  热切地: 79
+  热切的: 55
+
+re qie ji wang:
+  热切期望: 1
+
+re qie qi wang:
+  热切期望: 1
+
+re qing:
+  热情: 2272
+
+re qing bang zhu:
+  热情帮助: 6
+
+re qing ben fang:
+  热情奔放: 25
+
+re qing bi wu:
+  热情服务: 0
+
+re qing fu wu:
+  热情服务: 0
+
+re qing gao zhang:
+  热情高涨: 13
+
+re qing guan huai:
+  热情关怀: 2
+
+re qing guan xin:
+  热情关心: 1
+
+re qing guan zhou:
+  热情关注: 1
+
+re qing guan zhu:
+  热情关注: 1
+
+re qing hao ke:
+  热情好客: 6
+
+re qing huan ying:
+  热情欢迎: 9
+
+re qing jie dai:
+  热情接待: 10
+
+re qing wan huai:
+  热情关怀: 2
+
+re qing wan xin:
+  热情关心: 1
+
+re qing wan zhou:
+  热情关注: 1
+
+re qing wan zhu:
+  热情关注: 1
+
+re qing xiang yi:
+  热情洋溢: 70
+
+re qing yang yi:
+  热情洋溢: 70
+
+re qing zhou dao:
+  热情周到: 2
+
+re re nao nao:
+  热热闹闹: 76
+
+re ren:
+  惹人: 164
+
+re ren zhou mu:
+  惹人注目: 17
+
+re ren zhu mu:
+  惹人注目: 17
+
+re rong liang:
+  热容量: 9
+
+re shang:
+  热汤: 42
+
+re shen:
+  热身: 42
+
+re shen sai:
+  热身赛: 11
+
+re shi:
+  若是: 1229
+  惹事: 91
+  若使: 35
+  热液: 8
+
+re shi fei:
+  惹是非: 22
+
+re shi qiao fei:
+  惹事招非: 0
+
+re shi shao fei:
+  惹事招非: 0
+
+re shi sheng fei:
+  惹事生非: 30
+  惹是生非: 18
+
+re shi zhao fei:
+  惹事招非: 0
+
+re shui:
+  热水: 751
+
+re shui cao:
+  热水澡: 44
+
+re shui dai:
+  热水袋: 18
+
+re shui ping:
+  热水瓶: 43
+
+re shui qi:
+  热水器: 33
+
+re shui zao:
+  热水澡: 44
+
+re su xing:
+  热塑性: 0
+
+re tai:
+  若能: 199
+  热能: 50
+
+re tang:
+  热汤: 42
+
+re teng teng:
+  热腾腾: 110
+
+re tian:
+  热天: 79
+
+re tu:
+  热土: 6
+
+re wang:
+  热望: 55
+
+re wang ren:
+  热望人: 0
+
+re wei:
+  若为: 52
+
+re wen:
+  惹眼: 38
+
+re wo:
+  惹我: 39
+
+re wu:
+  若无: 807
+  热舞: 6
+
+re wu ji shi:
+  若无其事: 336
+
+re wu qi shi:
+  若无其事: 336
+
+re xian:
+  热线: 149
+  若仙: 8
+
+re xian bi wu:
+  热线服务: 1
+
+re xian dian hua:
+  热线电话: 27
+
+re xian fu wu:
+  热线服务: 1
+
+re xian lian ji:
+  热线联系: 4
+
+re xian lian xi:
+  热线联系: 4
+
+re xiao:
+  热销: 8
+
+re xiao ying:
+  热效应: 9
+
+re xie:
+  热血: 408
+
+re xie dong wu:
+  热血动物: 0
+
+re xie fei teng:
+  热血沸腾: 60
+
+re xie fu teng:
+  热血沸腾: 60
+
+re xie jing nian:
+  热血青年: 27
+
+re xie nan er:
+  热血男儿: 8
+
+re xie qing nian:
+  热血青年: 27
+
+re xin:
+  热心: 853
+
+re xin chang:
+  热心肠: 15
+
+re xin kuai chang:
+  热心快肠: 2
+
+re xin ren:
+  热心人: 18
+
+re xiong:
+  若能: 199
+  热能: 50
+
+re xue:
+  热血: 408
+
+re xue dong wu:
+  热血动物: 0
+
+re xue fei teng:
+  热血沸腾: 60
+
+re xue fu teng:
+  热血沸腾: 60
+
+re xue jing nian:
+  热血青年: 27
+
+re xue nan er:
+  热血男儿: 8
+
+re xue qing nian:
+  热血青年: 27
+
+re xun huan:
+  热循环: 0
+
+re ya:
+  热压: 5
+
+re yan:
+  惹眼: 38
+
+re yang:
+  热汤: 42
+
+re yao:
+  若要: 267
+  热药: 2
+
+re ye:
+  热液: 8
+
+re yi:
+  热液: 8
+
+re yin:
+  热饮: 2
+
+re yin re xian:
+  若隐若现: 92
+
+re yin ruo xian:
+  若隐若现: 92
+
+re you:
+  若有: 944
+
+re you re mo:
+  若有若无: 97
+
+re you re wu:
+  若有若无: 97
+
+re you ruo mo:
+  若有若无: 97
+
+re you ruo wu:
+  若有若无: 97
+
+re you suo sai:
+  若有所思: 199
+
+re you suo shi:
+  若有所失: 48
+
+re you suo si:
+  若有所思: 199
+
+re you suo wang:
+  若有所亡: 0
+
+re you suo wu:
+  若有所亡: 0
+
+re yuan:
+  热身: 42
+  热源: 25
+
+re yuan sai:
+  热身赛: 11
+
+re yue:
+  热药: 2
+
+re yun dong:
+  热运动: 37
+
+re zai ben:
+  热载体: 0
+
+re zai ti:
+  热载体: 0
+
+re zao dian hua:
+  惹草拈花: 0
+
+re zao nian hua:
+  惹草拈花: 0
+
+re zhan:
+  热战: 4
+
+re zhang:
+  热障: 0
+
+re zhang leng su:
+  热胀冷缩: 4
+
+re zhang leng suo:
+  热胀冷缩: 4
+
+re zhi:
+  热值: 7
+
+re zhi dao:
+  热制导: 0
+
+re zhong:
+  热衷: 307
+  热中: 68
+
+re zhong gong ming:
+  热衷功名: 1
+
+re zhong xu:
+  热衷于: 204
+
+re zhong yu:
+  热衷于: 204
+
+re zhong zi:
+  热中子: 2
+
+ren:
+  人: 2390000000
+  任: 148000000
+  忍: 117000000
+  仁: 63800000
+  认: 63500000
+  刃: 19800000
+  認: 12000000
+
+ren ai:
+  仁爱: 48
+
+ren ai zhi xin:
+  仁爱之心: 5
+
+ren ang ma fan:
+  人仰马翻: 30
+
+ren bao:
+  人保: 190
+
+ren ben:
+  人体: 1039
+
+ren ben ke xue:
+  人体科学: 148
+
+ren ben mo xing:
+  人体模型: 8
+
+ren ben mu xing:
+  人体模型: 8
+
+ren ben nie ying:
+  人体摄影: 2
+
+ren ben she ying:
+  人体摄影: 2
+
+ren ben shi yan:
+  人体实验: 5
+
+ren ben zha dan:
+  人体炸弹: 6
+
+ren ben zha tan:
+  人体炸弹: 6
+
+ren ben zhu yi:
+  人本主义: 14
+
+ren bian:
+  任便: 15
+
+ren bu:
+  仁布: 1
+
+ren bu chu:
+  认不出: 208
+
+ren bu fan wo:
+  人不犯我: 8
+
+ren bu xian:
+  仁布县: 1
+
+ren bu xuan:
+  仁布县: 1
+
+ren bu zhu:
+  忍不住: 2153
+
+ren bu zi an:
+  人不自安: 0
+
+ren cai:
+  人才: 2159
+  人材: 65
+
+ren cai bei chu:
+  人才辈出: 10
+
+ren cai chu zhong:
+  人才出众: 0
+
+ren cai hui cui:
+  人才荟萃: 3
+
+ren cai ji ji:
+  人才济济: 21
+
+ren cai ku:
+  人才库: 4
+
+ren cai liang kong:
+  人财两空: 9
+
+ren cai liang wang:
+  人财两旺: 0
+
+ren cai liu dong:
+  人才流动: 6
+
+ren cai liu shi:
+  人才流失: 13
+
+ren cai pei yang:
+  人才培养: 38
+
+ren cai pou yang:
+  人才培养: 38
+
+ren cai shi chang:
+  人才市场: 18
+
+ren cai wu:
+  人财物: 23
+
+ren cai zhong jie:
+  人才中介: 1
+
+ren cai zi yuan:
+  人才资源: 6
+
+ren can:
+  人参: 402
+
+ren can lu:
+  人参芦: 0
+
+ren cao:
+  人造: 464
+
+ren cao ban:
+  人造板: 0
+
+ren cao bing:
+  人造冰: 0
+
+ren cao ci tie:
+  人造磁铁: 0
+
+ren cao dan you:
+  人造石油: 0
+
+ren cao de:
+  人造的: 37
+
+ren cao di:
+  人造的: 37
+
+ren cao ge:
+  人造革: 53
+
+ren cao hang xing:
+  人造行星: 1
+
+ren cao heng xing:
+  人造行星: 1
+
+ren cao huang you:
+  人造黄油: 4
+
+ren cao ji:
+  人造革: 53
+
+ren cao jian wei:
+  人造纤维: 1
+
+ren cao mao:
+  人造毛: 1
+
+ren cao mian:
+  人造棉: 0
+
+ren cao ning:
+  人造冰: 0
+
+ren cao qian wei:
+  人造纤维: 1
+
+ren cao shi you:
+  人造石油: 0
+
+ren cao si:
+  人造丝: 3
+
+ren cao wei xing:
+  人造卫星: 73
+
+ren cao xian wei:
+  人造纤维: 1
+
+ren cao xiang jiao:
+  人造橡胶: 0
+
+ren cao xiang pi:
+  人造橡皮: 0
+
+ren cao xiang xiao:
+  人造橡胶: 0
+
+ren cao xing xing:
+  人造行星: 1
+
+ren cao yun mu:
+  人造云母: 0
+
+ren cao yun wu:
+  人造云母: 0
+
+ren cen:
+  人参: 402
+
+ren cen lu:
+  人参芦: 0
+
+ren chao:
+  人潮: 124
+
+ren chen:
+  人称: 841
+  壬辰: 5
+
+ren cheng:
+  人称: 841
+
+ren cheng wei:
+  任程伟: 0
+
+ren chi:
+  人治: 122
+
+ren chi han gou:
+  忍耻含垢: 0
+
+ren chi kui:
+  认吃亏: 1
+
+ren chi yu:
+  认吃亏: 1
+
+ren chong:
+  人种: 162
+  壬酮: 0
+
+ren chong dao yuan:
+  任重道远: 15
+
+ren chong de:
+  人种的: 17
+
+ren chong di:
+  人种的: 17
+
+ren chu:
+  认出: 1122
+  人畜: 24
+
+ren chun:
+  壬醇: 0
+
+ren chuo:
+  壬醛: 0
+
+ren ci:
+  仁慈: 240
+  人次: 88
+
+ren ci de:
+  仁慈的: 85
+  仁慈地: 11
+
+ren ci di:
+  仁慈的: 85
+  仁慈地: 11
+
+ren cong:
+  人丛: 112
+
+ren cu:
+  人数: 1047
+  认错: 253
+
+ren cun zheng ju:
+  人存政举: 0
+
+ren cuo:
+  认错: 253
+
+ren da:
+  人大: 1956
+
+ren da dai biao:
+  人大代表: 136
+
+ren da gui tang:
+  人大会堂: 5
+
+ren da gui yi:
+  人大会议: 21
+
+ren da hua:
+  任达华: 1
+
+ren da hui tang:
+  人大会堂: 5
+
+ren da hui yi:
+  人大会议: 21
+
+ren da kuai tang:
+  人大会堂: 5
+
+ren da kuai yi:
+  人大会议: 21
+
+ren da zhu ren:
+  人大主任: 1
+
+ren dai:
+  人大: 1956
+  韧带: 7
+
+ren dai dai biao:
+  人大代表: 136
+
+ren dai gui:
+  人代会: 14
+
+ren dai gui tang:
+  人大会堂: 5
+
+ren dai gui yi:
+  人大会议: 21
+
+ren dai hui:
+  人代会: 14
+
+ren dai hui tang:
+  人大会堂: 5
+
+ren dai hui yi:
+  人大会议: 21
+
+ren dai kuai:
+  人代会: 14
+
+ren dai kuai tang:
+  人大会堂: 5
+
+ren dai kuai yi:
+  人大会议: 21
+
+ren dai zhu ren:
+  人大主任: 1
+
+ren dao:
+  人道: 1258
+
+ren dao zhong nian:
+  人到中年: 19
+
+ren dao zhu yi:
+  人道主义: 365
+
+ren de:
+  认得: 743
+  恁地: 77
+  仁德: 28
+
+ren de sheng shu:
+  人地生疏: 7
+
+ren dei:
+  认得: 743
+
+ren den:
+  人参: 402
+
+ren den lu:
+  人参芦: 0
+
+ren di:
+  恁地: 77
+  仁弟: 0
+
+ren di sheng shu:
+  人地生疏: 7
+
+ren die yi jin:
+  仁至义尽: 30
+
+ren ding:
+  认定: 831
+  人定: 112
+  人丁: 41
+
+ren ding sheng tian:
+  人定胜天: 9
+
+ren ding xing wang:
+  人丁兴旺: 8
+
+ren dong:
+  忍冬: 8
+  壬酮: 0
+
+ren dong teng:
+  忍冬藤: 0
+
+ren du:
+  韧度: 2
+
+ren duo:
+  人多: 1083
+  韧度: 2
+
+ren duo de shao:
+  人多地少: 5
+
+ren duo di shao:
+  人多地少: 5
+
+ren duo kou za:
+  人多口杂: 3
+
+ren duo shi zhong:
+  人多势众: 20
+
+ren duo zhi:
+  任泽芝: 0
+
+ren duo zui za:
+  人多嘴杂: 6
+
+ren e:
+  忍饿: 0
+
+ren er:
+  人儿: 555
+  人耳: 174
+
+ren fa:
+  认罚: 8
+
+ren fan:
+  人犯: 321
+  人贩: 21
+
+ren fan zi:
+  人贩子: 19
+
+ren fang:
+  人防: 86
+
+ren fei cao mu:
+  人非草木: 6
+
+ren fei ku xian:
+  人非圣贤: 2
+
+ren fei mu dan:
+  人非木石: 0
+
+ren fei mu shi:
+  人非木石: 0
+
+ren fei sheng xian:
+  人非圣贤: 2
+
+ren fei tu mu:
+  人非土木: 0
+
+ren fei zao mu:
+  人非草木: 6
+
+ren fen niao:
+  人粪尿: 0
+
+ren fen sui:
+  人粪尿: 0
+
+ren feng:
+  人缝: 23
+
+ren feng xi shi:
+  人逢喜事: 3
+
+ren fou chu:
+  认不出: 208
+
+ren fou fan wo:
+  人不犯我: 8
+
+ren fou zhu:
+  忍不住: 2153
+
+ren fou zi an:
+  人不自安: 0
+
+ren fu:
+  人父: 43
+  妊妇: 2
+
+ren fu xu shi:
+  人浮于事: 8
+  人浮于世: 0
+  人浮于食: 0
+
+ren fu xu si:
+  人浮于食: 0
+
+ren fu xu yi:
+  人浮于食: 0
+
+ren fu yu shi:
+  人浮于事: 8
+  人浮于世: 0
+  人浮于食: 0
+
+ren fu yu si:
+  人浮于食: 0
+
+ren fu yu yi:
+  人浮于食: 0
+
+ren gao ma da:
+  人高马大: 21
+
+ren gao ma dai:
+  人高马大: 21
+
+ren gao ma tai:
+  人高马大: 21
+
+ren ge:
+  人格: 646
+
+ren ge hua:
+  人格化: 22
+
+ren ge jian quan:
+  人格健全: 0
+
+ren ge mei li:
+  人格魅力: 7
+
+ren ge quan:
+  人格权: 6
+
+ren ge you zhi:
+  人各有志: 23
+
+ren ge zun yan:
+  人格尊严: 3
+
+ren gei gu ju:
+  人给家足: 0
+
+ren gei gu zu:
+  人给家足: 0
+
+ren gei jia ju:
+  人给家足: 0
+
+ren gei jia zu:
+  人给家足: 0
+
+ren gei jie ju:
+  人给家足: 0
+
+ren gei jie zu:
+  人给家足: 0
+
+ren geng:
+  壬炔: 0
+
+ren gong:
+  人工: 558
+
+ren gong fan shi:
+  人工繁殖: 9
+
+ren gong fan yi:
+  人工翻译: 0
+
+ren gong fan zhi:
+  人工繁殖: 9
+
+ren gong ge cheng:
+  人工合成: 6
+
+ren gong he cheng:
+  人工合成: 6
+
+ren gong hu xi:
+  人工呼吸: 14
+
+ren gong jiang yu:
+  人工降雨: 3
+
+ren gong lin:
+  人工林: 3
+
+ren gong liu chan:
+  人工流产: 12
+
+ren gong pan shi:
+  人工繁殖: 9
+
+ren gong pan zhi:
+  人工繁殖: 9
+
+ren gong po shi:
+  人工繁殖: 9
+
+ren gong po zhi:
+  人工繁殖: 9
+
+ren gong shou jing:
+  人工授精: 5
+
+ren gong shou qing:
+  人工授精: 5
+
+ren gong wu:
+  人工物: 0
+
+ren gong xiang yu:
+  人工降雨: 3
+
+ren gong xu xi:
+  人工呼吸: 14
+
+ren gong zhi nai:
+  人工智能: 78
+
+ren gong zhi neng:
+  人工智能: 78
+
+ren gong zhi pin:
+  人工制品: 4
+
+ren gong zhi tai:
+  人工智能: 78
+
+ren gong zhi xiong:
+  人工智能: 78
+
+ren gou:
+  认购: 5
+
+ren gou zheng:
+  认购证: 1
+
+ren gu:
+  人家: 9436
+  认股: 0
+
+ren gu ren:
+  认股人: 0
+
+ren gui:
+  壬炔: 0
+
+ren guo:
+  仁果: 0
+
+ren hai:
+  人海: 272
+
+ren hai huang huang:
+  人海茫茫: 16
+
+ren hai huang mang:
+  人海茫茫: 16
+
+ren hai mang huang:
+  人海茫茫: 16
+
+ren hai mang mang:
+  人海茫茫: 16
+
+ren hai zhan shu:
+  人海战术: 12
+
+ren hai zhan zhu:
+  人海战术: 12
+
+ren han ma si:
+  人喊马嘶: 7
+
+ren han ma xi:
+  人喊马嘶: 7
+
+ren hang dao:
+  人行道: 257
+
+ren hang guang dao:
+  人行横道: 9
+
+ren hang heng dao:
+  人行横道: 9
+
+ren hang huang dao:
+  人行横道: 9
+
+ren he:
+  任何: 15410
+  人和: 2890
+
+ren he de fang:
+  任何地方: 234
+
+ren he de feng:
+  任何地方: 234
+
+ren he de pang:
+  任何地方: 234
+
+ren he de wang:
+  任何地方: 234
+
+ren he di fang:
+  任何地方: 234
+
+ren he di feng:
+  任何地方: 234
+
+ren he di pang:
+  任何地方: 234
+
+ren he di wang:
+  任何地方: 234
+
+ren he dong xi:
+  任何东西: 289
+
+ren he jie kou:
+  任何借口: 13
+
+ren he li yao:
+  任何理由: 67
+
+ren he li you:
+  任何理由: 67
+
+ren he qing kuang:
+  任何情况: 78
+
+ren he ren:
+  任何人: 1724
+
+ren he shi:
+  任何事: 403
+
+ren he shi hou:
+  任何时候: 274
+
+ren he shi ke:
+  任何时刻: 49
+
+ren he shi qing:
+  任何事情: 162
+
+ren he shi wu:
+  任何事物: 63
+
+ren he tiao jian:
+  任何条件: 15
+
+ren he yi fang:
+  任何一方: 53
+
+ren he yi feng:
+  任何一方: 53
+
+ren he yi pang:
+  任何一方: 53
+
+ren he yi wang:
+  任何一方: 53
+
+ren he yuan yin:
+  任何原因: 10
+
+ren heng dao:
+  人行道: 257
+
+ren heng guang dao:
+  人行横道: 9
+
+ren heng heng dao:
+  人行横道: 9
+
+ren heng huang dao:
+  人行横道: 9
+
+ren hou:
+  仁厚: 40
+
+ren hua:
+  人化: 136
+  仁化: 3
+
+ren hua xian:
+  仁化县: 2
+
+ren hua xuan:
+  仁化县: 2
+
+ren huai:
+  仁怀: 2
+
+ren huai xian:
+  仁怀县: 0
+
+ren huai xuan:
+  仁怀县: 0
+
+ren huan:
+  人寰: 50
+
+ren huan ma jiao:
+  人欢马叫: 1
+
+ren huo:
+  人和: 2890
+  人祸: 39
+
+ren ji:
+  任期: 180
+  人际: 147
+  人迹: 132
+  人机: 106
+  任其: 92
+  人极: 89
+  壬基: 0
+
+ren ji bo zhan:
+  任其发展: 9
+
+ren ji fa zhan:
+  任其发展: 9
+
+ren ji gu ju:
+  人给家足: 0
+
+ren ji gu zu:
+  人给家足: 0
+
+ren ji guan ji:
+  人际关系: 101
+
+ren ji guan xi:
+  人际关系: 101
+
+ren ji han dao:
+  人迹罕到: 8
+
+ren ji han die:
+  人迹罕至: 20
+
+ren ji han zhi:
+  人迹罕至: 20
+
+ren ji jia ju:
+  人给家足: 0
+
+ren ji jia zu:
+  人给家足: 0
+
+ren ji jiao hu:
+  人机交互: 7
+
+ren ji jiao wang:
+  人际交往: 8
+
+ren ji jie ju:
+  人给家足: 0
+
+ren ji jie mian:
+  人机界面: 0
+
+ren ji jie zu:
+  人给家足: 0
+
+ren ji kui:
+  认吃亏: 1
+
+ren ji shou e:
+  忍饥受饿: 0
+
+ren ji wan ji:
+  人际关系: 101
+
+ren ji wan xi:
+  人际关系: 101
+
+ren ji yi shi:
+  人己一视: 0
+
+ren ji yu:
+  认吃亏: 1
+
+ren ji zhi sheng:
+  人急智生: 0
+
+ren ji zi liu:
+  任其自流: 0
+
+ren ji zi ran:
+  任其自然: 7
+
+ren jia:
+  人家: 9436
+
+ren jian:
+  人间: 1536
+
+ren jian de yu:
+  人间地狱: 20
+
+ren jian di yu:
+  人间地狱: 20
+
+ren jian ren ai:
+  人见人爱: 33
+
+ren jian xin:
+  任建新: 4
+
+ren jian yan huo:
+  人间烟火: 81
+
+ren jian yin huo:
+  人间烟火: 81
+
+ren jian zheng bo:
+  人间蒸发: 12
+
+ren jian zheng dao:
+  人间正道: 7
+
+ren jian zheng fa:
+  人间蒸发: 12
+
+ren jiang ma zhuang:
+  人强马壮: 1
+
+ren jiang yi su:
+  仁浆义粟: 0
+
+ren jiao:
+  任教: 210
+  认缴: 1
+
+ren jie:
+  人家: 9436
+  人杰: 33
+
+ren jie de ling:
+  人杰地灵: 4
+
+ren jie di ling:
+  人杰地灵: 4
+
+ren jie you zhi:
+  人皆有之: 13
+
+ren jin:
+  韧劲: 9
+
+ren jin ji cai:
+  人尽其才: 5
+
+ren jin ke fu:
+  人尽可夫: 4
+
+ren jin qi cai:
+  人尽其才: 5
+
+ren jing:
+  人精: 125
+  人氏: 69
+  韧劲: 9
+
+ren ju:
+  刃具: 0
+
+ren juan:
+  人身: 1417
+  认捐: 10
+
+ren juan an quan:
+  人身安全: 72
+
+ren juan bao xian:
+  人身保险: 0
+
+ren juan bao yan:
+  人身保险: 0
+
+ren juan gong ji:
+  人身攻击: 77
+
+ren juan quan:
+  人身权: 6
+
+ren juan quan li:
+  人身权利: 4
+
+ren juan shi gu:
+  人身事故: 3
+
+ren juan yi bu:
+  人身依附: 2
+
+ren juan yi fu:
+  人身依附: 2
+
+ren juan yi pou:
+  人身依附: 2
+
+ren juan zi yao:
+  人身自由: 23
+
+ren juan zi you:
+  人身自由: 23
+
+ren jun:
+  人均: 298
+
+ren jun bu jin:
+  忍俊不禁: 81
+
+ren jun chan zhi:
+  人均产值: 2
+
+ren jun fou jin:
+  忍俊不禁: 81
+
+ren jun shou ru:
+  人均收入: 21
+
+ren ke:
+  认可: 436
+  任课: 27
+  仁果: 0
+
+ren ke jiao shi:
+  任课教师: 4
+
+ren ke lao shi:
+  任课老师: 21
+
+ren ke li:
+  任克礼: 1
+
+ren kou:
+  人口: 1635
+
+ren kou bu ju:
+  人口不足: 3
+
+ren kou bu zu:
+  人口不足: 3
+
+ren kou chou mi:
+  人口稠密: 21
+
+ren kou diao mi:
+  人口稠密: 21
+
+ren kou fen bu:
+  人口分布: 3
+
+ren kou fou ju:
+  人口不足: 3
+
+ren kou fou zu:
+  人口不足: 3
+
+ren kou guo mi:
+  人口过密: 0
+
+ren kou guo sheng:
+  人口过剩: 3
+
+ren kou ji cu:
+  人口基数: 2
+
+ren kou ji shu:
+  人口基数: 2
+
+ren kou ji shuo:
+  人口基数: 2
+
+ren kou jian shao:
+  人口减少: 4
+
+ren kou lao hua:
+  人口老化: 0
+
+ren kou li lun:
+  人口理论: 1
+
+ren kou lun:
+  人口论: 9
+
+ren kou mi du:
+  人口密度: 11
+
+ren kou mi duo:
+  人口密度: 11
+
+ren kou pu cha:
+  人口普查: 15
+
+ren kou pu zha:
+  人口普查: 15
+
+ren kou tiao mi:
+  人口稠密: 21
+
+ren kou tong ji:
+  人口统计: 7
+
+ren kou xi shao:
+  人口稀少: 9
+
+ren kou xing jiu:
+  人口研究: 2
+
+ren kou xue:
+  人口学: 4
+
+ren kou xue gu:
+  人口学家: 1
+
+ren kou xue jia:
+  人口学家: 1
+
+ren kou xue jie:
+  人口学家: 1
+
+ren kou yan jiu:
+  人口研究: 2
+
+ren kou zeng chang:
+  人口增长: 23
+
+ren kou zeng jia:
+  人口增加: 7
+
+ren kou zeng shi:
+  人口增殖: 0
+
+ren kou zeng zhang:
+  人口增长: 23
+
+ren kou zeng zhi:
+  人口增殖: 0
+
+ren kou zhi liang:
+  人口质量: 1
+
+ren kou zhong duo:
+  人口众多: 34
+
+ren kui:
+  人愧: 0
+
+ren kun ma fa:
+  人困马乏: 4
+
+ren lai ke wang:
+  人来客往: 1
+
+ren lai ren wang:
+  人来人往: 100
+
+ren lang:
+  人浪: 22
+
+ren lao:
+  人老: 280
+  认老: 8
+
+ren lao ren yuan:
+  任劳任怨: 28
+
+ren lao wen hua:
+  人老眼花: 0
+
+ren lao yan hua:
+  人老眼花: 0
+
+ren lao zhu huang:
+  人老珠黄: 15
+
+ren lei:
+  人类: 7024
+
+ren lei de:
+  人类的: 1278
+
+ren lei di:
+  人类的: 1278
+
+ren lei she gui:
+  人类社会: 178
+
+ren lei she hui:
+  人类社会: 178
+
+ren lei she kuai:
+  人类社会: 178
+
+ren lei xue:
+  人类学: 156
+
+ren li:
+  人类: 7024
+  人力: 433
+
+ren li che:
+  人力车: 50
+
+ren li de:
+  人类的: 1278
+
+ren li di:
+  人类的: 1278
+
+ren li ju:
+  人力车: 50
+
+ren li she gui:
+  人类社会: 178
+
+ren li she hui:
+  人类社会: 178
+
+ren li she kuai:
+  人类社会: 178
+
+ren li wu li:
+  人力物力: 38
+
+ren li xue:
+  人类学: 156
+
+ren ling:
+  认领: 49
+
+ren liu:
+  人流: 383
+
+ren lun:
+  人伦: 58
+  人论: 40
+
+ren luo:
+  仁果: 0
+
+ren ma:
+  人吗: 833
+  人马: 751
+
+ren ma zuo:
+  人马座: 41
+
+ren mai:
+  任脉: 3
+
+ren man wei huan:
+  人满为患: 49
+
+ren man zhi huan:
+  人满之患: 0
+
+ren men:
+  人们: 13999
+
+ren men ren wei:
+  人们认为: 68
+
+ren men wei huan:
+  人满为患: 49
+
+ren men zhi huan:
+  人满之患: 0
+
+ren mi:
+  人日: 175
+
+ren mian:
+  任免: 19
+
+ren mian shou xin:
+  人面兽心: 9
+
+ren mian tao hua:
+  人面桃花: 14
+
+ren min:
+  人民: 12622
+
+ren min ai wu:
+  仁民爱物: 0
+
+ren min bao:
+  人民报: 5
+
+ren min bi:
+  人民币: 749
+
+ren min da zhong:
+  人民大众: 31
+
+ren min dai biao:
+  人民代表: 221
+
+ren min dai zhong:
+  人民大众: 31
+
+ren min dang:
+  人民党: 63
+
+ren min fa ting:
+  人民法庭: 4
+
+ren min fa yuan:
+  人民法院: 375
+
+ren min feng:
+  任民峰: 0
+
+ren min fu ju:
+  人民富足: 0
+
+ren min fu zu:
+  人民富足: 0
+
+ren min gong fu:
+  人民公仆: 9
+
+ren min gong pu:
+  人民公仆: 9
+
+ren min gong she:
+  人民公社: 121
+
+ren min gong yuan:
+  人民公园: 8
+
+ren min jiao shi:
+  人民教师: 15
+
+ren min jing cha:
+  人民警察: 8
+
+ren min jun:
+  人民军: 134
+
+ren min jun dui:
+  人民军队: 61
+
+ren min jun sui:
+  人民军队: 61
+
+ren min jun zhui:
+  人民军队: 61
+
+ren min li yi:
+  人民利益: 42
+
+ren min man yi:
+  人民满意: 3
+
+ren min men yi:
+  人民满意: 3
+
+ren min mi bao:
+  人民日报: 534
+
+ren min nei bu:
+  人民内部: 42
+
+ren min nei pou:
+  人民内部: 42
+
+ren min qun zhong:
+  人民群众: 230
+
+ren min ri bao:
+  人民日报: 534
+
+ren min shang chang:
+  人民商场: 0
+
+ren min sheng guo:
+  人民生活: 150
+
+ren min sheng huo:
+  人民生活: 150
+
+ren min tai zhong:
+  人民大众: 31
+
+ren min tuan ben:
+  人民团体: 26
+
+ren min tuan ti:
+  人民团体: 26
+
+ren min wu zhuang:
+  人民武装: 25
+
+ren min xing:
+  人民性: 2
+
+ren min yi zhi:
+  人民意志: 4
+
+ren min yin hang:
+  人民银行: 68
+
+ren min yin heng:
+  人民银行: 68
+
+ren min yin xing:
+  人民银行: 68
+
+ren min zhan zheng:
+  人民战争: 58
+
+ren min zhen xian:
+  人民阵线: 6
+
+ren min zheng fu:
+  人民政府: 263
+
+ren min zheng xie:
+  人民政协: 24
+
+ren ming:
+  任命: 670
+  人命: 402
+  人名: 375
+  认命: 62
+  认明: 2
+
+ren ming guan si:
+  人命官司: 16
+
+ren ming guan tian:
+  人命关天: 16
+
+ren ming shu:
+  任命书: 18
+
+ren ming wan tian:
+  人命关天: 16
+
+ren ming wei qian:
+  人命危浅: 1
+
+ren ming zhe:
+  任命者: 0
+
+ren ming zhu:
+  任命者: 0
+
+ren mo:
+  任脉: 3
+
+ren mo gou xiang:
+  人模狗样: 15
+
+ren mo gou yang:
+  人模狗样: 15
+
+ren mo ke ren:
+  忍无可忍: 161
+
+ren mo wan ren:
+  人无完人: 10
+
+ren mo yu dai:
+  人莫予毒: 1
+
+ren mo yu du:
+  人莫予毒: 1
+
+ren mo yuan lv:
+  人无远虑: 1
+
+ren mou bu cang:
+  人谋不臧: 0
+
+ren mou bu zang:
+  人谋不臧: 0
+
+ren mou fou cang:
+  人谋不臧: 0
+
+ren mou fou zang:
+  人谋不臧: 0
+
+ren mu:
+  人母: 35
+
+ren mu gou xiang:
+  人模狗样: 15
+
+ren mu gou yang:
+  人模狗样: 15
+
+ren mu yu dai:
+  人莫予毒: 1
+
+ren mu yu du:
+  人莫予毒: 1
+
+ren nai:
+  忍耐: 482
+
+ren nao:
+  人脑: 176
+
+ren ne:
+  人呢: 956
+
+ren nei:
+  任内: 62
+
+ren neng:
+  忍耐: 482
+
+ren ni:
+  人呢: 956
+  任你: 123
+
+ren nian:
+  人年: 97
+
+ren pang xi shi:
+  人逢喜事: 3
+
+ren pei:
+  纫佩: 0
+
+ren peng xi shi:
+  人逢喜事: 3
+
+ren pi:
+  韧皮: 0
+
+ren pi bu:
+  韧皮部: 0
+
+ren pi jian wei:
+  韧皮纤维: 0
+
+ren pi pou:
+  韧皮部: 0
+
+ren pi qian wei:
+  韧皮纤维: 0
+
+ren pi xian wei:
+  韧皮纤维: 0
+
+ren pian:
+  任便: 15
+
+ren pin:
+  人品: 216
+
+ren pin chu zhong:
+  人品出众: 2
+
+ren ping:
+  任凭: 304
+  荏平: 3
+
+ren ping bo la:
+  任凭发落: 1
+
+ren ping bo lao:
+  任凭发落: 1
+
+ren ping bo luo:
+  任凭发落: 1
+
+ren ping fa la:
+  任凭发落: 1
+
+ren ping fa lao:
+  任凭发落: 1
+
+ren ping fa luo:
+  任凭发落: 1
+
+ren ping xian:
+  荏平县: 0
+
+ren ping xuan:
+  荏平县: 0
+
+ren qi:
+  人气: 335
+  任期: 180
+  任其: 92
+  忍气: 65
+  人妻: 41
+  任气: 2
+
+ren qi bo zhan:
+  任其发展: 9
+
+ren qi fa zhan:
+  任其发展: 9
+
+ren qi tun sheng:
+  忍气吞声: 55
+
+ren qi wo qu:
+  人弃我取: 3
+
+ren qi zhi:
+  人气值: 2
+
+ren qi zhi biao:
+  人气指标: 0
+
+ren qi zi liu:
+  任其自流: 0
+
+ren qi zi ran:
+  任其自然: 7
+
+ren qian ren hou:
+  人前人后: 21
+
+ren qiang ma zhuang:
+  人强马壮: 1
+
+ren qin:
+  认亲: 24
+
+ren qing:
+  人情: 937
+  认清: 153
+  人精: 125
+  认亲: 24
+  任情: 13
+
+ren qing leng nuan:
+  人情冷暖: 9
+
+ren qing leng xuan:
+  人情冷暖: 9
+
+ren qing shi fei:
+  认清是非: 0
+
+ren qing shi gu:
+  人情世故: 41
+  人情事故: 2
+
+ren qing wei:
+  人情味: 65
+
+ren qing xing shi:
+  认清形势: 11
+
+ren qing xiong xiong:
+  人情汹汹: 1
+
+ren qing zhai:
+  人情债: 4
+
+ren qiong zhi duan:
+  人穷志短: 15
+  人穷智短: 0
+
+ren qiu:
+  任丘: 3
+
+ren qiu shi:
+  任丘市: 0
+
+ren qu lou kong:
+  人去楼空: 18
+
+ren quan:
+  人权: 1451
+  任泉: 1
+  壬醛: 0
+
+ren quan ji lu:
+  人权记录: 25
+
+ren quan ji lv:
+  人权记录: 25
+
+ren quan yi shi:
+  人权意识: 4
+
+ren quan yi zhi:
+  人权意识: 4
+
+ren que:
+  壬炔: 0
+
+ren qun:
+  人群: 2408
+
+ren ran:
+  荏苒: 24
+
+ren rang:
+  忍让: 69
+
+ren re fan wo:
+  人若犯我: 3
+
+ren ren:
+  人人: 1680
+  任人: 188
+  仁人: 52
+
+ren ren guo guan:
+  人人过关: 4
+
+ren ren guo wan:
+  人人过关: 4
+
+ren ren han da:
+  人人喊打: 10
+
+ren ren jie zhi:
+  人人皆知: 33
+
+ren ren jun zi:
+  仁人君子: 4
+
+ren ren ping deng:
+  人人平等: 39
+
+ren ren wei qin:
+  任人唯亲: 8
+
+ren ren wei qing:
+  任人唯亲: 8
+
+ren ren wei shi:
+  人人为师: 0
+
+ren ren wei xian:
+  任人唯贤: 6
+  任人为贤: 0
+
+ren ren wei xin:
+  任人唯亲: 8
+
+ren ren you ze:
+  人人有责: 10
+
+ren ren you zhai:
+  人人有责: 10
+
+ren ren zai ge:
+  任人宰割: 23
+
+ren ren zhi shi:
+  仁人志士: 18
+
+ren ren zi wei:
+  人人自危: 30
+
+ren reng:
+  人耳: 174
+
+ren ri:
+  人日: 175
+
+ren rou:
+  人肉: 166
+
+ren ru:
+  人肉: 166
+  忍辱: 82
+
+ren ru fu chong:
+  忍辱负重: 41
+
+ren ru fu tong:
+  忍辱负重: 41
+
+ren ru fu zhong:
+  忍辱负重: 41
+
+ren ru han gou:
+  忍辱含垢: 3
+
+ren ru tou sheng:
+  忍辱偷生: 5
+
+ren ruo:
+  荏弱: 11
+
+ren ruo fan wo:
+  人若犯我: 3
+
+ren san:
+  人参: 402
+
+ren san lu:
+  人参芦: 0
+
+ren san niao:
+  人粪尿: 0
+
+ren san sui:
+  人粪尿: 0
+
+ren shan ren hai:
+  人山人海: 69
+
+ren shang:
+  人商: 109
+
+ren shang ren:
+  人上人: 16
+
+ren she:
+  人设: 69
+
+ren shen:
+  人身: 1417
+  人参: 402
+  妊娠: 26
+  任申: 2
+  壬申: 2
+
+ren shen an quan:
+  人身安全: 72
+
+ren shen bao xian:
+  人身保险: 0
+
+ren shen bao yan:
+  人身保险: 0
+
+ren shen fan ying:
+  妊娠反应: 4
+
+ren shen gong fen:
+  人神共愤: 3
+
+ren shen gong ji:
+  人身攻击: 77
+
+ren shen ji:
+  妊娠期: 3
+
+ren shen lu:
+  人参芦: 0
+
+ren shen lv:
+  妊娠率: 0
+
+ren shen lve:
+  妊娠率: 0
+
+ren shen qi:
+  妊娠期: 3
+
+ren shen quan:
+  人身权: 6
+
+ren shen quan li:
+  人身权利: 4
+
+ren shen shi gu:
+  人身事故: 3
+
+ren shen shuai:
+  妊娠率: 0
+
+ren shen yi bu:
+  人身依附: 2
+
+ren shen yi fu:
+  人身依附: 2
+
+ren shen yi pou:
+  人身依附: 2
+
+ren shen zi yao:
+  人身自由: 23
+
+ren shen zi you:
+  人身自由: 23
+
+ren sheng:
+  人生: 5965
+  人声: 467
+  认生: 10
+
+ren sheng da shi:
+  人生大事: 10
+
+ren sheng dai shi:
+  人生大事: 10
+
+ren sheng dao lu:
+  人生道路: 49
+
+ren sheng dao luo:
+  人生道路: 49
+
+ren sheng ding fei:
+  人声鼎沸: 55
+
+ren sheng ding fu:
+  人声鼎沸: 55
+
+ren sheng guan:
+  人生观: 153
+
+ren sheng quan:
+  人生权: 0
+
+ren sheng ru ji:
+  人生如寄: 0
+
+ren sheng ru meng:
+  人生如梦: 19
+
+ren sheng tai shi:
+  人生大事: 10
+
+ren sheng zai shi:
+  人生在世: 67
+
+ren sheng zhe xue:
+  人生哲学: 40
+
+ren sheng zhen fei:
+  人声鼎沸: 55
+
+ren sheng zhen fu:
+  人声鼎沸: 55
+
+ren shi:
+  认识: 8647
+  人士: 2377
+  人事: 989
+  人世: 732
+  人时: 475
+  人氏: 69
+
+ren shi an bei:
+  人事安排: 20
+
+ren shi an pai:
+  人事安排: 20
+
+ren shi bu:
+  人事部: 77
+
+ren shi bu zhi:
+  人事不知: 14
+
+ren shi cai liao:
+  人事材料: 0
+
+ren shi chu:
+  人事处: 35
+
+ren shi dao:
+  认识到: 767
+
+ren shi fou zhi:
+  人事不知: 14
+
+ren shi fu qian:
+  认识肤浅: 1
+
+ren shi guan li:
+  人事管理: 4
+
+ren shi jian:
+  人世间: 211
+
+ren shi ju:
+  人事局: 9
+
+ren shi ke:
+  人事科: 13
+
+ren shi lun:
+  认识论: 89
+
+ren shi pou:
+  人事部: 77
+
+ren shi shang:
+  认识上: 35
+
+ren shi shui ping:
+  认识水平: 15
+
+ren shi tai du:
+  认识态度: 0
+
+ren shi tai duo:
+  认识态度: 0
+
+ren shi zheng ce:
+  人事政策: 1
+
+ren shi zhi:
+  任泽芝: 0
+
+ren shou:
+  忍受: 1594
+  人手: 783
+  人寿: 102
+  稔熟: 17
+  仁寿: 5
+
+ren shou bao xian:
+  人寿保险: 60
+
+ren shou bao yan:
+  人寿保险: 60
+
+ren shou bu ju:
+  人手不足: 3
+
+ren shou bu zu:
+  人手不足: 3
+
+ren shou fou ju:
+  人手不足: 3
+
+ren shou fou zu:
+  人手不足: 3
+
+ren shou nian feng:
+  人寿年丰: 1
+
+ren shou xian:
+  仁寿县: 0
+
+ren shou xuan:
+  仁寿县: 0
+
+ren shou yi ce:
+  人手一册: 4
+
+ren shu:
+  人数: 1047
+  认输: 113
+  稔熟: 17
+
+ren shuo:
+  人数: 1047
+
+ren si li:
+  认死理: 13
+
+ren si liu ming:
+  人死留名: 1
+
+ren suan:
+  人选: 404
+  任选: 30
+  壬酸: 0
+
+ren suo gong zhi:
+  人所共知: 37
+
+ren ta hua:
+  任达华: 1
+
+ren tai:
+  人大: 1956
+
+ren tai dai biao:
+  人大代表: 136
+
+ren tai gui tang:
+  人大会堂: 5
+
+ren tai gui yi:
+  人大会议: 21
+
+ren tai hui tang:
+  人大会堂: 5
+
+ren tai hui yi:
+  人大会议: 21
+
+ren tai kuai tang:
+  人大会堂: 5
+
+ren tai kuai yi:
+  人大会议: 21
+
+ren tai zhu ren:
+  人大主任: 1
+
+ren ti:
+  人体: 1039
+  人梯: 4
+  仁弟: 0
+
+ren ti hua:
+  任达华: 1
+
+ren ti ke xue:
+  人体科学: 148
+
+ren ti mo xing:
+  人体模型: 8
+
+ren ti mu xing:
+  人体模型: 8
+
+ren ti nie ying:
+  人体摄影: 2
+
+ren ti she ying:
+  人体摄影: 2
+
+ren ti shi yan:
+  人体实验: 5
+
+ren ti zha dan:
+  人体炸弹: 6
+
+ren ti zha tan:
+  人体炸弹: 6
+
+ren tian tang:
+  任天堂: 14
+
+ren tong:
+  认同: 492
+  忍痛: 68
+  壬酮: 0
+
+ren tong ci xin:
+  人同此心: 10
+
+ren tong dao yuan:
+  任重道远: 15
+
+ren tong gan:
+  认同感: 13
+
+ren tong ge ai:
+  忍痛割爱: 5
+
+ren tou:
+  人头: 907
+  认头: 11
+
+ren tou chu ming:
+  人头畜鸣: 0
+
+ren tou la de:
+  人头落地: 27
+
+ren tou la di:
+  人头落地: 27
+
+ren tou lao de:
+  人头落地: 27
+
+ren tou lao di:
+  人头落地: 27
+
+ren tou luo de:
+  人头落地: 27
+
+ren tou luo di:
+  人头落地: 27
+
+ren tou shui:
+  人头税: 12
+
+ren tou tuan:
+  人头税: 12
+
+ren tou tui:
+  人头税: 12
+
+ren tou tuo:
+  人头税: 12
+
+ren tou xu ming:
+  人头畜鸣: 0
+
+ren tou zan dong:
+  人头攒动: 50
+
+ren tou zhu nao:
+  人头猪脑: 0
+
+ren tuo ren:
+  人托人: 0
+
+ren wan:
+  壬烷: 0
+
+ren wang:
+  人望: 97
+
+ren wang wu zai:
+  人亡物在: 0
+
+ren wang zheng xi:
+  人亡政息: 0
+
+ren wei:
+  认为: 17454
+  人为: 1753
+  任伟: 2
+
+ren wei cai si:
+  人为财死: 6
+
+ren wei dao zu:
+  人为刀俎: 5
+
+ren wei de:
+  人为地: 60
+
+ren wei di:
+  人为地: 60
+
+ren wei er:
+  人味儿: 17
+
+ren wei quan qing:
+  人微权轻: 0
+
+ren wei yan qing:
+  人微言轻: 12
+
+ren wei yin qing:
+  人微言轻: 12
+
+ren wen:
+  人文: 650
+
+ren wen hui cui:
+  人文荟萃: 4
+
+ren wen jing guan:
+  人文景观: 6
+
+ren wen ke xue:
+  人文科学: 34
+
+ren wen sai xiang:
+  人文思想: 9
+
+ren wen si xiang:
+  人文思想: 9
+
+ren wen xue ke:
+  人文学科: 27
+
+ren wen ying guan:
+  人文景观: 6
+
+ren wen zhu yi:
+  人文主义: 47
+
+ren wo:
+  任我: 243
+  仁果: 0
+
+ren wu:
+  人物: 4526
+  任务: 3123
+  人武: 39
+  人母: 35
+  壬午: 16
+
+ren wu bu:
+  人武部: 6
+
+ren wu chong:
+  任务重: 6
+
+ren wu fen pei:
+  任务分配: 4
+
+ren wu guan dian:
+  任务观点: 0
+
+ren wu hua:
+  人物画: 8
+
+ren wu ke ren:
+  忍无可忍: 161
+
+ren wu lan:
+  任务栏: 4
+
+ren wu lian:
+  任务栏: 4
+
+ren wu pou:
+  人武部: 6
+
+ren wu shu:
+  任务书: 4
+
+ren wu shui ming:
+  任务说明: 0
+
+ren wu shuo ming:
+  任务说明: 0
+
+ren wu tong:
+  任务重: 6
+
+ren wu tuo ming:
+  任务说明: 0
+
+ren wu wan ren:
+  人无完人: 10
+
+ren wu wei yang:
+  人武惟扬: 0
+
+ren wu wu zai:
+  人亡物在: 0
+
+ren wu xing ge:
+  人物性格: 14
+
+ren wu xing xiang:
+  人物形象: 24
+
+ren wu yuan lv:
+  人无远虑: 1
+
+ren wu yue ming:
+  任务说明: 0
+
+ren wu zheng xi:
+  人亡政息: 0
+
+ren wu zhong:
+  任务重: 6
+
+ren xi:
+  衽席: 9
+  壬烯: 0
+
+ren xia:
+  忍下: 43
+  任侠: 9
+
+ren xian:
+  任县: 19
+
+ren xian ji:
+  任贤齐: 7
+
+ren xian jian:
+  任贤齐: 7
+
+ren xian qi:
+  任贤齐: 7
+
+ren xian ren ai:
+  人见人爱: 33
+
+ren xian zhai:
+  任贤齐: 7
+
+ren xian zi:
+  任贤齐: 7
+
+ren xiang:
+  人像: 304
+  人样: 174
+
+ren xiao:
+  人小: 296
+
+ren xiao gui da:
+  人小鬼大: 3
+
+ren xiao gui dai:
+  人小鬼大: 3
+
+ren xiao gui tai:
+  人小鬼大: 3
+
+ren xiao qi da:
+  人小气大: 0
+
+ren xiao qi dai:
+  人小气大: 0
+
+ren xiao qi tai:
+  人小气大: 0
+
+ren xin:
+  人心: 2585
+  忍心: 443
+  认亲: 24
+  仁心: 14
+
+ren xin bu gu:
+  人心不古: 16
+
+ren xin fou gu:
+  人心不古: 16
+
+ren xin fu dong:
+  人心浮动: 8
+
+ren xin gui xiang:
+  人心归向: 0
+
+ren xin guo:
+  人心果: 0
+
+ren xin huan san:
+  人心涣散: 2
+
+ren xin huang huang:
+  人心惶惶: 43
+
+ren xin ji:
+  人心齐: 3
+
+ren xin jian:
+  人心齐: 3
+
+ren xin ke:
+  人心果: 0
+
+ren xin kui xiang:
+  人心归向: 0
+
+ren xin luo:
+  人心果: 0
+
+ren xin mo ce:
+  人心莫测: 0
+
+ren xin mu ce:
+  人心莫测: 0
+
+ren xin nan ce:
+  人心难测: 2
+
+ren xin nuo ce:
+  人心难测: 2
+
+ren xin po ce:
+  人心叵测: 1
+
+ren xin qi:
+  人心齐: 3
+
+ren xin ren shu:
+  仁心仁术: 3
+
+ren xin ren zhu:
+  仁心仁术: 3
+
+ren xin ru mian:
+  人心如面: 0
+
+ren xin sai chi:
+  人心思治: 1
+
+ren xin sai yi:
+  人心思治: 1
+
+ren xin sai zhi:
+  人心思治: 1
+
+ren xin si chi:
+  人心思治: 1
+
+ren xin si yi:
+  人心思治: 1
+
+ren xin si zhi:
+  人心思治: 1
+
+ren xin suo xiang:
+  人心所向: 13
+
+ren xin wei wei:
+  人心惟危: 0
+
+ren xin wo:
+  人心果: 0
+
+ren xin xiang bei:
+  人心向背: 5
+
+ren xin zhai:
+  人心齐: 3
+
+ren xin zi:
+  人心齐: 3
+
+ren xing:
+  人性: 939
+  任性: 372
+  人形: 252
+  韧性: 77
+
+ren xing dao:
+  人行道: 257
+
+ren xing guang dao:
+  人行横道: 9
+
+ren xing heng dao:
+  人行横道: 9
+
+ren xing huang dao:
+  人行横道: 9
+
+ren xing lun:
+  人性论: 6
+
+ren xiong:
+  仁兄: 61
+  人熊: 2
+
+ren xu:
+  人畜: 24
+  壬戌: 2
+
+ren xuan:
+  人选: 404
+  任选: 30
+  任县: 19
+
+ren xue:
+  壬炔: 0
+
+ren yan:
+  人烟: 140
+  人言: 109
+
+ren yan chou mi:
+  人烟稠密: 12
+
+ren yan cou ji:
+  人烟凑集: 1
+
+ren yan diao mi:
+  人烟稠密: 12
+
+ren yan ke wei:
+  人言可畏: 16
+
+ren yan li bo:
+  人言利博: 0
+
+ren yan tiao mi:
+  人烟稠密: 12
+
+ren yan xi shao:
+  人烟稀少: 19
+
+ren yan ze ze:
+  人言啧啧: 3
+
+ren yang:
+  人样: 174
+
+ren yang ma fan:
+  人仰马翻: 30
+
+ren yao:
+  任由: 202
+  人妖: 53
+
+ren yi:
+  任意: 1020
+  人意: 637
+  任一: 326
+  人治: 122
+  仁义: 111
+
+ren yi dao de:
+  仁义道德: 19
+
+ren yi ji bai:
+  人一己百: 0
+
+ren yi ji bo:
+  人一己百: 0
+
+ren yi ji mo:
+  人一己百: 0
+
+ren yi jun zi:
+  仁义君子: 0
+
+ren yi qiu:
+  任意球: 95
+
+ren yi qun fen:
+  人以群分: 8
+
+ren yi zhi:
+  任泽芝: 0
+
+ren yi zhi shi:
+  仁义之师: 4
+
+ren yin:
+  人烟: 140
+  人言: 109
+  壬寅: 21
+
+ren yin chou mi:
+  人烟稠密: 12
+
+ren yin cou ji:
+  人烟凑集: 1
+
+ren yin diao mi:
+  人烟稠密: 12
+
+ren yin ke wei:
+  人言可畏: 16
+
+ren yin li bo:
+  人言利博: 0
+
+ren yin tiao mi:
+  人烟稠密: 12
+
+ren yin xi shao:
+  人烟稀少: 19
+
+ren yin ze ze:
+  人言啧啧: 3
+
+ren ying:
+  人影: 644
+  人迎: 55
+
+ren ying er:
+  人影儿: 25
+
+ren yong:
+  任用: 71
+
+ren yong gan bu:
+  任用干部: 4
+
+ren yong gan pou:
+  任用干部: 4
+
+ren yong han bu:
+  任用干部: 4
+
+ren yong han pou:
+  任用干部: 4
+
+ren you:
+  任由: 202
+  任有: 19
+  稔友: 0
+
+ren yu:
+  人鱼: 308
+  人语: 57
+
+ren yu guang liu:
+  人欲横流: 5
+
+ren yu heng liu:
+  人欲横流: 5
+
+ren yu huang liu:
+  人欲横流: 5
+
+ren yu zi ran:
+  人与自然: 35
+
+ren yuan:
+  人员: 6242
+  人身: 1417
+  人愿: 298
+  人缘: 140
+  人猿: 75
+  认捐: 10
+
+ren yuan an quan:
+  人身安全: 72
+
+ren yuan bao xian:
+  人身保险: 0
+
+ren yuan bao yan:
+  人身保险: 0
+
+ren yuan bu ju:
+  人员不足: 0
+
+ren yuan bu zu:
+  人员不足: 0
+
+ren yuan er:
+  人缘儿: 8
+
+ren yuan fou ju:
+  人员不足: 0
+
+ren yuan fou zu:
+  人员不足: 0
+
+ren yuan gong ji:
+  人身攻击: 77
+
+ren yuan pei bei:
+  人员配备: 2
+
+ren yuan quan:
+  人身权: 6
+
+ren yuan quan li:
+  人身权利: 4
+
+ren yuan shang wang:
+  人员伤亡: 92
+
+ren yuan shang wu:
+  人员伤亡: 92
+
+ren yuan shi gu:
+  人身事故: 3
+
+ren yuan su zhi:
+  人员素质: 7
+
+ren yuan yi bu:
+  人身依附: 2
+
+ren yuan yi fu:
+  人身依附: 2
+
+ren yuan yi pou:
+  人身依附: 2
+
+ren yuan zi yao:
+  人身自由: 23
+
+ren yuan zi you:
+  人身自由: 23
+
+ren yue:
+  人月: 19
+
+ren yue huang hun:
+  人约黄昏: 14
+
+ren yue huang min:
+  人约黄昏: 14
+
+ren yun:
+  人员: 6242
+  人均: 298
+
+ren yun bu ju:
+  人员不足: 0
+
+ren yun bu zu:
+  人员不足: 0
+
+ren yun chan zhi:
+  人均产值: 2
+
+ren yun fou ju:
+  人员不足: 0
+
+ren yun fou zu:
+  人员不足: 0
+
+ren yun pei bei:
+  人员配备: 2
+
+ren yun shang wang:
+  人员伤亡: 92
+
+ren yun shang wu:
+  人员伤亡: 92
+
+ren yun shou ru:
+  人均收入: 21
+
+ren yun su zhi:
+  人员素质: 7
+
+ren yun yi yun:
+  人云亦云: 24
+
+ren zai:
+  人在: 7422
+
+ren zai jiang hu:
+  人在江湖: 16
+
+ren zai lv tu:
+  人在旅途: 32
+
+ren zang bing huo:
+  人赃并获: 2
+
+ren zang ju huo:
+  人赃俱获: 4
+
+ren zao:
+  人造: 464
+
+ren zao ban:
+  人造板: 0
+
+ren zao bing:
+  人造冰: 0
+
+ren zao ci tie:
+  人造磁铁: 0
+
+ren zao dan you:
+  人造石油: 0
+
+ren zao de:
+  人造的: 37
+
+ren zao di:
+  人造的: 37
+
+ren zao ge:
+  人造革: 53
+
+ren zao hang xing:
+  人造行星: 1
+
+ren zao heng xing:
+  人造行星: 1
+
+ren zao huang you:
+  人造黄油: 4
+
+ren zao ji:
+  人造革: 53
+
+ren zao jian wei:
+  人造纤维: 1
+
+ren zao mao:
+  人造毛: 1
+
+ren zao mian:
+  人造棉: 0
+
+ren zao ning:
+  人造冰: 0
+
+ren zao qian wei:
+  人造纤维: 1
+
+ren zao shi you:
+  人造石油: 0
+
+ren zao si:
+  人造丝: 3
+
+ren zao wei xing:
+  人造卫星: 73
+
+ren zao xian wei:
+  人造纤维: 1
+
+ren zao xiang jiao:
+  人造橡胶: 0
+
+ren zao xiang pi:
+  人造橡皮: 0
+
+ren zao xiang xiao:
+  人造橡胶: 0
+
+ren zao xing xing:
+  人造行星: 1
+
+ren zao yun mu:
+  人造云母: 0
+
+ren zao yun wu:
+  人造云母: 0
+
+ren ze zhi:
+  任泽芝: 0
+
+ren ze zuo fu:
+  认贼作父: 6
+
+ren zei zuo fu:
+  认贼作父: 6
+
+ren zha:
+  人渣: 32
+
+ren zhang:
+  认帐: 31
+
+ren zhao:
+  忍着: 385
+
+ren zhe:
+  忍着: 385
+  仁者: 46
+  忍者: 39
+
+ren zhe gui:
+  忍者龟: 4
+
+ren zhe jian ren:
+  仁者见仁: 14
+
+ren zhe jun:
+  忍者龟: 4
+
+ren zhe mo di:
+  仁者无敌: 8
+
+ren zhe qiu:
+  忍者龟: 4
+
+ren zhe wu di:
+  仁者无敌: 8
+
+ren zhe xian ren:
+  仁者见仁: 14
+
+ren zhen:
+  认真: 3407
+  纫针: 0
+
+ren zhen de:
+  认真的: 604
+
+ren zhen di:
+  认真的: 604
+
+ren zhen fan sai:
+  认真反思: 2
+
+ren zhen fan si:
+  认真反思: 2
+
+ren zhen fu ze:
+  认真负责: 23
+
+ren zhen fu zhai:
+  认真负责: 23
+
+ren zhen gong zuo:
+  认真工作: 9
+
+ren zhen guan che:
+  认真贯彻: 56
+
+ren zhen la shi:
+  认真落实: 30
+
+ren zhen lao shi:
+  认真落实: 30
+
+ren zhen luo shi:
+  认真落实: 30
+
+ren zhen sai kao:
+  认真思考: 30
+
+ren zhen si kao:
+  认真思考: 30
+
+ren zhen ting jiang:
+  认真听讲: 7
+
+ren zhen wan che:
+  认真贯彻: 56
+
+ren zhen xi qu:
+  认真吸取: 2
+
+ren zhen xi zhi:
+  认真细致: 3
+
+ren zhen xi zhui:
+  认真细致: 3
+
+ren zhen xue xi:
+  认真学习: 39
+
+ren zhen yin jiang:
+  认真听讲: 7
+
+ren zhen zai xi:
+  认真仔细: 3
+
+ren zhen zi xi:
+  认真仔细: 3
+
+ren zhen zong ji:
+  认真总结: 26
+
+ren zhen zong jie:
+  认真总结: 26
+
+ren zheng:
+  认证: 246
+  人证: 164
+  人丁: 41
+  仁政: 21
+
+ren zheng ju zai:
+  人证俱在: 1
+
+ren zheng shu:
+  认证书: 0
+
+ren zheng wu zheng:
+  人证物证: 16
+
+ren zheng xing wang:
+  人丁兴旺: 8
+
+ren zhi:
+  认识: 8647
+  任职: 215
+  认知: 196
+  人质: 171
+  人治: 122
+  人氏: 69
+  稔知: 0
+
+ren zhi chang qing:
+  人之常情: 71
+  人之长情: 3
+
+ren zhi dao:
+  认识到: 767
+
+ren zhi fu qian:
+  认识肤浅: 1
+
+ren zhi ji jian:
+  任职期间: 11
+
+ren zhi lun:
+  认识论: 89
+
+ren zhi qi jian:
+  任职期间: 11
+
+ren zhi shang:
+  认识上: 35
+
+ren zhi shui ping:
+  认识水平: 15
+
+ren zhi tai du:
+  认识态度: 0
+
+ren zhi tai duo:
+  认识态度: 0
+
+ren zhi wei ji:
+  人质危机: 1
+
+ren zhi yi jin:
+  仁至义尽: 30
+
+ren zhi zhang qing:
+  人之长情: 3
+
+ren zhong:
+  人中: 1167
+  人种: 162
+
+ren zhong dao yuan:
+  任重道远: 15
+
+ren zhong de:
+  人种的: 17
+
+ren zhong di:
+  人种的: 17
+
+ren zhong qi ji:
+  人中骐骥: 0
+
+ren zhong sheng tian:
+  人众胜天: 0
+
+ren zhong shi zi:
+  人中狮子: 0
+
+ren zhong zhi long:
+  人中之龙: 0
+
+ren zhong zhi mang:
+  人中之龙: 0
+
+ren zhu:
+  忍住: 380
+  人主: 362
+  仁者: 46
+  忍者: 39
+
+ren zhu gui:
+  忍者龟: 4
+
+ren zhu jian ren:
+  仁者见仁: 14
+
+ren zhu jun:
+  忍者龟: 4
+
+ren zhu mo di:
+  仁者无敌: 8
+
+ren zhu qiu:
+  忍者龟: 4
+
+ren zhu wu di:
+  仁者无敌: 8
+
+ren zhu xian ren:
+  仁者见仁: 14
+
+ren zhun:
+  认准: 46
+
+ren zhuo:
+  忍着: 385
+  认缴: 1
+
+ren zi:
+  认字: 122
+  人字: 31
+  壬子: 22
+  仁子: 17
+
+ren zi jia:
+  人字架: 0
+
+ren zi wei zhan:
+  人自为战: 1
+
+ren zou cha liang:
+  人走茶凉: 5
+
+ren zui:
+  认罪: 196
+
+ren zui bi fa:
+  认罪服法: 8
+
+ren zui bi zui:
+  认罪服罪: 0
+
+ren zui fu fa:
+  认罪服法: 8
+
+ren zui fu zui:
+  认罪服罪: 0
+
+ren zui hui guo:
+  认罪悔过: 0
+
+ren zui tai du:
+  认罪态度: 5
+
+ren zui tai duo:
+  认罪态度: 5
+
+ren zuo:
+  认作: 70
+
+reng:
+  仍: 204000000
+  扔: 35800000
+
+reng bang feng:
+  耳旁风: 10
+
+reng bei:
+  耳背: 14
+
+reng bi hou:
+  耳鼻喉: 1
+
+reng bi hou ke:
+  耳鼻喉科: 0
+
+reng bian:
+  耳边: 1329
+
+reng bian feng:
+  耳边风: 18
+
+reng bin si mo:
+  耳鬓厮磨: 18
+  耳鬓斯磨: 3
+
+reng bu:
+  仍不: 501
+  耳部: 3
+
+reng bu bang ting:
+  耳不旁听: 1
+
+reng bu bang yin:
+  耳不旁听: 1
+
+reng bu pang ting:
+  耳不旁听: 1
+
+reng bu pang yin:
+  耳不旁听: 1
+
+reng chen:
+  仍称: 7
+  耳沉: 0
+
+reng cheng:
+  仍称: 7
+
+reng chi:
+  耳治: 0
+
+reng chui:
+  耳垂: 79
+
+reng cong:
+  耳聪: 13
+
+reng cong mu ming:
+  耳聪目明: 5
+
+reng dan:
+  耳石: 2
+
+reng di mian ming:
+  耳提面命: 6
+
+reng diao:
+  扔掉: 433
+
+reng dong:
+  耳洞: 21
+
+reng duo:
+  耳朵: 2704
+
+reng er mu ran:
+  耳濡目染: 30
+
+reng fang:
+  耳房: 46
+
+reng feng:
+  耳风: 0
+
+reng fou:
+  仍不: 501
+
+reng fou bang ting:
+  耳不旁听: 1
+
+reng fou bang yin:
+  耳不旁听: 1
+
+reng fou pang ting:
+  耳不旁听: 1
+
+reng fou pang yin:
+  耳不旁听: 1
+
+reng gen:
+  耳根: 142
+
+reng gen qing jing:
+  耳根清净: 7
+
+reng gou:
+  耳垢: 4
+
+reng gu:
+  耳鼓: 39
+
+reng guang:
+  耳光: 445
+
+reng guang zi:
+  耳光子: 4
+
+reng he liao:
+  耳和髎: 0
+
+reng huan:
+  耳环: 187
+
+reng huo liao:
+  耳和髎: 0
+
+reng ji:
+  耳机: 197
+  耳际: 51
+
+reng jian:
+  耳尖: 13
+  扔钱: 8
+
+reng jing:
+  耳镜: 0
+
+reng jiu:
+  仍旧: 1262
+
+reng jue:
+  耳穴: 1
+
+reng ke:
+  仍可: 115
+
+reng ke xue:
+  耳科学: 0
+
+reng kong:
+  耳孔: 32
+
+reng kuo:
+  耳廓: 17
+
+reng le:
+  扔了: 377
+
+reng li:
+  耳力: 1
+
+reng liao:
+  扔了: 377
+
+reng long:
+  耳聋: 31
+
+reng long wen hei:
+  耳聋眼黒: 0
+
+reng long yan hei:
+  耳聋眼黒: 0
+
+reng lun:
+  耳轮: 28
+
+reng men:
+  耳门: 21
+
+reng ming:
+  耳鸣: 36
+
+reng mo:
+  耳膜: 99
+
+reng mu:
+  耳目: 180
+
+reng mu hou gua:
+  耳目喉舌: 0
+
+reng mu hou she:
+  耳目喉舌: 0
+
+reng mu shi cong:
+  耳目失聪: 0
+
+reng mu yi xin:
+  耳目一新: 34
+
+reng mu zhi yu:
+  耳目之娱: 0
+
+reng nai:
+  仍能: 145
+
+reng neng:
+  仍能: 145
+
+reng nuan mu ran:
+  耳濡目染: 30
+
+reng nuo:
+  仍需: 54
+
+reng nuo mu ran:
+  耳濡目染: 30
+
+reng pang:
+  耳房: 46
+
+reng pang feng:
+  耳旁风: 10
+
+reng pou:
+  耳部: 3
+
+reng qi:
+  扔弃: 10
+
+reng qian:
+  扔钱: 8
+
+reng ran:
+  仍然: 6445
+
+reng ran shi:
+  仍然是: 800
+
+reng rang:
+  穰穰: 0
+
+reng rang man gu:
+  穰穰满家: 0
+
+reng rang man jia:
+  穰穰满家: 0
+
+reng rang man jie:
+  穰穰满家: 0
+
+reng rang men gu:
+  穰穰满家: 0
+
+reng rang men jia:
+  穰穰满家: 0
+
+reng rang men jie:
+  穰穰满家: 0
+
+reng re xin diao:
+  耳热心跳: 1
+
+reng re xin tao:
+  耳热心跳: 1
+
+reng re xin tiao:
+  耳热心跳: 1
+
+reng reng:
+  穰穰: 0
+
+reng reng man gu:
+  穰穰满家: 0
+
+reng reng man jia:
+  穰穰满家: 0
+
+reng reng man jie:
+  穰穰满家: 0
+
+reng reng men gu:
+  穰穰满家: 0
+
+reng reng men jia:
+  穰穰满家: 0
+
+reng reng men jie:
+  穰穰满家: 0
+
+reng ru:
+  仍需: 54
+
+reng ru mu ran:
+  耳濡目染: 30
+
+reng ruan:
+  仍需: 54
+
+reng ruan mu ran:
+  耳濡目染: 30
+
+reng ruan xin guo:
+  耳软心活: 0
+
+reng ruan xin huo:
+  耳软心活: 0
+
+reng sai:
+  耳塞: 21
+
+reng se:
+  耳塞: 21
+
+reng sheng:
+  耳生: 7
+
+reng shi:
+  仍是: 1004
+  耳屎: 7
+  耳石: 2
+
+reng shi mian ming:
+  耳提面命: 6
+
+reng shi zhi tan:
+  耳食之谈: 2
+
+reng shi zhi yan:
+  耳食之言: 0
+
+reng shi zhi yin:
+  耳食之言: 0
+
+reng shou:
+  耳熟: 81
+
+reng shou nai xiang:
+  耳熟能详: 30
+
+reng shou nai yang:
+  耳熟能详: 30
+
+reng shou neng xiang:
+  耳熟能详: 30
+
+reng shou neng yang:
+  耳熟能详: 30
+
+reng shou tai xiang:
+  耳熟能详: 30
+
+reng shou tai yang:
+  耳熟能详: 30
+
+reng shou xiong xiang:
+  耳熟能详: 30
+
+reng shou xiong yang:
+  耳熟能详: 30
+
+reng shu:
+  耳熟: 81
+
+reng shu nai xiang:
+  耳熟能详: 30
+
+reng shu nai yang:
+  耳熟能详: 30
+
+reng shu neng xiang:
+  耳熟能详: 30
+
+reng shu neng yang:
+  耳熟能详: 30
+
+reng shu tai xiang:
+  耳熟能详: 30
+
+reng shu tai yang:
+  耳熟能详: 30
+
+reng shu xiong xiang:
+  耳熟能详: 30
+
+reng shu xiong yang:
+  耳熟能详: 30
+
+reng si zhi tan:
+  耳食之谈: 2
+
+reng si zhi yan:
+  耳食之言: 0
+
+reng si zhi yin:
+  耳食之言: 0
+
+reng tai:
+  仍能: 145
+
+reng tan:
+  耳炎: 11
+
+reng tao:
+  耳套: 8
+
+reng ti mian ming:
+  耳提面命: 6
+
+reng ting ba fang:
+  耳听八方: 10
+
+reng ting ba feng:
+  耳听八方: 10
+
+reng ting ba pang:
+  耳听八方: 10
+
+reng ting ba wang:
+  耳听八方: 10
+
+reng ting liu:
+  仍停留: 7
+
+reng ting shi qu:
+  耳听是虚: 0
+
+reng ting shi xu:
+  耳听是虚: 0
+
+reng ting wei qu:
+  耳听为虚: 7
+
+reng ting wei xu:
+  耳听为虚: 7
+
+reng tong:
+  耳洞: 21
+  耳痛: 0
+
+reng wei:
+  仍未: 220
+
+reng wen:
+  耳闻: 93
+
+reng wen mu du:
+  耳闻目睹: 21
+
+reng wen mu jian:
+  耳闻目见: 2
+
+reng wen mu xian:
+  耳闻目见: 2
+
+reng xi:
+  耳屎: 7
+
+reng xia:
+  扔下: 327
+
+reng xia lai:
+  扔下来: 23
+
+reng xing:
+  耳性: 1
+
+reng xiong:
+  仍能: 145
+
+reng xu:
+  仍需: 54
+  仍须: 20
+
+reng xu nu li:
+  仍须努力: 3
+
+reng xue:
+  耳穴: 1
+
+reng xun mu ran:
+  耳熏目染: 2
+
+reng yan:
+  耳炎: 11
+
+reng yan guan:
+  耳咽管: 0
+
+reng yao:
+  仍由: 32
+
+reng yao shui:
+  耳药水: 0
+
+reng ye guan:
+  耳咽管: 0
+
+reng yi:
+  耳治: 0
+
+reng yi zhi tan:
+  耳食之谈: 2
+
+reng yi zhi yan:
+  耳食之言: 0
+
+reng yi zhi yin:
+  耳食之言: 0
+
+reng yin ba fang:
+  耳听八方: 10
+
+reng yin ba feng:
+  耳听八方: 10
+
+reng yin ba pang:
+  耳听八方: 10
+
+reng yin ba wang:
+  耳听八方: 10
+
+reng yin shi qu:
+  耳听是虚: 0
+
+reng yin shi xu:
+  耳听是虚: 0
+
+reng yin wei qu:
+  耳听为虚: 7
+
+reng yin wei xu:
+  耳听为虚: 7
+
+reng ying:
+  仍应: 16
+
+reng you:
+  仍有: 520
+  仍由: 32
+
+reng yu:
+  耳语: 179
+
+reng yu ban:
+  耳语般: 6
+
+reng yu bo:
+  耳语般: 6
+
+reng yu de ren:
+  耳语的人: 0
+
+reng yu di ren:
+  耳语的人: 0
+
+reng yu pan:
+  耳语般: 6
+
+reng yue shui:
+  耳药水: 0
+
+reng zai:
+  仍在: 992
+
+reng zhen:
+  耳针: 3
+
+reng zhi:
+  耳治: 0
+
+reng zhong:
+  耳中: 118
+
+reng zhui:
+  耳坠: 29
+
+reng zhui zi:
+  耳坠子: 11
+
+ri:
+  日: 2380000000
+
+ri ban:
+  日班: 10
+  日斑: 0
+
+ri bao:
+  日报: 2800
+
+ri bao biao:
+  日报表: 0
+
+ri bao xi shan:
+  日薄西山: 5
+
+ri bao yan zi:
+  日薄崦嵫: 0
+
+ri ben:
+  日本: 19158
+
+ri ben gui zi:
+  日本鬼子: 164
+
+ri ben guo:
+  日本国: 305
+
+ri ben hai:
+  日本海: 145
+
+ri ben hua:
+  日本化: 20
+
+ri ben ren:
+  日本人: 2585
+
+ri ben shi:
+  日本式: 51
+
+ri ben shou xiang:
+  日本首相: 213
+
+ri ben yu:
+  日本语: 76
+
+ri biao:
+  日表: 164
+
+ri bo xi shan:
+  日薄西山: 5
+
+ri bo yan zi:
+  日薄崦嵫: 0
+
+ri bu chi gui:
+  日不移晷: 0
+
+ri bu xi shan:
+  日薄西山: 5
+
+ri bu xia gei:
+  日不暇给: 0
+
+ri bu xia ji:
+  日不暇给: 0
+
+ri bu yan zi:
+  日薄崦嵫: 0
+
+ri bu yi gui:
+  日不移晷: 0
+
+ri chan:
+  日渐: 259
+  日产: 41
+
+ri chan cui la:
+  日渐衰落: 1
+
+ri chan cui lao:
+  日渐衰落: 1
+
+ri chan cui luo:
+  日渐衰落: 1
+
+ri chan hao zhuan:
+  日渐好转: 0
+
+ri chan jin bu:
+  日渐进步: 0
+
+ri chan liang:
+  日产量: 1
+
+ri chan shuai la:
+  日渐衰落: 1
+
+ri chan shuai lao:
+  日渐衰落: 1
+
+ri chan shuai luo:
+  日渐衰落: 1
+
+ri chan suo la:
+  日渐衰落: 1
+
+ri chan suo lao:
+  日渐衰落: 1
+
+ri chan suo luo:
+  日渐衰落: 1
+
+ri chang:
+  日常: 855
+
+ri chang gong zuo:
+  日常工作: 45
+
+ri chang sheng guo:
+  日常生活: 322
+
+ri chang sheng huo:
+  日常生活: 322
+
+ri chang shi wu:
+  日常事务: 19
+  日常事物: 3
+
+ri chang yong pin:
+  日常用品: 16
+
+ri chang zhi chu:
+  日常支出: 1
+
+ri cheng:
+  日程: 195
+
+ri cheng an bei:
+  日程安排: 26
+
+ri cheng an pai:
+  日程安排: 26
+
+ri cheng biao:
+  日程表: 20
+
+ri chu:
+  日出: 494
+
+ri chu er zuo:
+  日出而作: 12
+
+ri chu neng zuo:
+  日出而作: 12
+
+ri chuang:
+  日创: 14
+
+ri chuo:
+  日戳: 0
+
+ri cu:
+  日趋: 154
+
+ri cu fan rong:
+  日趋繁荣: 1
+
+ri cu ji lie:
+  日趋激烈: 10
+
+ri cu jiao lie:
+  日趋激烈: 10
+
+ri cu me la:
+  日趋没落: 3
+
+ri cu me lao:
+  日趋没落: 3
+
+ri cu me luo:
+  日趋没落: 3
+
+ri cu mei la:
+  日趋没落: 3
+
+ri cu mei lao:
+  日趋没落: 3
+
+ri cu mei luo:
+  日趋没落: 3
+
+ri cu mo la:
+  日趋没落: 3
+
+ri cu mo lao:
+  日趋没落: 3
+
+ri cu mo luo:
+  日趋没落: 3
+
+ri cu pan rong:
+  日趋繁荣: 1
+
+ri cu po rong:
+  日趋繁荣: 1
+
+ri cu wan shan:
+  日趋完善: 4
+
+ri cu yan chong:
+  日趋严重: 10
+
+ri cu yan tong:
+  日趋严重: 10
+
+ri cu yan zhong:
+  日趋严重: 10
+
+ri dong yue xi:
+  日东月西: 0
+
+ri e:
+  日哦: 0
+
+ri e zhan zheng:
+  日俄战争: 39
+
+ri er:
+  日珥: 2
+
+ri er man:
+  日尔曼: 18
+
+ri er man ren:
+  日耳曼人: 6
+
+ri fang:
+  日方: 280
+
+ri feng:
+  日方: 280
+
+ri fou chi gui:
+  日不移晷: 0
+
+ri fou xia gei:
+  日不暇给: 0
+
+ri fou xia ji:
+  日不暇给: 0
+
+ri fou yi gui:
+  日不移晷: 0
+
+ri fu yi mi:
+  日复一日: 141
+
+ri fu yi ri:
+  日复一日: 141
+
+ri gan wang can:
+  日旰忘餐: 0
+
+ri gan wang sun:
+  日旰忘餐: 0
+
+ri gong:
+  日共: 29
+  日工: 24
+
+ri gong zi:
+  日工资: 1
+
+ri gu yan yue:
+  日角偃月: 0
+
+ri guang:
+  日光: 405
+
+ri guang deng:
+  日光灯: 133
+
+ri guang yu:
+  日光浴: 28
+
+ri guang yu shi:
+  日光浴室: 0
+
+ri gui:
+  日晷: 19
+
+ri gui yi:
+  日规仪: 0
+
+ri hai:
+  日咳: 5
+
+ri han:
+  日韩: 85
+
+ri han wang can:
+  日旰忘餐: 0
+
+ri han wang sun:
+  日旰忘餐: 0
+
+ri hang qian li:
+  日行千里: 9
+
+ri heng qian li:
+  日行千里: 9
+
+ri hou:
+  日后: 633
+
+ri hua:
+  日华: 28
+  日化: 9
+
+ri huan:
+  日环: 2
+
+ri huan shi:
+  日环食: 0
+
+ri huan si:
+  日环食: 0
+
+ri huan yi:
+  日环食: 0
+
+ri huo:
+  日货: 54
+
+ri ji:
+  日期: 3315
+  日记: 2068
+
+ri ji ben:
+  日记本: 133
+
+ri ji bo:
+  日记簿: 8
+
+ri ji bu:
+  日记簿: 8
+
+ri ji bu ju:
+  日计不足: 0
+
+ri ji bu zu:
+  日计不足: 0
+
+ri ji chuo zi:
+  日期戳子: 0
+
+ri ji fou ju:
+  日计不足: 0
+
+ri ji fou zu:
+  日计不足: 0
+
+ri ji yue lei:
+  日积月累: 18
+
+ri ji yue lie:
+  日积月累: 18
+
+ri ji yue lv:
+  日积月累: 18
+
+ri ji zhang:
+  日记帐: 0
+
+ri jian:
+  日渐: 259
+  日见: 138
+  日间: 51
+
+ri jian cui la:
+  日渐衰落: 1
+
+ri jian cui lao:
+  日渐衰落: 1
+
+ri jian cui luo:
+  日渐衰落: 1
+
+ri jian hao zhuan:
+  日渐好转: 0
+  日见好转: 0
+
+ri jian jin bu:
+  日渐进步: 0
+
+ri jian shuai la:
+  日渐衰落: 1
+
+ri jian shuai lao:
+  日渐衰落: 1
+
+ri jian shuai luo:
+  日渐衰落: 1
+
+ri jian suo la:
+  日渐衰落: 1
+
+ri jian suo lao:
+  日渐衰落: 1
+
+ri jian suo luo:
+  日渐衰落: 1
+
+ri jiao:
+  日校: 4
+
+ri jiao yan yue:
+  日角偃月: 0
+
+ri jie xian:
+  日界线: 0
+
+ri jin:
+  日进: 110
+
+ri jin dou jin:
+  日进斗金: 4
+
+ri jing zhi cu:
+  日经指数: 3
+
+ri jing zhi shu:
+  日经指数: 3
+
+ri jing zhi shuo:
+  日经指数: 3
+
+ri jiu:
+  日久: 125
+
+ri jiu nian shen:
+  日久年深: 1
+
+ri jiu tian chang:
+  日久天长: 14
+
+ri jiu tian zhang:
+  日久天长: 14
+
+ri jiu yue jiang:
+  日就月将: 1
+
+ri jiu yue qiang:
+  日就月将: 1
+
+ri jue yan yue:
+  日角偃月: 0
+
+ri jun:
+  日军: 1208
+  日均: 10
+
+ri ka ze:
+  日喀则: 25
+
+ri ka ze shi:
+  日喀则市: 2
+
+ri kai:
+  日咳: 5
+
+ri kan:
+  日刊: 50
+
+ri ke:
+  日咳: 5
+
+ri ke ze:
+  日喀则: 25
+
+ri ke ze shi:
+  日喀则市: 2
+
+ri kou:
+  日寇: 89
+
+ri la:
+  日落: 416
+
+ri la xi shan:
+  日落西山: 13
+
+ri lai:
+  日来: 268
+
+ri lao:
+  日落: 416
+
+ri lao xi shan:
+  日落西山: 13
+
+ri li:
+  日利: 228
+  日历: 145
+  日立: 13
+
+ri li mo ji:
+  日理万机: 22
+
+ri li wan ji:
+  日理万机: 22
+
+ri lu yan yue:
+  日角偃月: 0
+
+ri luo:
+  日落: 416
+
+ri luo xi shan:
+  日落西山: 13
+
+ri me:
+  日没: 173
+
+ri mei:
+  日美: 326
+  日没: 173
+
+ri mi:
+  日日: 456
+
+ri mi ye ye:
+  日日夜夜: 102
+
+ri mian:
+  日冕: 11
+
+ri mo:
+  日没: 173
+
+ri mu:
+  日暮: 123
+
+ri mu tu qiong:
+  日暮途穷: 7
+
+ri mu tu yuan:
+  日暮途远: 0
+
+ri na:
+  日南: 23
+
+ri nan:
+  日南: 23
+
+ri nei:
+  日内: 329
+
+ri nei wa:
+  日内瓦: 198
+
+ri o:
+  日哦: 0
+
+ri pang:
+  日方: 280
+
+ri pian shi:
+  日偏食: 0
+
+ri pian si:
+  日偏食: 0
+
+ri pian yi:
+  日偏食: 0
+
+ri qi:
+  日期: 3315
+
+ri qi chuo zi:
+  日期戳子: 0
+
+ri qian:
+  日前: 634
+  日渐: 259
+
+ri qian cui la:
+  日渐衰落: 1
+
+ri qian cui lao:
+  日渐衰落: 1
+
+ri qian cui luo:
+  日渐衰落: 1
+
+ri qian hao zhuan:
+  日渐好转: 0
+
+ri qian jin bu:
+  日渐进步: 0
+
+ri qian shuai la:
+  日渐衰落: 1
+
+ri qian shuai lao:
+  日渐衰落: 1
+
+ri qian shuai luo:
+  日渐衰落: 1
+
+ri qian suo la:
+  日渐衰落: 1
+
+ri qian suo lao:
+  日渐衰落: 1
+
+ri qian suo luo:
+  日渐衰落: 1
+
+ri qing yue ji:
+  日清月结: 0
+
+ri qing yue jie:
+  日清月结: 0
+
+ri qu:
+  日趋: 154
+
+ri qu fan rong:
+  日趋繁荣: 1
+
+ri qu ji lie:
+  日趋激烈: 10
+
+ri qu jiao lie:
+  日趋激烈: 10
+
+ri qu me la:
+  日趋没落: 3
+
+ri qu me lao:
+  日趋没落: 3
+
+ri qu me luo:
+  日趋没落: 3
+
+ri qu mei la:
+  日趋没落: 3
+
+ri qu mei lao:
+  日趋没落: 3
+
+ri qu mei luo:
+  日趋没落: 3
+
+ri qu mo la:
+  日趋没落: 3
+
+ri qu mo lao:
+  日趋没落: 3
+
+ri qu mo luo:
+  日趋没落: 3
+
+ri qu pan rong:
+  日趋繁荣: 1
+
+ri qu po rong:
+  日趋繁荣: 1
+
+ri qu wan shan:
+  日趋完善: 4
+
+ri qu yan chong:
+  日趋严重: 10
+
+ri qu yan tong:
+  日趋严重: 10
+
+ri qu yan zhong:
+  日趋严重: 10
+
+ri quan shi:
+  日全食: 26
+
+ri quan si:
+  日全食: 26
+
+ri quan yi:
+  日全食: 26
+
+ri reng man ren:
+  日耳曼人: 6
+
+ri ri:
+  日日: 456
+
+ri ri ye ye:
+  日日夜夜: 102
+
+ri shai:
+  日晒: 50
+
+ri shai lao du:
+  日晒牢度: 0
+
+ri shai lao duo:
+  日晒牢度: 0
+
+ri shai lou du:
+  日晒牢度: 0
+
+ri shai lou duo:
+  日晒牢度: 0
+
+ri shang:
+  日商: 5
+
+ri shang san gan:
+  日上三竿: 21
+
+ri she:
+  日射: 1
+
+ri she bing:
+  日射病: 0
+
+ri she gu:
+  日射角: 0
+
+ri she jiao:
+  日射角: 0
+
+ri she jue:
+  日射角: 0
+
+ri she lu:
+  日射角: 0
+
+ri shen:
+  日神: 19
+
+ri shen yi mi:
+  日甚一日: 6
+
+ri shen yi ri:
+  日甚一日: 6
+
+ri sheng yue heng:
+  日升月恒: 0
+
+ri shi:
+  日食: 32
+  日蚀: 10
+
+ri shi mo jian:
+  日食万钱: 0
+
+ri shi mo qian:
+  日食万钱: 0
+
+ri shi wan jian:
+  日食万钱: 0
+
+ri shi wan qian:
+  日食万钱: 0
+
+ri shi yi mi:
+  日甚一日: 6
+
+ri shi yi ri:
+  日甚一日: 6
+
+ri si:
+  日食: 32
+
+ri si mo jian:
+  日食万钱: 0
+
+ri si mo qian:
+  日食万钱: 0
+
+ri si wan jian:
+  日食万钱: 0
+
+ri si wan qian:
+  日食万钱: 0
+
+ri song wu che:
+  日诵五车: 0
+
+ri song wu ju:
+  日诵五车: 0
+
+ri tan:
+  日坛: 1
+
+ri tan gong yuan:
+  日坛公园: 1
+
+ri tou:
+  日头: 159
+
+ri tu:
+  日土: 0
+
+ri tu xian:
+  日土县: 0
+
+ri tu xuan:
+  日土县: 0
+
+ri tuo:
+  日托: 2
+
+ri wang:
+  日方: 280
+
+ri wang yue lai:
+  日往月来: 0
+
+ri wei:
+  日立: 13
+
+ri wen:
+  日文: 290
+
+ri xi:
+  日夕: 15
+  日息: 0
+
+ri xia:
+  日下: 915
+
+ri xia mo shuang:
+  日下无双: 0
+
+ri xia wu shuang:
+  日下无双: 0
+
+ri xian:
+  日见: 138
+  日线: 4
+
+ri xian hao zhuan:
+  日见好转: 0
+
+ri xiao:
+  日校: 4
+  日销: 1
+
+ri xin:
+  日新: 260
+  日薪: 3
+
+ri xin shui:
+  日心说: 23
+
+ri xin shuo:
+  日心说: 23
+
+ri xin tuo:
+  日心说: 23
+
+ri xin yue:
+  日心说: 23
+
+ri xin yue yi:
+  日新月异: 70
+
+ri xing qian li:
+  日行千里: 9
+
+ri ye:
+  日夜: 629
+  日射: 1
+
+ri ye bing:
+  日射病: 0
+
+ri ye fen zhan:
+  日夜奋战: 1
+
+ri ye gu:
+  日射角: 0
+
+ri ye jiao:
+  日射角: 0
+
+ri ye jue:
+  日射角: 0
+
+ri ye lu:
+  日射角: 0
+
+ri yi:
+  日益: 754
+  日食: 32
+  日射: 1
+
+ri yi bin fan:
+  日益频繁: 5
+
+ri yi bin pan:
+  日益频繁: 5
+
+ri yi bin po:
+  日益频繁: 5
+
+ri yi bing:
+  日射病: 0
+
+ri yi gai shan:
+  日益改善: 0
+
+ri yi gu:
+  日射角: 0
+
+ri yi ji ye:
+  日以继夜: 31
+
+ri yi jia ju:
+  日益加剧: 14
+
+ri yi jiao:
+  日射角: 0
+
+ri yi jue:
+  日射角: 0
+
+ri yi lu:
+  日射角: 0
+
+ri yi mo jian:
+  日食万钱: 0
+
+ri yi mo qian:
+  日食万钱: 0
+
+ri yi pin fan:
+  日益频繁: 5
+
+ri yi pin pan:
+  日益频繁: 5
+
+ri yi pin po:
+  日益频繁: 5
+
+ri yi tu chu:
+  日益突出: 8
+
+ri yi wan jian:
+  日食万钱: 0
+
+ri yi wan qian:
+  日食万钱: 0
+
+ri yi wan shan:
+  日益完善: 3
+
+ri yi yan chong:
+  日益严重: 25
+
+ri yi yan tong:
+  日益严重: 25
+
+ri yi yan zhong:
+  日益严重: 25
+
+ri yi yue ci:
+  日益月滋: 0
+
+ri yi yue zi:
+  日益月滋: 0
+
+ri yi zeng chang:
+  日益增长: 23
+
+ri yi zeng zhang:
+  日益增长: 23
+
+ri yin:
+  日银: 1
+
+ri yong:
+  日用: 112
+
+ri yong bai huo:
+  日用百货: 2
+
+ri yong bo huo:
+  日用百货: 2
+
+ri yong mo huo:
+  日用百货: 2
+
+ri yong pin:
+  日用品: 38
+
+ri yu:
+  日语: 359
+
+ri yuan:
+  日元: 308
+  日圆: 27
+
+ri yue:
+  日月: 330
+
+ri yue can chen:
+  日月参辰: 0
+
+ri yue cen chen:
+  日月参辰: 0
+
+ri yue chong guang:
+  日月重光: 0
+
+ri yue chuai tuo:
+  日月蹉跎: 0
+
+ri yue cuo tuo:
+  日月蹉跎: 0
+
+ri yue dan:
+  日月潭: 6
+
+ri yue den chen:
+  日月参辰: 0
+
+ri yue jiao shi:
+  日月交食: 0
+
+ri yue jiao si:
+  日月交食: 0
+
+ri yue jiao yi:
+  日月交食: 0
+
+ri yue jing tian:
+  日月经天: 3
+
+ri yue mo guang:
+  日月无光: 8
+
+ri yue ru suo:
+  日月如梭: 22
+
+ri yue ru xun:
+  日月如梭: 22
+
+ri yue san chen:
+  日月参辰: 0
+
+ri yue shen chen:
+  日月参辰: 0
+
+ri yue tan:
+  日月潭: 6
+
+ri yue tong guang:
+  日月重光: 0
+
+ri yue tong hui:
+  日月同辉: 8
+
+ri yue tui chi:
+  日月推移: 0
+
+ri yue tui yi:
+  日月推移: 0
+
+ri yue wu guang:
+  日月无光: 8
+
+ri yue xing chen:
+  日月星辰: 24
+
+ri yue xun:
+  日月潭: 6
+
+ri yue yin:
+  日月潭: 6
+
+ri yue zhong guang:
+  日月重光: 0
+
+ri yun:
+  日均: 10
+  日晕: 3
+
+ri za:
+  日杂: 4
+
+ri zhao:
+  日照: 56
+
+ri zhao shi:
+  日照市: 3
+
+ri zhen:
+  日臻: 13
+
+ri zhen cheng shou:
+  日臻成熟: 7
+
+ri zhen cheng shu:
+  日臻成熟: 7
+
+ri zhen wan shan:
+  日臻完善: 2
+
+ri zhi:
+  日志: 182
+
+ri zhi fen xi:
+  日志分析: 0
+
+ri zhi gui:
+  日知会: 0
+
+ri zhi hui:
+  日知会: 0
+
+ri zhi kuai:
+  日知会: 0
+
+ri zhong:
+  日中: 434
+
+ri zhong bi hui:
+  日中必彗: 0
+
+ri zhong bi sui:
+  日中必彗: 0
+
+ri zhong ze ze:
+  日中则昃: 0
+
+ri zhuan qian jie:
+  日转千阶: 0
+
+ri zi:
+  日子: 6890
+
+rong:
+  容: 93200000
+  融: 55800000
+  荣: 53800000
+  溶: 23800000
+  榮: 23000000
+  蓉: 17300000
+  绒: 16000000
+  榕: 12800000
+
+rong an:
+  隔岸: 57
+  讼案: 44
+
+rong an guan huo:
+  隔岸观火: 28
+
+rong ao:
+  讼棍: 3
+
+rong ban:
+  隔板: 32
+
+rong bi:
+  隔壁: 978
+  冗笔: 0
+
+rong bi lin ji:
+  隔壁邻居: 11
+
+rong bi lin ju:
+  隔壁邻居: 11
+
+rong bi lin she:
+  隔壁邻舍: 0
+
+rong bi lin shi:
+  隔壁邻舍: 0
+
+rong bu:
+  绒布: 30
+
+rong bu de:
+  容不得: 97
+
+rong bu dei:
+  容不得: 97
+
+rong cang:
+  隔舱: 0
+
+rong cha:
+  熔蜡: 0
+
+rong chang:
+  冗长: 153
+
+rong che:
+  熔池: 0
+
+rong cheng:
+  荣成: 4
+  容城: 2
+  蓉城: 1
+
+rong cheng xian:
+  荣成县: 1
+  容城县: 0
+
+rong cheng xuan:
+  荣成县: 1
+  容城县: 0
+
+rong chi:
+  隔离: 290
+  熔池: 0
+
+rong chi bing fang:
+  隔离病房: 1
+
+rong chi bing pang:
+  隔离病房: 1
+
+rong chi dun:
+  隔离墩: 1
+
+rong chong:
+  容重: 4
+
+rong chu:
+  颂祝: 1
+
+rong ci:
+  颂词: 20
+  颂辞: 1
+  冗词: 0
+  讼词: 0
+
+rong ci zhui gou:
+  冗词赘句: 0
+
+rong ci zhui ju:
+  冗词赘句: 0
+
+rong cu:
+  容错: 30
+
+rong cuo:
+  容错: 30
+
+rong dai:
+  隔代: 15
+
+rong de:
+  容得: 123
+  荣登: 9
+
+rong de bang shou:
+  荣登榜首: 0
+
+rong de beng shou:
+  荣登榜首: 0
+
+rong de pang shou:
+  荣登榜首: 0
+
+rong dei:
+  容得: 123
+
+rong deng:
+  荣登: 9
+
+rong deng bang shou:
+  荣登榜首: 0
+
+rong deng beng shou:
+  荣登榜首: 0
+
+rong deng pang shou:
+  荣登榜首: 0
+
+rong dian:
+  熔点: 11
+
+rong dong:
+  溶洞: 4
+  融冻: 0
+
+rong duan:
+  隔断: 49
+  熔断: 0
+
+rong fa:
+  讼法: 46
+
+rong fan:
+  冗繁: 2
+
+rong fou de:
+  容不得: 97
+
+rong fou dei:
+  容不得: 97
+
+rong gai:
+  隔阂: 111
+
+rong ge:
+  融合: 358
+  颂歌: 52
+  溶合: 12
+  容格: 8
+  熔合: 7
+  荣格: 7
+
+rong gou:
+  隔沟: 0
+
+rong gu fei jin:
+  颂古非今: 0
+
+rong guan:
+  冗官: 1
+
+rong guang:
+  容光: 111
+  荣光: 29
+
+rong guang huan bo:
+  容光焕发: 91
+
+rong guang huan fa:
+  容光焕发: 91
+
+rong gui:
+  融会: 36
+  荣归: 27
+
+rong gui gu li:
+  荣归故里: 3
+
+rong gui guan tong:
+  融会贯通: 15
+
+rong gui wan tong:
+  融会贯通: 15
+
+rong gun:
+  讼棍: 3
+
+rong han:
+  熔焊: 0
+
+rong hang:
+  隔行: 23
+  戎行: 1
+
+rong he:
+  融合: 358
+  融洽: 146
+  隔阂: 111
+  融和: 51
+  溶合: 12
+  熔合: 7
+
+rong he de:
+  融洽地: 0
+
+rong he di:
+  融洽地: 0
+
+rong heng:
+  隔行: 23
+  戎行: 1
+
+rong hu:
+  容许: 257
+
+rong hu nai li:
+  容许能力: 0
+
+rong hu neng li:
+  容许能力: 0
+
+rong hu tai li:
+  容许能力: 0
+
+rong hu xiong li:
+  容许能力: 0
+
+rong hua:
+  融化: 361
+  溶化: 143
+  荣华: 87
+  熔化: 76
+  绒花: 30
+
+rong hua fu gui:
+  荣华富贵: 37
+
+rong hui:
+  融会: 36
+  融汇: 24
+
+rong hui guan tong:
+  融会贯通: 15
+  融汇贯通: 1
+
+rong hui wan tong:
+  融会贯通: 15
+  融汇贯通: 1
+
+rong hun:
+  讼棍: 3
+
+rong huo:
+  荣获: 83
+  融和: 51
+
+rong ji:
+  容积: 61
+  溶剂: 17
+  戎机: 2
+  熔剂: 0
+  熔蜡: 0
+
+rong ji hua wu:
+  溶剂化物: 0
+
+rong ji jiao:
+  溶剂胶: 0
+
+rong ji xiao:
+  溶剂胶: 0
+
+rong jiang:
+  榕江: 0
+
+rong jiang xian:
+  榕江县: 0
+
+rong jiang xuan:
+  榕江县: 0
+
+rong jiao:
+  溶胶: 17
+
+rong jie:
+  溶解: 125
+  融解: 13
+  熔解: 4
+  熔接: 0
+
+rong jie du:
+  溶解度: 6
+
+rong jie duo:
+  溶解度: 6
+
+rong jie er:
+  容祖儿: 0
+
+rong jie nai li:
+  溶解能力: 0
+
+rong jie neng li:
+  溶解能力: 0
+
+rong jie tai li:
+  溶解能力: 0
+
+rong jie xing:
+  溶解性: 0
+
+rong jie xiong li:
+  溶解能力: 0
+
+rong jin chang:
+  容锦昌: 0
+
+rong ju:
+  隔距: 5
+
+rong juan:
+  容身: 60
+
+rong juan zhi de:
+  容身之地: 18
+
+rong juan zhi di:
+  容身之地: 18
+
+rong jue:
+  隔绝: 280
+
+rong jun:
+  荣军: 3
+
+rong kai:
+  隔开: 255
+
+rong kang:
+  容抗: 10
+
+rong ku:
+  绒裤: 20
+
+rong kuai:
+  融会: 36
+
+rong kuai guan tong:
+  融会贯通: 15
+
+rong kuai wan tong:
+  融会贯通: 15
+
+rong kui:
+  荣归: 27
+
+rong kui gu li:
+  荣归故里: 3
+
+rong la:
+  熔蜡: 0
+
+rong li:
+  隔离: 290
+  荣立: 10
+
+rong li bing fang:
+  隔离病房: 1
+
+rong li bing pang:
+  隔离病房: 1
+
+rong li dun:
+  隔离墩: 1
+
+rong lian:
+  熔炼: 9
+
+rong liang:
+  容量: 217
+
+rong liang ping:
+  容量瓶: 0
+
+rong liu:
+  容留: 16
+
+rong lu:
+  熔炉: 11
+  荣禄: 10
+
+rong ma:
+  戎马: 39
+
+rong ma kong zong:
+  戎马倥偬: 7
+
+rong ma sheng ya:
+  戎马生涯: 9
+
+rong ma yi sheng:
+  戎马一生: 11
+
+rong mao:
+  容貌: 311
+  绒毛: 66
+  茸毛: 32
+
+rong mao te zheng:
+  容貌特征: 0
+
+rong mao zhuang:
+  绒毛状: 0
+
+rong mei ben:
+  溶酶体: 0
+
+rong mei ti:
+  溶酶体: 0
+
+rong mi:
+  隔日: 18
+
+rong mo:
+  隔膜: 121
+
+rong na:
+  容纳: 257
+
+rong nian huang li:
+  隔年皇历: 0
+
+rong nian wang li:
+  隔年皇历: 0
+
+rong pan:
+  冗繁: 2
+
+rong po:
+  冗繁: 2
+
+rong qi:
+  容器: 256
+
+rong qia:
+  融洽: 146
+
+rong qia de:
+  融洽地: 0
+
+rong qia di:
+  融洽地: 0
+
+rong qiang:
+  隔墙: 49
+
+rong qiang you er:
+  隔墙有耳: 10
+
+rong qiang you reng:
+  隔墙有耳: 10
+
+rong qing:
+  容情: 11
+
+rong qu:
+  熔蜡: 0
+
+rong rang:
+  容让: 38
+
+rong re:
+  隔热: 4
+
+rong ren:
+  容忍: 600
+  容人: 43
+  荣任: 10
+
+rong ren du:
+  容忍度: 2
+
+rong ren duo:
+  容忍度: 2
+
+rong ri:
+  隔日: 18
+
+rong rong:
+  茸茸: 175
+  融融: 113
+  熔融: 9
+  蝾蝾: 0
+
+rong rong he he:
+  融融洽洽: 3
+
+rong rong he qia:
+  融融洽洽: 3
+
+rong rong he xia:
+  融融洽洽: 3
+
+rong rong qia he:
+  融融洽洽: 3
+
+rong rong qia qia:
+  融融洽洽: 3
+
+rong rong qia xia:
+  融融洽洽: 3
+
+rong rong xia he:
+  融融洽洽: 3
+
+rong rong xia qia:
+  融融洽洽: 3
+
+rong rong xia xia:
+  融融洽洽: 3
+
+rong ru:
+  融入: 217
+  荣辱: 156
+  溶入: 49
+
+rong ru hui yu:
+  荣辱毁誉: 1
+
+rong ru xing cui:
+  荣辱兴衰: 3
+
+rong ru xing shuai:
+  荣辱兴衰: 3
+
+rong ru xing suo:
+  荣辱兴衰: 3
+
+rong ru yu gong:
+  荣辱与共: 9
+
+rong san cha wu:
+  隔三岔五: 15
+
+rong shan:
+  隔山: 44
+  隔扇: 29
+
+rong shen:
+  容身: 60
+
+rong shen zhi de:
+  容身之地: 18
+
+rong shen zhi di:
+  容身之地: 18
+
+rong sheng:
+  荣升: 23
+
+rong shi:
+  溶液: 155
+  隔世: 118
+  颂诗: 5
+  讼师: 2
+  溶蚀: 0
+
+rong shi ju ge:
+  溶液聚合: 0
+
+rong shi ju he:
+  溶液聚合: 0
+
+rong shi zhi gan:
+  隔世之感: 13
+
+rong shou:
+  容受: 8
+  戎首: 0
+
+rong shu:
+  榕树: 83
+  容恕: 11
+  蓉树: 3
+
+rong ti:
+  熔锡: 1
+
+rong tong:
+  融通: 8
+  容重: 4
+  溶洞: 4
+
+rong tou min:
+  绒头绳: 0
+
+rong tou sheng:
+  绒头绳: 0
+
+rong tou ying:
+  绒头绳: 0
+
+rong tuo:
+  熔池: 0
+
+rong wei:
+  容为: 99
+  荣立: 10
+
+rong wei yi ben:
+  融为一体: 80
+
+rong wei yi ti:
+  融为一体: 80
+
+rong wu:
+  冗务: 1
+
+rong xi:
+  熔锡: 1
+
+rong xi zhi an:
+  容膝之安: 0
+
+rong xia:
+  融洽: 146
+  容下: 39
+
+rong xia de:
+  融洽地: 0
+
+rong xia di:
+  融洽地: 0
+
+rong xian:
+  绒线: 69
+  荣县: 1
+
+rong xian ci xiu:
+  绒线刺绣: 0
+
+rong xian qi xiu:
+  绒线刺绣: 0
+
+rong xiao:
+  溶胶: 17
+
+rong xie:
+  溶解: 125
+  融解: 13
+  熔解: 4
+  溶血: 0
+
+rong xie du:
+  溶解度: 6
+
+rong xie duo:
+  溶解度: 6
+
+rong xie nai li:
+  溶解能力: 0
+
+rong xie neng li:
+  溶解能力: 0
+
+rong xie tai li:
+  溶解能力: 0
+
+rong xie xing:
+  溶解性: 0
+
+rong xie xiong li:
+  溶解能力: 0
+
+rong xing:
+  荣幸: 193
+  隔行: 23
+  容幸: 3
+  戎行: 1
+
+rong xu:
+  容许: 257
+  冗余: 27
+  溶于: 14
+
+rong xu nai li:
+  容许能力: 0
+
+rong xu neng li:
+  容许能力: 0
+
+rong xu tai li:
+  容许能力: 0
+
+rong xu xiong li:
+  容许能力: 0
+
+rong xu yi lu:
+  熔于一炉: 1
+
+rong xuan:
+  荣县: 1
+
+rong xue:
+  溶血: 0
+
+rong xue sao yang:
+  隔靴搔痒: 10
+
+rong xue zhao yang:
+  隔靴搔痒: 10
+
+rong yan:
+  容颜: 239
+  熔岩: 26
+
+rong yang:
+  颂扬: 65
+
+rong yang xing:
+  颂扬性: 0
+
+rong yao:
+  荣耀: 231
+
+rong ye:
+  溶液: 155
+  隔夜: 34
+
+rong ye ju ge:
+  溶液聚合: 0
+
+rong ye ju he:
+  溶液聚合: 0
+
+rong yi:
+  容易: 7258
+  溶液: 155
+  绒衣: 50
+
+rong yi bo sheng:
+  容易发生: 31
+
+rong yi fa sheng:
+  容易发生: 31
+
+rong yi fu lan:
+  容易腐烂: 0
+
+rong yi jie shou:
+  容易接受: 25
+
+rong yi ju ge:
+  溶液聚合: 0
+
+rong yi ju he:
+  溶液聚合: 0
+
+rong yin:
+  隔音: 32
+
+rong yin fu hao:
+  隔音符号: 0
+
+rong ying:
+  荣膺: 10
+
+rong yu:
+  荣誉: 579
+  冗余: 27
+  溶于: 14
+
+rong yu chen hao:
+  荣誉称号: 36
+
+rong yu cheng hao:
+  荣誉称号: 36
+
+rong yu gan:
+  荣誉感: 20
+
+rong yu jiang:
+  荣誉奖: 12
+
+rong yu jun ren:
+  荣誉军人: 3
+
+rong yu yi lu:
+  熔于一炉: 1
+
+rong yuan:
+  容身: 60
+  冗员: 3
+  蝾螈: 2
+
+rong yuan zhi de:
+  容身之地: 18
+
+rong yuan zhi di:
+  容身之地: 18
+
+rong yun:
+  冗员: 3
+
+rong yun lin:
+  容韵琳: 11
+
+rong za:
+  冗杂: 0
+
+rong zan:
+  颂赞: 9
+
+rong zha:
+  熔蜡: 0
+
+rong zhang:
+  冗长: 153
+
+rong zheng:
+  讼争: 0
+
+rong zhi:
+  溶质: 6
+
+rong zhong:
+  容重: 4
+  冗肿: 0
+  融众: 0
+
+rong zhou:
+  颂祝: 1
+
+rong zhu:
+  熔铸: 10
+  颂祝: 1
+
+rong zhuang:
+  戎装: 29
+
+rong zhui:
+  冗赘: 4
+
+rong zi:
+  融资: 200
+
+rong zong yao jie:
+  荣宗耀祖: 4
+
+rong zong yao zu:
+  荣宗耀祖: 4
+
+rong zu er:
+  容祖儿: 0
+
+rou:
+  肉: 142000000
+  柔: 36000000
+  揉: 14700000
+
+rou bao:
+  肉包: 36
+
+rou bao gu bing:
+  肉薄骨并: 0
+
+rou bei:
+  肉排: 11
+
+rou ben:
+  肉体: 1445
+
+rou ben hua:
+  肉体化: 2
+
+rou bing:
+  肉饼: 41
+
+rou bo:
+  肉搏: 37
+
+rou bo gu bing:
+  肉薄骨并: 0
+
+rou bo zhan:
+  肉搏战: 5
+
+rou bu gu bing:
+  肉薄骨并: 0
+
+rou ca:
+  揉擦: 6
+
+rou chang:
+  柔肠: 22
+
+rou chang bai ji:
+  柔肠百结: 1
+
+rou chang bai jie:
+  柔肠百结: 1
+
+rou chang bo ji:
+  柔肠百结: 1
+
+rou chang bo jie:
+  柔肠百结: 1
+
+rou chang cun duan:
+  柔肠寸断: 7
+
+rou chang mo ji:
+  柔肠百结: 1
+
+rou chang mo jie:
+  柔肠百结: 1
+
+rou cheng:
+  揉成: 60
+
+rou chi ma lei:
+  揉眵抹泪: 0
+
+rou chi mo lei:
+  揉眵抹泪: 0
+
+rou chu:
+  肉畜: 0
+
+rou cong rong:
+  肉苁蓉: 1
+
+rou cuo:
+  揉搓: 95
+
+rou dan:
+  肉弹: 8
+
+rou dao:
+  柔道: 35
+
+rou dao bi:
+  柔道服: 0
+
+rou dao bi sai:
+  柔道比赛: 0
+
+rou dao fu:
+  柔道服: 0
+
+rou dao pi sai:
+  柔道比赛: 0
+
+rou dian:
+  肉店: 36
+
+rou diao:
+  肉跳: 105
+
+rou diao xin jing:
+  肉跳心惊: 2
+
+rou diao xin liang:
+  肉跳心惊: 2
+
+rou ding:
+  肉丁: 11
+
+rou dong:
+  扰动: 143
+
+rou dou kou:
+  肉豆蔻: 1
+
+rou dun:
+  肉盾: 5
+
+rou dun dun:
+  肉墩墩: 0
+
+rou feng:
+  肉峰: 0
+
+rou fu:
+  肉脯: 3
+
+rou gan:
+  肉感: 85
+
+rou ge:
+  揉合: 18
+  糅合: 14
+
+rou geng:
+  肉羹: 5
+
+rou gong:
+  肉红: 16
+
+rou gu:
+  柔滑: 44
+
+rou guan:
+  肉冠: 2
+
+rou gui:
+  肉桂: 15
+
+rou guo:
+  肉果: 8
+
+rou han:
+  柔翰: 0
+
+rou he:
+  柔和: 656
+  揉合: 18
+  糅合: 14
+
+rou hong:
+  肉红: 16
+
+rou hu hu:
+  肉乎乎: 13
+
+rou hua:
+  柔滑: 44
+
+rou huo:
+  柔和: 656
+
+rou ji:
+  肉鸡: 5
+
+rou jian:
+  肉碱: 0
+
+rou jiang:
+  肉酱: 40
+
+rou juan:
+  肉身: 409
+
+rou ke:
+  肉果: 8
+
+rou lang:
+  肉羹: 5
+
+rou le ba ji:
+  肉了叭叽: 0
+
+rou lei:
+  肉类: 35
+
+rou li:
+  肉类: 35
+
+rou lian an:
+  肉联厂: 49
+
+rou lian chang:
+  肉联厂: 49
+
+rou lian han:
+  肉联厂: 49
+
+rou liao:
+  鞣料: 0
+
+rou liao ba ji:
+  肉了叭叽: 0
+
+rou lin:
+  蹂躏: 184
+
+rou lin ren quan:
+  蹂躏人权: 1
+
+rou liu:
+  肉瘤: 17
+
+rou long:
+  揉弄: 10
+
+rou luan:
+  扰乱: 201
+
+rou luan chi an:
+  扰乱治安: 3
+
+rou luan xing:
+  扰乱性: 0
+
+rou luan yi an:
+  扰乱治安: 3
+
+rou luan zhi an:
+  扰乱治安: 3
+
+rou luo:
+  肉果: 8
+
+rou ma:
+  肉麻: 206
+  柔麻: 0
+
+rou mei:
+  柔美: 233
+  柔媚: 47
+  肉糜: 2
+
+rou mi:
+  肉糜: 2
+
+rou mian:
+  揉面: 11
+
+rou min:
+  扰民: 26
+
+rou mo:
+  肉末: 15
+  揉磨: 0
+
+rou mu wei lei:
+  揉木为耒: 0
+
+rou nen:
+  柔嫩: 59
+
+rou nian:
+  揉捻: 0
+
+rou nie:
+  揉捏: 17
+  揉捻: 0
+
+rou niu:
+  肉牛: 4
+
+rou nong:
+  揉弄: 10
+
+rou nun:
+  柔嫩: 59
+
+rou nuo gua duan:
+  柔懦寡断: 0
+
+rou pai:
+  肉排: 11
+
+rou pan:
+  肉片: 89
+
+rou pi:
+  肉皮: 17
+
+rou pian:
+  肉片: 89
+
+rou piao:
+  肉票: 12
+
+rou pu:
+  肉脯: 3
+
+rou qi:
+  肉鳍: 5
+
+rou qi nen she:
+  柔枝嫩叶: 0
+
+rou qi nen tiao:
+  柔枝嫩条: 0
+
+rou qi nen xie:
+  柔枝嫩叶: 0
+
+rou qi nen ye:
+  柔枝嫩叶: 0
+
+rou qi nun she:
+  柔枝嫩叶: 0
+
+rou qi nun tiao:
+  柔枝嫩条: 0
+
+rou qi nun xie:
+  柔枝嫩叶: 0
+
+rou qi nun ye:
+  柔枝嫩叶: 0
+
+rou qin:
+  肉禽: 1
+
+rou qing:
+  柔情: 467
+
+rou qing mi yi:
+  柔情蜜意: 43
+
+rou qing shi shui:
+  柔情似水: 32
+
+rou qing si shui:
+  柔情似水: 32
+
+rou ren:
+  柔韧: 63
+  扰人: 29
+
+rou ren xing:
+  柔韧性: 8
+
+rou rou:
+  柔柔: 198
+
+rou ru gang tu:
+  柔茹刚吐: 0
+
+rou ruan:
+  柔软: 863
+
+rou ruan ben cao:
+  柔软体操: 3
+
+rou ruan de:
+  柔软的: 397
+
+rou ruan di:
+  柔软的: 397
+
+rou ruan guang gu:
+  柔软光滑: 1
+
+rou ruan guang hua:
+  柔软光滑: 1
+
+rou ruan ti cao:
+  柔软体操: 3
+
+rou run:
+  柔润: 16
+
+rou ruo:
+  柔弱: 256
+
+rou se:
+  肉色: 31
+
+rou shai:
+  肉色: 31
+
+rou shang:
+  肉汤: 41
+
+rou shen:
+  肉身: 409
+
+rou shi:
+  肉食: 57
+  肉汁: 18
+
+rou shi dong wu:
+  肉食动物: 18
+
+rou shi pin:
+  肉食品: 0
+
+rou shi xing:
+  肉食性: 2
+
+rou shi zhe bi:
+  肉食者鄙: 1
+
+rou shi zhu bi:
+  肉食者鄙: 1
+
+rou shu yan yuan:
+  柔术演员: 0
+
+rou shu yan yun:
+  柔术演员: 0
+
+rou shun:
+  柔顺: 107
+  肉盾: 5
+
+rou si:
+  肉丝: 58
+  肉食: 57
+
+rou si dong wu:
+  肉食动物: 18
+
+rou si pin:
+  肉食品: 0
+
+rou si xing:
+  肉食性: 2
+
+rou si zhe bi:
+  肉食者鄙: 1
+
+rou si zhu bi:
+  肉食者鄙: 1
+
+rou song:
+  肉松: 28
+
+rou suan:
+  鞣酸: 3
+
+rou suan mei:
+  鞣酸酶: 0
+
+rou sui hua xu:
+  肉穗花序: 0
+
+rou tan:
+  肉弹: 8
+
+rou tan mian fu:
+  肉袒面缚: 0
+
+rou tang:
+  肉汤: 41
+
+rou tao:
+  肉跳: 105
+
+rou tao xin jing:
+  肉跳心惊: 2
+
+rou tao xin liang:
+  肉跳心惊: 2
+
+rou ti:
+  肉体: 1445
+
+rou ti hua:
+  肉体化: 2
+
+rou ti hua xu:
+  柔荑花序: 0
+
+rou tiao:
+  肉跳: 105
+  肉条: 8
+
+rou tiao xin jing:
+  肉跳心惊: 2
+
+rou tiao xin liang:
+  肉跳心惊: 2
+
+rou tong:
+  肉痛: 13
+
+rou tou:
+  肉头: 2
+
+rou wan:
+  柔婉: 20
+  肉丸: 7
+
+rou wen:
+  肉眼: 170
+
+rou wen fan fu:
+  肉眼凡夫: 1
+
+rou wen fan tai:
+  肉眼凡胎: 3
+
+rou wen hui mei:
+  肉眼惠眉: 0
+
+rou wen yu mei:
+  肉眼愚眉: 0
+
+rou wo:
+  肉果: 8
+
+rou xian:
+  肉馅: 60
+  肉碱: 0
+  肉陷: 0
+
+rou xie:
+  肉汁: 18
+
+rou xin ruo gu:
+  柔心弱骨: 0
+
+rou xing:
+  柔性: 25
+  肉刑: 6
+
+rou xu:
+  肉畜: 0
+
+rou ya:
+  肉芽: 3
+
+rou ya zhong:
+  肉芽肿: 0
+
+rou yan:
+  肉眼: 170
+
+rou yan fan fu:
+  肉眼凡夫: 1
+
+rou yan fan tai:
+  肉眼凡胎: 3
+
+rou yan hui mei:
+  肉眼惠眉: 0
+
+rou yan yu mei:
+  肉眼愚眉: 0
+
+rou yang:
+  肉汤: 41
+  扰痒: 0
+
+rou yi:
+  肉食: 57
+
+rou yi dong wu:
+  肉食动物: 18
+
+rou yi hua xu:
+  柔荑花序: 0
+
+rou yi pin:
+  肉食品: 0
+
+rou yi xing:
+  肉食性: 2
+
+rou yi zhe bi:
+  肉食者鄙: 1
+
+rou yi zhi gang:
+  柔以制钢: 0
+
+rou yi zhu bi:
+  肉食者鄙: 1
+
+rou yong:
+  肉用: 15
+
+rou yong ji:
+  肉用鸡: 1
+
+rou yu:
+  肉欲: 109
+  柔鱼: 0
+
+rou yuan:
+  肉身: 409
+
+rou yun:
+  肉盾: 5
+
+rou za:
+  糅杂: 2
+
+rou zhan mian fu:
+  肉袒面缚: 0
+
+rou zheng:
+  肉丁: 11
+
+rou zhi:
+  肉质: 29
+  肉汁: 18
+  鞣制: 0
+  鞣质: 0
+
+rou zhi nen she:
+  柔枝嫩叶: 0
+
+rou zhi nen tiao:
+  柔枝嫩条: 0
+
+rou zhi nen xie:
+  柔枝嫩叶: 0
+
+rou zhi nen ye:
+  柔枝嫩叶: 0
+
+rou zhi nun she:
+  柔枝嫩叶: 0
+
+rou zhi nun tiao:
+  柔枝嫩条: 0
+
+rou zhi nun xie:
+  柔枝嫩叶: 0
+
+rou zhi nun ye:
+  柔枝嫩叶: 0
+
+rou zhi pin:
+  肉制品: 4
+
+rou zhong ci:
+  肉中刺: 6
+
+rou zhong qi:
+  肉中刺: 6
+
+rou zhong you gang:
+  柔中有刚: 2
+
+rou zhu:
+  肉猪: 14
+
+rou zhu yan yuan:
+  柔术演员: 0
+
+rou zhu yan yun:
+  柔术演员: 0
+
+rou zhui:
+  肉赘: 1
+
+ru:
+  入: 753000000
+  如: 638000000
+  乳: 68500000
+  儒: 21400000
+  汝: 11000000
+
+ru a yi:
+  女阿姨: 0
+
+ru ai:
+  乳癌: 7
+
+ru bai:
+  乳白: 122
+
+ru bai se:
+  乳白色: 88
+
+ru bai shai:
+  乳白色: 88
+
+ru ban:
+  女伴: 125
+
+ru ban nan zhuang:
+  女扮男装: 25
+
+ru bao:
+  肉包: 36
+
+ru bao gu bing:
+  肉薄骨并: 0
+
+ru bao hu ren:
+  女保护人: 0
+
+ru bao hu zhe:
+  女保护者: 0
+
+ru bao hu zhu:
+  女保护者: 0
+
+ru bei:
+  女排: 13
+  肉排: 11
+
+ru bei shi zhi:
+  如臂使指: 0
+
+ru ben:
+  肉体: 1445
+
+ru ben hua:
+  肉体化: 2
+
+ru bi:
+  女服: 156
+  女秘: 63
+  濡笔: 4
+
+ru bi chong ji:
+  乳比重计: 0
+
+ru bi shi zhi:
+  如臂使指: 0
+
+ru bi tong ji:
+  乳比重计: 0
+
+ru bi wu yuan:
+  女服务员: 124
+
+ru bi wu yun:
+  女服务员: 124
+
+ru bi zhong ji:
+  乳比重计: 0
+
+ru bian:
+  入编: 21
+
+ru bie:
+  女秘: 63
+
+ru bing:
+  女兵: 107
+  肉饼: 41
+
+ru bing shi xue:
+  如冰似雪: 0
+
+ru bing si xue:
+  如冰似雪: 0
+
+ru bo:
+  乳白: 122
+  肉搏: 37
+
+ru bo gu bing:
+  肉薄骨并: 0
+
+ru bo se:
+  乳白色: 88
+
+ru bo shai:
+  乳白色: 88
+
+ru bo zhan:
+  肉搏战: 5
+
+ru bu:
+  如不: 559
+
+ru bu fu chu:
+  入不敷出: 17
+
+ru bu gu bing:
+  肉薄骨并: 0
+
+ru cang:
+  入仓: 2
+
+ru ce:
+  女厕: 43
+  如厕: 15
+  入厕: 2
+
+ru ce suo:
+  女厕所: 31
+
+ru chan:
+  褥单: 10
+  入产: 8
+  女单: 7
+
+ru chang:
+  如常: 129
+  入场: 124
+
+ru chang quan:
+  入场券: 53
+
+ru chao:
+  如潮: 119
+  入超: 30
+
+ru chen:
+  如尘: 20
+
+ru cheng:
+  汝城: 0
+
+ru cheng wu yuan:
+  女乘务员: 8
+
+ru cheng wu yun:
+  女乘务员: 8
+
+ru cheng xian:
+  汝城县: 0
+
+ru cheng xuan:
+  汝城县: 0
+
+ru chi:
+  乳齿: 2
+
+ru chi ru meng:
+  如痴如梦: 1
+
+ru chi ru zui:
+  如痴如醉: 53
+
+ru chong:
+  蠕虫: 32
+
+ru chou:
+  乳臭: 33
+
+ru chou wei gan:
+  乳臭未干: 30
+
+ru chou wei han:
+  乳臭未干: 30
+
+ru chu:
+  如初: 92
+  入厨: 9
+  肉畜: 0
+
+ru chu jing:
+  入出境: 4
+
+ru chu yi che:
+  如出一辙: 61
+
+ru chu yi zhe:
+  如出一辙: 61
+
+ru chuan da bi:
+  如椽大笔: 0
+
+ru chuan dai bi:
+  如椽大笔: 0
+
+ru chuan tai bi:
+  如椽大笔: 0
+
+ru chuang:
+  褥疮: 5
+
+ru chun:
+  入春: 21
+
+ru ci:
+  如此: 13968
+  如次: 6
+
+ru ci deng deng:
+  如此等等: 45
+
+ru ci er yi:
+  如此而已: 172
+
+ru ci neng yi:
+  如此而已: 172
+
+ru ci shui lai:
+  如此说来: 62
+
+ru ci shuo lai:
+  如此说来: 62
+
+ru ci tuo lai:
+  如此说来: 62
+
+ru ci yi lai:
+  如此一来: 128
+
+ru ci yue lai:
+  如此说来: 62
+
+ru ci zhe ban:
+  如此这般: 169
+
+ru ci zhe bo:
+  如此这般: 169
+
+ru ci zhe pan:
+  如此这般: 169
+
+ru ci zhei ban:
+  如此这般: 169
+
+ru ci zhei bo:
+  如此这般: 169
+
+ru ci zhei pan:
+  如此这般: 169
+
+ru ci zhi:
+  如此之: 261
+
+ru cong rong:
+  肉苁蓉: 1
+
+ru cu:
+  如数: 114
+
+ru cu feng hai:
+  如数奉还: 0
+
+ru cu feng huan:
+  如数奉还: 0
+
+ru cu feng xuan:
+  如数奉还: 0
+
+ru cu gu zhen:
+  如数家珍: 36
+
+ru cu gui hai:
+  如数归还: 1
+
+ru cu gui huan:
+  如数归还: 1
+
+ru cu gui xuan:
+  如数归还: 1
+
+ru cu hai qing:
+  如数还清: 0
+
+ru cu huan qing:
+  如数还清: 0
+
+ru cu jia zhen:
+  如数家珍: 36
+
+ru cu jie zhen:
+  如数家珍: 36
+
+ru cu kui hai:
+  如数归还: 1
+
+ru cu kui huan:
+  如数归还: 1
+
+ru cu kui xuan:
+  如数归还: 1
+
+ru cu tui hai:
+  如数退还: 0
+
+ru cu tui huan:
+  如数退还: 0
+
+ru cu tui xuan:
+  如数退还: 0
+
+ru cu xuan qing:
+  如数还清: 0
+
+ru da dang jia:
+  女大当嫁: 9
+
+ru da nan liu:
+  女大难留: 0
+
+ru da nuo liu:
+  女大难留: 0
+
+ru da yi:
+  女大衣: 1
+
+ru dai dang jia:
+  女大当嫁: 9
+
+ru dai nan liu:
+  女大难留: 0
+
+ru dai nuo liu:
+  女大难留: 0
+
+ru dai yi:
+  女大衣: 1
+
+ru dan:
+  褥单: 10
+  肉弹: 8
+  女单: 7
+
+ru dang:
+  入党: 253
+
+ru dao:
+  入道: 13
+
+ru de:
+  女的: 2374
+
+ru de mo men:
+  入地无门: 8
+
+ru de wu men:
+  入地无门: 8
+
+ru deng:
+  汝等: 30
+
+ru di:
+  女的: 2374
+  女弟: 20
+
+ru di mo men:
+  入地无门: 8
+
+ru di wu men:
+  入地无门: 8
+
+ru di yin:
+  女低音: 11
+
+ru di zi:
+  女弟子: 19
+
+ru dian:
+  肉店: 36
+  褥垫: 11
+
+ru dian yuan:
+  女店员: 33
+
+ru dian yun:
+  女店员: 33
+
+ru diao:
+  肉跳: 105
+
+ru diao jie ren:
+  女调解人: 0
+
+ru diao shou san:
+  如鸟兽散: 4
+
+ru diao xie ren:
+  女调解人: 0
+
+ru diao xin jing:
+  肉跳心惊: 2
+
+ru diao xin liang:
+  肉跳心惊: 2
+
+ru ding:
+  入定: 46
+  肉丁: 11
+
+ru dong:
+  蠕动: 181
+  入冬: 38
+  如东: 29
+  嚅动: 13
+
+ru dong xian:
+  如东县: 0
+
+ru dong xuan:
+  如东县: 0
+
+ru dou kou:
+  肉豆蔻: 1
+
+ru duan nei ku:
+  女短内裤: 0
+
+ru dui:
+  入队: 31
+  女队: 26
+
+ru dun:
+  肉盾: 5
+
+ru dun dun:
+  肉墩墩: 0
+
+ru duo:
+  如堕: 18
+
+ru duo yan hai:
+  如堕烟海: 0
+
+ru duo yin hai:
+  如堕烟海: 0
+
+ru e yi:
+  女阿姨: 0
+
+ru er:
+  女儿: 4942
+  入耳: 74
+  乳儿: 4
+
+ru er guo:
+  女儿国: 5
+
+ru fa bao zhi:
+  如法炮制: 30
+
+ru fa pao zhi:
+  如法炮制: 30
+
+ru fang:
+  乳房: 919
+  女方: 97
+  需方: 2
+
+ru fang zhuang:
+  乳房状: 0
+
+ru fei:
+  如飞: 106
+
+ru fei hang gu:
+  女飞行家: 0
+
+ru fei hang jia:
+  女飞行家: 0
+
+ru fei hang jie:
+  女飞行家: 0
+
+ru fei hang yuan:
+  女飞行员: 0
+
+ru fei hang yun:
+  女飞行员: 0
+
+ru fei heng gu:
+  女飞行家: 0
+
+ru fei heng jia:
+  女飞行家: 0
+
+ru fei heng jie:
+  女飞行家: 0
+
+ru fei heng yuan:
+  女飞行员: 0
+
+ru fei heng yun:
+  女飞行员: 0
+
+ru fei xing gu:
+  女飞行家: 0
+
+ru fei xing jia:
+  女飞行家: 0
+
+ru fei xing jie:
+  女飞行家: 0
+
+ru fei xing yuan:
+  女飞行员: 0
+
+ru fei xing yun:
+  女飞行员: 0
+
+ru fen:
+  乳粉: 2
+
+ru feng:
+  如风: 302
+  女方: 97
+  乳峰: 21
+  需方: 2
+  肉峰: 0
+
+ru fou:
+  如不: 559
+
+ru fou fu chu:
+  入不敷出: 17
+
+ru fu:
+  女仆: 190
+  女服: 156
+  入伏: 5
+  肉脯: 3
+
+ru fu wu yuan:
+  女服务员: 124
+
+ru fu wu yun:
+  女服务员: 124
+
+ru gan:
+  肉感: 85
+  如干: 26
+
+ru gan bu:
+  女干部: 35
+
+ru gan pou:
+  女干部: 35
+
+ru gang:
+  入港: 37
+
+ru gang shui:
+  入港税: 0
+
+ru gang tuan:
+  入港税: 0
+
+ru gang tui:
+  入港税: 0
+
+ru gang tuo:
+  入港税: 0
+
+ru gao:
+  如皋: 8
+
+ru gao xian:
+  如皋县: 0
+
+ru gao xuan:
+  如皋县: 0
+
+ru gao yin:
+  女高音: 50
+
+ru ge:
+  入阁: 15
+  乳鸽: 1
+
+ru ge chang gu:
+  女歌唱家: 8
+
+ru ge chang jia:
+  女歌唱家: 8
+
+ru ge chang jie:
+  女歌唱家: 8
+
+ru ge ru su:
+  如歌如诉: 1
+
+ru ge san qiu:
+  如隔三秋: 14
+
+ru gen:
+  乳根: 0
+  儒艮: 0
+
+ru geng:
+  肉羹: 5
+
+ru geng zai hou:
+  如鲠在喉: 3
+
+ru gong:
+  女工: 255
+  女红: 38
+  肉红: 16
+
+ru gu:
+  儒家: 427
+  如故: 178
+  入骨: 135
+  女家: 32
+  入股: 30
+  如皋: 8
+
+ru gu chang:
+  女家长: 0
+
+ru gu han xin:
+  茹苦含辛: 1
+
+ru gu xian:
+  如皋县: 0
+
+ru gu xuan:
+  如皋县: 0
+
+ru gu zhang:
+  女家长: 0
+
+ru guan:
+  入棺: 12
+  肉冠: 2
+
+ru guan gu:
+  女管家: 13
+
+ru guan jia:
+  女管家: 13
+
+ru guan jie:
+  女管家: 13
+
+ru gui:
+  女鬼: 111
+  入会: 77
+  肉桂: 15
+  臑会: 0
+
+ru gui zhe:
+  入会者: 1
+
+ru gui zhu:
+  入会者: 1
+
+ru guo:
+  如果: 38319
+  肉果: 8
+
+ru guo sang shi:
+  辱国丧师: 0
+
+ru guo shui:
+  如果说: 773
+
+ru guo shuo:
+  如果说: 773
+
+ru guo tuo:
+  如果说: 773
+
+ru guo wen jin:
+  入国问禁: 0
+
+ru guo wen su:
+  入国问俗: 0
+
+ru guo yue:
+  如果说: 773
+
+ru hai:
+  女孩: 13011
+
+ru hai er:
+  女孩儿: 834
+
+ru hai zi:
+  女孩子: 3628
+
+ru han:
+  如干: 26
+
+ru han bu:
+  女干部: 35
+
+ru han pou:
+  女干部: 35
+
+ru hang:
+  入行: 60
+
+ru hang dong wu:
+  蠕行动物: 0
+
+ru hang shi hu:
+  如狼似虎: 25
+
+ru hang si hu:
+  如狼似虎: 25
+
+ru hao:
+  如皋: 8
+
+ru hao xian:
+  如皋县: 0
+
+ru hao xuan:
+  如皋县: 0
+
+ru he:
+  如何: 14272
+
+ru he ren:
+  女黑人: 0
+
+ru he shi hao:
+  如何是好: 227
+
+ru hei ren:
+  女黑人: 0
+
+ru hen:
+  儒艮: 0
+
+ru heng:
+  入行: 60
+
+ru heng dong wu:
+  蠕行动物: 0
+
+ru hong:
+  女红: 38
+  入港: 37
+  肉红: 16
+
+ru hong shui:
+  入港税: 0
+
+ru hong tuan:
+  入港税: 0
+
+ru hong tui:
+  入港税: 0
+
+ru hong tuo:
+  入港税: 0
+
+ru hu:
+  如许: 68
+  入户: 33
+
+ru hu hu:
+  肉乎乎: 13
+
+ru hu tian yi:
+  如虎添翼: 14
+
+ru hua:
+  如花: 209
+  如画: 94
+  入画: 40
+  乳化: 3
+
+ru hua ji:
+  乳化剂: 1
+
+ru hua shi jin:
+  如花似锦: 0
+
+ru hua shi yu:
+  如花似玉: 33
+
+ru hua si jin:
+  如花似锦: 0
+
+ru hua si yu:
+  如花似玉: 33
+
+ru huai:
+  入怀: 96
+
+ru huang:
+  女皇: 67
+
+ru huang zai bei:
+  如芒在背: 2
+
+ru hui:
+  入会: 77
+  蠕虫: 32
+  如堕: 18
+  臑会: 0
+
+ru hui yan hai:
+  如堕烟海: 0
+
+ru hui yin hai:
+  如堕烟海: 0
+
+ru hui zhe:
+  入会者: 1
+
+ru hui zhu:
+  入会者: 1
+
+ru huo:
+  如火: 275
+  入伙: 81
+
+ru huo die bao:
+  如获至宝: 34
+
+ru huo ru cha:
+  如火如荼: 73
+
+ru huo ru shu:
+  如火如荼: 73
+
+ru huo ru tu:
+  如火如荼: 73
+
+ru huo ru ye:
+  如火如荼: 73
+
+ru huo zhi bao:
+  如获至宝: 34
+
+ru ji:
+  如其: 535
+  如期: 176
+  入籍: 10
+  肉鸡: 5
+  乳剂: 1
+
+ru ji cheng ren:
+  女继承人: 2
+
+ru ji ru he:
+  如饥如渴: 1
+
+ru ji ru jie:
+  如饥如渴: 1
+
+ru ji ru kai:
+  如饥如渴: 1
+
+ru ji ru ke:
+  如饥如渴: 1
+
+ru ji san qiu:
+  如隔三秋: 14
+
+ru ji shi he:
+  如饥似渴: 36
+
+ru ji shi jie:
+  如饥似渴: 36
+
+ru ji shi kai:
+  如饥似渴: 36
+
+ru ji shi ke:
+  如饥似渴: 36
+
+ru ji si he:
+  如饥似渴: 36
+
+ru ji si jie:
+  如饥似渴: 36
+
+ru ji si kai:
+  如饥似渴: 36
+
+ru ji si ke:
+  如饥似渴: 36
+
+ru ji wan cheng:
+  如期完成: 5
+
+ru ji zheng ren:
+  女继承人: 2
+
+ru jia:
+  儒家: 427
+  入夏: 33
+  女家: 32
+  需加: 26
+
+ru jia chang:
+  女家长: 0
+
+ru jia zhang:
+  女家长: 0
+
+ru jian:
+  入监: 12
+  肉碱: 0
+
+ru jian fei gan:
+  如见肺肝: 0
+
+ru jian gong:
+  女监工: 0
+
+ru jian gu jiao:
+  乳间股脚: 0
+
+ru jian gu jue:
+  乳间股脚: 0
+
+ru jian ji ren:
+  如见其人: 2
+
+ru jian pei gan:
+  如见肺肝: 0
+
+ru jian qi ren:
+  如见其人: 2
+
+ru jian zai xian:
+  如箭在弦: 7
+
+ru jiang:
+  肉酱: 40
+  儒将: 37
+  女将: 34
+
+ru jiang ren:
+  女强人: 51
+
+ru jiao:
+  女校: 62
+  儒教: 38
+  乳胶: 10
+
+ru jiao chang:
+  女校长: 6
+
+ru jiao ru qi:
+  如胶如漆: 5
+
+ru jiao shi qi:
+  如胶似漆: 41
+
+ru jiao shi xi:
+  如胶似膝: 1
+
+ru jiao si qi:
+  如胶似漆: 41
+
+ru jiao si xi:
+  如胶似膝: 1
+
+ru jiao zhang:
+  女校长: 6
+
+ru jie:
+  儒家: 427
+  女家: 32
+  入籍: 10
+
+ru jie chang:
+  女家长: 0
+
+ru jie dao xuan:
+  如解倒悬: 0
+
+ru jie de gai:
+  如拾地芥: 0
+
+ru jie de jie:
+  如拾地芥: 0
+
+ru jie di gai:
+  如拾地芥: 0
+
+ru jie di jie:
+  如拾地芥: 0
+
+ru jie xian:
+  女祖先: 1
+
+ru jie zhang:
+  女家长: 0
+
+ru jin:
+  如今: 4833
+
+ru jing:
+  入境: 288
+
+ru jing cha:
+  女警察: 5
+
+ru jing guan:
+  女警官: 8
+
+ru jing li:
+  女经理: 18
+
+ru jing nian:
+  女青年: 82
+
+ru jing nian gui:
+  女青年会: 0
+
+ru jing nian hui:
+  女青年会: 0
+
+ru jing nian kuai:
+  女青年会: 0
+
+ru jing wen jin:
+  入境问禁: 0
+
+ru jing wen su:
+  入境问俗: 1
+
+ru jiu:
+  如旧: 99
+
+ru ju:
+  女足: 13
+
+ru juan:
+  肉身: 409
+  女眷: 52
+
+ru juan bai ming:
+  辱身败名: 0
+
+ru ke:
+  如果: 38319
+  肉果: 8
+
+ru ke shui:
+  如果说: 773
+
+ru ke shuo:
+  如果说: 773
+
+ru ke tuo:
+  如果说: 773
+
+ru ke yue:
+  如果说: 773
+
+ru kou:
+  入口: 794
+  入寇: 1
+
+ru kou chu:
+  入口处: 111
+
+ru kou tong dao:
+  入口通道: 0
+
+ru ku:
+  入库: 35
+
+ru ku chao fan:
+  入圣超凡: 3
+
+ru ku han xin:
+  茹苦含辛: 1
+
+ru ku tiao fan:
+  入圣超凡: 3
+
+ru kuai:
+  入会: 77
+  臑会: 0
+
+ru kuai zhe:
+  入会者: 1
+
+ru kuai zhu:
+  入会者: 1
+
+ru lai:
+  如来: 300
+
+ru lai fo:
+  如来佛: 61
+
+ru lai fu:
+  如来佛: 61
+
+ru lan:
+  女篮: 2
+
+ru lang:
+  女郎: 489
+  肉羹: 5
+
+ru lang shi hu:
+  如狼似虎: 25
+
+ru lang si hu:
+  如狼似虎: 25
+
+ru lao:
+  乳酪: 26
+
+ru le:
+  入了: 2951
+
+ru le ba ji:
+  肉了叭叽: 0
+
+ru lei:
+  肉类: 35
+  女垒: 0
+
+ru lei guan er:
+  如雷贯耳: 25
+
+ru lei guan reng:
+  如雷贯耳: 25
+
+ru lei ji ding:
+  如雷击顶: 1
+
+ru lei wan er:
+  如雷贯耳: 25
+
+ru lei wan reng:
+  如雷贯耳: 25
+
+ru li:
+  肉类: 35
+
+ru li ru su:
+  如泣如诉: 39
+
+ru lian:
+  入殓: 43
+
+ru lian an:
+  肉联厂: 49
+
+ru lian chang:
+  肉联厂: 49
+
+ru lian han:
+  肉联厂: 49
+
+ru liao:
+  入了: 2951
+
+ru liao ba ji:
+  肉了叭叽: 0
+
+ru lie:
+  入列: 18
+
+ru lie ren:
+  女猎人: 7
+
+ru lin:
+  儒林: 26
+
+ru lin da di:
+  如临大敌: 32
+
+ru lin dai di:
+  如临大敌: 32
+
+ru lin shen yuan:
+  如临深渊: 7
+
+ru lin tai di:
+  如临大敌: 32
+
+ru lin wai shi:
+  儒林外史: 17
+
+ru liu:
+  入流: 45
+  女流: 41
+  肉瘤: 17
+
+ru liu mang:
+  女流氓: 20
+
+ru liu meng:
+  女流氓: 20
+
+ru lu:
+  乳酪: 26
+
+ru luo:
+  如果: 38319
+  乳酪: 26
+  肉果: 8
+
+ru luo shui:
+  如果说: 773
+
+ru luo shuo:
+  如果说: 773
+
+ru luo tuo:
+  如果说: 773
+
+ru luo yue:
+  如果说: 773
+
+ru lv:
+  如缕: 15
+  女垒: 0
+
+ru lv bao bing:
+  如履薄冰: 34
+
+ru lv bao ning:
+  如履薄冰: 34
+
+ru lv bo bing:
+  如履薄冰: 34
+
+ru lv bo ning:
+  如履薄冰: 34
+
+ru lv bu bing:
+  如履薄冰: 34
+
+ru lv bu ning:
+  如履薄冰: 34
+
+ru lv ping de:
+  如履平地: 5
+
+ru lv ping di:
+  如履平地: 5
+
+ru ma:
+  肉麻: 206
+  辱骂: 110
+
+ru ma zhe:
+  辱骂者: 0
+
+ru ma zhu:
+  辱骂者: 0
+
+ru mang zai bei:
+  如芒在背: 2
+
+ru mao xian gu:
+  女冒险家: 0
+
+ru mao xian jia:
+  女冒险家: 0
+
+ru mao xian jie:
+  女冒险家: 0
+
+ru mao yan gu:
+  女冒险家: 0
+
+ru mao yan jia:
+  女冒险家: 0
+
+ru mao yan jie:
+  女冒险家: 0
+
+ru mao yin xie:
+  茹毛饮血: 15
+
+ru mao yin xue:
+  茹毛饮血: 15
+
+ru me:
+  辱没: 43
+
+ru mei:
+  入迷: 120
+  辱没: 43
+  肉糜: 2
+
+ru men:
+  入门: 400
+
+ru men shi qin:
+  儒门事亲: 0
+
+ru men shi qing:
+  儒门事亲: 0
+
+ru men shi xin:
+  儒门事亲: 0
+
+ru meng:
+  如梦: 369
+  入梦: 172
+
+ru meng chu cheng:
+  如梦初醒: 65
+
+ru meng chu jiao:
+  如梦初觉: 0
+
+ru meng chu jing:
+  如梦初醒: 65
+
+ru meng chu jue:
+  如梦初觉: 0
+
+ru meng chu xing:
+  如梦初醒: 65
+
+ru meng fang cheng:
+  如梦方醒: 24
+
+ru meng fang jing:
+  如梦方醒: 24
+
+ru meng fang xing:
+  如梦方醒: 24
+
+ru meng feng cheng:
+  如梦方醒: 24
+
+ru meng feng jing:
+  如梦方醒: 24
+
+ru meng feng xing:
+  如梦方醒: 24
+
+ru meng pang cheng:
+  如梦方醒: 24
+
+ru meng pang jing:
+  如梦方醒: 24
+
+ru meng pang xing:
+  如梦方醒: 24
+
+ru meng ru xian:
+  如梦如仙: 0
+
+ru meng wang cheng:
+  如梦方醒: 24
+
+ru meng wang jing:
+  如梦方醒: 24
+
+ru meng wang xing:
+  如梦方醒: 24
+
+ru meng xiang:
+  入梦乡: 60
+
+ru mi:
+  入迷: 120
+  女秘: 63
+  肉糜: 2
+
+ru mi dong sheng:
+  如日东升: 0
+
+ru mi fang sheng:
+  如日方升: 0
+
+ru mi fang zhong:
+  如日方中: 0
+
+ru mi feng sheng:
+  如日方升: 0
+
+ru mi feng zhong:
+  如日方中: 0
+
+ru mi pang sheng:
+  如日方升: 0
+
+ru mi pang zhong:
+  如日方中: 0
+
+ru mi wang sheng:
+  如日方升: 0
+
+ru mi wang zhong:
+  如日方中: 0
+
+ru mi zhong tian:
+  如日中天: 41
+
+ru mian:
+  入眠: 65
+
+ru min:
+  入眠: 65
+
+ru min bing:
+  女民兵: 2
+
+ru ming:
+  乳名: 25
+  辱命: 5
+
+ru mo:
+  入魔: 99
+  辱没: 43
+  肉末: 15
+  儒墨: 3
+
+ru mo xian gu:
+  女冒险家: 0
+
+ru mo xian jia:
+  女冒险家: 0
+
+ru mo xian jie:
+  女冒险家: 0
+
+ru mo yan gu:
+  女冒险家: 0
+
+ru mo yan jia:
+  女冒险家: 0
+
+ru mo yan jie:
+  女冒险家: 0
+
+ru mou xian gu:
+  女冒险家: 0
+
+ru mou xian jia:
+  女冒险家: 0
+
+ru mou xian jie:
+  女冒险家: 0
+
+ru mou yan gu:
+  女冒险家: 0
+
+ru mou yan jia:
+  女冒险家: 0
+
+ru mou yan jie:
+  女冒险家: 0
+
+ru mu:
+  乳母: 84
+
+ru mu san fen:
+  入木三分: 18
+
+ru mu zhi bin:
+  入幕之宾: 1
+
+ru na:
+  汝南: 15
+
+ru na xian:
+  汝南县: 1
+
+ru na xuan:
+  汝南县: 1
+
+ru nai:
+  如能: 123
+
+ru nan:
+  汝南: 15
+
+ru nan xian:
+  汝南县: 1
+
+ru nan xuan:
+  汝南县: 1
+
+ru nei:
+  入内: 214
+
+ru neng:
+  如能: 123
+
+ru ni:
+  如泥: 61
+
+ru niang:
+  乳娘: 3
+
+ru niao shou san:
+  如鸟兽散: 4
+
+ru nie:
+  如泥: 61
+
+ru ning:
+  如泥: 61
+
+ru ning shi xue:
+  如冰似雪: 0
+
+ru ning si xue:
+  如冰似雪: 0
+
+ru niu:
+  乳牛: 21
+  肉牛: 4
+
+ru niu fu chong:
+  如牛负重: 0
+
+ru niu fu tong:
+  如牛负重: 0
+
+ru niu fu zhong:
+  如牛负重: 0
+
+ru nu:
+  女奴: 36
+
+ru pai:
+  女排: 13
+  肉排: 11
+
+ru pan:
+  女伴: 125
+  肉片: 89
+
+ru pan tu:
+  女叛徒: 0
+
+ru pang:
+  乳房: 919
+  女方: 97
+  需方: 2
+
+ru pang zhuang:
+  乳房状: 0
+
+ru peng you:
+  女朋友: 1645
+
+ru pi:
+  肉皮: 17
+
+ru pi chong ji:
+  乳比重计: 0
+
+ru pi tong ji:
+  乳比重计: 0
+
+ru pi zhong ji:
+  乳比重计: 0
+
+ru pian:
+  肉片: 89
+
+ru piao:
+  肉票: 12
+
+ru pin:
+  乳品: 2
+
+ru ping:
+  茹萍: 153
+
+ru pu:
+  女仆: 190
+  肉脯: 3
+
+ru qi:
+  如其: 535
+  如期: 176
+  濡湿: 63
+  肉鳍: 5
+
+ru qi bi xi:
+  如弃敝屣: 3
+
+ru qi ru su:
+  如泣如诉: 39
+
+ru qi shi jiao:
+  如漆似胶: 2
+
+ru qi shi xiao:
+  如漆似胶: 2
+
+ru qi si jiao:
+  如漆似胶: 2
+
+ru qi si xiao:
+  如漆似胶: 2
+
+ru qi wan cheng:
+  如期完成: 5
+
+ru qian:
+  如前: 309
+
+ru qian suo shu:
+  如前所述: 107
+
+ru qian suo shui:
+  如前所说: 4
+
+ru qian suo shuo:
+  如前所说: 4
+
+ru qian suo tuo:
+  如前所说: 4
+
+ru qian suo yue:
+  如前所说: 4
+
+ru qiang:
+  儒将: 37
+  女将: 34
+
+ru qiang ren:
+  女强人: 51
+
+ru qin:
+  入侵: 719
+  肉禽: 1
+
+ru qin shu:
+  女亲属: 2
+
+ru qin zhe:
+  入侵者: 57
+
+ru qin zhu:
+  入侵者: 57
+  女亲属: 2
+
+ru qing ji gong:
+  女清洁工: 3
+
+ru qing jie gong:
+  女清洁工: 3
+
+ru qing nian:
+  女青年: 82
+
+ru qing nian gui:
+  女青年会: 0
+
+ru qing nian hui:
+  女青年会: 0
+
+ru qing nian kuai:
+  女青年会: 0
+
+ru qing ru li:
+  入情入理: 16
+
+ru qing shu:
+  女亲属: 2
+
+ru qing zhu:
+  女亲属: 2
+
+ru qiu:
+  需求: 977
+  入秋: 22
+
+ru qiu er zhi:
+  如丘而止: 0
+
+ru qiu fang:
+  需求方: 5
+
+ru qiu feng:
+  需求方: 5
+
+ru qiu liang:
+  需求量: 25
+
+ru qiu neng zhi:
+  如丘而止: 0
+
+ru qiu pang:
+  需求方: 5
+
+ru qiu wang:
+  需求方: 5
+
+ru quan:
+  女权: 112
+
+ru quan yun dong:
+  女权运动: 13
+
+ru quan zhu yi:
+  女权主义: 62
+
+ru que ren:
+  女猎人: 7
+
+ru ran:
+  濡染: 3
+
+ru re:
+  如若: 202
+
+ru ren:
+  女人: 19204
+  孺人: 10
+
+ru ren gu:
+  女人家: 73
+
+ru ren jia:
+  女人家: 73
+
+ru ren jie:
+  女人家: 73
+
+ru ren qi:
+  女人气: 15
+
+ru ren yin shui:
+  如人饮水: 2
+
+ru reng:
+  入耳: 74
+
+ru ri dong sheng:
+  如日东升: 0
+
+ru ri fang sheng:
+  如日方升: 0
+
+ru ri fang zhong:
+  如日方中: 0
+
+ru ri feng sheng:
+  如日方升: 0
+
+ru ri feng zhong:
+  如日方中: 0
+
+ru ri pang sheng:
+  如日方升: 0
+
+ru ri pang zhong:
+  如日方中: 0
+
+ru ri wang sheng:
+  如日方升: 0
+
+ru ri wang zhong:
+  如日方中: 0
+
+ru ri zhong tian:
+  如日中天: 41
+
+ru rong san qiu:
+  如隔三秋: 14
+
+ru ru:
+  蠕蠕: 16
+  嚅嚅: 10
+
+ru ru er dong:
+  蠕蠕而动: 5
+
+ru ru neng dong:
+  蠕蠕而动: 5
+
+ru ruan:
+  蠕蠕: 16
+
+ru ruan er dong:
+  蠕蠕而动: 5
+
+ru ruan neng dong:
+  蠕蠕而动: 5
+
+ru ruo:
+  如若: 202
+
+ru sa shou:
+  女杀手: 4
+
+ru sang kao bi:
+  如丧考妣: 21
+
+ru se:
+  女色: 98
+  肉色: 31
+
+ru se ru su:
+  如泣如诉: 39
+
+ru sha huang:
+  女沙皇: 1
+
+ru sha shou:
+  女杀手: 4
+
+ru sha wang:
+  女沙皇: 1
+
+ru shai:
+  女色: 98
+  肉色: 31
+
+ru shai shou:
+  女杀手: 4
+
+ru shan:
+  如山: 247
+  褥单: 10
+  女单: 7
+  乳山: 0
+
+ru shan xian:
+  乳山县: 0
+
+ru shan xuan:
+  乳山县: 0
+
+ru shang:
+  如上: 290
+  肉汤: 41
+  儒商: 25
+
+ru shang guan xue:
+  如汤灌雪: 0
+
+ru shang huan xue:
+  如汤灌雪: 0
+
+ru shang suo shu:
+  如上所述: 34
+
+ru shang wo xue:
+  如汤沃雪: 0
+
+ru shang yi:
+  女上衣: 2
+
+ru she:
+  入射: 86
+  入社: 79
+
+ru she de gai:
+  如拾地芥: 0
+
+ru she de jie:
+  如拾地芥: 0
+
+ru she di gai:
+  如拾地芥: 0
+
+ru she di jie:
+  如拾地芥: 0
+
+ru she gu:
+  入射角: 8
+
+ru she jiao:
+  入射角: 8
+
+ru she jue:
+  入射角: 8
+
+ru she lu:
+  入射角: 8
+
+ru she shou:
+  女杀手: 4
+
+ru shen:
+  肉身: 409
+  女神: 377
+  入神: 96
+  如神: 72
+
+ru shen bai ming:
+  辱身败名: 0
+
+ru sheng:
+  女生: 2922
+  女声: 97
+  儒生: 52
+  入声: 7
+
+ru sheng chao fan:
+  入圣超凡: 3
+
+ru sheng du chang:
+  女声独唱: 1
+
+ru sheng tiao fan:
+  入圣超凡: 3
+
+ru sheng wai xiang:
+  女生外向: 4
+
+ru sheng wu yuan:
+  女乘务员: 8
+
+ru sheng wu yun:
+  女乘务员: 8
+
+ru shi:
+  入世: 1705
+  女士: 1093
+  如是: 725
+  如实: 218
+  入时: 162
+  入室: 69
+  入市: 66
+  濡湿: 63
+  肉食: 57
+  如诗: 40
+  乳汁: 33
+  肉汁: 18
+  女史: 14
+  乳液: 7
+
+ru shi cao ge:
+  入室操戈: 0
+
+ru shi chang:
+  女市长: 4
+
+ru shi chong fu:
+  如释重负: 147
+
+ru shi de gai:
+  如拾地芥: 0
+
+ru shi de jie:
+  如拾地芥: 0
+
+ru shi di gai:
+  如拾地芥: 0
+
+ru shi di jie:
+  如拾地芥: 0
+
+ru shi dong wu:
+  肉食动物: 18
+
+ru shi ju ge:
+  乳液聚合: 1
+
+ru shi ju he:
+  乳液聚合: 1
+
+ru shi men:
+  女士们: 91
+
+ru shi pin:
+  肉食品: 0
+
+ru shi ren:
+  女诗人: 49
+
+ru shi sheng tang:
+  入室升堂: 0
+
+ru shi shui:
+  如是说: 151
+
+ru shi shuo:
+  如是说: 151
+
+ru shi tong fu:
+  如释重负: 147
+
+ru shi tuo:
+  如是说: 151
+
+ru shi wei shen:
+  入世未深: 2
+
+ru shi wu da:
+  如实物大: 0
+
+ru shi wu dai:
+  如实物大: 0
+
+ru shi wu tai:
+  如实物大: 0
+
+ru shi xi bi:
+  女式西服: 0
+
+ru shi xi fu:
+  女式西服: 0
+
+ru shi xing:
+  肉食性: 2
+
+ru shi you xian:
+  女士优先: 8
+
+ru shi yue:
+  如是说: 151
+
+ru shi zhang:
+  女市长: 4
+
+ru shi zhe bi:
+  肉食者鄙: 1
+
+ru shi zhong fu:
+  如释重负: 147
+
+ru shi zhu:
+  女事主: 0
+
+ru shi zhu bi:
+  肉食者鄙: 1
+
+ru shi zhuang:
+  乳汁状: 0
+
+ru shou:
+  入手: 130
+
+ru shou ru ju:
+  如手如足: 0
+
+ru shou ru zu:
+  如手如足: 0
+
+ru shu:
+  如数: 114
+  儒术: 18
+  臑俞: 0
+
+ru shu feng hai:
+  如数奉还: 0
+
+ru shu feng huan:
+  如数奉还: 0
+
+ru shu feng xuan:
+  如数奉还: 0
+
+ru shu gu zhen:
+  如数家珍: 36
+
+ru shu gui hai:
+  如数归还: 1
+
+ru shu gui huan:
+  如数归还: 1
+
+ru shu gui xuan:
+  如数归还: 1
+
+ru shu hai qing:
+  如数还清: 0
+
+ru shu huan qing:
+  如数还清: 0
+
+ru shu jia zhen:
+  如数家珍: 36
+
+ru shu jie zhen:
+  如数家珍: 36
+
+ru shu kui hai:
+  如数归还: 1
+
+ru shu kui huan:
+  如数归还: 1
+
+ru shu kui xuan:
+  如数归还: 1
+
+ru shu tui hai:
+  如数退还: 0
+
+ru shu tui huan:
+  如数退还: 0
+
+ru shu tui xuan:
+  如数退还: 0
+
+ru shu xuan qing:
+  如数还清: 0
+
+ru shuang:
+  如霜: 24
+  女双: 20
+
+ru shui:
+  入睡: 537
+  如水: 526
+
+ru shui fu he:
+  如水赴壑: 0
+
+ru shui fu huo:
+  如水赴壑: 0
+
+ru shui yi:
+  女睡衣: 0
+
+ru shun:
+  肉盾: 5
+
+ru shuo:
+  如数: 114
+
+ru shuo feng hai:
+  如数奉还: 0
+
+ru shuo feng huan:
+  如数奉还: 0
+
+ru shuo feng xuan:
+  如数奉还: 0
+
+ru shuo gu zhen:
+  如数家珍: 36
+
+ru shuo gui hai:
+  如数归还: 1
+
+ru shuo gui huan:
+  如数归还: 1
+
+ru shuo gui xuan:
+  如数归还: 1
+
+ru shuo hai qing:
+  如数还清: 0
+
+ru shuo huan qing:
+  如数还清: 0
+
+ru shuo jia zhen:
+  如数家珍: 36
+
+ru shuo jie zhen:
+  如数家珍: 36
+
+ru shuo kui hai:
+  如数归还: 1
+
+ru shuo kui huan:
+  如数归还: 1
+
+ru shuo kui xuan:
+  如数归还: 1
+
+ru shuo tui hai:
+  如数退还: 0
+
+ru shuo tui huan:
+  如数退还: 0
+
+ru shuo tui xuan:
+  如数退还: 0
+
+ru shuo xuan qing:
+  如数还清: 0
+
+ru si:
+  如斯: 64
+  肉丝: 58
+  肉食: 57
+  如丝: 53
+
+ru si dong wu:
+  肉食动物: 18
+
+ru si ji:
+  女司机: 23
+
+ru si pin:
+  肉食品: 0
+
+ru si xing:
+  肉食性: 2
+
+ru si zhe bi:
+  肉食者鄙: 1
+
+ru si zhu bi:
+  肉食者鄙: 1
+
+ru song:
+  肉松: 28
+
+ru su:
+  茹素: 3
+
+ru suan:
+  入选: 74
+  乳酸: 2
+
+ru suan gan jun:
+  乳酸杆菌: 0
+
+ru suan yan:
+  乳酸盐: 0
+
+ru sui:
+  入队: 31
+  女队: 26
+
+ru sui hua xu:
+  肉穗花序: 0
+
+ru suo:
+  如梭: 39
+  需索: 8
+
+ru suo huang:
+  女沙皇: 1
+
+ru suo wang:
+  女沙皇: 1
+
+ru tai:
+  如能: 123
+
+ru tai dang jia:
+  女大当嫁: 9
+
+ru tai nan liu:
+  女大难留: 0
+
+ru tai nuo liu:
+  女大难留: 0
+
+ru tai yi:
+  女大衣: 1
+
+ru tan:
+  肉弹: 8
+
+ru tan mian fu:
+  肉袒面缚: 0
+
+ru tang:
+  肉汤: 41
+  乳糖: 0
+
+ru tang guan xue:
+  如汤灌雪: 0
+
+ru tang huan xue:
+  如汤灌雪: 0
+
+ru tang mei:
+  乳糖酶: 0
+
+ru tang wo xue:
+  如汤沃雪: 0
+
+ru tao:
+  肉跳: 105
+  褥套: 3
+  入套: 2
+
+ru tao xin jing:
+  肉跳心惊: 2
+
+ru tao xin liang:
+  肉跳心惊: 2
+
+ru ti:
+  肉体: 1445
+  女弟: 20
+
+ru ti hua:
+  肉体化: 2
+
+ru ti zi:
+  女弟子: 19
+
+ru tiao:
+  肉跳: 105
+  入超: 30
+  肉条: 8
+
+ru tiao jie ren:
+  女调解人: 0
+
+ru tiao xie ren:
+  女调解人: 0
+
+ru tiao xin jing:
+  肉跳心惊: 2
+
+ru tiao xin liang:
+  肉跳心惊: 2
+
+ru tie:
+  需帖: 0
+
+ru tong:
+  如同: 2929
+  女童: 25
+  肉痛: 13
+
+ru tong bao:
+  女同胞: 16
+
+ru tong pao:
+  女同胞: 16
+
+ru tong shi:
+  女同事: 71
+
+ru tong xing lian:
+  女同性恋: 13
+
+ru tong zhi:
+  女同志: 107
+
+ru tong zi jun:
+  女童子军: 1
+
+ru tou:
+  乳头: 123
+  肉头: 2
+
+ru tou ji:
+  乳头肌: 0
+
+ru tou zhuang:
+  乳头状: 1
+
+ru tu:
+  如图: 196
+  入土: 83
+
+ru tu tan:
+  乳突炎: 0
+
+ru tu wei an:
+  入土为安: 20
+
+ru tu yan:
+  乳突炎: 0
+
+ru tuan:
+  入团: 27
+  女团: 10
+
+ru tuo:
+  入托: 15
+
+ru wa:
+  女娲: 70
+  女娃: 36
+
+ru wa bu tian:
+  女娲补天: 10
+
+ru wa zi:
+  女娃子: 1
+
+ru wan:
+  肉丸: 7
+
+ru wang:
+  女王: 250
+  入网: 108
+  女方: 97
+  女皇: 67
+  需方: 2
+
+ru wang you:
+  女网友: 7
+
+ru wang zai bei:
+  如芒在背: 2
+
+ru wei:
+  入微: 90
+  入围: 29
+  入味: 12
+
+ru wen:
+  肉眼: 170
+  入眼: 121
+
+ru wen fan fu:
+  肉眼凡夫: 1
+
+ru wen fan tai:
+  肉眼凡胎: 3
+
+ru wen hui mei:
+  肉眼惠眉: 0
+
+ru wen ji sheng:
+  如闻其声: 0
+
+ru wen qi sheng:
+  如闻其声: 0
+
+ru wen yu mei:
+  肉眼愚眉: 0
+
+ru wo:
+  如果: 38319
+  肉果: 8
+
+ru wo shui:
+  如果说: 773
+
+ru wo shuo:
+  如果说: 773
+
+ru wo tuo:
+  如果说: 773
+
+ru wo yue:
+  如果说: 773
+
+ru wu:
+  女巫: 161
+  入伍: 111
+  乳母: 84
+  如雾: 32
+  入五: 30
+  如晤: 1
+
+ru xi:
+  如洗: 119
+  入席: 47
+
+ru xi ren:
+  女猎人: 7
+
+ru xia:
+  如下: 2350
+  入夏: 33
+
+ru xian:
+  如洗: 119
+  肉馅: 60
+  乳腺: 27
+  乳线: 0
+  肉碱: 0
+  肉陷: 0
+
+ru xian ai:
+  乳腺癌: 14
+
+ru xian fei gan:
+  如见肺肝: 0
+
+ru xian ji ren:
+  如见其人: 2
+
+ru xian pei gan:
+  如见肺肝: 0
+
+ru xian qi ren:
+  如见其人: 2
+
+ru xian tan:
+  乳腺炎: 0
+
+ru xian yan:
+  乳腺癌: 14
+  乳腺炎: 0
+
+ru xiang:
+  乳香: 14
+
+ru xiang sui su:
+  入乡随俗: 10
+
+ru xiang zhu:
+  女像柱: 0
+
+ru xiao:
+  女校: 62
+  乳胶: 10
+
+ru xiao chang:
+  女校长: 6
+
+ru xiao ru qi:
+  如胶如漆: 5
+
+ru xiao shi qi:
+  如胶似漆: 41
+
+ru xiao shi xi:
+  如胶似膝: 1
+
+ru xiao si qi:
+  如胶似漆: 41
+
+ru xiao si xi:
+  如胶似膝: 1
+
+ru xiao zhang:
+  女校长: 6
+
+ru xie:
+  如血: 45
+  乳汁: 33
+  肉汁: 18
+
+ru xie dao xuan:
+  如解倒悬: 0
+
+ru xie zhuang:
+  乳汁状: 0
+
+ru xin shu:
+  女亲属: 2
+
+ru xin zhu:
+  女亲属: 2
+
+ru xing:
+  女性: 1639
+  入行: 60
+  女星: 37
+  肉刑: 6
+
+ru xing dong wu:
+  蠕形动物: 0
+  蠕行动物: 0
+
+ru xing hua:
+  女性化: 28
+
+ru xing jing:
+  女刑警: 4
+
+ru xing wei:
+  女性为: 10
+
+ru xiong:
+  如能: 123
+  如兄: 24
+
+ru xiong ru di:
+  如兄如弟: 1
+
+ru xiong ru ti:
+  如兄如弟: 1
+
+ru xiong shou:
+  女凶手: 2
+
+ru xiu:
+  乳臭: 33
+
+ru xiu dao yuan:
+  女修道院: 16
+
+ru xiu wei gan:
+  乳臭未干: 30
+
+ru xiu wei han:
+  乳臭未干: 30
+
+ru xu:
+  女婿: 464
+  如许: 68
+  肉畜: 0
+
+ru xuan:
+  入选: 74
+
+ru xue:
+  入学: 332
+  如雪: 168
+  儒学: 84
+  如血: 45
+
+ru xue kao shi:
+  入学考试: 14
+
+ru xue lv:
+  入学率: 11
+
+ru xue lve:
+  入学率: 11
+
+ru xue shuai:
+  入学率: 11
+
+ru xun:
+  如梭: 39
+
+ru ya:
+  儒雅: 77
+  乳牙: 3
+  肉芽: 3
+
+ru ya zhong:
+  肉芽肿: 0
+
+ru yan:
+  如烟: 215
+  肉眼: 170
+  入眼: 121
+  乳癌: 7
+  乳燕: 3
+  汝鄢: 0
+
+ru yan fan fu:
+  肉眼凡夫: 1
+
+ru yan fan tai:
+  肉眼凡胎: 3
+
+ru yan hui mei:
+  肉眼惠眉: 0
+
+ru yan shui zhe:
+  女演说者: 0
+
+ru yan shui zhu:
+  女演说者: 0
+
+ru yan shuo zhe:
+  女演说者: 0
+
+ru yan shuo zhu:
+  女演说者: 0
+
+ru yan tuo zhe:
+  女演说者: 0
+
+ru yan tuo zhu:
+  女演说者: 0
+
+ru yan yu mei:
+  肉眼愚眉: 0
+
+ru yan yuan:
+  女演员: 114
+
+ru yan yue zhe:
+  女演说者: 0
+
+ru yan yue zhu:
+  女演说者: 0
+
+ru yan yun:
+  女演员: 114
+
+ru yang:
+  肉汤: 41
+  汝阳: 0
+
+ru yang guan xue:
+  如汤灌雪: 0
+
+ru yang huan xue:
+  如汤灌雪: 0
+
+ru yang wo xue:
+  如汤沃雪: 0
+
+ru yang xian:
+  汝阳县: 0
+
+ru yang xiong:
+  女英雄: 70
+
+ru yang xuan:
+  汝阳县: 0
+
+ru yao:
+  需要: 15812
+  女妖: 56
+  入药: 13
+
+ru yao de hua:
+  需要的话: 45
+
+ru yao di hua:
+  需要的话: 45
+
+ru yao liang:
+  需要量: 6
+
+ru yao mo:
+  女妖魔: 0
+
+ru yao zhe:
+  需要者: 47
+
+ru yao zhu:
+  需要者: 47
+
+ru ye:
+  入夜: 121
+  入射: 86
+  乳液: 7
+
+ru ye gu:
+  入射角: 8
+
+ru ye jiao:
+  入射角: 8
+
+ru ye ju ge:
+  乳液聚合: 1
+
+ru ye ju he:
+  乳液聚合: 1
+
+ru ye jue:
+  入射角: 8
+
+ru ye lu:
+  入射角: 8
+
+ru ye zhu:
+  女业主: 0
+
+ru yi:
+  如一: 1321
+  如意: 485
+  入射: 86
+  肉食: 57
+  乳液: 7
+  儒医: 2
+
+ru yi bu dan:
+  如蚁附膻: 0
+
+ru yi bu shan:
+  如蚁附膻: 0
+
+ru yi bu tan:
+  如蚁附膻: 0
+
+ru yi chong fu:
+  如释重负: 147
+
+ru yi dong wu:
+  肉食动物: 18
+
+ru yi er:
+  如意儿: 44
+
+ru yi fu dan:
+  如蚁附膻: 0
+
+ru yi fu shan:
+  如蚁附膻: 0
+
+ru yi fu tan:
+  如蚁附膻: 0
+
+ru yi gu:
+  入射角: 8
+
+ru yi jiao:
+  入射角: 8
+
+ru yi ju ge:
+  乳液聚合: 1
+
+ru yi ju he:
+  乳液聚合: 1
+
+ru yi jue:
+  入射角: 8
+
+ru yi lang jun:
+  如意郎君: 8
+
+ru yi lu:
+  入射角: 8
+
+ru yi pin:
+  肉食品: 0
+
+ru yi pou dan:
+  如蚁附膻: 0
+
+ru yi pou shan:
+  如蚁附膻: 0
+
+ru yi pou tan:
+  如蚁附膻: 0
+
+ru yi suan pan:
+  如意算盘: 33
+
+ru yi tong fu:
+  如释重负: 147
+
+ru yi xing:
+  肉食性: 2
+
+ru yi zhe bi:
+  肉食者鄙: 1
+
+ru yi zhong fu:
+  如释重负: 147
+
+ru yi zhu bi:
+  肉食者鄙: 1
+
+ru yin:
+  如烟: 215
+
+ru yin ti hu:
+  如饮醍醐: 0
+
+ru ying:
+  女婴: 29
+  入营: 5
+
+ru ying di chou:
+  如蝇逐臭: 1
+
+ru ying di xiu:
+  如蝇逐臭: 1
+
+ru ying si xiang:
+  如应斯响: 1
+
+ru ying sui xing:
+  如影随形: 17
+
+ru ying tun chou:
+  如蝇逐臭: 1
+
+ru ying tun xiu:
+  如蝇逐臭: 1
+
+ru ying xiong:
+  女英雄: 70
+
+ru ying zhou chou:
+  如蝇逐臭: 1
+
+ru ying zhou xiu:
+  如蝇逐臭: 1
+
+ru ying zhu chou:
+  如蝇逐臭: 1
+
+ru ying zhu xiu:
+  如蝇逐臭: 1
+
+ru yong:
+  女佣: 274
+  需用: 87
+  女用: 76
+  肉用: 15
+
+ru yong gong:
+  女用功: 0
+
+ru yong ji:
+  肉用鸡: 1
+
+ru yong pi feng:
+  女用披风: 0
+
+ru yong ren:
+  女佣人: 47
+
+ru you:
+  女友: 1066
+  如有: 622
+  女优: 2
+
+ru yu:
+  女王: 250
+  如雨: 207
+  入狱: 179
+  如玉: 118
+  肉欲: 109
+  如与: 27
+  臑俞: 0
+
+ru yu chun feng:
+  如浴春风: 0
+
+ru yu de shui:
+  如鱼得水: 51
+
+ru yu dei shui:
+  如鱼得水: 51
+
+ru yu yan gu:
+  女预言家: 4
+
+ru yu yan jia:
+  女预言家: 4
+
+ru yu yan jie:
+  女预言家: 4
+
+ru yu yin gu:
+  女预言家: 4
+
+ru yu yin jia:
+  女预言家: 4
+
+ru yu yin jie:
+  女预言家: 4
+
+ru yuan:
+  肉身: 409
+  如愿: 277
+  入院: 47
+  乳源: 0
+
+ru yuan bai ming:
+  辱身败名: 0
+
+ru yuan yi chang:
+  如愿以偿: 130
+  如愿以尝: 8
+
+ru yue:
+  如约: 65
+  如月: 38
+  入药: 13
+
+ru yun:
+  如云: 161
+  肉盾: 5
+
+ru yun zhu zhang:
+  如运诸掌: 0
+
+ru zhan mian fu:
+  肉袒面缚: 0
+
+ru zhan shi:
+  女战士: 29
+
+ru zhang:
+  入帐: 20
+  入账: 8
+
+ru zhao:
+  乳罩: 79
+
+ru zhe:
+  儒者: 27
+
+ru zhen:
+  女真: 67
+  女贞: 14
+
+ru zhen zi:
+  女贞子: 0
+
+ru zheng:
+  肉丁: 11
+
+ru zhi:
+  需知: 42
+  乳汁: 33
+  肉质: 29
+  肉汁: 18
+  如知: 13
+  入直: 7
+  乳脂: 4
+
+ru zhi lv:
+  乳脂率: 0
+
+ru zhi lve:
+  乳脂率: 0
+
+ru zhi pin:
+  肉制品: 4
+  乳制品: 2
+
+ru zhi shuai:
+  乳脂率: 0
+
+ru zhi zhuang:
+  乳汁状: 0
+
+ru zhong:
+  女中: 183
+  女童: 25
+  乳中: 3
+
+ru zhong ci:
+  肉中刺: 6
+
+ru zhong hao jie:
+  女中豪杰: 6
+
+ru zhong qi:
+  肉中刺: 6
+
+ru zhong yin:
+  女中音: 11
+
+ru zhong zhang fu:
+  女中丈夫: 0
+
+ru zhong zi jun:
+  女童子军: 1
+
+ru zhou:
+  汝州: 0
+
+ru zhou jie ren:
+  女调解人: 0
+
+ru zhou shi:
+  汝州市: 0
+
+ru zhou xie ren:
+  女调解人: 0
+
+ru zhu:
+  入主: 70
+  入住: 42
+  儒者: 27
+  儒术: 18
+  肉猪: 14
+  乳猪: 10
+
+ru zhu chu nu:
+  入主出奴: 0
+
+ru zhu gu:
+  女主角: 303
+
+ru zhu jiao:
+  女主角: 303
+
+ru zhu jue:
+  女主角: 303
+
+ru zhu lu:
+  女主角: 303
+
+ru zhu ren:
+  女主人: 343
+
+ru zhu xi:
+  女主席: 0
+
+ru zhuang:
+  女装: 51
+  乳状: 2
+
+ru zhuang wu:
+  乳状物: 1
+
+ru zhui:
+  入队: 31
+  女队: 26
+  入赘: 7
+  肉赘: 1
+
+ru zhui wu li:
+  如坠雾里: 0
+
+ru zhui yan hai:
+  如坠烟海: 0
+
+ru zhui yin hai:
+  如坠烟海: 0
+
+ru zhuo shi:
+  乳浊液: 0
+
+ru zhuo ye:
+  乳浊液: 0
+
+ru zhuo yi:
+  乳浊液: 0
+
+ru zi:
+  女子: 4530
+  褥子: 92
+  孺子: 28
+
+ru zi chan da:
+  女子单打: 0
+
+ru zi dan da:
+  女子单打: 0
+
+ru zi ke jiao:
+  孺子可教: 11
+
+ru zi niu:
+  孺子牛: 4
+
+ru zi shan da:
+  女子单打: 0
+
+ru zi shuang da:
+  女子双打: 0
+
+ru zong du:
+  女总督: 1
+
+ru zu:
+  女足: 13
+
+ru zu xian:
+  女祖先: 1
+
+ru zui ru chi:
+  如醉如痴: 50
+
+ru zuo:
+  入座: 89
+
+ru zuo chun feng:
+  如坐春风: 5
+
+ru zuo you shou:
+  如左右手: 0
+
+ru zuo yun wu:
+  如坐云雾: 0
+
+ru zuo zhen zhan:
+  如坐针毡: 36
+
+ruan:
+  软: 97500000
+  軟: 40000000
+
+ruan bao zhuang:
+  软包装: 4
+
+ruan ben:
+  软体: 1291
+
+ruan ben dong wu:
+  软体动物: 15
+
+ruan bi:
+  濡笔: 4
+
+ruan bing dai:
+  朊病毒: 3
+
+ruan bing du:
+  朊病毒: 3
+
+ruan cai:
+  软材: 0
+
+ruan che:
+  软尺: 1
+
+ruan chi:
+  软尺: 1
+
+ruan chong:
+  蠕虫: 32
+
+ruan chuang:
+  软床: 5
+
+ruan ci pan:
+  软磁盘: 5
+
+ruan ci pan ji:
+  软磁盘机: 0
+
+ruan da cheng:
+  阮大铖: 0
+
+ruan dai cheng:
+  阮大铖: 0
+
+ruan dan:
+  软蛋: 15
+
+ruan dan ning:
+  阮丹宁: 0
+
+ruan dan zhu:
+  阮丹宁: 0
+
+ruan dao zi:
+  软刀子: 15
+
+ruan de:
+  软的: 1052
+
+ruan di:
+  软的: 1052
+
+ruan ding zi:
+  软钉子: 12
+
+ruan dong:
+  蠕动: 181
+
+ruan duan:
+  软缎: 12
+
+ruan e:
+  软腭: 0
+
+ruan er duo:
+  软耳朵: 0
+
+ruan fan:
+  软饭: 13
+
+ruan fang:
+  需方: 2
+
+ruan feng:
+  需方: 2
+  软风: 1
+
+ruan gao:
+  软膏: 14
+
+ruan geng:
+  软硬: 96
+
+ruan geng bu chi:
+  软硬不吃: 6
+
+ruan geng bu ji:
+  软硬不吃: 6
+
+ruan geng fou chi:
+  软硬不吃: 6
+
+ruan geng fou ji:
+  软硬不吃: 6
+
+ruan geng jian:
+  软硬件: 30
+
+ruan geng jian shi:
+  软硬兼施: 30
+
+ruan geng jian yi:
+  软硬兼施: 30
+
+ruan gong:
+  软功: 3
+
+ruan gong shi zhang:
+  软红十丈: 0
+
+ruan gong xiang tu:
+  软红香土: 0
+
+ruan gu:
+  软骨: 58
+
+ruan gu bing:
+  软骨病: 3
+
+ruan gu tou:
+  软骨头: 4
+
+ruan gu yu lei:
+  软骨鱼类: 2
+
+ruan gu yu li:
+  软骨鱼类: 2
+
+ruan guan:
+  软管: 11
+
+ruan hang dong wu:
+  蠕行动物: 0
+
+ruan he:
+  软和: 49
+
+ruan heng dong wu:
+  蠕行动物: 0
+
+ruan hong shi zhang:
+  软红十丈: 0
+
+ruan hong xiang tu:
+  软红香土: 0
+
+ruan hua:
+  软化: 77
+
+ruan hua ji:
+  软化剂: 2
+
+ruan huan jing:
+  软环境: 1
+
+ruan hui:
+  蠕虫: 32
+
+ruan huo:
+  软和: 49
+
+ruan ji:
+  阮籍: 158
+
+ruan jia:
+  需加: 26
+
+ruan jian:
+  软件: 4833
+  软键: 0
+
+ruan jian bao:
+  软件包: 571
+
+ruan jian bu:
+  软件部: 1
+
+ruan jian chao shi:
+  软件超市: 0
+
+ruan jian guan li:
+  软件管理: 1
+
+ruan jian ji shu:
+  软件技术: 15
+
+ruan jian ji zhu:
+  软件技术: 15
+
+ruan jian jia mi:
+  软件加密: 0
+
+ruan jian kai bo:
+  软件开发: 134
+
+ruan jian kai fa:
+  软件开发: 134
+
+ruan jian pan:
+  软键盘: 0
+
+ruan jian pou:
+  软件部: 1
+
+ruan jian san ji:
+  软坚散结: 0
+
+ruan jian san jie:
+  软坚散结: 0
+
+ruan jian she ji:
+  软件设计: 11
+
+ruan jian tiao shi:
+  软件超市: 0
+
+ruan jian wu:
+  软件屋: 1
+
+ruan jian xiang mu:
+  软件项目: 25
+
+ruan jian xie gui:
+  软件协会: 2
+
+ruan jian xie hui:
+  软件协会: 2
+
+ruan jian xie kuai:
+  软件协会: 2
+
+ruan jian ye:
+  软件业: 55
+
+ruan jian zhan:
+  软件站: 0
+
+ruan jiao:
+  软脚: 3
+
+ruan jie:
+  阮籍: 158
+
+ruan jin:
+  软禁: 91
+
+ruan jue:
+  软脚: 3
+
+ruan ke xue:
+  软科学: 2
+
+ruan lan san:
+  软懒散: 0
+
+ruan li jing:
+  软沥青: 0
+
+ruan li qing:
+  软沥青: 0
+
+ruan ling yu:
+  阮玲玉: 9
+
+ruan mao:
+  软毛: 3
+
+ruan mian:
+  软绵: 119
+
+ruan mian mian:
+  软绵绵: 116
+
+ruan min:
+  软绳: 0
+
+ruan mo:
+  软磨: 14
+
+ruan mo geng pao:
+  软磨硬泡: 7
+
+ruan mo ying pao:
+  软磨硬泡: 7
+
+ruan mu:
+  软木: 40
+
+ruan mu sai:
+  软木塞: 12
+
+ruan mu se:
+  软木塞: 12
+
+ruan nang xiu se:
+  阮囊羞涩: 3
+
+ruan ni:
+  软泥: 14
+
+ruan nie:
+  软泥: 14
+
+ruan ning:
+  软泥: 14
+
+ruan pan:
+  软盘: 435
+  软片: 9
+
+ruan pang:
+  需方: 2
+
+ruan pei zhen:
+  阮佩珍: 0
+
+ruan pi:
+  软皮: 14
+
+ruan pian:
+  软片: 9
+
+ruan qi:
+  濡湿: 63
+
+ruan qiu:
+  需求: 977
+
+ruan qiu fang:
+  需求方: 5
+
+ruan qiu feng:
+  需求方: 5
+
+ruan qiu liang:
+  需求量: 25
+
+ruan qiu pang:
+  需求方: 5
+
+ruan qiu wang:
+  需求方: 5
+
+ruan qu:
+  软驱: 35
+
+ruan ran:
+  濡染: 3
+
+ruan ren wu:
+  软任务: 0
+
+ruan reng duo:
+  软耳朵: 0
+
+ruan ru:
+  蠕蠕: 16
+
+ruan ru er dong:
+  蠕蠕而动: 5
+
+ruan ru neng dong:
+  蠕蠕而动: 5
+
+ruan ruan:
+  软软: 251
+  蠕蠕: 16
+
+ruan ruan er dong:
+  蠕蠕而动: 5
+
+ruan ruan neng dong:
+  蠕蠕而动: 5
+
+ruan ruo:
+  软弱: 614
+
+ruan ruo huan san:
+  软弱涣散: 3
+
+ruan ruo ke qi:
+  软弱可欺: 10
+
+ruan ruo mo li:
+  软弱无力: 56
+
+ruan ruo mo nai:
+  软弱无能: 12
+
+ruan ruo mo neng:
+  软弱无能: 12
+
+ruan ruo mo tai:
+  软弱无能: 12
+
+ruan ruo mo xiong:
+  软弱无能: 12
+
+ruan ruo wu li:
+  软弱无力: 56
+
+ruan ruo wu nai:
+  软弱无能: 12
+
+ruan ruo wu neng:
+  软弱无能: 12
+
+ruan ruo wu tai:
+  软弱无能: 12
+
+ruan ruo wu xiong:
+  软弱无能: 12
+
+ruan ruo xing:
+  软弱性: 1
+
+ruan sai wei:
+  软思维: 0
+
+ruan she bei:
+  软设备: 0
+
+ruan sheng:
+  软绳: 0
+
+ruan shi:
+  濡湿: 63
+  软食: 0
+
+ruan shui:
+  软水: 1
+
+ruan si:
+  软食: 0
+
+ruan si wei:
+  软思维: 0
+
+ruan suo:
+  需索: 8
+
+ruan tai cheng:
+  阮大铖: 0
+
+ruan tang:
+  软糖: 7
+
+ruan ti:
+  软体: 1291
+  软梯: 2
+
+ruan ti dong wu:
+  软体动物: 15
+
+ruan tie:
+  需帖: 0
+
+ruan wang:
+  需方: 2
+
+ruan wo:
+  软卧: 9
+
+ruan xi:
+  软席: 20
+
+ruan xi wo pu:
+  软席卧铺: 0
+
+ruan xian:
+  软线: 1
+  阮咸: 1
+
+ruan xin chang:
+  软心肠: 5
+
+ruan xing:
+  软性: 22
+
+ruan xing dong wu:
+  蠕形动物: 0
+  蠕行动物: 0
+
+ruan yao:
+  需要: 15812
+
+ruan yao de hua:
+  需要的话: 45
+
+ruan yao di hua:
+  需要的话: 45
+
+ruan yao liang:
+  需要量: 6
+
+ruan yao zhe:
+  需要者: 47
+
+ruan yao zhu:
+  需要者: 47
+
+ruan yi:
+  软食: 0
+
+ruan yin liao:
+  软饮料: 4
+
+ruan ying:
+  软硬: 96
+  软绳: 0
+
+ruan ying bu chi:
+  软硬不吃: 6
+
+ruan ying bu ji:
+  软硬不吃: 6
+
+ruan ying fou chi:
+  软硬不吃: 6
+
+ruan ying fou ji:
+  软硬不吃: 6
+
+ruan ying jian:
+  软硬件: 30
+
+ruan ying jian shi:
+  软硬兼施: 30
+
+ruan ying jian yi:
+  软硬兼施: 30
+
+ruan yong:
+  需用: 87
+
+ruan yu:
+  软语: 44
+  软玉: 14
+
+ruan yu jiao xiang:
+  软玉娇香: 0
+
+ruan yu wen xiang:
+  软玉温香: 6
+
+ruan yu yun xiang:
+  软玉温香: 6
+
+ruan zhao liu:
+  软着陆: 16
+
+ruan zhao lu:
+  软着陆: 16
+
+ruan zhao xiang:
+  阮兆祥: 0
+
+ruan zhe liu:
+  软着陆: 16
+
+ruan zhe lu:
+  软着陆: 16
+
+ruan zhi:
+  需知: 42
+
+ruan zhi biao:
+  软指标: 0
+
+ruan zhi suan:
+  软脂酸: 0
+
+ruan zhuo liu:
+  软着陆: 16
+
+ruan zhuo lu:
+  软着陆: 16
+
+ruan zu zhi:
+  软组织: 12
+
+ruan zuo:
+  软座: 3
+
+rui:
+  瑞: 102000000
+  锐: 29700000
+  睿: 13000000
+
+rui an:
+  瑞安: 29
+
+rui an shi:
+  瑞安市: 2
+
+rui an xian:
+  瑞安县: 0
+
+rui an xuan:
+  瑞安县: 0
+
+rui bu ke dang:
+  锐不可当: 30
+  锐不可挡: 6
+
+rui bu ke tang:
+  锐不可挡: 6
+
+rui chang:
+  瑞昌: 1
+
+rui chang shi:
+  瑞昌市: 0
+
+rui cheng:
+  芮城: 1
+  瑞澄: 0
+
+rui cheng xian:
+  芮城县: 1
+
+rui cheng xuan:
+  芮城县: 1
+
+rui deng:
+  瑞澄: 0
+
+rui dian:
+  瑞典: 364
+
+rui dian ke lang:
+  瑞典克朗: 3
+
+rui dian ren:
+  瑞典人: 14
+
+rui dian yu:
+  瑞典语: 4
+
+rui duan:
+  兑端: 0
+
+rui er:
+  瑞尔: 8
+
+rui er bu cuo:
+  锐而不挫: 0
+
+rui er fou cuo:
+  锐而不挫: 0
+
+rui fou ke dang:
+  锐不可当: 30
+  锐不可挡: 6
+
+rui fou ke tang:
+  锐不可挡: 6
+
+rui fu:
+  兑付: 5
+
+rui gu:
+  锐角: 21
+
+rui gua:
+  兑卦: 0
+
+rui huan:
+  兑换: 120
+
+rui huan lv:
+  兑换率: 10
+
+rui huan lve:
+  兑换率: 10
+
+rui huan quan:
+  兑换券: 6
+
+rui huan shuai:
+  兑换率: 10
+
+rui jian:
+  锐减: 28
+
+rui jiang:
+  兑奖: 0
+
+rui jiao:
+  锐角: 21
+
+rui jin:
+  瑞金: 77
+
+rui jue:
+  锐角: 21
+
+rui kuan:
+  兑款: 2
+
+rui li:
+  锐利: 196
+  瑞利: 19
+  瑞丽: 4
+
+rui li de:
+  锐利地: 16
+
+rui li di:
+  锐利地: 16
+
+rui li wu qi:
+  锐利武器: 1
+
+rui li xian:
+  瑞丽县: 0
+
+rui li xuan:
+  瑞丽县: 0
+
+rui lu:
+  锐角: 21
+
+rui min:
+  锐敏: 19
+
+rui neng bu cuo:
+  锐而不挫: 0
+
+rui neng fou cuo:
+  锐而不挫: 0
+
+rui qi:
+  锐气: 68
+  瑞气: 6
+  锐器: 4
+
+rui qi xiang yun:
+  瑞气祥云: 0
+
+rui qia ci:
+  瑞恰兹: 0
+
+rui qia zi:
+  瑞恰兹: 0
+
+rui ren:
+  蕤仁: 0
+
+rui shi:
+  瑞士: 343
+
+rui shi fa lang:
+  瑞士法郎: 1
+  瑞士法朗: 0
+
+rui shi ren:
+  瑞士人: 14
+
+rui shui:
+  兑水: 10
+
+rui xian:
+  兑现: 133
+
+rui xiang:
+  瑞香: 14
+
+rui xin:
+  兑款: 2
+
+rui xing:
+  瑞星: 1
+
+rui xue:
+  瑞雪: 19
+
+rui yi:
+  锐意: 32
+
+rui yi gai ge:
+  锐意改革: 7
+
+rui yi gai ji:
+  锐意改革: 7
+
+rui yi jin qu:
+  锐意进取: 9
+
+rui zeng:
+  锐增: 0
+
+rui zhang:
+  兑帐: 0
+
+rui zhao:
+  瑞兆: 0
+
+rui zhi:
+  睿智: 88
+
+run:
+  润: 45400000
+  潤: 13400000
+
+run bi:
+  润笔: 9
+
+run chang:
+  润肠: 0
+
+run duo:
+  润泽: 56
+
+run fu:
+  润肤: 14
+
+run ge:
+  润格: 1
+  闰阁: 0
+
+run gu:
+  润滑: 79
+
+run gu ji:
+  润滑剂: 14
+
+run gu run se:
+  润滑润色: 0
+
+run gu run shai:
+  润滑润色: 0
+
+run gu you:
+  润滑油: 16
+
+run gu you zhi:
+  润滑油脂: 0
+
+run gu zhi:
+  润滑脂: 1
+
+run hou:
+  润喉: 10
+
+run hua:
+  润滑: 79
+
+run hua ji:
+  润滑剂: 14
+
+run hua run se:
+  润滑润色: 0
+
+run hua run shai:
+  润滑润色: 0
+
+run hua you:
+  润滑油: 16
+
+run hua you zhi:
+  润滑油脂: 0
+
+run hua zhi:
+  润滑脂: 1
+
+run mi:
+  闰日: 1
+
+run nian:
+  闰年: 9
+
+run qi:
+  润湿: 80
+
+run ri:
+  闰日: 1
+
+run se:
+  润色: 35
+
+run shai:
+  润色: 35
+
+run shi:
+  润湿: 80
+  润泽: 56
+  润饰: 6
+
+run yi:
+  润泽: 56
+
+run yue:
+  闰月: 7
+
+run ze:
+  润泽: 56
+
+ruo:
+  若: 243000000
+  弱: 63200000
+
+ruo ao gui nei:
+  若敖鬼馁: 0
+
+ruo bu:
+  若不: 831
+
+ruo bu hao long:
+  弱不好弄: 0
+
+ruo bu hao nong:
+  弱不好弄: 0
+
+ruo bu jin feng:
+  弱不禁风: 43
+
+ruo bu sheng yi:
+  弱不胜衣: 2
+
+ruo cheng:
+  芮城: 1
+
+ruo cheng xian:
+  芮城县: 1
+
+ruo cheng xuan:
+  芮城县: 1
+
+ruo chi:
+  挪移: 24
+
+ruo chong:
+  若虫: 0
+
+ruo chu:
+  挪出: 23
+
+ruo da:
+  偌大: 215
+
+ruo dai:
+  偌大: 215
+
+ruo dian:
+  弱点: 396
+  弱电: 31
+
+ruo dong:
+  挪动: 188
+
+ruo dong bu xi:
+  挪东补西: 0
+
+ruo dui:
+  弱队: 4
+
+ruo er gai:
+  若尔盖: 0
+
+ruo er gai xian:
+  若尔盖县: 0
+
+ruo er gai xuan:
+  若尔盖县: 0
+
+ruo er ge:
+  若尔盖: 0
+
+ruo er ge xian:
+  若尔盖县: 0
+
+ruo er ge xuan:
+  若尔盖县: 0
+
+ruo er he:
+  若尔盖: 0
+
+ruo er he xian:
+  若尔盖县: 0
+
+ruo er he xuan:
+  若尔盖县: 0
+
+ruo fei:
+  若非: 83
+
+ruo fou:
+  若不: 831
+
+ruo fou hao long:
+  弱不好弄: 0
+
+ruo fou hao nong:
+  弱不好弄: 0
+
+ruo fou jin feng:
+  弱不禁风: 43
+
+ruo fou sheng yi:
+  弱不胜衣: 2
+
+ruo fu:
+  若夫: 8
+
+ruo gan:
+  若干: 1177
+
+ruo gan wen di:
+  若干问题: 74
+
+ruo gan wen ti:
+  若干问题: 74
+
+ruo gan yi jian:
+  若干意见: 13
+
+ruo gan yi xian:
+  若干意见: 13
+
+ruo guan:
+  弱冠: 7
+
+ruo guo:
+  弱国: 37
+
+ruo han:
+  若干: 1177
+
+ruo han wen di:
+  若干问题: 74
+
+ruo han wen ti:
+  若干问题: 74
+
+ruo han yi jian:
+  若干意见: 13
+
+ruo han yi xian:
+  若干意见: 13
+
+ruo he:
+  若何: 126
+
+ruo hua:
+  弱化: 29
+
+ruo hui:
+  若虫: 0
+
+ruo ji re chi:
+  若即若离: 85
+
+ruo ji re li:
+  若即若离: 85
+
+ruo ji ruo chi:
+  若即若离: 85
+
+ruo ji ruo li:
+  若即若离: 85
+
+ruo jian:
+  弱碱: 1
+
+ruo jie:
+  挪借: 9
+
+ruo kai:
+  挪开: 87
+
+ruo li:
+  箬笠: 2
+
+ruo liu fu feng:
+  弱柳扶风: 5
+
+ruo liu pu feng:
+  弱柳扶风: 5
+
+ruo lv:
+  弱旅: 5
+
+ruo mao:
+  箬帽: 0
+
+ruo mei ping sheng:
+  若昧平生: 0
+
+ruo miao:
+  弱苗: 0
+
+ruo ming re an:
+  若明若暗: 19
+
+ruo ming ruo an:
+  若明若暗: 19
+
+ruo mo:
+  若无: 807
+
+ruo mo ji shi:
+  若无其事: 336
+
+ruo mo qi shi:
+  若无其事: 336
+
+ruo nai:
+  若能: 199
+
+ruo neng:
+  若能: 199
+
+ruo qiang:
+  若羌: 3
+
+ruo rou jiang shi:
+  弱肉强食: 55
+
+ruo rou jiang si:
+  弱肉强食: 55
+
+ruo rou jiang yi:
+  弱肉强食: 55
+
+ruo rou qiang shi:
+  弱肉强食: 55
+
+ruo rou qiang si:
+  弱肉强食: 55
+
+ruo rou qiang yi:
+  弱肉强食: 55
+
+ruo ru jiang shi:
+  弱肉强食: 55
+
+ruo ru jiang si:
+  弱肉强食: 55
+
+ruo ru jiang yi:
+  弱肉强食: 55
+
+ruo ru qiang shi:
+  弱肉强食: 55
+
+ruo ru qiang si:
+  弱肉强食: 55
+
+ruo ru qiang yi:
+  弱肉强食: 55
+
+ruo shi:
+  若是: 1229
+  弱势: 104
+  若使: 35
+  弱视: 3
+
+ruo shui zhi ge:
+  弱水之隔: 0
+
+ruo shui zhi ji:
+  弱水之隔: 0
+
+ruo shui zhi rong:
+  弱水之隔: 0
+
+ruo suan:
+  弱酸: 3
+
+ruo sui:
+  弱队: 4
+
+ruo tai:
+  偌大: 215
+  若能: 199
+
+ruo wei:
+  挪威: 428
+  若为: 52
+
+ruo wei ke lang:
+  挪威克朗: 0
+
+ruo wei yu:
+  挪威语: 2
+
+ruo wo:
+  挪窝: 8
+
+ruo wo er:
+  挪窝儿: 0
+
+ruo wu:
+  若无: 807
+
+ruo wu ji shi:
+  若无其事: 336
+
+ruo wu qi shi:
+  若无其事: 336
+
+ruo xian:
+  若仙: 8
+  弱碱: 1
+
+ruo xiang:
+  弱项: 12
+
+ruo xiao:
+  弱小: 161
+
+ruo xiong:
+  若能: 199
+
+ruo yao:
+  若要: 267
+
+ruo yi:
+  挪移: 24
+
+ruo yin:
+  弱音: 2
+
+ruo yin qi:
+  弱音器: 1
+
+ruo yin re xian:
+  若隐若现: 92
+
+ruo yin ruo xian:
+  若隐若现: 92
+
+ruo yong:
+  挪用: 84
+
+ruo yong gong kuan:
+  挪用公款: 25
+
+ruo yong gong xin:
+  挪用公款: 25
+
+ruo yong zi jin:
+  挪用资金: 2
+
+ruo you:
+  若有: 944
+
+ruo you re mo:
+  若有若无: 97
+
+ruo you re wu:
+  若有若无: 97
+
+ruo you ruo mo:
+  若有若无: 97
+
+ruo you ruo wu:
+  若有若无: 97
+
+ruo you suo sai:
+  若有所思: 199
+
+ruo you suo shi:
+  若有所失: 48
+
+ruo you suo si:
+  若有所思: 199
+
+ruo you suo wang:
+  若有所亡: 0
+
+ruo you suo wu:
+  若有所亡: 0
+
+ruo zhe:
+  弱者: 201
+
+ruo zhi:
+  弱智: 159
+  挪支: 0
+
+ruo zhi er tong:
+  弱智儿童: 4
+
+ruo zhi er zhong:
+  弱智儿童: 4
+
+ruo zhi ren:
+  弱智人: 2
+
+ruo zhu:
+  弱者: 201
+  箬竹: 0
+
+ruo zhui:
+  弱队: 4
+
+ruo zou:
+  挪走: 1
+
+ruo zuo ta yong:
+  挪作他用: 1

@@ -1,0 +1,19025 @@
+# cnime 中文词库 - 拼音首字母 n
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+
+na:
+  那: 500000000
+  拿: 318000000
+  哪: 215000000
+  纳: 118000000
+  納: 17800000
+  钠: 12400000
+
+na an:
+  南岸: 64
+  南安: 25
+
+na an pu du:
+  南安普顿: 4
+
+na an pu dun:
+  南安普顿: 4
+
+na an pu zhun:
+  南安普顿: 4
+
+na an xian:
+  南安县: 0
+
+na an xuan:
+  南安县: 0
+
+na ao:
+  南澳: 6
+
+na ao xian:
+  南澳县: 0
+
+na ao xuan:
+  南澳县: 0
+
+na ba:
+  拿把: 38
+
+na ban:
+  那般: 248
+  拿办: 5
+
+na ban qiu:
+  南半球: 27
+
+na ban zuo shi:
+  拿班作势: 0
+
+na bei:
+  南北: 711
+
+na bei chao:
+  南北朝: 52
+
+na bei fang:
+  南北方: 29
+
+na bei feng:
+  南北方: 29
+
+na bei guan ji:
+  南北关系: 3
+
+na bei guan xi:
+  南北关系: 3
+
+na bei pang:
+  南北方: 29
+
+na bei tong qu:
+  南北通衢: 1
+
+na bei wan ji:
+  南北关系: 3
+
+na bei wan xi:
+  南北关系: 3
+
+na bei wang:
+  南北方: 29
+
+na bei wei:
+  南北纬: 1
+
+na bei yi he:
+  南北议和: 0
+
+na bei yi huo:
+  南北议和: 0
+
+na bei zhao:
+  南北朝: 52
+
+na bei zhu:
+  南北朝: 52
+
+na ben:
+  那本: 798
+
+na beng:
+  钠泵: 0
+
+na bian:
+  那边: 3232
+  南边: 260
+  哪边: 54
+
+na bin:
+  那份: 681
+
+na bo:
+  那般: 248
+
+na bu:
+  那不: 1593
+  南部: 667
+  那部: 256
+
+na bu chu qu:
+  拿不出去: 2
+
+na bu chu shou:
+  拿不出手: 12
+
+na bu le si:
+  那不勒斯: 40
+
+na bu lei si:
+  那不勒斯: 40
+
+na bu luo:
+  南部洛: 1
+
+na bu qi lai:
+  拿不起来: 4
+
+na bu wen:
+  拿不稳: 15
+
+na bu xian:
+  南部县: 0
+
+na bu xuan:
+  南部县: 0
+
+na bu zhun:
+  拿不准: 67
+
+na cai:
+  那才: 355
+  纳彩: 0
+
+na ce:
+  南侧: 53
+
+na cha:
+  哪吒: 224
+  南岔: 1
+
+na cha nao hai:
+  哪吒闹海: 2
+
+na chang:
+  南昌: 158
+
+na chang qi yi:
+  南昌起义: 50
+
+na chang shi:
+  南昌市: 5
+
+na chao:
+  南朝: 108
+
+na chao xian:
+  南朝鲜: 70
+
+na cheng:
+  南城: 48
+
+na chi teng guo:
+  南蛇藤果: 0
+
+na chi teng ke:
+  南蛇藤果: 0
+
+na chi teng luo:
+  南蛇藤果: 0
+
+na chi teng wo:
+  南蛇藤果: 0
+
+na chong:
+  那种: 8148
+  哪种: 219
+  南充: 3
+
+na chong shi:
+  南充市: 0
+
+na chong xian:
+  南充县: 0
+
+na chong xuan:
+  南充县: 0
+
+na chu:
+  拿出: 2973
+  絮絮: 149
+
+na chu dao dao:
+  絮絮叨叨: 97
+
+na chu dao tao:
+  絮絮叨叨: 97
+
+na chu qu:
+  拿出去: 39
+
+na chu tao dao:
+  絮絮叨叨: 97
+
+na chu tao tao:
+  絮絮叨叨: 97
+
+na chuan:
+  南川: 2
+
+na ci:
+  那次: 961
+
+na cu jia xi:
+  拿粗夹细: 0
+  拿粗挟细: 0
+
+na cu xia xi:
+  拿粗挟细: 0
+
+na cu xie xi:
+  拿粗挟细: 0
+
+na cui:
+  纳粹: 270
+
+na cui fen zi:
+  纳粹分子: 5
+
+na cui zhu yi:
+  纳粹主义: 16
+
+na da:
+  拿大: 2059
+  南大: 248
+
+na da ding:
+  拿大顶: 4
+
+na da ke ta:
+  南达科他: 5
+
+na da tou:
+  拿大头: 1
+
+na dai:
+  拿大: 2059
+  南大: 248
+
+na dai ding:
+  拿大顶: 4
+
+na dai tou:
+  拿大头: 1
+
+na dan:
+  南丹: 15
+
+na dang ran:
+  那当然: 187
+
+na dao:
+  拿到: 1048
+  絮叨: 165
+
+na dao dong zhang:
+  拿刀动杖: 4
+
+na de:
+  南的: 750
+
+na de qi:
+  拿得起: 15
+
+na de qi lai:
+  拿得起来: 1
+
+na de wen:
+  拿得稳: 5
+
+na de zhun:
+  拿得准: 7
+
+na dei qi:
+  拿得起: 15
+
+na dei qi lai:
+  拿得起来: 1
+
+na dei wen:
+  拿得稳: 5
+
+na dei zhun:
+  拿得准: 7
+
+na di:
+  南的: 750
+
+na dian:
+  那点: 481
+
+na diao:
+  拿掉: 100
+
+na die:
+  南至: 27
+
+na ding:
+  拿定: 91
+
+na ding zhu yi:
+  拿定主意: 34
+
+na duan:
+  那段: 765
+  南端: 55
+
+na er:
+  那儿: 4600
+  哪儿: 3506
+
+na fan:
+  絮烦: 30
+
+na fan bei gu:
+  南贩北贾: 0
+
+na fan bei jia:
+  南贩北贾: 0
+
+na fang:
+  南方: 1799
+
+na fang mi bao:
+  南方日报: 43
+
+na fang mian:
+  那方面: 72
+  哪方面: 45
+
+na fang na ji:
+  南方南极: 0
+
+na fang nan ji:
+  南方南极: 0
+
+na fang ren:
+  南方人: 86
+
+na fang ri bao:
+  南方日报: 43
+
+na fang yin:
+  南方音: 0
+
+na fang zhou mo:
+  南方周末: 103
+
+na fei:
+  南非: 178
+
+na fen:
+  那份: 681
+
+na feng:
+  南方: 1799
+  南风: 839
+  南丰: 19
+
+na feng bu jing:
+  南风不竞: 0
+
+na feng fou jing:
+  南风不竞: 0
+
+na feng mi bao:
+  南方日报: 43
+
+na feng mian:
+  那方面: 72
+  哪方面: 45
+
+na feng na ji:
+  南方南极: 0
+
+na feng nan ji:
+  南方南极: 0
+
+na feng ren:
+  南方人: 86
+
+na feng ri bao:
+  南方日报: 43
+
+na feng yin:
+  南方音: 0
+
+na feng zhou mo:
+  南方周末: 103
+
+na fou:
+  那不: 1593
+
+na fou chu qu:
+  拿不出去: 2
+
+na fou chu shou:
+  拿不出手: 12
+
+na fou le si:
+  那不勒斯: 40
+
+na fou lei si:
+  那不勒斯: 40
+
+na fou qi lai:
+  拿不起来: 4
+
+na fou wen:
+  拿不稳: 15
+
+na fou zhun:
+  拿不准: 67
+
+na fu:
+  纳福: 12
+
+na gan:
+  哪敢: 73
+  南迁: 21
+
+na ge:
+  那个: 25496
+  哪个: 2359
+
+na ge de fang:
+  那个地方: 652
+
+na ge de feng:
+  那个地方: 652
+
+na ge de pang:
+  那个地方: 652
+
+na ge de wang:
+  那个地方: 652
+
+na ge di fang:
+  那个地方: 652
+
+na ge di feng:
+  那个地方: 652
+
+na ge di pang:
+  那个地方: 652
+
+na ge di wang:
+  那个地方: 652
+
+na ge qing kuang:
+  那个情况: 4
+
+na ge ren:
+  那个人: 1275
+
+na ge shi hou:
+  那个时候: 557
+
+na ge wen di:
+  那个问题: 38
+
+na ge wen ti:
+  那个问题: 38
+
+na gei:
+  拿给: 189
+
+na gong:
+  纳贡: 27
+  南宫: 9
+  南红: 7
+
+na gong chen chen:
+  纳贡称臣: 2
+
+na gong cheng chen:
+  纳贡称臣: 2
+
+na gong shi:
+  南宫市: 0
+
+na gou:
+  那句: 715
+  哪句: 25
+
+na gou cang wa:
+  纳垢藏污: 0
+
+na gou cang wu:
+  纳垢藏污: 0
+
+na gou cang yu:
+  纳垢藏污: 0
+
+na gou zang wa:
+  纳垢藏污: 0
+
+na gou zang wu:
+  纳垢藏污: 0
+
+na gou zang yu:
+  纳垢藏污: 0
+
+na gu:
+  那家: 881
+  那股: 328
+
+na gua:
+  南瓜: 117
+  絮聒: 7
+
+na gua an suan:
+  南瓜氨酸: 0
+
+na gua zi:
+  南瓜子: 1
+
+na guan:
+  南关: 38
+
+na guan chu qiu:
+  南冠楚囚: 0
+
+na guang:
+  拿光: 2
+
+na gui:
+  那会: 483
+  哪会: 60
+  南归: 14
+
+na gui er:
+  那会儿: 280
+
+na guo:
+  南国: 216
+  絮聒: 7
+
+na guo xian sheng:
+  南郭先生: 0
+
+na hai:
+  南海: 937
+  那还: 553
+
+na hai shi:
+  南海市: 3
+
+na hai xian:
+  南海县: 2
+
+na hai xuan:
+  南海县: 2
+
+na hai yong shui:
+  那还用说: 39
+
+na hai yong shuo:
+  那还用说: 39
+
+na hai yong tuo:
+  那还用说: 39
+
+na hai yong yue:
+  那还用说: 39
+
+na hai zhu dao:
+  南海诸岛: 10
+
+na han:
+  呐喊: 351
+  南韩: 129
+  纳罕: 61
+  南汉: 4
+
+na han zhu wei:
+  呐喊助威: 9
+
+na hang:
+  南航: 16
+
+na he:
+  南和: 106
+  讷河: 1
+
+na he beng:
+  钠钾泵: 0
+
+na he liu:
+  钠钾泵: 0
+
+na he pin:
+  钠钾泵: 0
+
+na he xian:
+  讷河县: 1
+  南和县: 0
+
+na he xuan:
+  讷河县: 1
+  南和县: 0
+
+na hong:
+  南红: 7
+
+na hu:
+  南湖: 16
+  南胡: 3
+
+na hua:
+  南华: 66
+
+na hua xian:
+  南华县: 0
+
+na hua xuan:
+  南华县: 0
+
+na hua zao bao:
+  南华早报: 8
+
+na huan:
+  那还: 553
+
+na huan yong shui:
+  那还用说: 39
+
+na huan yong shuo:
+  那还用说: 39
+
+na huan yong tuo:
+  那还用说: 39
+
+na huan yong yue:
+  那还用说: 39
+
+na hui:
+  那会: 483
+  拿回: 292
+  哪会: 60
+  纳贿: 12
+  南汇: 2
+
+na hui er:
+  那会儿: 280
+
+na hui gui xian:
+  南回归线: 1
+
+na hui kui xian:
+  南回归线: 1
+
+na hui qu:
+  拿回去: 84
+
+na hui xian:
+  南汇县: 1
+
+na hui xuan:
+  南汇县: 1
+
+na huo:
+  南和: 106
+  南越: 78
+  南货: 9
+  拿获: 6
+  拿货: 0
+
+na huo xian:
+  南和县: 0
+
+na huo xuan:
+  南和县: 0
+
+na ji:
+  南极: 189
+  拿给: 189
+  哪几: 47
+  纳吉: 24
+
+na ji bei dou:
+  南箕北斗: 1
+
+na ji chong:
+  哪几种: 3
+
+na ji ge:
+  哪几个: 15
+
+na ji nian:
+  那几年: 52
+
+na ji ou:
+  南极区: 0
+
+na ji qu:
+  南极区: 0
+
+na ji shu:
+  南齐书: 0
+
+na ji tian:
+  哪几天: 1
+
+na ji xing:
+  南极星: 6
+
+na ji zhong:
+  哪几种: 3
+
+na ji zhou:
+  南极洲: 31
+
+na jia:
+  那家: 881
+
+na jia beng:
+  钠钾泵: 0
+
+na jia liu:
+  钠钾泵: 0
+
+na jia pin:
+  钠钾泵: 0
+
+na jia zi:
+  拿架子: 4
+
+na jian:
+  那件: 831
+  拿钱: 137
+  纳谏: 6
+
+na jian shu:
+  南齐书: 0
+
+na jiang:
+  那将: 166
+  南疆: 28
+  南江: 11
+  纳降: 4
+
+na jiang xian:
+  南江县: 0
+
+na jiang xuan:
+  南江县: 0
+
+na jiao:
+  那叫: 197
+  南郊: 59
+
+na jie:
+  那家: 881
+
+na jin de jian:
+  南金地箭: 0
+
+na jin di jian:
+  南金地箭: 0
+
+na jin dong jian:
+  南金东箭: 0
+
+na jing:
+  南京: 2866
+  南靖: 2
+
+na jing da xue:
+  南京大学: 81
+
+na jing dai xue:
+  南京大学: 81
+
+na jing jun ou:
+  南京军区: 29
+
+na jing jun qu:
+  南京军区: 29
+
+na jing lu:
+  南京路: 36
+
+na jing luo:
+  南京路: 36
+
+na jing shi:
+  南京市: 67
+
+na jing tai xue:
+  南京大学: 81
+
+na jing xian:
+  南靖县: 0
+
+na jing xuan:
+  南靖县: 0
+
+na jiu:
+  那就: 4612
+
+na jiu hao:
+  那就好: 151
+
+na jiu sheng:
+  那救生: 0
+
+na jiu shi:
+  那就是: 1864
+
+na jiu shi shui:
+  那就是说: 89
+
+na jiu shi shuo:
+  那就是说: 89
+
+na jiu shi tuo:
+  那就是说: 89
+
+na jiu shi yue:
+  那就是说: 89
+
+na jiu suan le:
+  那就算了: 35
+
+na jiu suan liao:
+  那就算了: 35
+
+na ju:
+  那句: 715
+  哪句: 25
+
+na juan bei juan:
+  南阮北阮: 0
+
+na juan bei ruan:
+  南阮北阮: 0
+
+na juan bei yuan:
+  南阮北阮: 0
+
+na jun:
+  南军: 203
+  南郡: 10
+
+na ka luo lai:
+  南卡罗来: 5
+
+na kai:
+  南开: 290
+  拿开: 128
+
+na kai da xue:
+  南开大学: 44
+
+na kai dai xue:
+  南开大学: 44
+
+na kai tai xue:
+  南开大学: 44
+
+na kang:
+  南康: 4
+
+na ke yi meng:
+  南柯一梦: 17
+
+na kong bei diao:
+  南腔北调: 24
+
+na kong bei tiao:
+  南腔北调: 24
+
+na kong bei zhou:
+  南腔北调: 24
+
+na kong na diao:
+  拿腔拿调: 4
+
+na kong na tiao:
+  拿腔拿调: 4
+
+na kong na zhou:
+  拿腔拿调: 4
+
+na kong zuo shi:
+  拿腔作势: 3
+  拿腔做势: 1
+
+na kou:
+  那口: 194
+  南口: 33
+
+na kuai:
+  那会: 483
+  哪会: 60
+
+na kuai er:
+  那会儿: 280
+
+na kuan:
+  那款: 4
+  纳款: 0
+
+na kui:
+  南归: 14
+
+na la:
+  娜拉: 43
+
+na lai:
+  拿来: 893
+  南来: 72
+  那来: 67
+
+na lai bei wang:
+  南来北往: 11
+
+na lai de:
+  那来的: 17
+
+na lai di:
+  那来的: 17
+
+na lai zhu yi:
+  拿来主义: 5
+
+na lan:
+  纳兰: 37
+
+na le:
+  拿了: 1651
+  南乐: 2
+
+na le xian:
+  南乐县: 0
+
+na le xuan:
+  南乐县: 0
+
+na li:
+  那里: 13035
+  哪里: 6232
+  箬笠: 2
+
+na li de:
+  那里的: 1221
+
+na li di:
+  那里的: 1221
+
+na li mei:
+  哪里每: 0
+
+na lian meng:
+  南联盟: 2041
+
+na lian ming:
+  南联盟: 2041
+
+na liang:
+  纳凉: 37
+
+na liang bei diao:
+  南粮北调: 0
+
+na liang bei tiao:
+  南粮北调: 0
+
+na liang bei zhou:
+  南粮北调: 0
+
+na liao:
+  拿了: 1651
+  南乐: 2
+
+na liao xian:
+  南乐县: 0
+
+na liao xuan:
+  南乐县: 0
+
+na ling:
+  南陵: 24
+  南岭: 10
+
+na ling xian:
+  南陵县: 2
+
+na ling xuan:
+  南陵县: 2
+
+na liu:
+  南流: 5
+  钠泵: 0
+
+na lu:
+  南路: 155
+  哪路: 15
+  南麓: 12
+  南簏: 0
+
+na luo:
+  南路: 155
+  哪路: 15
+  南乐: 2
+
+na luo chong:
+  纳洛酮: 0
+
+na luo dong:
+  纳洛酮: 0
+
+na luo tong:
+  纳洛酮: 0
+
+na luo xian:
+  南乐县: 0
+
+na luo xuan:
+  南乐县: 0
+
+na lv:
+  南吕: 3
+
+na ma:
+  那么: 25055
+  那麽: 1443
+
+na ma dian:
+  那么点: 75
+
+na ma dian er:
+  那么点儿: 25
+
+na ma duo:
+  那么多: 2407
+  哪么多: 0
+
+na ma hui shi:
+  那么回事: 148
+
+na ma sa:
+  那么些: 44
+
+na ma suo:
+  那么些: 44
+
+na ma wen:
+  拿摩温: 0
+
+na ma wo:
+  那么我: 646
+
+na ma xiang:
+  那么样: 16
+
+na ma xie:
+  那么些: 44
+
+na ma yang:
+  那么样: 16
+
+na ma yun:
+  拿摩温: 0
+
+na ma zhao:
+  那么着: 21
+
+na ma zhe:
+  那么着: 21
+
+na ma zhuo:
+  那么着: 21
+
+na man:
+  南蛮: 29
+
+na mao:
+  箬帽: 0
+
+na me:
+  那么: 25055
+  那麽: 1443
+
+na me dian:
+  那么点: 75
+
+na me dian er:
+  那么点儿: 25
+
+na me duo:
+  那么多: 2407
+  哪么多: 0
+
+na me hui shi:
+  那么回事: 148
+
+na me sa:
+  那么些: 44
+
+na me suo:
+  那么些: 44
+
+na me wo:
+  那么我: 646
+
+na me xiang:
+  那么样: 16
+
+na me xie:
+  那么些: 44
+
+na me yang:
+  那么样: 16
+
+na me zhao:
+  那么着: 21
+
+na me zhe:
+  那么着: 21
+
+na me zhuo:
+  那么着: 21
+
+na mei:
+  南美: 226
+
+na mei zhou:
+  南美洲: 70
+
+na men:
+  纳闷: 383
+  南门: 157
+
+na men er:
+  纳闷儿: 36
+
+na men zi:
+  哪门子: 32
+
+na mi:
+  纳米: 272
+
+na mi bi ya:
+  纳米比亚: 8
+
+na mi ji shu:
+  纳米技术: 27
+
+na mi ji zhu:
+  纳米技术: 27
+
+na mi pi ya:
+  纳米比亚: 8
+
+na mian:
+  南面: 134
+
+na mian bai cheng:
+  南面百城: 0
+
+na mian bo cheng:
+  南面百城: 0
+
+na mian mo cheng:
+  南面百城: 0
+
+na miao:
+  纳苗: 0
+
+na ming:
+  南明: 18
+
+na mo:
+  那么: 25055
+  那麽: 1443
+  那末: 150
+
+na mo dian:
+  那么点: 75
+
+na mo dian er:
+  那么点儿: 25
+
+na mo duo:
+  那么多: 2407
+  哪么多: 0
+
+na mo hui shi:
+  那么回事: 148
+
+na mo sa:
+  那么些: 44
+
+na mo suo:
+  那么些: 44
+
+na mo wen:
+  拿摩温: 0
+
+na mo wo:
+  那么我: 646
+
+na mo xiang:
+  那么样: 16
+
+na mo xie:
+  那么些: 44
+
+na mo yang:
+  那么样: 16
+
+na mo yun:
+  拿摩温: 0
+
+na mo zhao:
+  那么着: 21
+
+na mo zhe:
+  那么着: 21
+
+na mo zhuo:
+  那么着: 21
+
+na mu lin:
+  南木林: 0
+
+na mu lin xian:
+  南木林县: 0
+
+na mu lin xuan:
+  南木林县: 0
+
+na na:
+  絮絮: 149
+  娜娜: 58
+
+na na dao dao:
+  絮絮叨叨: 97
+
+na na dao tao:
+  絮絮叨叨: 97
+
+na na ge zuo:
+  南南合作: 0
+
+na na he zuo:
+  南南合作: 0
+
+na na tao dao:
+  絮絮叨叨: 97
+
+na na tao tao:
+  絮絮叨叨: 97
+
+na nai:
+  哪能: 266
+
+na nan ge zuo:
+  南南合作: 0
+
+na nan he zuo:
+  南南合作: 0
+
+na neng:
+  哪能: 266
+
+na ni:
+  那你: 2295
+
+na ni men:
+  那你门: 0
+
+na ni wan:
+  南泥湾: 6
+
+na nian:
+  那年: 1181
+
+na niao tai:
+  钠尿肽: 0
+
+na nie:
+  拿捏: 19
+
+na nie wan:
+  南泥湾: 6
+
+na ning:
+  南宁: 78
+  絮凝: 0
+
+na ning shi:
+  南宁市: 22
+
+na ning wan:
+  南泥湾: 6
+
+na nuo:
+  娜娜: 58
+  纳诺: 3
+
+na nv:
+  絮絮: 149
+
+na nv dao dao:
+  絮絮叨叨: 97
+
+na nv dao tao:
+  絮絮叨叨: 97
+
+na nv tao dao:
+  絮絮叨叨: 97
+
+na nv tao tao:
+  絮絮叨叨: 97
+
+na ou:
+  南区: 38
+  南欧: 26
+
+na pa:
+  哪怕: 1296
+  那怕: 169
+
+na pan:
+  那片: 547
+  那般: 248
+
+na pang:
+  南方: 1799
+
+na pang mi bao:
+  南方日报: 43
+
+na pang mian:
+  那方面: 72
+  哪方面: 45
+
+na pang na ji:
+  南方南极: 0
+
+na pang nan ji:
+  南方南极: 0
+
+na pang ren:
+  南方人: 86
+
+na pang ri bao:
+  南方日报: 43
+
+na pang yin:
+  南方音: 0
+
+na pang zhou mo:
+  南方周末: 103
+
+na pi:
+  南皮: 0
+
+na pi xian:
+  南皮县: 0
+
+na pi xuan:
+  南皮县: 0
+
+na pian:
+  那片: 547
+  那篇: 356
+
+na pin:
+  纳聘: 0
+  钠泵: 0
+
+na ping:
+  南平: 18
+  南坪: 1
+  纳聘: 0
+
+na ping shi:
+  南平市: 1
+
+na ping xian:
+  南坪县: 0
+
+na ping xuan:
+  南坪县: 0
+
+na po li:
+  那坡里: 0
+
+na po lun:
+  拿破仑: 318
+
+na pou:
+  南部: 667
+  那部: 256
+
+na pou luo:
+  南部洛: 1
+
+na pou xian:
+  南部县: 0
+
+na pou xuan:
+  南部县: 0
+
+na qi:
+  拿起: 2058
+  那枝: 50
+  纳溪: 2
+  南溪: 1
+
+na qi bei qi:
+  南枝北枝: 0
+
+na qi bei zhi:
+  南枝北枝: 0
+
+na qi shu:
+  南齐书: 0
+
+na qi xian:
+  南溪县: 0
+  纳溪县: 0
+
+na qi xuan:
+  南溪县: 0
+  纳溪县: 0
+
+na qia luo lai:
+  南卡罗来: 5
+
+na qian:
+  拿钱: 137
+  南迁: 21
+
+na qiang:
+  那将: 166
+  南疆: 28
+
+na qiang bei diao:
+  南腔北调: 24
+
+na qiang bei tiao:
+  南腔北调: 24
+
+na qiang bei zhou:
+  南腔北调: 24
+
+na qiang na diao:
+  拿腔拿调: 4
+
+na qiang na tiao:
+  拿腔拿调: 4
+
+na qiang na zhou:
+  拿腔拿调: 4
+
+na qiang zuo shi:
+  拿腔作势: 3
+  拿腔做势: 1
+
+na qiao:
+  拿乔: 0
+
+na qie:
+  纳妾: 19
+
+na qu:
+  拿去: 491
+  絮絮: 149
+  南去: 71
+  南区: 38
+  那曲: 36
+
+na qu dao dao:
+  絮絮叨叨: 97
+
+na qu dao tao:
+  絮絮叨叨: 97
+
+na qu tao dao:
+  絮絮叨叨: 97
+
+na qu tao tao:
+  絮絮叨叨: 97
+
+na qu xian:
+  那曲县: 0
+
+na qu xuan:
+  那曲县: 0
+
+na quan:
+  拿权: 1
+
+na ren:
+  那人: 1813
+  南人: 278
+  拿人: 89
+
+na ren chu qi:
+  拿人出气: 0
+
+na ru:
+  纳入: 314
+
+na ru ji hua:
+  纳入计划: 1
+
+na ruan bei juan:
+  南阮北阮: 0
+
+na ruan bei ruan:
+  南阮北阮: 0
+
+na ruan bei yuan:
+  南阮北阮: 0
+
+na sa:
+  那些: 16376
+  哪些: 848
+
+na sa fang mian:
+  哪些方面: 16
+
+na sa feng mian:
+  哪些方面: 16
+
+na sa gong zuo:
+  那些工作: 8
+
+na sa pang mian:
+  哪些方面: 16
+
+na sa qing kuang:
+  那些情况: 2
+
+na sa shi qing:
+  那些事情: 26
+
+na sa wang mian:
+  哪些方面: 16
+
+na sa wen di:
+  那些问题: 30
+
+na sa wen ti:
+  那些问题: 30
+
+na sai er:
+  纳赛尔: 1
+
+na san ban si:
+  拿三搬四: 0
+
+na sao:
+  拿骚: 0
+
+na sha:
+  南沙: 247
+
+na sha can:
+  南沙参: 0
+
+na sha cen:
+  南沙参: 0
+
+na sha den:
+  南沙参: 0
+
+na sha qun dao:
+  南沙群岛: 88
+
+na sha san:
+  南沙参: 0
+
+na sha shen:
+  南沙参: 0
+
+na shan:
+  南山: 254
+
+na shan ke chi:
+  南山可移: 0
+
+na shan ke yi:
+  南山可移: 0
+
+na shan kuang ou:
+  南山矿区: 0
+
+na shan kuang qu:
+  南山矿区: 0
+
+na shao:
+  南召: 4
+
+na shao xian:
+  南召县: 0
+
+na shao xuan:
+  南召县: 0
+
+na she:
+  南社: 4
+
+na she teng guo:
+  南蛇藤果: 0
+
+na she teng ke:
+  南蛇藤果: 0
+
+na she teng luo:
+  南蛇藤果: 0
+
+na she teng wo:
+  南蛇藤果: 0
+
+na shi:
+  那是: 9303
+  那时: 8371
+  南市: 46
+  南史: 6
+  拿事: 2
+
+na shi hou:
+  那时候: 2172
+
+na shi qiao xian:
+  纳士招贤: 0
+
+na shi shao xian:
+  纳士招贤: 0
+
+na shi zhao xian:
+  纳士招贤: 0
+
+na shou:
+  那首: 383
+  拿手: 271
+
+na shou hao hu:
+  拿手好戏: 32
+
+na shou hao hui:
+  拿手好戏: 32
+
+na shou hao xi:
+  拿手好戏: 32
+
+na shuang:
+  那双: 978
+
+na shui:
+  纳税: 71
+
+na shui bei diao:
+  南水北调: 40
+
+na shui bei tiao:
+  南水北调: 40
+
+na shui bei zhou:
+  南水北调: 40
+
+na shui ren:
+  纳税人: 36
+
+na shui yi wu:
+  纳税义务: 0
+
+na si da ke:
+  纳斯达克: 30
+
+na si la fu:
+  南斯拉夫: 1048
+
+na si ta ke:
+  纳斯达克: 30
+
+na si ti ke:
+  纳斯达克: 30
+
+na song:
+  南宋: 124
+
+na sui:
+  纳粹: 270
+
+na sui fen zi:
+  纳粹分子: 5
+
+na sui tai:
+  钠尿肽: 0
+
+na sui zhu yi:
+  纳粹主义: 16
+
+na suo:
+  那些: 16376
+  哪些: 848
+  南沙: 247
+
+na suo can:
+  南沙参: 0
+
+na suo cen:
+  南沙参: 0
+
+na suo den:
+  南沙参: 0
+
+na suo fang mian:
+  哪些方面: 16
+
+na suo feng mian:
+  哪些方面: 16
+
+na suo gong zuo:
+  那些工作: 8
+
+na suo pang mian:
+  哪些方面: 16
+
+na suo qing kuang:
+  那些情况: 2
+
+na suo qun dao:
+  南沙群岛: 88
+
+na suo san:
+  南沙参: 0
+
+na suo shen:
+  南沙参: 0
+
+na suo shi qing:
+  那些事情: 26
+
+na suo wang mian:
+  哪些方面: 16
+
+na suo wen di:
+  那些问题: 30
+
+na suo wen ti:
+  那些问题: 30
+
+na ta ke ta:
+  南达科他: 5
+
+na ta sha:
+  娜塔莎: 17
+
+na ta sui:
+  娜塔莎: 17
+
+na ta suo:
+  娜塔莎: 17
+
+na tai:
+  拿大: 2059
+  哪能: 266
+  南大: 248
+  那台: 138
+
+na tai ding:
+  拿大顶: 4
+
+na tai ping xiang:
+  南太平洋: 19
+
+na tai ping yang:
+  南太平洋: 19
+
+na tai tou:
+  拿大头: 1
+
+na tang:
+  南唐: 9
+
+na tang zuo cu:
+  拿糖作醋: 3
+
+na tao:
+  絮叨: 165
+
+na ti ke ta:
+  南达科他: 5
+
+na tian:
+  那天: 5592
+  哪天: 313
+  南天: 94
+
+na tian zhu:
+  南天竹: 3
+
+na tiao:
+  哪条: 104
+
+na tong:
+  南通: 98
+
+na tong she:
+  南通社: 69
+
+na tong shi:
+  南通市: 0
+
+na tong xian:
+  南通县: 2
+
+na tong xuan:
+  南通县: 2
+
+na tou:
+  那头: 511
+  南头: 29
+  南投: 10
+
+na tou xian:
+  南投县: 3
+
+na tou xuan:
+  南投县: 3
+
+na tuan:
+  纳税: 71
+
+na tuan ren:
+  纳税人: 36
+
+na tuan yi wu:
+  纳税义务: 0
+
+na tui:
+  纳税: 71
+
+na tui ren:
+  纳税人: 36
+
+na tui yi wu:
+  纳税义务: 0
+
+na tuo:
+  纳税: 71
+
+na tuo ren:
+  纳税人: 36
+
+na tuo teng guo:
+  南蛇藤果: 0
+
+na tuo teng ke:
+  南蛇藤果: 0
+
+na tuo teng luo:
+  南蛇藤果: 0
+
+na tuo teng wo:
+  南蛇藤果: 0
+
+na tuo yi wu:
+  纳税义务: 0
+
+na wan:
+  南关: 38
+
+na wang:
+  南方: 1799
+  南王: 46
+
+na wang mi bao:
+  南方日报: 43
+
+na wang mian:
+  那方面: 72
+  哪方面: 45
+
+na wang na ji:
+  南方南极: 0
+
+na wang nan ji:
+  南方南极: 0
+
+na wang ren:
+  南方人: 86
+
+na wang ri bao:
+  南方日报: 43
+
+na wang yin:
+  南方音: 0
+
+na wang zhou mo:
+  南方周末: 103
+
+na wei:
+  那位: 3102
+  哪位: 426
+  南纬: 1
+
+na xi:
+  纳西: 83
+  纳溪: 2
+  南溪: 1
+
+na xi cou:
+  纳西族: 5
+
+na xi xian:
+  南溪县: 0
+  纳溪县: 0
+
+na xi xuan:
+  南溪县: 0
+  纳溪县: 0
+
+na xi zou:
+  纳西族: 5
+
+na xi zu:
+  纳西族: 5
+
+na xia:
+  南下: 409
+  拿下: 324
+
+na xian:
+  南县: 20
+
+na xiang:
+  那样: 11346
+  南洋: 134
+  哪像: 38
+  哪样: 37
+  那项: 32
+  纳降: 4
+
+na xiang de:
+  那样的: 2208
+
+na xiang di:
+  那样的: 2208
+
+na xie:
+  那些: 16376
+  哪些: 848
+
+na xie fang mian:
+  哪些方面: 16
+
+na xie feng mian:
+  哪些方面: 16
+
+na xie gong zuo:
+  那些工作: 8
+
+na xie pang mian:
+  哪些方面: 16
+
+na xie qing kuang:
+  那些情况: 2
+
+na xie shi qing:
+  那些事情: 26
+
+na xie wang mian:
+  哪些方面: 16
+
+na xie wen di:
+  那些问题: 30
+
+na xie wen ti:
+  那些问题: 30
+
+na xin:
+  纳新: 21
+  那款: 4
+  纳款: 0
+
+na xin shui:
+  拿薪水: 6
+
+na xing:
+  南星: 15
+
+na xiong:
+  哪能: 266
+  南雄: 5
+
+na xiong nu:
+  南匈奴: 5
+
+na xiong xian:
+  南雄县: 0
+
+na xiong xuan:
+  南雄县: 0
+
+na xu:
+  絮絮: 149
+
+na xu dao dao:
+  絮絮叨叨: 97
+
+na xu dao tao:
+  絮絮叨叨: 97
+
+na xu tao dao:
+  絮絮叨叨: 97
+
+na xu tao tao:
+  絮絮叨叨: 97
+
+na xuan:
+  那还: 553
+  南县: 20
+
+na xuan yong shui:
+  那还用说: 39
+
+na xuan yong shuo:
+  那还用说: 39
+
+na xuan yong tuo:
+  那还用说: 39
+
+na xuan yong yue:
+  那还用说: 39
+
+na xun jiang hua:
+  南巡讲话: 15
+
+na ya:
+  南亚: 655
+
+na yan:
+  钠盐: 3
+
+na yang:
+  那样: 11346
+  南洋: 134
+  哪样: 37
+  南阳: 31
+  那英: 29
+
+na yang de:
+  那样的: 2208
+
+na yang di:
+  那样的: 2208
+
+na yang shi:
+  南阳市: 7
+
+na yao:
+  那么: 25055
+  那要: 158
+  拿妖: 4
+  南乐: 2
+
+na yao dian:
+  那么点: 75
+
+na yao dian er:
+  那么点儿: 25
+
+na yao duo:
+  那么多: 2407
+  哪么多: 0
+
+na yao hui shi:
+  那么回事: 148
+
+na yao sa:
+  那么些: 44
+
+na yao suo:
+  那么些: 44
+
+na yao wo:
+  那么我: 646
+
+na yao xian:
+  南乐县: 0
+
+na yao xiang:
+  那么样: 16
+
+na yao xie:
+  那么些: 44
+
+na yao xuan:
+  南乐县: 0
+
+na yao yang:
+  那么样: 16
+
+na yao zhao:
+  那么着: 21
+
+na yao zhe:
+  那么着: 21
+
+na yao zhuo:
+  那么着: 21
+
+na ye:
+  那也: 960
+
+na yi:
+  那一: 8991
+  哪一: 2125
+  那台: 138
+  南汉: 4
+
+na yi bu:
+  那一步: 47
+  哪一部: 32
+
+na yi chong:
+  哪一种: 245
+
+na yi ci:
+  哪一次: 44
+
+na yi dian:
+  那一点: 165
+  哪一点: 72
+
+na yi fang mian:
+  哪一方面: 14
+
+na yi feng mian:
+  哪一方面: 14
+
+na yi ge:
+  哪一个: 569
+  那一个: 504
+
+na yi ke:
+  哪一刻: 0
+
+na yi kuai:
+  哪一块: 15
+
+na yi lei:
+  那一类: 52
+
+na yi li:
+  那一类: 52
+
+na yi nian:
+  那一年: 385
+  哪一年: 54
+
+na yi pang mian:
+  哪一方面: 14
+
+na yi pian:
+  哪一篇: 8
+
+na yi pou:
+  哪一部: 32
+
+na yi sa:
+  哪一些: 3
+
+na yi shou:
+  哪一首: 7
+
+na yi suo:
+  哪一些: 3
+
+na yi teng guo:
+  南蛇藤果: 0
+
+na yi teng ke:
+  南蛇藤果: 0
+
+na yi teng luo:
+  南蛇藤果: 0
+
+na yi teng wo:
+  南蛇藤果: 0
+
+na yi tian:
+  那一天: 987
+  哪一天: 177
+
+na yi tiao:
+  哪一条: 40
+
+na yi wang mian:
+  哪一方面: 14
+
+na yi wei:
+  哪一位: 92
+
+na yi xie:
+  哪一些: 3
+
+na yi zhi:
+  哪一只: 23
+
+na yi zhong:
+  哪一种: 245
+
+na ying:
+  那英: 29
+
+na yong:
+  纳雍: 0
+
+na yong xian:
+  纳雍县: 0
+
+na yong xuan:
+  纳雍县: 0
+
+na you:
+  哪有: 777
+  那有: 417
+  那又: 368
+
+na yu:
+  南王: 46
+  絮语: 40
+  南澳: 6
+
+na yu xian:
+  南澳县: 0
+
+na yu xuan:
+  南澳县: 0
+
+na yuan bei che:
+  南辕北辙: 29
+
+na yuan bei juan:
+  南阮北阮: 0
+
+na yuan bei ruan:
+  南阮北阮: 0
+
+na yuan bei yuan:
+  南阮北阮: 0
+
+na yuan bei zhe:
+  南辕北辙: 29
+
+na yue:
+  南越: 78
+  南岳: 6
+  南乐: 2
+  南粤: 2
+
+na yue xian:
+  南乐县: 0
+
+na yue xuan:
+  南乐县: 0
+
+na yun wo wu:
+  拿云握雾: 0
+
+na za:
+  那咱: 74
+
+na zai shou shang:
+  拿在手上: 25
+
+na zan:
+  那咱: 74
+
+na ze:
+  南侧: 53
+
+na zha:
+  哪吒: 224
+
+na zha nao hai:
+  哪吒闹海: 2
+
+na zhai shu:
+  南齐书: 0
+
+na zhang:
+  那张: 1916
+  南漳: 1
+
+na zhang xian:
+  南漳县: 0
+
+na zhang xuan:
+  南漳县: 0
+
+na zhao:
+  拿着: 2540
+  南朝: 108
+  南诏: 5
+  南召: 4
+
+na zhao xian:
+  南朝鲜: 70
+  南召县: 0
+
+na zhao xuan:
+  南召县: 0
+
+na zhe:
+  拿着: 2540
+
+na zhen:
+  南针: 46
+
+na zhen zhong:
+  南振中: 3
+
+na zhen zi:
+  那阵子: 91
+
+na zheng:
+  南郑: 3
+
+na zheng bei fa:
+  南征北伐: 0
+
+na zheng bei zhan:
+  南征北战: 19
+
+na zheng xian:
+  南郑县: 0
+
+na zheng xuan:
+  南郑县: 0
+
+na zhi:
+  那只: 2297
+  那枝: 50
+  南至: 27
+
+na zhi bei qi:
+  南枝北枝: 0
+
+na zhi bei zhi:
+  南枝北枝: 0
+
+na zhi dao:
+  哪知道: 60
+
+na zhi shi:
+  那只是: 234
+
+na zhong:
+  那种: 8148
+  哪种: 219
+  南中: 139
+
+na zhu:
+  拿住: 121
+  南朝: 108
+  南宁: 78
+  箬竹: 0
+
+na zhu shi:
+  南宁市: 22
+
+na zhu xian:
+  南朝鲜: 70
+
+na zhu yi:
+  拿主意: 43
+
+na zhuo:
+  拿着: 2540
+
+na zi shu:
+  南齐书: 0
+
+na zou:
+  拿走: 340
+
+nai:
+  奶: 64100000
+  耐: 60900000
+  乃: 60700000
+  妳: 44700000
+  奈: 24100000
+
+nai ba:
+  能把: 1942
+
+nai bei tong guo:
+  能被通过: 0
+
+nai bi tong guo:
+  能被通过: 0
+
+nai bo li hua:
+  能玻璃化: 0
+
+nai bu chen guan:
+  能不称官: 0
+
+nai bu cheng guan:
+  能不称官: 0
+
+nai bu nai:
+  能不能: 1544
+
+nai bu neng:
+  能不能: 1544
+
+nai bu tai:
+  能不能: 1544
+
+nai bu xiong:
+  能不能: 1544
+
+nai bu zhu:
+  耐不住: 115
+
+nai cha:
+  奶茶: 104
+
+nai chan:
+  能产: 257
+
+nai chuan:
+  耐穿: 3
+
+nai chuan kong:
+  能穿孔: 0
+
+nai chuan song:
+  能传送: 10
+
+nai dai:
+  能带: 343
+
+nai de zhu:
+  耐得住: 15
+
+nai dei zhu:
+  耐得住: 15
+
+nai deng:
+  氖灯: 3
+
+nai di:
+  乃弟: 4
+
+nai die:
+  乃至: 830
+
+nai die xu:
+  乃至于: 65
+
+nai die yu:
+  乃至于: 65
+
+nai ding chong suan:
+  萘啶酮酸: 0
+
+nai ding dong suan:
+  萘啶酮酸: 0
+
+nai ding tong suan:
+  萘啶酮酸: 0
+
+nai dong:
+  能动: 343
+  乃东: 4
+
+nai dong xian:
+  乃东县: 1
+
+nai dong xing:
+  能动性: 18
+
+nai dong xuan:
+  乃东县: 1
+
+nai dui:
+  能对: 825
+
+nai er:
+  乃尔: 26
+
+nai fan:
+  耐烦: 838
+
+nai fang:
+  奶房: 1
+
+nai fen:
+  奶粉: 52
+  萘酚: 0
+
+nai fou:
+  能否: 1171
+
+nai fou chen guan:
+  能不称官: 0
+
+nai fou cheng guan:
+  能不称官: 0
+
+nai fou nai:
+  能不能: 1544
+
+nai fou neng:
+  能不能: 1544
+
+nai fou tai:
+  能不能: 1544
+
+nai fou xiong:
+  能不能: 1544
+
+nai fou zhu:
+  耐不住: 115
+
+nai fu:
+  乃父: 12
+
+nai gai bian:
+  能改变: 216
+
+nai gan:
+  能干: 762
+  能感: 597
+
+nai gao wen:
+  耐高温: 6
+
+nai gao yun:
+  耐高温: 6
+
+nai ge shan wu:
+  能歌善舞: 12
+
+nai gong qiao jiang:
+  能工巧匠: 19
+
+nai gong shan shou:
+  能攻善守: 1
+
+nai gou:
+  能够: 10051
+
+nai guan nai min:
+  能官能民: 0
+
+nai guan neng min:
+  能官能民: 0
+
+nai guan tai min:
+  能官能民: 0
+
+nai guan xiong min:
+  能官能民: 0
+
+nai han:
+  能干: 762
+  耐寒: 10
+  耐旱: 2
+
+nai han xing:
+  耐寒性: 0
+
+nai han zhi wu:
+  耐旱植物: 0
+
+nai hang:
+  能行: 194
+
+nai hao:
+  能耗: 28
+
+nai he:
+  奈何: 963
+
+nai heng:
+  能行: 194
+
+nai hua xue:
+  耐化学: 0
+
+nai huo:
+  耐火: 11
+
+nai huo cai liao:
+  耐火材料: 1
+
+nai huo du:
+  耐火度: 0
+
+nai huo duo:
+  耐火度: 0
+
+nai huo nian tu:
+  耐火黏土: 0
+
+nai huo tuan:
+  耐火砖: 2
+
+nai huo tuo:
+  耐火砖: 2
+
+nai huo zhan tu:
+  耐火黏土: 0
+
+nai huo zhuan:
+  耐火砖: 2
+
+nai ji:
+  能级: 247
+  奶积: 1
+
+nai ji qu pi:
+  能近取譬: 2
+
+nai jian:
+  能见: 616
+  耐碱: 0
+
+nai jian du:
+  能见度: 144
+
+nai jian duo:
+  能见度: 144
+
+nai jiang:
+  能将: 525
+
+nai jin qu pi:
+  能近取譬: 2
+
+nai jiu:
+  耐久: 12
+
+nai jiu mei su:
+  耐久霉素: 0
+
+nai jiu xing:
+  耐久性: 0
+
+nai ju yong:
+  能租用: 4
+
+nai kai:
+  能开: 278
+
+nai kan:
+  耐看: 31
+
+nai ke bi:
+  能克服: 35
+
+nai ke fu:
+  能克服: 35
+
+nai la:
+  奈拉: 2
+
+nai lao:
+  奶酪: 72
+  耐劳: 50
+
+nai le jie:
+  能了解: 183
+
+nai le xie:
+  能了解: 183
+
+nai li:
+  能力: 5249
+  耐力: 63
+
+nai liang:
+  能量: 1855
+
+nai liang shou heng:
+  能量守恒: 53
+
+nai liang xiao hao:
+  能量消耗: 1
+
+nai liang xiao mao:
+  能量消耗: 1
+
+nai liang zhuan chi:
+  能量转移: 1
+
+nai liang zhuan yi:
+  能量转移: 1
+
+nai liang zui you:
+  能量最优: 0
+
+nai liao jie:
+  能了解: 183
+
+nai liao xie:
+  能了解: 183
+
+nai lu:
+  奶酪: 72
+
+nai luo:
+  奶酪: 72
+
+nai ma:
+  奶妈: 119
+
+nai man qi:
+  奈曼旗: 1
+
+nai mao:
+  能耗: 28
+
+nai ming:
+  奶名: 3
+
+nai mo:
+  耐磨: 6
+
+nai mo xing:
+  耐磨性: 0
+
+nai mo xing nai:
+  耐磨性能: 0
+
+nai mo xing neng:
+  耐磨性能: 0
+
+nai mo xing tai:
+  耐磨性能: 0
+
+nai mo xing xiong:
+  耐磨性能: 0
+
+nai nai:
+  奶奶: 2175
+  能耐: 243
+
+nai neng:
+  能耐: 243
+
+nai niang:
+  奶娘: 121
+
+nai niu:
+  奶牛: 55
+
+nai niu chang:
+  奶牛场: 4
+
+nai pang:
+  奶房: 1
+
+nai pi:
+  能否: 1171
+  奶皮: 0
+
+nai pi tong guo:
+  能被通过: 0
+
+nai ping:
+  奶瓶: 64
+
+nai qi:
+  氖气: 1
+
+nai qia gui suan:
+  能掐会算: 2
+
+nai qia hui suan:
+  能掐会算: 2
+
+nai qia kuai suan:
+  能掐会算: 2
+
+nai qiang:
+  能将: 525
+
+nai qu nai shen:
+  能屈能伸: 16
+
+nai qu neng shen:
+  能屈能伸: 16
+
+nai qu tai shen:
+  能屈能伸: 16
+
+nai qu xiong shen:
+  能屈能伸: 16
+
+nai re:
+  耐热: 4
+
+nai re gang:
+  耐热钢: 0
+
+nai re ge jin:
+  耐热合金: 0
+
+nai re he jin:
+  耐热合金: 0
+
+nai ren:
+  能人: 141
+
+nai ren xin wei:
+  耐人寻味: 61
+
+nai ren xun wei:
+  耐人寻味: 61
+
+nai se jun shu:
+  奈瑟菌属: 0
+
+nai se jun zhu:
+  奈瑟菌属: 0
+
+nai shang:
+  能上: 402
+
+nai shang nai xia:
+  能上能下: 5
+
+nai shang neng xia:
+  能上能下: 5
+
+nai shang tai xia:
+  能上能下: 5
+
+nai shang xiong xia:
+  能上能下: 5
+
+nai sheng cun:
+  能生存: 41
+
+nai shi:
+  能使: 1427
+  乃是: 815
+  能事: 94
+  奶汁: 18
+
+nai shou:
+  能手: 80
+  耐受: 5
+
+nai shou yuan:
+  耐受原: 0
+
+nai shui:
+  能说: 2544
+  奶水: 46
+
+nai shui gui dao:
+  能说会道: 32
+
+nai shui hui dao:
+  能说会道: 32
+
+nai shui kuai dao:
+  能说会道: 32
+
+nai shuo:
+  能说: 2544
+
+nai shuo gui dao:
+  能说会道: 32
+
+nai shuo hui dao:
+  能说会道: 32
+
+nai shuo kuai dao:
+  能说会道: 32
+
+nai suan:
+  耐酸: 1
+
+nai tang:
+  奶糖: 15
+
+nai ti:
+  乃弟: 4
+
+nai tong guo:
+  能通过: 298
+
+nai tou:
+  奶头: 56
+
+nai tuo:
+  能说: 2544
+
+nai tuo gui dao:
+  能说会道: 32
+
+nai tuo hui dao:
+  能说会道: 32
+
+nai tuo kuai dao:
+  能说会道: 32
+
+nai wei:
+  能为: 1010
+
+nai wen nai wu:
+  能文能武: 8
+
+nai wen neng wu:
+  能文能武: 8
+
+nai wen tai wu:
+  能文能武: 8
+
+nai wen xiong wu:
+  能文能武: 8
+
+nai weng:
+  乃翁: 12
+
+nai wu nai wen:
+  乃武乃文: 0
+
+nai xian:
+  能见: 616
+  耐碱: 0
+
+nai xian du:
+  能见度: 144
+
+nai xian duo:
+  能见度: 144
+
+nai xie:
+  奶汁: 18
+
+nai xin:
+  耐心: 1037
+
+nai xin de:
+  耐心的: 80
+
+nai xin di:
+  耐心的: 80
+
+nai xin wang shi:
+  乃心王室: 1
+
+nai xin yu shi:
+  乃心王室: 1
+
+nai xing:
+  能行: 194
+  耐性: 113
+
+nai xing fan:
+  耐性烦: 0
+
+nai xiong:
+  乃兄: 8
+
+nai ya:
+  奶牙: 1
+
+nai yan shan bian:
+  能言善辩: 22
+
+nai yan shan pian:
+  能言善辩: 22
+
+nai yang:
+  奶羊: 3
+
+nai yang jun:
+  耐氧菌: 0
+
+nai yi:
+  能以: 566
+  能译: 9
+
+nai yin shan bian:
+  能言善辩: 22
+
+nai yin shan pian:
+  能言善辩: 22
+
+nai yong:
+  能用: 1369
+  耐用: 25
+
+nai yong pin:
+  耐用品: 0
+
+nai you:
+  能有: 2558
+  奶油: 244
+
+nai you ji dan:
+  奶油鸡蛋: 0
+
+nai you xiao sheng:
+  奶油小生: 10
+
+nai yuan:
+  能源: 488
+
+nai yuan bu:
+  能源部: 85
+
+nai yuan gong ye:
+  能源工业: 5
+
+nai yuan gong ying:
+  能源供应: 9
+
+nai yuan jian she:
+  能源建设: 0
+
+nai yuan pou:
+  能源部: 85
+
+nai yue:
+  能说: 2544
+  乃曰: 3
+
+nai yue gui dao:
+  能说会道: 32
+
+nai yue hui dao:
+  能说会道: 32
+
+nai yue kuai dao:
+  能说会道: 32
+
+nai zai:
+  能在: 3278
+
+nai zang:
+  耐脏: 1
+
+nai zhao:
+  奶罩: 4
+
+nai zhe:
+  能者: 80
+
+nai zhe duo lao:
+  能者多劳: 7
+
+nai zhe wei shi:
+  能者为师: 0
+
+nai zhen dong:
+  能振动: 0
+
+nai zheng guan zhan:
+  能征惯战: 4
+
+nai zheng shan zhan:
+  能征善战: 12
+
+nai zhi:
+  乃至: 830
+  能知: 498
+  能指: 184
+  奶汁: 18
+
+nai zhi pin:
+  奶制品: 6
+
+nai zhi xu:
+  乃至于: 65
+
+nai zhi yu:
+  乃至于: 65
+
+nai zhu:
+  能者: 80
+
+nai zhu duo lao:
+  能者多劳: 7
+
+nai zhu wei shi:
+  能者为师: 0
+
+nai zhuan song:
+  能传送: 10
+
+nai zi:
+  奶子: 201
+
+nai zu yong:
+  能租用: 4
+
+nai zui:
+  奶嘴: 15
+
+nai zuo:
+  能做: 1546
+
+nan:
+  男: 516000000
+  南: 475000000
+  难: 256000000
+  難: 54400000
+  楠: 24600000
+
+nan an:
+  南岸: 64
+  南安: 25
+
+nan an pu du:
+  南安普顿: 4
+
+nan an pu dun:
+  南安普顿: 4
+
+nan an pu zhun:
+  南安普顿: 4
+
+nan an xian:
+  南安县: 0
+
+nan an xuan:
+  南安县: 0
+
+nan ao:
+  难熬: 102
+  南澳: 6
+
+nan ao xian:
+  南澳县: 0
+
+nan ao xuan:
+  南澳县: 0
+
+nan ban:
+  难办: 131
+
+nan ban qiu:
+  南半球: 27
+
+nan bao:
+  难保: 142
+
+nan bei:
+  南北: 711
+  难被: 46
+  男排: 1
+
+nan bei chao:
+  南北朝: 52
+
+nan bei fang:
+  南北方: 29
+
+nan bei feng:
+  南北方: 29
+
+nan bei guan ji:
+  南北关系: 3
+
+nan bei guan xi:
+  南北关系: 3
+
+nan bei pang:
+  南北方: 29
+
+nan bei tong qu:
+  南北通衢: 1
+
+nan bei wan ji:
+  南北关系: 3
+
+nan bei wan xi:
+  南北关系: 3
+
+nan bei wang:
+  南北方: 29
+
+nan bei wei:
+  南北纬: 1
+
+nan bei yi he:
+  南北议和: 0
+
+nan bei yi huo:
+  南北议和: 0
+
+nan bei zhao:
+  南北朝: 52
+
+nan bei zhu:
+  南北朝: 52
+
+nan bi:
+  难被: 46
+  难避: 16
+
+nan bi wu yuan:
+  男服务员: 3
+
+nan bi wu yun:
+  男服务员: 3
+
+nan bian:
+  南边: 260
+
+nan bu:
+  南部: 667
+
+nan bu cheng:
+  难不成: 54
+
+nan bu dao:
+  难不倒: 24
+
+nan bu luo:
+  南部洛: 1
+
+nan bu xian:
+  南部县: 0
+
+nan bu xuan:
+  南部县: 0
+
+nan ce:
+  南侧: 53
+  男厕: 39
+
+nan ce suo:
+  男厕所: 32
+
+nan cha:
+  南岔: 1
+
+nan chan:
+  难产: 61
+  难缠: 48
+  男单: 2
+
+nan chang:
+  南昌: 158
+
+nan chang qi yi:
+  南昌起义: 50
+
+nan chang shi:
+  南昌市: 5
+
+nan chao:
+  南朝: 108
+
+nan chao xian:
+  南朝鲜: 70
+
+nan cheng:
+  南城: 48
+
+nan chi teng guo:
+  南蛇藤果: 0
+
+nan chi teng ke:
+  南蛇藤果: 0
+
+nan chi teng luo:
+  南蛇藤果: 0
+
+nan chi teng wo:
+  南蛇藤果: 0
+
+nan chong:
+  南充: 3
+
+nan chong shi:
+  南充市: 0
+
+nan chong xian:
+  南充县: 0
+
+nan chong xuan:
+  南充县: 0
+
+nan chu:
+  难处: 282
+
+nan chu li:
+  难处理: 37
+
+nan chuan:
+  南川: 2
+
+nan da:
+  南大: 248
+
+nan da dang hun:
+  男大当婚: 10
+
+nan da ke ta:
+  南达科他: 5
+
+nan da nv xiao:
+  男大女小: 0
+
+nan da ru xiao:
+  男大女小: 0
+
+nan dai:
+  南大: 248
+
+nan dai dang hun:
+  男大当婚: 10
+
+nan dai nv xiao:
+  男大女小: 0
+
+nan dai ru xiao:
+  男大女小: 0
+
+nan dan:
+  南丹: 15
+  男单: 2
+
+nan dang:
+  难当: 130
+
+nan dao:
+  难道: 4861
+  难倒: 61
+  难到: 61
+
+nan dao nv chang:
+  男盗女娼: 15
+
+nan dao ru chang:
+  男盗女娼: 15
+
+nan dao shui:
+  难道说: 55
+
+nan dao shuo:
+  难道说: 55
+
+nan dao tuo:
+  难道说: 55
+
+nan dao yue:
+  难道说: 55
+
+nan de:
+  难得: 1394
+  男的: 1051
+  南的: 750
+
+nan de dao:
+  难得到: 30
+
+nan de yi jian:
+  难得一见: 43
+
+nan de yi xian:
+  难得一见: 43
+
+nan dei:
+  难得: 1394
+
+nan dei dao:
+  难得到: 30
+
+nan dei yi jian:
+  难得一见: 43
+
+nan dei yi xian:
+  难得一见: 43
+
+nan di:
+  男的: 1051
+  南的: 750
+  难题: 665
+
+nan di yin:
+  男低音: 31
+
+nan dian:
+  难点: 46
+
+nan die:
+  南至: 27
+
+nan ding:
+  男丁: 35
+
+nan dong:
+  难懂: 118
+
+nan du:
+  难度: 377
+
+nan du hen da:
+  难度很大: 9
+
+nan du hen dai:
+  难度很大: 9
+
+nan du hen tai:
+  难度很大: 9
+
+nan duan:
+  南端: 55
+
+nan dui:
+  男队: 4
+
+nan dui zong:
+  难追踪: 11
+
+nan duo:
+  难度: 377
+
+nan duo hen da:
+  难度很大: 9
+
+nan duo hen dai:
+  难度很大: 9
+
+nan duo hen tai:
+  难度很大: 9
+
+nan er:
+  男儿: 176
+
+nan fan bei gu:
+  南贩北贾: 0
+
+nan fan bei jia:
+  南贩北贾: 0
+
+nan fang:
+  南方: 1799
+  男方: 64
+
+nan fang mi bao:
+  南方日报: 43
+
+nan fang na ji:
+  南方南极: 0
+
+nan fang nan ji:
+  南方南极: 0
+
+nan fang ren:
+  南方人: 86
+
+nan fang ri bao:
+  南方日报: 43
+
+nan fang yin:
+  南方音: 0
+
+nan fang zhou mo:
+  南方周末: 103
+
+nan fei:
+  南非: 178
+
+nan fen:
+  难分: 139
+
+nan fen ba zhong:
+  难分伯仲: 1
+
+nan fen bai zhong:
+  难分伯仲: 1
+
+nan fen bo zhong:
+  难分伯仲: 1
+
+nan fen gao xia:
+  难分高下: 3
+
+nan fen nan jie:
+  难分难解: 21
+
+nan fen nan she:
+  难分难舍: 10
+
+nan fen nan shi:
+  难分难舍: 10
+
+nan fen nan xie:
+  难分难解: 21
+
+nan fen nuo jie:
+  难分难解: 21
+
+nan fen nuo she:
+  难分难舍: 10
+
+nan fen nuo shi:
+  难分难舍: 10
+
+nan fen nuo xie:
+  难分难解: 21
+
+nan fen shang xia:
+  难分上下: 2
+
+nan feng:
+  南方: 1799
+  南风: 839
+  难逢: 84
+  男方: 64
+  南丰: 19
+
+nan feng bu jing:
+  南风不竞: 0
+
+nan feng fou jing:
+  南风不竞: 0
+
+nan feng mi bao:
+  南方日报: 43
+
+nan feng na ji:
+  南方南极: 0
+
+nan feng nan ji:
+  南方南极: 0
+
+nan feng ren:
+  南方人: 86
+
+nan feng ri bao:
+  南方日报: 43
+
+nan feng yin:
+  南方音: 0
+
+nan feng zhou mo:
+  南方周末: 103
+
+nan fou cheng:
+  难不成: 54
+
+nan fou dao:
+  难不倒: 24
+
+nan fu:
+  难覆: 0
+
+nan fu wu yuan:
+  男服务员: 3
+
+nan fu wu yun:
+  男服务员: 3
+
+nan gan:
+  南迁: 21
+
+nan gao yin:
+  男高音: 40
+
+nan ge shou:
+  男歌手: 8
+
+nan gen:
+  男根: 16
+
+nan geng nv zhi:
+  男耕女织: 10
+
+nan geng ru zhi:
+  男耕女织: 10
+
+nan gong:
+  南宫: 9
+  男工: 9
+  南红: 7
+
+nan gong shi:
+  南宫市: 0
+
+nan gu:
+  难顾: 12
+
+nan gua:
+  南瓜: 117
+
+nan gua an suan:
+  南瓜氨酸: 0
+
+nan gua zi:
+  南瓜子: 1
+
+nan guai:
+  难怪: 728
+
+nan guan:
+  难关: 81
+  南关: 38
+
+nan guan chu qiu:
+  南冠楚囚: 0
+
+nan guan li:
+  难管理: 2
+
+nan gui:
+  南归: 14
+
+nan guo:
+  难过: 1352
+  南国: 216
+
+nan guo de:
+  难过地: 56
+
+nan guo di:
+  难过地: 56
+
+nan guo xian sheng:
+  南郭先生: 0
+
+nan hai:
+  男孩: 4024
+  南海: 937
+
+nan hai er:
+  男孩儿: 216
+
+nan hai shi:
+  南海市: 3
+
+nan hai xian:
+  南海县: 2
+
+nan hai xuan:
+  南海县: 2
+
+nan hai zhu dao:
+  南海诸岛: 10
+
+nan hai zi:
+  男孩子: 810
+
+nan hai zi ai:
+  男孩子爱: 1
+
+nan han:
+  南韩: 129
+  南汉: 4
+
+nan hang:
+  南航: 16
+
+nan he:
+  南和: 106
+  难喝: 25
+
+nan he xian:
+  南和县: 0
+
+nan he xuan:
+  南和县: 0
+
+nan hong:
+  南红: 7
+
+nan hu:
+  南湖: 16
+  南胡: 3
+
+nan hu wei ji:
+  难乎为继: 0
+
+nan hua:
+  南华: 66
+
+nan hua xian:
+  南华县: 0
+
+nan hua xuan:
+  南华县: 0
+
+nan hua zao bao:
+  南华早报: 8
+
+nan huan nv ai:
+  男欢女爱: 30
+
+nan huan ru ai:
+  男欢女爱: 30
+
+nan hui:
+  南汇: 2
+
+nan hui gui xian:
+  南回归线: 1
+
+nan hui kui xian:
+  南回归线: 1
+
+nan hui xian:
+  南汇县: 1
+
+nan hui xuan:
+  南汇县: 1
+
+nan hun nv jia:
+  男婚女嫁: 9
+
+nan hun ru jia:
+  男婚女嫁: 9
+
+nan huo:
+  南和: 106
+  南越: 78
+  南货: 9
+
+nan huo xian:
+  南和县: 0
+
+nan huo xuan:
+  南和县: 0
+
+nan ji:
+  南极: 189
+  难记: 47
+  男妓: 40
+
+nan ji bei dou:
+  南箕北斗: 1
+
+nan ji ou:
+  南极区: 0
+
+nan ji qu:
+  南极区: 0
+
+nan ji shu:
+  南齐书: 0
+
+nan ji xing:
+  南极星: 6
+
+nan ji zhou:
+  南极洲: 31
+
+nan jia:
+  难嫁: 1
+
+nan jia yu:
+  难驾驭: 3
+
+nan jian shu:
+  南齐书: 0
+
+nan jiang:
+  南疆: 28
+  南江: 11
+
+nan jiang xian:
+  南江县: 0
+
+nan jiang xuan:
+  南江县: 0
+
+nan jiao:
+  南郊: 59
+
+nan jie:
+  难解: 201
+
+nan jie ji:
+  难接近: 6
+
+nan jie jin:
+  难接近: 6
+
+nan jie nan fen:
+  难解难分: 23
+
+nan jie nuo fen:
+  难解难分: 23
+
+nan jin:
+  难禁: 15
+
+nan jin de jian:
+  南金地箭: 0
+
+nan jin di jian:
+  南金地箭: 0
+
+nan jin dong jian:
+  南金东箭: 0
+
+nan jing:
+  南京: 2866
+  难经: 19
+  南靖: 2
+
+nan jing da xue:
+  南京大学: 81
+
+nan jing dai xue:
+  南京大学: 81
+
+nan jing jun ou:
+  南京军区: 29
+
+nan jing jun qu:
+  南京军区: 29
+
+nan jing lu:
+  南京路: 36
+
+nan jing luo:
+  南京路: 36
+
+nan jing nian:
+  男青年: 71
+
+nan jing shi:
+  南京市: 67
+
+nan jing tai xue:
+  南京大学: 81
+
+nan jing xian:
+  南靖县: 0
+
+nan jing xuan:
+  南靖县: 0
+
+nan juan bei juan:
+  南阮北阮: 0
+
+nan juan bei ruan:
+  南阮北阮: 0
+
+nan juan bei yuan:
+  南阮北阮: 0
+
+nan jue:
+  男爵: 218
+
+nan jue fu ren:
+  男爵夫人: 71
+
+nan jun:
+  南军: 203
+  南郡: 10
+
+nan ka luo lai:
+  南卡罗来: 5
+
+nan kai:
+  南开: 290
+
+nan kai da xue:
+  南开大学: 44
+
+nan kai dai xue:
+  南开大学: 44
+
+nan kai tai xue:
+  南开大学: 44
+
+nan kan:
+  难看: 801
+  难堪: 432
+
+nan kang:
+  南康: 4
+
+nan ke:
+  男科: 1
+
+nan ke yi meng:
+  南柯一梦: 17
+
+nan kong bei diao:
+  南腔北调: 24
+
+nan kong bei tiao:
+  南腔北调: 24
+
+nan kong bei zhou:
+  南腔北调: 24
+
+nan kong zhi:
+  难控制: 6
+
+nan kou:
+  南口: 33
+
+nan kui:
+  南归: 14
+
+nan lai:
+  南来: 72
+
+nan lai bei wang:
+  南来北往: 11
+
+nan lan:
+  男篮: 1
+
+nan le:
+  南乐: 2
+
+nan le xian:
+  南乐县: 0
+
+nan le xuan:
+  南乐县: 0
+
+nan lian meng:
+  南联盟: 2041
+
+nan lian ming:
+  南联盟: 2041
+
+nan liang bei diao:
+  南粮北调: 0
+
+nan liang bei tiao:
+  南粮北调: 0
+
+nan liang bei zhou:
+  南粮北调: 0
+
+nan liao:
+  难料: 32
+  南乐: 2
+
+nan liao xian:
+  南乐县: 0
+
+nan liao xuan:
+  南乐县: 0
+
+nan ling:
+  南陵: 24
+  南岭: 10
+
+nan ling xian:
+  南陵县: 2
+
+nan ling xuan:
+  南陵县: 2
+
+nan liu:
+  南流: 5
+
+nan lu:
+  南路: 155
+  南麓: 12
+  南簏: 0
+
+nan luo:
+  南路: 155
+  南乐: 2
+
+nan luo xian:
+  南乐县: 0
+
+nan luo xuan:
+  南乐县: 0
+
+nan lv:
+  南吕: 3
+
+nan mai:
+  难买: 43
+
+nan man:
+  南蛮: 29
+
+nan mei:
+  南美: 226
+
+nan mei zhou:
+  南美洲: 70
+
+nan men:
+  南门: 157
+
+nan mi:
+  难觅: 14
+
+nan mian:
+  难免: 691
+  南面: 134
+  难眠: 53
+
+nan mian bai cheng:
+  南面百城: 0
+
+nan mian bo cheng:
+  南面百城: 0
+
+nan mian mo cheng:
+  南面百城: 0
+
+nan min:
+  难民: 1361
+  难眠: 53
+
+nan min ying:
+  难民营: 81
+
+nan ming:
+  南明: 18
+
+nan mu:
+  楠木: 18
+
+nan mu lin:
+  南木林: 0
+
+nan mu lin xian:
+  南木林县: 0
+
+nan mu lin xuan:
+  南木林县: 0
+
+nan na ge zuo:
+  南南合作: 0
+
+nan na he zuo:
+  南南合作: 0
+
+nan nai:
+  难耐: 85
+
+nan nai ke gui:
+  难能可贵: 76
+
+nan nan:
+  喃喃: 879
+  囡囡: 48
+
+nan nan ge zuo:
+  南南合作: 0
+
+nan nan he zuo:
+  南南合作: 0
+
+nan nan nv nv:
+  男男女女: 150
+
+nan nan nv ru:
+  男男女女: 150
+
+nan nan ru nv:
+  男男女女: 150
+
+nan nan ru ru:
+  男男女女: 150
+
+nan nan zi yu:
+  喃喃自语: 157
+
+nan neng:
+  难耐: 85
+
+nan neng ke gui:
+  难能可贵: 76
+
+nan ni chuan:
+  罱泥船: 0
+
+nan ni wan:
+  南泥湾: 6
+
+nan nie chuan:
+  罱泥船: 0
+
+nan nie wan:
+  南泥湾: 6
+
+nan ning:
+  南宁: 78
+
+nan ning chuan:
+  罱泥船: 0
+
+nan ning shi:
+  南宁市: 22
+
+nan ning wan:
+  南泥湾: 6
+
+nan nv:
+  男女: 2096
+
+nan nv da pei:
+  男女搭配: 7
+
+nan nv dui:
+  男女队: 0
+
+nan nv guan ji:
+  男女关系: 58
+
+nan nv guan xi:
+  男女关系: 58
+
+nan nv lao shao:
+  男女老少: 58
+
+nan nv lao yao:
+  男女老幼: 34
+
+nan nv lao you:
+  男女老幼: 34
+
+nan nv ping deng:
+  男女平等: 34
+
+nan nv shuang fang:
+  男女双方: 11
+
+nan nv shuang feng:
+  男女双方: 11
+
+nan nv shuang pang:
+  男女双方: 11
+
+nan nv shuang wang:
+  男女双方: 11
+
+nan nv sui:
+  男女队: 0
+
+nan nv ta pei:
+  男女搭配: 7
+
+nan nv wan ji:
+  男女关系: 58
+
+nan nv wan xi:
+  男女关系: 58
+
+nan nv you bie:
+  男女有别: 10
+
+nan nv zhui:
+  男女队: 0
+
+nan ou:
+  南区: 38
+  南欧: 26
+
+nan pai:
+  男排: 1
+
+nan pang:
+  南方: 1799
+  难逢: 84
+  男方: 64
+
+nan pang mi bao:
+  南方日报: 43
+
+nan pang na ji:
+  南方南极: 0
+
+nan pang nan ji:
+  南方南极: 0
+
+nan pang ren:
+  南方人: 86
+
+nan pang ri bao:
+  南方日报: 43
+
+nan pang yin:
+  南方音: 0
+
+nan pang zhou mo:
+  南方周末: 103
+
+nan peng:
+  难逢: 84
+
+nan peng you:
+  男朋友: 1283
+
+nan pi:
+  难被: 46
+  南皮: 0
+
+nan pi di:
+  难匹敌: 0
+
+nan pi xian:
+  南皮县: 0
+
+nan pi xuan:
+  南皮县: 0
+
+nan ping:
+  难平: 47
+  南平: 18
+  南坪: 1
+
+nan ping shi:
+  南平市: 1
+
+nan ping xian:
+  南坪县: 0
+
+nan ping xuan:
+  南坪县: 0
+
+nan pou:
+  南部: 667
+
+nan pou luo:
+  南部洛: 1
+
+nan pou xian:
+  南部县: 0
+
+nan pou xuan:
+  南部县: 0
+
+nan qi:
+  南溪: 1
+
+nan qi bei qi:
+  南枝北枝: 0
+
+nan qi bei zhi:
+  南枝北枝: 0
+
+nan qi shu:
+  南齐书: 0
+
+nan qi xian:
+  南溪县: 0
+
+nan qi xuan:
+  南溪县: 0
+
+nan qia luo lai:
+  南卡罗来: 5
+
+nan qian:
+  南迁: 21
+
+nan qiang:
+  南疆: 28
+
+nan qiang bei diao:
+  南腔北调: 24
+
+nan qiang bei tiao:
+  南腔北调: 24
+
+nan qiang bei zhou:
+  南腔北调: 24
+
+nan qiang zhi:
+  难控制: 6
+
+nan qin nv ai:
+  男亲女爱: 0
+
+nan qin ru ai:
+  男亲女爱: 0
+
+nan qin shu:
+  男亲属: 0
+
+nan qin zhu:
+  男亲属: 0
+
+nan qing nian:
+  男青年: 71
+
+nan qing nv ai:
+  男亲女爱: 0
+
+nan qing ru ai:
+  男亲女爱: 0
+
+nan qing shu:
+  男亲属: 0
+
+nan qing zhu:
+  男亲属: 0
+
+nan qu:
+  南去: 71
+  南区: 38
+
+nan quan:
+  男权: 23
+
+nan ran:
+  赧然: 6
+
+nan re:
+  难惹: 3
+
+nan ren:
+  男人: 12698
+  南人: 278
+  难忍: 141
+  难人: 78
+
+nan ren wei:
+  男人味: 11
+
+nan rong:
+  难熔: 0
+
+nan ru:
+  男女: 2096
+
+nan ru da pei:
+  男女搭配: 7
+
+nan ru dui:
+  男女队: 0
+
+nan ru guan ji:
+  男女关系: 58
+
+nan ru guan xi:
+  男女关系: 58
+
+nan ru lao shao:
+  男女老少: 58
+
+nan ru lao yao:
+  男女老幼: 34
+
+nan ru lao you:
+  男女老幼: 34
+
+nan ru ping deng:
+  男女平等: 34
+
+nan ru shuang fang:
+  男女双方: 11
+
+nan ru shuang feng:
+  男女双方: 11
+
+nan ru shuang pang:
+  男女双方: 11
+
+nan ru shuang wang:
+  男女双方: 11
+
+nan ru sui:
+  男女队: 0
+
+nan ru ta pei:
+  男女搭配: 7
+
+nan ru wan ji:
+  男女关系: 58
+
+nan ru wan xi:
+  男女关系: 58
+
+nan ru you bie:
+  男女有别: 10
+
+nan ru zhui:
+  男女队: 0
+
+nan ruan bei juan:
+  南阮北阮: 0
+
+nan ruan bei ruan:
+  南阮北阮: 0
+
+nan ruan bei yuan:
+  南阮北阮: 0
+
+nan se:
+  难色: 54
+  男色: 21
+
+nan sha:
+  南沙: 247
+
+nan sha can:
+  南沙参: 0
+
+nan sha cen:
+  南沙参: 0
+
+nan sha den:
+  南沙参: 0
+
+nan sha qun dao:
+  南沙群岛: 88
+
+nan sha san:
+  南沙参: 0
+
+nan sha shen:
+  南沙参: 0
+
+nan shai:
+  难色: 54
+  男色: 21
+
+nan shan:
+  南山: 254
+  男单: 2
+
+nan shan ke chi:
+  南山可移: 0
+
+nan shan ke yi:
+  南山可移: 0
+
+nan shan kuang ou:
+  南山矿区: 0
+
+nan shan kuang qu:
+  南山矿区: 0
+
+nan shang jia nan:
+  难上加难: 16
+
+nan shang jia nuo:
+  难上加难: 16
+
+nan shang nan:
+  难上难: 2
+
+nan shang nuo:
+  难上难: 2
+
+nan shao:
+  南召: 4
+
+nan shao xian:
+  南召县: 0
+
+nan shao xuan:
+  南召县: 0
+
+nan she:
+  南社: 4
+
+nan she nan fen:
+  难舍难分: 15
+
+nan she nuo fen:
+  难舍难分: 15
+
+nan she teng guo:
+  南蛇藤果: 0
+
+nan she teng ke:
+  南蛇藤果: 0
+
+nan she teng luo:
+  南蛇藤果: 0
+
+nan she teng wo:
+  南蛇藤果: 0
+
+nan sheng:
+  男生: 2112
+  男声: 45
+
+nan shi:
+  男士: 212
+  难事: 210
+  南市: 46
+  男式: 45
+  南史: 6
+
+nan shi da yi:
+  男式大衣: 1
+
+nan shi dai yi:
+  男式大衣: 1
+
+nan shi men:
+  男士们: 33
+
+nan shi nan fen:
+  难舍难分: 15
+
+nan shi nuo fen:
+  难舍难分: 15
+
+nan shi tai yi:
+  男式大衣: 1
+
+nan shou:
+  难受: 1156
+
+nan shuang:
+  男双: 2
+
+nan shui:
+  难说: 453
+
+nan shui bei diao:
+  南水北调: 40
+
+nan shui bei tiao:
+  南水北调: 40
+
+nan shui bei zhou:
+  南水北调: 40
+
+nan shuo:
+  难说: 453
+
+nan si la fu:
+  南斯拉夫: 1048
+
+nan song:
+  南宋: 124
+
+nan sui:
+  男队: 4
+
+nan suo:
+  南沙: 247
+
+nan suo can:
+  南沙参: 0
+
+nan suo cen:
+  南沙参: 0
+
+nan suo den:
+  南沙参: 0
+
+nan suo qun dao:
+  南沙群岛: 88
+
+nan suo san:
+  南沙参: 0
+
+nan suo shen:
+  南沙参: 0
+
+nan ta ke ta:
+  南达科他: 5
+
+nan tai:
+  南大: 248
+
+nan tai dang hun:
+  男大当婚: 10
+
+nan tai ke gui:
+  难能可贵: 76
+
+nan tai nv xiao:
+  男大女小: 0
+
+nan tai ping xiang:
+  南太平洋: 19
+
+nan tai ping yang:
+  南太平洋: 19
+
+nan tai ru xiao:
+  男大女小: 0
+
+nan tang:
+  南唐: 9
+
+nan tao:
+  难逃: 240
+
+nan ti:
+  难题: 665
+
+nan ti ke ta:
+  南达科他: 5
+
+nan tian:
+  南天: 94
+
+nan tian zhu:
+  南天竹: 3
+
+nan ting:
+  难听: 295
+
+nan tong:
+  南通: 98
+
+nan tong chi:
+  难统治: 0
+
+nan tong she:
+  南通社: 69
+
+nan tong shi:
+  南通市: 0
+
+nan tong xian:
+  南通县: 2
+
+nan tong xing lian:
+  男同性恋: 6
+
+nan tong xuan:
+  南通县: 2
+
+nan tong xue:
+  男同学: 96
+
+nan tong yi:
+  难统治: 0
+
+nan tong zhi:
+  男同志: 27
+  难统治: 0
+
+nan tou:
+  南头: 29
+  南投: 10
+
+nan tou xian:
+  南投县: 3
+
+nan tou xuan:
+  南投县: 3
+
+nan tuan:
+  男团: 0
+
+nan tui zong:
+  难追踪: 11
+
+nan tuo:
+  难说: 453
+
+nan tuo teng guo:
+  南蛇藤果: 0
+
+nan tuo teng ke:
+  南蛇藤果: 0
+
+nan tuo teng luo:
+  南蛇藤果: 0
+
+nan tuo teng wo:
+  南蛇藤果: 0
+
+nan wa:
+  男娃: 22
+
+nan wa zi:
+  男娃子: 3
+
+nan wai yi:
+  男外衣: 0
+
+nan wan:
+  难关: 81
+  南关: 38
+
+nan wang:
+  南方: 1799
+  难忘: 403
+  男方: 64
+  南王: 46
+
+nan wang mi bao:
+  南方日报: 43
+
+nan wang na ji:
+  南方南极: 0
+
+nan wang nan ji:
+  南方南极: 0
+
+nan wang ren:
+  南方人: 86
+
+nan wang ri bao:
+  南方日报: 43
+
+nan wang yin:
+  南方音: 0
+
+nan wang zhou mo:
+  南方周末: 103
+
+nan wei:
+  难为: 594
+  难违: 11
+  南纬: 1
+
+nan wei qing:
+  难为情: 228
+
+nan wei ren:
+  难为人: 12
+
+nan wen:
+  难闻: 72
+
+nan xi:
+  南溪: 1
+
+nan xi xian:
+  南溪县: 0
+
+nan xi xuan:
+  南溪县: 0
+
+nan xia:
+  南下: 409
+
+nan xian:
+  南县: 20
+
+nan xiang:
+  南洋: 134
+
+nan xie:
+  难解: 201
+  难写: 30
+
+nan xie nan fen:
+  难解难分: 23
+
+nan xie nuo fen:
+  难解难分: 23
+
+nan xin:
+  难寻: 30
+
+nan xin nv ai:
+  男亲女爱: 0
+
+nan xin ru ai:
+  男亲女爱: 0
+
+nan xin shu:
+  男亲属: 0
+
+nan xin zhu:
+  男亲属: 0
+
+nan xing:
+  男性: 588
+  南星: 15
+  男星: 0
+
+nan xing hua:
+  男性化: 17
+
+nan xiong:
+  南雄: 5
+
+nan xiong ke gui:
+  难能可贵: 76
+
+nan xiong nan di:
+  难兄难弟: 19
+
+nan xiong nan ti:
+  难兄难弟: 19
+
+nan xiong nu:
+  南匈奴: 5
+
+nan xiong nuo di:
+  难兄难弟: 19
+
+nan xiong nuo ti:
+  难兄难弟: 19
+
+nan xiong xian:
+  南雄县: 0
+
+nan xiong xuan:
+  南雄县: 0
+
+nan xiu:
+  难休: 0
+
+nan xu:
+  难于: 277
+
+nan xu qi chi:
+  难于启齿: 7
+
+nan xuan:
+  南县: 20
+
+nan xue:
+  难学: 30
+
+nan xun:
+  难寻: 30
+
+nan xun bi:
+  难驯服: 0
+
+nan xun fu:
+  难驯服: 0
+
+nan xun jiang hua:
+  南巡讲话: 15
+
+nan ya:
+  南亚: 655
+
+nan yan:
+  难言: 176
+  赧颜: 4
+  难颜: 0
+
+nan yan zhi yin:
+  难言之隐: 26
+
+nan yang:
+  南洋: 134
+  南阳: 31
+
+nan yang shi:
+  南阳市: 7
+
+nan yao:
+  南乐: 2
+
+nan yao xian:
+  南乐县: 0
+
+nan yao xuan:
+  南乐县: 0
+
+nan yi:
+  难以: 3882
+  难易: 35
+  难抑: 10
+  南汉: 4
+
+nan yi ban ren:
+  难以辨认: 19
+
+nan yi bi mian:
+  难以避免: 20
+
+nan yi bian ren:
+  难以辨认: 19
+
+nan yi cheng shou:
+  难以承受: 43
+
+nan yi da dao:
+  难以达到: 14
+
+nan yi dou huo:
+  难以逾越: 10
+
+nan yi dou yue:
+  难以逾越: 10
+
+nan yi gen chu:
+  难以根除: 2
+
+nan yi gen shu:
+  难以根除: 2
+
+nan yi gen zhu:
+  难以根除: 2
+
+nan yi gu ji:
+  难以估计: 3
+
+nan yi huo de:
+  难以获得: 4
+
+nan yi huo dei:
+  难以获得: 4
+
+nan yi jiao cha:
+  难以觉察: 12
+
+nan yi jie ji:
+  难以接近: 13
+
+nan yi jie jin:
+  难以接近: 13
+
+nan yi jie jue:
+  难以解决: 25
+
+nan yi jue cha:
+  难以觉察: 12
+
+nan yi ke bi:
+  难以克服: 16
+
+nan yi ke fu:
+  难以克服: 16
+
+nan yi li jie:
+  难以理解: 146
+
+nan yi li xie:
+  难以理解: 146
+
+nan yi ling gui:
+  难以领会: 1
+
+nan yi ling hui:
+  难以领会: 1
+
+nan yi ling kuai:
+  难以领会: 1
+
+nan yi miao shu:
+  难以描述: 17
+
+nan yi ou bie:
+  难以区别: 7
+
+nan yi pian ren:
+  难以辨认: 19
+
+nan yi qi chi:
+  难以启齿: 34
+
+nan yi qin shu:
+  难以渗透: 0
+
+nan yi qin tou:
+  难以渗透: 0
+
+nan yi qu bie:
+  难以区别: 7
+
+nan yi que ding:
+  难以确定: 12
+
+nan yi ren shou:
+  难以忍受: 150
+
+nan yi shen shu:
+  难以渗透: 0
+
+nan yi shen tou:
+  难以渗透: 0
+
+nan yi shi xian:
+  难以实现: 28
+
+nan yi shi yong:
+  难以使用: 4
+
+nan yi ta dao:
+  难以达到: 14
+
+nan yi teng guo:
+  南蛇藤果: 0
+
+nan yi teng ke:
+  南蛇藤果: 0
+
+nan yi teng luo:
+  南蛇藤果: 0
+
+nan yi teng wo:
+  南蛇藤果: 0
+
+nan yi ti dao:
+  难以达到: 14
+
+nan yi wan cheng:
+  难以完成: 4
+
+nan yi wang huai:
+  难以忘怀: 57
+
+nan yi wei ji:
+  难以为继: 27
+
+nan yi xiang shen:
+  难以相信: 77
+
+nan yi xiang xiang:
+  难以想象: 148
+  难以想像: 39
+
+nan yi xiang xin:
+  难以相信: 77
+
+nan yi xie jue:
+  难以解决: 25
+
+nan yi xing rong:
+  难以形容: 67
+
+nan yi yan zhuang:
+  难以言状: 6
+
+nan yi yin zhuang:
+  难以言状: 6
+
+nan yi yu ce:
+  难以预测: 9
+
+nan yi yu huo:
+  难以逾越: 10
+
+nan yi yu liao:
+  难以预料: 34
+
+nan yi yu yue:
+  难以逾越: 10
+
+nan yi zheng shou:
+  难以承受: 43
+
+nan yi zhi shen:
+  难以置信: 246
+
+nan yi zhi xin:
+  难以置信: 246
+
+nan yi zhuo mo:
+  难以捉摸: 58
+
+nan yin:
+  难听: 295
+  难言: 176
+
+nan yin zhi yin:
+  难言之隐: 26
+
+nan ying:
+  男婴: 27
+
+nan yong:
+  男佣: 12
+  男用: 12
+
+nan yong xiang shui:
+  男用香水: 0
+
+nan you:
+  男友: 595
+  难友: 56
+
+nan yu:
+  难于: 277
+  难遇: 56
+  南王: 46
+  南澳: 6
+
+nan yu qi chi:
+  难于启齿: 7
+
+nan yu xian:
+  南澳县: 0
+
+nan yu xuan:
+  南澳县: 0
+
+nan yuan bei che:
+  南辕北辙: 29
+
+nan yuan bei juan:
+  南阮北阮: 0
+
+nan yuan bei ruan:
+  南阮北阮: 0
+
+nan yuan bei yuan:
+  南阮北阮: 0
+
+nan yuan bei zhe:
+  南辕北辙: 29
+
+nan yuan gong:
+  男员工: 1
+
+nan yue:
+  难说: 453
+  南越: 78
+  南岳: 6
+  南乐: 2
+  南粤: 2
+
+nan yue xian:
+  南乐县: 0
+
+nan yue xuan:
+  南乐县: 0
+
+nan yun gong:
+  男员工: 1
+
+nan ze:
+  南侧: 53
+
+nan ze nv chang:
+  男贼女娼: 0
+
+nan ze ru chang:
+  男贼女娼: 0
+
+nan zei nv chang:
+  男贼女娼: 0
+
+nan zei ru chang:
+  男贼女娼: 0
+
+nan zhai shu:
+  南齐书: 0
+
+nan zhang:
+  南漳: 1
+
+nan zhang xian:
+  南漳县: 0
+
+nan zhang xuan:
+  南漳县: 0
+
+nan zhao:
+  难找: 188
+  南朝: 108
+  南诏: 5
+  南召: 4
+
+nan zhao xian:
+  南朝鲜: 70
+  南召县: 0
+
+nan zhao xuan:
+  南召县: 0
+
+nan zhen:
+  南针: 46
+
+nan zhen zhong:
+  南振中: 3
+
+nan zheng:
+  男丁: 35
+  南郑: 3
+
+nan zheng bei fa:
+  南征北伐: 0
+
+nan zheng bei zhan:
+  南征北战: 19
+
+nan zheng xian:
+  南郑县: 0
+
+nan zheng xuan:
+  南郑县: 0
+
+nan zhi:
+  南至: 27
+  难支: 9
+
+nan zhi bei qi:
+  南枝北枝: 0
+
+nan zhi bei zhi:
+  南枝北枝: 0
+
+nan zhong:
+  南中: 139
+
+nan zhong yin:
+  男中音: 73
+
+nan zhu:
+  南朝: 108
+  南宁: 78
+  难住: 39
+
+nan zhu gu:
+  男主角: 167
+
+nan zhu jiao:
+  男主角: 167
+
+nan zhu jue:
+  男主角: 167
+
+nan zhu lu:
+  男主角: 167
+
+nan zhu ren:
+  男主人: 78
+
+nan zhu shi:
+  南宁市: 22
+
+nan zhu xian:
+  南朝鲜: 70
+
+nan zhuan:
+  难赚: 5
+
+nan zhuang:
+  男装: 97
+
+nan zhui:
+  男队: 4
+
+nan zhui zong:
+  难追踪: 11
+
+nan zi:
+  男子: 3092
+  蝻子: 0
+
+nan zi chan da:
+  男子单打: 2
+
+nan zi dan da:
+  男子单打: 2
+
+nan zi han:
+  男子汉: 430
+
+nan zi qi:
+  男子气: 55
+
+nan zi shan da:
+  男子单打: 2
+
+nan zi shu:
+  南齐书: 0
+
+nan zi shuang da:
+  男子双打: 1
+
+nan zi yi:
+  男子汉: 430
+
+nan zun nv bei:
+  男尊女卑: 7
+
+nan zun ru bei:
+  男尊女卑: 7
+
+nan zuo nv you:
+  男左女右: 4
+
+nan zuo ru you:
+  男左女右: 4
+
+nang:
+  囊: 22400000
+
+nang ban:
+  囊斑: 0
+
+nang chong:
+  囊虫: 2
+
+nang gua:
+  囊括: 51
+
+nang gua si hai:
+  囊括四海: 2
+
+nang hui:
+  囊虫: 2
+
+nang kong ru xi:
+  囊空如洗: 9
+
+nang kong ru xian:
+  囊空如洗: 9
+
+nang kuo:
+  囊括: 51
+
+nang kuo si hai:
+  囊括四海: 2
+
+nang nang:
+  囔囔: 51
+
+nang pei:
+  囊胚: 2
+
+nang pei kong:
+  囊胚腔: 0
+
+nang pei qiang:
+  囊胚腔: 0
+
+nang ying ying xue:
+  囊萤映雪: 2
+
+nang ying zhao guang:
+  囊萤照光: 0
+
+nang zhong:
+  囊中: 64
+  囊肿: 14
+
+nang zhong wu:
+  囊中物: 3
+
+nang zhong xiu se:
+  囊中羞涩: 19
+
+nang zhuang lv pao:
+  囊状滤泡: 0
+
+nang zi:
+  攮子: 2
+
+nao:
+  脑: 62100000
+  闹: 43300000
+  腦: 18900000
+
+nao ba:
+  铙钹: 6
+
+nao bei:
+  脑波: 4
+
+nao ben dao gua:
+  脑体倒挂: 1
+
+nao bi:
+  脑波: 4
+
+nao bie niu:
+  闹别扭: 49
+
+nao bing:
+  闹病: 3
+
+nao bo:
+  铙钹: 6
+  脑波: 4
+
+nao bu:
+  脑部: 101
+
+nao chang tai:
+  脑肠肽: 0
+
+nao chong:
+  孬种: 27
+
+nao chong xie:
+  脑充血: 1
+
+nao chong xue:
+  脑充血: 1
+
+nao chui ben:
+  脑垂体: 4
+
+nao chui ti:
+  脑垂体: 4
+
+nao cu zhong:
+  脑卒中: 0
+
+nao cui dan bai:
+  脑衰蛋白: 0
+
+nao cui dan bo:
+  脑衰蛋白: 0
+
+nao dai:
+  脑袋: 3336
+
+nao dai gua:
+  脑袋瓜: 58
+
+nao de:
+  闹得: 424
+
+nao dei:
+  闹得: 424
+
+nao dian bei:
+  脑电波: 27
+
+nao dian bi:
+  脑电波: 27
+
+nao dian bo:
+  脑电波: 27
+
+nao dian tu:
+  脑电图: 6
+
+nao dong fang:
+  闹洞房: 5
+
+nao dong pang:
+  闹洞房: 5
+
+nao du:
+  挠度: 0
+
+nao du li xing:
+  闹独立性: 0
+
+nao du wei xing:
+  闹独立性: 0
+
+nao du zi:
+  闹肚子: 16
+
+nao duo:
+  挠度: 0
+
+nao er:
+  脑儿: 105
+
+nao fan:
+  闹翻: 105
+
+nao fan tian:
+  闹翻天: 5
+
+nao fei tai:
+  脑啡肽: 0
+
+nao fei tai mei:
+  脑啡肽酶: 0
+
+nao fei tai yuan:
+  脑啡肽原: 0
+
+nao gan:
+  脑干: 5
+
+nao gan zhi:
+  脑苷脂: 0
+
+nao ge ming:
+  闹革命: 36
+
+nao geng si:
+  脑梗死: 0
+
+nao gou:
+  挠钩: 23
+
+nao gua:
+  脑瓜: 60
+
+nao gui:
+  闹鬼: 44
+  臑会: 0
+
+nao hai:
+  脑海: 814
+  闹海: 4
+
+nao han:
+  脑干: 5
+
+nao hen:
+  恼恨: 32
+
+nao hong hong:
+  闹哄哄: 47
+
+nao hou:
+  脑后: 322
+
+nao hu:
+  脑户: 0
+
+nao hui:
+  臑会: 0
+
+nao huo:
+  恼火: 266
+
+nao ji:
+  脑际: 52
+
+nao ji huang:
+  闹饥荒: 6
+
+nao ji kang:
+  闹饥荒: 6
+
+nao ji ming:
+  闹革命: 36
+
+nao ji mo:
+  脑脊膜: 0
+
+nao ji shi:
+  脑脊液: 0
+
+nao ji ye:
+  脑脊液: 0
+
+nao ji yi:
+  脑脊液: 0
+
+nao jia:
+  闹架: 2
+
+nao jiang:
+  脑浆: 88
+
+nao jin:
+  脑筋: 473
+
+nao ju:
+  闹剧: 131
+
+nao ke:
+  脑壳: 136
+
+nao ke zhuan gu:
+  脑科专家: 4
+
+nao ke zhuan jia:
+  脑科专家: 4
+
+nao ke zhuan jie:
+  脑科专家: 4
+
+nao kong:
+  脑空: 21
+
+nao kuai:
+  臑会: 0
+
+nao li:
+  脑力: 99
+
+nao li lao dong:
+  脑力劳动: 48
+
+nao liang:
+  脑量: 0
+
+nao lin zhi:
+  脑磷脂: 0
+
+nao ling:
+  闹铃: 5
+
+nao ling zhi:
+  脑磷脂: 0
+
+nao lu:
+  脑颅: 3
+  瑙鲁: 1
+
+nao lu yu:
+  瑙鲁语: 0
+
+nao luan zi:
+  闹乱子: 5
+
+nao man chang bi:
+  脑满肠肥: 16
+
+nao man chang fei:
+  脑满肠肥: 16
+
+nao mao dun:
+  闹矛盾: 12
+
+nao mao shun:
+  闹矛盾: 12
+
+nao mao yun:
+  闹矛盾: 12
+
+nao men:
+  脑门: 328
+
+nao men chang bi:
+  脑满肠肥: 16
+
+nao men chang fei:
+  脑满肠肥: 16
+
+nao men zi:
+  脑门子: 57
+
+nao mo:
+  脑膜: 14
+
+nao mo tan:
+  脑膜炎: 10
+
+nao mo yan:
+  脑膜炎: 10
+
+nao nao bu xiu:
+  呶呶不休: 0
+
+nao nao fou xiu:
+  呶呶不休: 0
+
+nao nu:
+  恼怒: 253
+
+nao pan:
+  脑片: 4
+
+nao pao:
+  脑泡: 2
+
+nao pei tai:
+  脑啡肽: 0
+
+nao pei tai mei:
+  脑啡肽酶: 0
+
+nao pei tai yuan:
+  脑啡肽原: 0
+
+nao pian:
+  脑片: 4
+
+nao pou:
+  脑部: 101
+
+nao qi:
+  闹气: 9
+
+nao qian:
+  脑筋: 473
+
+nao qian zhi suan:
+  脑羟脂酸: 0
+
+nao qiang zhi suan:
+  脑羟脂酸: 0
+
+nao qiao:
+  脑壳: 136
+
+nao qing xu:
+  闹情绪: 19
+
+nao qu:
+  挠曲: 0
+
+nao rang:
+  闹嚷: 16
+
+nao rang rang:
+  闹嚷嚷: 11
+
+nao ren:
+  恼人: 64
+
+nao sha:
+  硇砂: 0
+
+nao shang ben:
+  脑上体: 0
+
+nao shang ti:
+  脑上体: 0
+
+nao shao:
+  脑勺: 167
+
+nao shen dang:
+  脑震荡: 18
+
+nao shen jing:
+  脑神经: 27
+
+nao shi:
+  闹事: 205
+  闹市: 128
+  脑汁: 94
+  脑室: 8
+
+nao shi ou:
+  闹市区: 27
+
+nao shi qu:
+  闹市区: 27
+
+nao shu:
+  臑俞: 0
+
+nao shuai dan bai:
+  脑衰蛋白: 0
+
+nao shuai dan bo:
+  脑衰蛋白: 0
+
+nao shui zhong:
+  脑水肿: 3
+
+nao sui:
+  脑髓: 25
+
+nao suo dan bai:
+  脑衰蛋白: 0
+
+nao suo dan bo:
+  脑衰蛋白: 0
+
+nao tan:
+  脑炎: 5
+
+nao teng:
+  闹腾: 88
+
+nao ti dao gua:
+  脑体倒挂: 1
+
+nao tong fang:
+  闹洞房: 5
+
+nao tong pang:
+  闹洞房: 5
+
+nao tou:
+  挠头: 45
+
+nao wai ke:
+  脑外科: 11
+
+nao xiao hua:
+  闹笑话: 18
+
+nao xie:
+  脑汁: 94
+
+nao xie guan:
+  脑血管: 7
+
+nao xie shuan:
+  脑血栓: 11
+
+nao xin:
+  闹心: 5
+
+nao xiu:
+  恼羞: 91
+
+nao xiu bian nu:
+  恼羞变怒: 0
+
+nao xiu cheng nu:
+  恼羞成怒: 85
+
+nao xue guan:
+  脑血管: 7
+
+nao xue shuan:
+  脑血栓: 11
+
+nao yan:
+  脑炎: 5
+
+nao yang:
+  挠痒: 19
+
+nao yang hua:
+  闹羊花: 0
+
+nao yang yang:
+  挠痒痒: 10
+
+nao yi jian:
+  闹意见: 8
+
+nao yi xian:
+  闹意见: 8
+
+nao yi xie:
+  脑溢血: 28
+
+nao yi xue:
+  脑溢血: 28
+
+nao yu:
+  臑俞: 0
+
+nao zai:
+  闹灾: 8
+
+nao ze:
+  闹贼: 4
+
+nao zei:
+  闹贼: 4
+
+nao zhang:
+  脑涨: 25
+
+nao zhao wan er:
+  闹着玩儿: 15
+
+nao zhe wan er:
+  闹着玩儿: 15
+
+nao zhen dang:
+  脑震荡: 18
+
+nao zhi:
+  脑汁: 94
+
+nao zhi wei qu:
+  挠直为曲: 0
+
+nao zhong:
+  闹钟: 254
+  孬种: 27
+
+nao zhuo:
+  脑勺: 167
+
+nao zhuo wan er:
+  闹着玩儿: 15
+
+nao zi:
+  脑子: 1837
+
+nao zu zhong:
+  脑卒中: 0
+
+ne:
+  呐: 22900000
+
+ne ban:
+  那般: 248
+
+ne ben:
+  那本: 798
+
+ne bian:
+  那边: 3232
+  哪边: 54
+
+ne bin:
+  那份: 681
+
+ne bo:
+  那般: 248
+
+ne bu:
+  那不: 1593
+  那部: 256
+
+ne bu le si:
+  那不勒斯: 40
+
+ne bu lei si:
+  那不勒斯: 40
+
+ne cai:
+  那才: 355
+
+ne cha:
+  哪吒: 224
+
+ne cha nao hai:
+  哪吒闹海: 2
+
+ne chen:
+  呢称: 26
+
+ne cheng:
+  呢称: 26
+
+ne chong:
+  那种: 8148
+  哪种: 219
+
+ne chuang:
+  疔疮: 4
+
+ne ci:
+  那次: 961
+
+ne dang ran:
+  那当然: 187
+
+ne dian:
+  那点: 481
+
+ne duan:
+  那段: 765
+
+ne er:
+  那儿: 4600
+  哪儿: 3506
+
+ne fang mian:
+  那方面: 72
+  哪方面: 45
+
+ne fen:
+  那份: 681
+
+ne feng mian:
+  那方面: 72
+  哪方面: 45
+
+ne fou:
+  那不: 1593
+
+ne fou le si:
+  那不勒斯: 40
+
+ne fou lei si:
+  那不勒斯: 40
+
+ne gan:
+  哪敢: 73
+
+ne ge:
+  那个: 25496
+  哪个: 2359
+  呢个: 0
+
+ne ge de fang:
+  那个地方: 652
+
+ne ge de feng:
+  那个地方: 652
+
+ne ge de pang:
+  那个地方: 652
+
+ne ge de wang:
+  那个地方: 652
+
+ne ge di fang:
+  那个地方: 652
+
+ne ge di feng:
+  那个地方: 652
+
+ne ge di pang:
+  那个地方: 652
+
+ne ge di wang:
+  那个地方: 652
+
+ne ge qing kuang:
+  那个情况: 4
+
+ne ge ren:
+  那个人: 1275
+
+ne ge shi hou:
+  那个时候: 557
+
+ne ge wen di:
+  那个问题: 38
+
+ne ge wen ti:
+  那个问题: 38
+
+ne gou:
+  那句: 715
+  哪句: 25
+
+ne gu:
+  那家: 881
+  那股: 328
+
+ne gui:
+  那会: 483
+  哪会: 60
+
+ne gui er:
+  那会儿: 280
+
+ne hai:
+  那还: 553
+
+ne hai yong shui:
+  那还用说: 39
+
+ne hai yong shuo:
+  那还用说: 39
+
+ne hai yong tuo:
+  那还用说: 39
+
+ne hai yong yue:
+  那还用说: 39
+
+ne han:
+  呐喊: 351
+
+ne han zhu wei:
+  呐喊助威: 9
+
+ne he:
+  讷河: 1
+
+ne he xian:
+  讷河县: 1
+
+ne he xuan:
+  讷河县: 1
+
+ne huan:
+  那还: 553
+
+ne huan yong shui:
+  那还用说: 39
+
+ne huan yong shuo:
+  那还用说: 39
+
+ne huan yong tuo:
+  那还用说: 39
+
+ne huan yong yue:
+  那还用说: 39
+
+ne hui:
+  那会: 483
+  哪会: 60
+
+ne hui er:
+  那会儿: 280
+
+ne ji:
+  哪几: 47
+
+ne ji chong:
+  哪几种: 3
+
+ne ji ge:
+  哪几个: 15
+
+ne ji nian:
+  那几年: 52
+
+ne ji tian:
+  哪几天: 1
+
+ne ji zhong:
+  哪几种: 3
+
+ne jia:
+  那家: 881
+
+ne jian:
+  那件: 831
+
+ne jiang:
+  那将: 166
+
+ne jiao:
+  那叫: 197
+
+ne jie:
+  那家: 881
+
+ne jiu:
+  那就: 4612
+
+ne jiu hao:
+  那就好: 151
+
+ne jiu sheng:
+  那救生: 0
+
+ne jiu shi:
+  那就是: 1864
+
+ne jiu shi shui:
+  那就是说: 89
+
+ne jiu shi shuo:
+  那就是说: 89
+
+ne jiu shi tuo:
+  那就是说: 89
+
+ne jiu shi yue:
+  那就是说: 89
+
+ne jiu suan le:
+  那就算了: 35
+
+ne jiu suan liao:
+  那就算了: 35
+
+ne ju:
+  那句: 715
+  哪句: 25
+
+ne kou:
+  那口: 194
+
+ne kuai:
+  那会: 483
+  哪会: 60
+
+ne kuai er:
+  那会儿: 280
+
+ne kuan:
+  那款: 4
+
+ne lai:
+  那来: 67
+
+ne lai de:
+  那来的: 17
+
+ne lai di:
+  那来的: 17
+
+ne li:
+  那里: 13035
+  哪里: 6232
+
+ne li de:
+  那里的: 1221
+
+ne li di:
+  那里的: 1221
+
+ne li mei:
+  哪里每: 0
+
+ne liao:
+  呢料: 8
+
+ne lu:
+  哪路: 15
+
+ne luo:
+  哪路: 15
+
+ne ma:
+  那么: 25055
+  那麽: 1443
+
+ne ma dian:
+  那么点: 75
+
+ne ma dian er:
+  那么点儿: 25
+
+ne ma duo:
+  那么多: 2407
+  哪么多: 0
+
+ne ma hui shi:
+  那么回事: 148
+
+ne ma sa:
+  那么些: 44
+
+ne ma suo:
+  那么些: 44
+
+ne ma wo:
+  那么我: 646
+
+ne ma xiang:
+  那么样: 16
+
+ne ma xie:
+  那么些: 44
+
+ne ma yang:
+  那么样: 16
+
+ne ma zhao:
+  那么着: 21
+
+ne ma zhe:
+  那么着: 21
+
+ne ma zhuo:
+  那么着: 21
+
+ne me:
+  那么: 25055
+  那麽: 1443
+
+ne me dian:
+  那么点: 75
+
+ne me dian er:
+  那么点儿: 25
+
+ne me duo:
+  那么多: 2407
+  哪么多: 0
+
+ne me hui shi:
+  那么回事: 148
+
+ne me sa:
+  那么些: 44
+
+ne me suo:
+  那么些: 44
+
+ne me wo:
+  那么我: 646
+
+ne me xiang:
+  那么样: 16
+
+ne me xie:
+  那么些: 44
+
+ne me yang:
+  那么样: 16
+
+ne me zhao:
+  那么着: 21
+
+ne me zhe:
+  那么着: 21
+
+ne me zhuo:
+  那么着: 21
+
+ne men zi:
+  哪门子: 32
+
+ne mo:
+  那么: 25055
+  那麽: 1443
+  那末: 150
+
+ne mo dian:
+  那么点: 75
+
+ne mo dian er:
+  那么点儿: 25
+
+ne mo duo:
+  那么多: 2407
+  哪么多: 0
+
+ne mo hui shi:
+  那么回事: 148
+
+ne mo sa:
+  那么些: 44
+
+ne mo suo:
+  那么些: 44
+
+ne mo wo:
+  那么我: 646
+
+ne mo xiang:
+  那么样: 16
+
+ne mo xie:
+  那么些: 44
+
+ne mo yang:
+  那么样: 16
+
+ne mo zhao:
+  那么着: 21
+
+ne mo zhe:
+  那么着: 21
+
+ne mo zhuo:
+  那么着: 21
+
+ne nai:
+  哪能: 266
+
+ne nan:
+  呢喃: 93
+
+ne nan xi yu:
+  呢喃细语: 0
+
+ne neng:
+  哪能: 266
+
+ne ni:
+  那你: 2295
+
+ne ni men:
+  那你门: 0
+
+ne nian:
+  那年: 1181
+
+ne pa:
+  哪怕: 1296
+  那怕: 169
+
+ne pan:
+  那片: 547
+  那般: 248
+
+ne pang mian:
+  那方面: 72
+  哪方面: 45
+
+ne pian:
+  那片: 547
+  那篇: 356
+
+ne po li:
+  那坡里: 0
+
+ne pou:
+  那部: 256
+
+ne qi:
+  那枝: 50
+
+ne qiang:
+  那将: 166
+
+ne qu:
+  那曲: 36
+
+ne qu xian:
+  那曲县: 0
+
+ne qu xuan:
+  那曲县: 0
+
+ne ren:
+  那人: 1813
+
+ne rong:
+  呢绒: 13
+
+ne sa:
+  那些: 16376
+  哪些: 848
+
+ne sa fang mian:
+  哪些方面: 16
+
+ne sa feng mian:
+  哪些方面: 16
+
+ne sa gong zuo:
+  那些工作: 8
+
+ne sa pang mian:
+  哪些方面: 16
+
+ne sa qing kuang:
+  那些情况: 2
+
+ne sa shi qing:
+  那些事情: 26
+
+ne sa wang mian:
+  哪些方面: 16
+
+ne sa wen di:
+  那些问题: 30
+
+ne sa wen ti:
+  那些问题: 30
+
+ne shi:
+  那是: 9303
+  那时: 8371
+
+ne shi hou:
+  那时候: 2172
+
+ne shou:
+  那首: 383
+
+ne shuang:
+  那双: 978
+
+ne suo:
+  那些: 16376
+  哪些: 848
+
+ne suo fang mian:
+  哪些方面: 16
+
+ne suo feng mian:
+  哪些方面: 16
+
+ne suo gong zuo:
+  那些工作: 8
+
+ne suo pang mian:
+  哪些方面: 16
+
+ne suo qing kuang:
+  那些情况: 2
+
+ne suo shi qing:
+  那些事情: 26
+
+ne suo wang mian:
+  哪些方面: 16
+
+ne suo wen di:
+  那些问题: 30
+
+ne suo wen ti:
+  那些问题: 30
+
+ne tai:
+  哪能: 266
+  那台: 138
+
+ne tian:
+  那天: 5592
+  哪天: 313
+
+ne tiao:
+  哪条: 104
+
+ne tou:
+  那头: 511
+
+ne wang mian:
+  那方面: 72
+  哪方面: 45
+
+ne wei:
+  那位: 3102
+  哪位: 426
+
+ne xiang:
+  那样: 11346
+  哪像: 38
+  哪样: 37
+  那项: 32
+
+ne xiang de:
+  那样的: 2208
+
+ne xiang di:
+  那样的: 2208
+
+ne xie:
+  那些: 16376
+  哪些: 848
+
+ne xie fang mian:
+  哪些方面: 16
+
+ne xie feng mian:
+  哪些方面: 16
+
+ne xie gong zuo:
+  那些工作: 8
+
+ne xie pang mian:
+  哪些方面: 16
+
+ne xie qing kuang:
+  那些情况: 2
+
+ne xie shi qing:
+  那些事情: 26
+
+ne xie wang mian:
+  哪些方面: 16
+
+ne xie wen di:
+  那些问题: 30
+
+ne xie wen ti:
+  那些问题: 30
+
+ne xin:
+  那款: 4
+
+ne xiong:
+  哪能: 266
+
+ne xuan:
+  那还: 553
+
+ne xuan yong shui:
+  那还用说: 39
+
+ne xuan yong shuo:
+  那还用说: 39
+
+ne xuan yong tuo:
+  那还用说: 39
+
+ne xuan yong yue:
+  那还用说: 39
+
+ne yang:
+  那样: 11346
+  哪样: 37
+  那英: 29
+
+ne yang de:
+  那样的: 2208
+
+ne yang di:
+  那样的: 2208
+
+ne yao:
+  那么: 25055
+  那要: 158
+
+ne yao dian:
+  那么点: 75
+
+ne yao dian er:
+  那么点儿: 25
+
+ne yao duo:
+  那么多: 2407
+  哪么多: 0
+
+ne yao hui shi:
+  那么回事: 148
+
+ne yao sa:
+  那么些: 44
+
+ne yao suo:
+  那么些: 44
+
+ne yao wo:
+  那么我: 646
+
+ne yao xiang:
+  那么样: 16
+
+ne yao xie:
+  那么些: 44
+
+ne yao yang:
+  那么样: 16
+
+ne yao zhao:
+  那么着: 21
+
+ne yao zhe:
+  那么着: 21
+
+ne yao zhuo:
+  那么着: 21
+
+ne ye:
+  那也: 960
+
+ne yi:
+  那一: 8991
+  哪一: 2125
+  那台: 138
+
+ne yi bu:
+  那一步: 47
+  哪一部: 32
+
+ne yi chong:
+  哪一种: 245
+
+ne yi ci:
+  哪一次: 44
+
+ne yi dian:
+  那一点: 165
+  哪一点: 72
+
+ne yi fang mian:
+  哪一方面: 14
+
+ne yi feng mian:
+  哪一方面: 14
+
+ne yi ge:
+  哪一个: 569
+  那一个: 504
+
+ne yi ke:
+  哪一刻: 0
+
+ne yi kuai:
+  哪一块: 15
+
+ne yi lei:
+  那一类: 52
+
+ne yi li:
+  那一类: 52
+
+ne yi nian:
+  那一年: 385
+  哪一年: 54
+
+ne yi pang mian:
+  哪一方面: 14
+
+ne yi pian:
+  哪一篇: 8
+
+ne yi pou:
+  哪一部: 32
+
+ne yi sa:
+  哪一些: 3
+
+ne yi shou:
+  哪一首: 7
+
+ne yi suo:
+  哪一些: 3
+
+ne yi tian:
+  那一天: 987
+  哪一天: 177
+
+ne yi tiao:
+  哪一条: 40
+
+ne yi wang mian:
+  哪一方面: 14
+
+ne yi wei:
+  哪一位: 92
+
+ne yi xie:
+  哪一些: 3
+
+ne yi zhi:
+  哪一只: 23
+
+ne yi zhong:
+  哪一种: 245
+
+ne ying:
+  那英: 29
+
+ne you:
+  哪有: 777
+  那有: 417
+  那又: 368
+
+ne za:
+  那咱: 74
+
+ne zan:
+  那咱: 74
+
+ne zha:
+  哪吒: 224
+
+ne zha nao hai:
+  哪吒闹海: 2
+
+ne zhang:
+  那张: 1916
+
+ne zhen zi:
+  那阵子: 91
+
+ne zhi:
+  那只: 2297
+  那枝: 50
+
+ne zhi dao:
+  哪知道: 60
+
+ne zhi shi:
+  那只是: 234
+
+ne zhong:
+  那种: 8148
+  哪种: 219
+
+ne zi:
+  呢子: 17
+
+ne zi da yi:
+  呢子大衣: 6
+
+ne zi dai yi:
+  呢子大衣: 6
+
+ne zi tai yi:
+  呢子大衣: 6
+
+nei:
+  内: 961000000
+  內: 155000000
+
+nei ban:
+  那般: 248
+
+nei ban su chuo:
+  内半缩醛: 0
+
+nei ban su quan:
+  内半缩醛: 0
+
+nei ban suo chuo:
+  内半缩醛: 0
+
+nei ban suo quan:
+  内半缩醛: 0
+
+nei bao:
+  内包: 356
+
+nei ben:
+  那本: 798
+  内体: 4
+
+nei ben xiao pao:
+  内体小泡: 0
+
+nei bi:
+  内服: 9
+
+nei bi yao:
+  内服药: 0
+
+nei bi yue:
+  内服药: 0
+
+nei bian:
+  那边: 3232
+  哪边: 54
+
+nei bin:
+  那份: 681
+  内宾: 3
+
+nei bo:
+  那般: 248
+
+nei bu:
+  内部: 2490
+  那不: 1593
+  那部: 256
+
+nei bu chan wei:
+  内部单位: 0
+
+nei bu dan wei:
+  内部单位: 0
+
+nei bu guan li:
+  内部管理: 17
+
+nei bu jian du:
+  内部监督: 0
+
+nei bu kan wu:
+  内部刊物: 7
+
+nei bu le si:
+  那不勒斯: 40
+
+nei bu lei si:
+  那不勒斯: 40
+
+nei bu lian ji:
+  内部联系: 0
+
+nei bu lian wang:
+  内部联网: 0
+
+nei bu lian xi:
+  内部联系: 0
+
+nei bu mao dun:
+  内部矛盾: 56
+
+nei bu mao shun:
+  内部矛盾: 56
+
+nei bu mao yun:
+  内部矛盾: 56
+
+nei bu ren yuan:
+  内部人员: 2
+
+nei bu ren yun:
+  内部人员: 2
+
+nei bu shan wei:
+  内部单位: 0
+
+nei bu shi wu:
+  内部事务: 40
+
+nei bu xiao xi:
+  内部消息: 9
+
+nei cai:
+  那才: 355
+
+nei can:
+  内参: 49
+
+nei cang:
+  内藏: 17
+
+nei ce:
+  内测: 5
+
+nei cen:
+  内参: 49
+
+nei ceng:
+  内层: 17
+
+nei cha:
+  哪吒: 224
+
+nei cha nao hai:
+  哪吒闹海: 2
+
+nei cha wai diao:
+  内查外调: 4
+
+nei cha wai tiao:
+  内查外调: 4
+
+nei cha wai zhou:
+  内查外调: 4
+
+nei chang:
+  内场: 3
+
+nei chi:
+  内移: 9
+
+nei chong:
+  那种: 8148
+  哪种: 219
+
+nei chu li:
+  内处理: 9
+
+nei chu xie:
+  内出血: 5
+
+nei chu xue:
+  内出血: 5
+
+nei ci:
+  那次: 961
+
+nei cu gu:
+  内错角: 0
+
+nei cu jiao:
+  内错角: 0
+
+nei cu jue:
+  内错角: 0
+
+nei cu lu:
+  内错角: 0
+
+nei cun:
+  内存: 1203
+
+nei cun bu ju:
+  内存不足: 1
+
+nei cun bu zu:
+  内存不足: 1
+
+nei cun fou ju:
+  内存不足: 1
+
+nei cun fou zu:
+  内存不足: 1
+
+nei cun tiao:
+  内存条: 3
+
+nei cuo gu:
+  内错角: 0
+
+nei cuo jiao:
+  内错角: 0
+
+nei cuo jue:
+  内错角: 0
+
+nei cuo lu:
+  内错角: 0
+
+nei dai su:
+  内毒素: 1
+
+nei dang ran:
+  那当然: 187
+
+nei dao:
+  内盗: 0
+
+nei de:
+  内的: 3468
+  内地: 642
+
+nei den:
+  内参: 49
+
+nei di:
+  内的: 3468
+  内地: 642
+  内弟: 19
+
+nei dian:
+  那点: 481
+
+nei dian zhu:
+  内电阻: 0
+
+nei dian zu:
+  内电阻: 0
+
+nei ding:
+  内定: 156
+
+nei du su:
+  内毒素: 1
+
+nei duan:
+  那段: 765
+
+nei er:
+  那儿: 4600
+  哪儿: 3506
+  内耳: 5
+
+nei fang mian:
+  那方面: 72
+  哪方面: 45
+
+nei fei tai:
+  内啡肽: 0
+
+nei fen:
+  那份: 681
+
+nei fen bi:
+  内分泌: 63
+
+nei fen bi xian:
+  内分泌腺: 7
+
+nei fen bi xue:
+  内分泌学: 1
+
+nei fen mi:
+  内分泌: 63
+
+nei fen mi xian:
+  内分泌腺: 7
+
+nei fen mi xue:
+  内分泌学: 1
+
+nei feng mian:
+  那方面: 72
+  哪方面: 45
+
+nei fou:
+  那不: 1593
+
+nei fou le si:
+  那不勒斯: 40
+
+nei fou lei si:
+  那不勒斯: 40
+
+nei fu:
+  内服: 9
+
+nei fu yao:
+  内服药: 0
+
+nei fu yue:
+  内服药: 0
+
+nei gan:
+  哪敢: 73
+  内迁: 15
+
+nei gan shou qi:
+  内感受器: 0
+
+nei ge:
+  那个: 25496
+  哪个: 2359
+  内阁: 592
+
+nei ge de fang:
+  那个地方: 652
+
+nei ge de feng:
+  那个地方: 652
+
+nei ge de pang:
+  那个地方: 652
+
+nei ge de wang:
+  那个地方: 652
+
+nei ge di fang:
+  那个地方: 652
+
+nei ge di feng:
+  那个地方: 652
+
+nei ge di pang:
+  那个地方: 652
+
+nei ge di wang:
+  那个地方: 652
+
+nei ge qing kuang:
+  那个情况: 4
+
+nei ge ren:
+  那个人: 1275
+
+nei ge shi hou:
+  那个时候: 557
+
+nei ge wen di:
+  那个问题: 38
+
+nei ge wen ti:
+  那个问题: 38
+
+nei gong:
+  内功: 80
+
+nei gong qi xian:
+  内公切线: 0
+
+nei gong qie xian:
+  内公切线: 0
+
+nei gong sheng:
+  内共生: 1
+
+nei gou:
+  那句: 715
+  哪句: 25
+
+nei gu:
+  那家: 881
+  那股: 328
+  内角: 13
+
+nei gu zhi you:
+  内顾之忧: 0
+
+nei guan:
+  内关: 8
+
+nei gui:
+  那会: 483
+  哪会: 60
+
+nei gui er:
+  那会儿: 280
+
+nei guo pi:
+  内果皮: 0
+
+nei hai:
+  那还: 553
+  内海: 19
+
+nei hai yong shui:
+  那还用说: 39
+
+nei hai yong shuo:
+  那还用说: 39
+
+nei hai yong tuo:
+  那还用说: 39
+
+nei hai yong yue:
+  那还用说: 39
+
+nei han:
+  内涵: 286
+  内含: 80
+
+nei han zi:
+  内含子: 2
+
+nei hang:
+  内行: 141
+
+nei hang ren:
+  内行人: 12
+
+nei hao:
+  内耗: 13
+
+nei he:
+  内核: 2205
+  内河: 18
+
+nei he bian cheng:
+  内核编程: 6
+
+nei he yun shu:
+  内河运输: 1
+
+nei heng:
+  内行: 141
+
+nei heng ren:
+  内行人: 12
+
+nei hong:
+  内讧: 39
+  内哄: 4
+
+nei hu:
+  内核: 2205
+  内湖: 20
+
+nei hu bian cheng:
+  内核编程: 6
+
+nei hua:
+  内化: 8
+
+nei hua da:
+  内华达: 22
+
+nei hua da zhou:
+  内华达州: 16
+
+nei hua ta:
+  内华达: 22
+
+nei hua ta zhou:
+  内华达州: 16
+
+nei hua ti:
+  内华达: 22
+
+nei hua ti zhou:
+  内华达州: 16
+
+nei huan:
+  那还: 553
+  内环: 19
+  内患: 1
+
+nei huan jing:
+  内环境: 10
+
+nei huan xian:
+  内环线: 0
+
+nei huan yong shui:
+  那还用说: 39
+
+nei huan yong shuo:
+  那还用说: 39
+
+nei huan yong tuo:
+  那还用说: 39
+
+nei huan yong yue:
+  那还用说: 39
+
+nei huang:
+  内黄: 14
+
+nei huang tai:
+  内磺肽: 0
+
+nei huang xian:
+  内黄县: 2
+
+nei huang xuan:
+  内黄县: 2
+
+nei hui:
+  那会: 483
+  哪会: 60
+
+nei hui er:
+  那会儿: 280
+
+nei ji:
+  哪几: 47
+  内急: 21
+
+nei ji chong:
+  哪几种: 3
+
+nei ji ge:
+  哪几个: 15
+
+nei ji nian:
+  那几年: 52
+
+nei ji tian:
+  哪几天: 1
+
+nei ji zhong:
+  哪几种: 3
+
+nei jia:
+  那家: 881
+
+nei jian:
+  那件: 831
+  内奸: 45
+
+nei jiang:
+  那将: 166
+  内江: 3
+
+nei jiang shi:
+  内江市: 0
+
+nei jiao:
+  那叫: 197
+  内角: 13
+
+nei jie:
+  那家: 881
+  内接: 44
+
+nei jie yuan:
+  内接圆: 0
+
+nei jin wai song:
+  内紧外松: 3
+
+nei jing:
+  内经: 86
+  内景: 37
+  内径: 33
+
+nei jiu:
+  那就: 4612
+  内疚: 355
+
+nei jiu hao:
+  那就好: 151
+
+nei jiu sheng:
+  那救生: 0
+
+nei jiu shi:
+  那就是: 1864
+
+nei jiu shi shui:
+  那就是说: 89
+
+nei jiu shi shuo:
+  那就是说: 89
+
+nei jiu shi tuo:
+  那就是说: 89
+
+nei jiu shi yue:
+  那就是说: 89
+
+nei jiu suan le:
+  那就算了: 35
+
+nei jiu suan liao:
+  那就算了: 35
+
+nei ju:
+  那句: 715
+  哪句: 25
+
+nei ju li:
+  内聚力: 3
+
+nei ju xing:
+  内聚性: 0
+
+nei juan:
+  内卷: 7
+
+nei jue:
+  内角: 13
+
+nei ke:
+  内科: 78
+
+nei ke bing fang:
+  内科病房: 15
+
+nei ke bing pang:
+  内科病房: 15
+
+nei ke bing ren:
+  内科病人: 0
+
+nei ke pi:
+  内果皮: 0
+
+nei ke xue:
+  内科学: 5
+
+nei ke yi sheng:
+  内科医生: 5
+
+nei ke zhu ren:
+  内科主任: 1
+
+nei kou:
+  那口: 194
+
+nei ku:
+  内裤: 364
+
+nei ku wai wang:
+  内圣外王: 1
+
+nei ku wai yu:
+  内圣外王: 1
+
+nei kuai:
+  那会: 483
+  哪会: 60
+
+nei kuai er:
+  那会儿: 280
+
+nei kuan:
+  那款: 4
+
+nei kuang tai:
+  内磺肽: 0
+
+nei kui jing:
+  内窥镜: 0
+
+nei lai:
+  那来: 67
+
+nei lai de:
+  那来的: 17
+
+nei lai di:
+  那来的: 17
+
+nei lao:
+  内涝: 1
+
+nei li:
+  那里: 13035
+  哪里: 6232
+  内力: 33
+
+nei li de:
+  那里的: 1221
+
+nei li di:
+  那里的: 1221
+
+nei li mei:
+  哪里每: 0
+
+nei lian:
+  内联: 12
+
+nei lian dan bai:
+  内联蛋白: 0
+
+nei lian dan bo:
+  内联蛋白: 0
+
+nei lian wai yin:
+  内联外引: 0
+
+nei liu:
+  内陆: 80
+  内流: 32
+
+nei liu he:
+  内流河: 0
+
+nei long gu:
+  内龙骨: 0
+
+nei lu:
+  内陆: 80
+  哪路: 15
+  内角: 13
+  内录: 0
+  内戮: 0
+
+nei lu ji:
+  内录机: 0
+
+nei luan:
+  内乱: 79
+
+nei luo:
+  哪路: 15
+
+nei luo bi:
+  内罗毕: 17
+
+nei luo pi:
+  内果皮: 0
+
+nei lv:
+  内录: 0
+
+nei lv ji:
+  内录机: 0
+
+nei ma:
+  那么: 25055
+  那麽: 1443
+  内码: 70
+
+nei ma ca:
+  内摩擦: 0
+
+nei ma dian:
+  那么点: 75
+
+nei ma dian er:
+  那么点儿: 25
+
+nei ma duo:
+  那么多: 2407
+  哪么多: 0
+
+nei ma hui shi:
+  那么回事: 148
+
+nei ma sa:
+  那么些: 44
+
+nei ma suo:
+  那么些: 44
+
+nei ma wo:
+  那么我: 646
+
+nei ma xiang:
+  那么样: 16
+
+nei ma xie:
+  那么些: 44
+
+nei ma yang:
+  那么样: 16
+
+nei ma zhao:
+  那么着: 21
+
+nei ma zhe:
+  那么着: 21
+
+nei ma zhuan huan:
+  内码转换: 8
+
+nei ma zhuo:
+  那么着: 21
+
+nei mang:
+  内蒙: 315
+
+nei mang gu:
+  内蒙古: 241
+  内龙骨: 0
+
+nei mao:
+  内耗: 13
+  内贸: 10
+
+nei me:
+  那么: 25055
+  那麽: 1443
+
+nei me dian:
+  那么点: 75
+
+nei me dian er:
+  那么点儿: 25
+
+nei me duo:
+  那么多: 2407
+  哪么多: 0
+
+nei me hui shi:
+  那么回事: 148
+
+nei me sa:
+  那么些: 44
+
+nei me suo:
+  那么些: 44
+
+nei me wo:
+  那么我: 646
+
+nei me xiang:
+  那么样: 16
+
+nei me xie:
+  那么些: 44
+
+nei me yang:
+  那么样: 16
+
+nei me zhao:
+  那么着: 21
+
+nei me zhe:
+  那么着: 21
+
+nei me zhuo:
+  那么着: 21
+
+nei mei:
+  内妹: 0
+
+nei men:
+  内门: 7
+
+nei men zi:
+  哪门子: 32
+
+nei meng:
+  内蒙: 315
+
+nei meng gu:
+  内蒙古: 241
+
+nei mian:
+  内面: 8
+
+nei mo:
+  那么: 25055
+  那麽: 1443
+  那末: 150
+  内膜: 6
+
+nei mo ca:
+  内摩擦: 0
+
+nei mo dian:
+  那么点: 75
+
+nei mo dian er:
+  那么点儿: 25
+
+nei mo duo:
+  那么多: 2407
+  哪么多: 0
+
+nei mo hui shi:
+  那么回事: 148
+
+nei mo ji tong:
+  内膜系统: 0
+
+nei mo sa:
+  那么些: 44
+
+nei mo suo:
+  那么些: 44
+
+nei mo wo:
+  那么我: 646
+
+nei mo xi tong:
+  内膜系统: 0
+
+nei mo xiang:
+  那么样: 16
+
+nei mo xie:
+  那么些: 44
+
+nei mo yang:
+  那么样: 16
+
+nei mo zhao:
+  那么着: 21
+
+nei mo zhe:
+  那么着: 21
+
+nei mo zhuo:
+  那么着: 21
+
+nei mu:
+  内幕: 215
+
+nei nai:
+  哪能: 266
+  内能: 61
+
+nei nang:
+  内囊: 3
+
+nei neng:
+  哪能: 266
+  内能: 61
+
+nei ni:
+  那你: 2295
+
+nei ni men:
+  那你门: 0
+
+nei nian:
+  那年: 1181
+
+nei nuo:
+  内需: 100
+
+nei pa:
+  哪怕: 1296
+  那怕: 169
+
+nei pan:
+  那片: 547
+  那般: 248
+
+nei pang mian:
+  那方面: 72
+  哪方面: 45
+
+nei pei tai:
+  内啡肽: 0
+
+nei pi:
+  内皮: 5
+
+nei pi ceng:
+  内皮层: 0
+
+nei pi su:
+  内皮素: 0
+
+nei pi tuo:
+  内皮唾: 0
+
+nei pi xi bao:
+  内皮细胞: 3
+
+nei pi xi pao:
+  内皮细胞: 3
+
+nei pian:
+  那片: 547
+  那篇: 356
+  内篇: 5
+
+nei ping:
+  内平: 8
+
+nei po li:
+  那坡里: 0
+
+nei pou:
+  内部: 2490
+  那部: 256
+
+nei pou chan wei:
+  内部单位: 0
+
+nei pou dan wei:
+  内部单位: 0
+
+nei pou guan li:
+  内部管理: 17
+
+nei pou jian du:
+  内部监督: 0
+
+nei pou kan wu:
+  内部刊物: 7
+
+nei pou lian ji:
+  内部联系: 0
+
+nei pou lian wang:
+  内部联网: 0
+
+nei pou lian xi:
+  内部联系: 0
+
+nei pou mao dun:
+  内部矛盾: 56
+
+nei pou mao shun:
+  内部矛盾: 56
+
+nei pou mao yun:
+  内部矛盾: 56
+
+nei pou ren yuan:
+  内部人员: 2
+
+nei pou ren yun:
+  内部人员: 2
+
+nei pou shan wei:
+  内部单位: 0
+
+nei pou shi wu:
+  内部事务: 40
+
+nei pou xiao xi:
+  内部消息: 9
+
+nei qi:
+  那枝: 50
+
+nei qi yuan:
+  内切圆: 14
+
+nei qian:
+  内迁: 15
+  内嵌: 11
+
+nei qiang:
+  那将: 166
+
+nei qiao:
+  内招: 5
+
+nei qie yuan:
+  内切圆: 14
+
+nei qin:
+  内亲: 9
+  内勤: 8
+
+nei qing:
+  内情: 138
+  内亲: 9
+  内倾: 4
+
+nei qiu:
+  内丘: 0
+
+nei qiu xian:
+  内丘县: 0
+
+nei qiu xuan:
+  内丘县: 0
+
+nei qu:
+  那曲: 36
+
+nei qu xian:
+  那曲县: 0
+
+nei qu xuan:
+  那曲县: 0
+
+nei quan:
+  内卷: 7
+
+nei ran:
+  内燃: 24
+
+nei ran ji:
+  内燃机: 16
+
+nei ran ji che:
+  内燃机车: 2
+
+nei ran ji ju:
+  内燃机车: 2
+
+nei re:
+  内热: 5
+
+nei ren:
+  那人: 1813
+  内人: 213
+
+nei reng:
+  内耳: 5
+
+nei rong:
+  内容: 5303
+
+nei rong di yao:
+  内容提要: 8
+
+nei rong feng fu:
+  内容丰富: 21
+
+nei rong ge:
+  内融合: 0
+
+nei rong geng gai:
+  内容梗概: 0
+
+nei rong geng gui:
+  内容梗概: 0
+
+nei rong geng jie:
+  内容梗概: 0
+
+nei rong he:
+  内融合: 0
+
+nei rong jian jie:
+  内容简介: 2
+
+nei rong jian kang:
+  内容健康: 2
+
+nei rong kong dong:
+  内容空洞: 1
+
+nei rong kong tong:
+  内容空洞: 1
+
+nei rong shi yao:
+  内容提要: 8
+
+nei rong ti yao:
+  内容提要: 8
+
+nei rong zhai yao:
+  内容摘要: 0
+
+nei rong zhe yao:
+  内容摘要: 0
+
+nei rou wai gang:
+  内柔外刚: 0
+
+nei ru:
+  内需: 100
+
+nei ruan:
+  内需: 100
+
+nei sa:
+  那些: 16376
+  哪些: 848
+
+nei sa fang mian:
+  哪些方面: 16
+
+nei sa feng mian:
+  哪些方面: 16
+
+nei sa gong zuo:
+  那些工作: 8
+
+nei sa pang mian:
+  哪些方面: 16
+
+nei sa qing kuang:
+  那些情况: 2
+
+nei sa shi qing:
+  那些事情: 26
+
+nei sa wang mian:
+  哪些方面: 16
+
+nei sa wen di:
+  那些问题: 30
+
+nei sa wen ti:
+  那些问题: 30
+
+nei san:
+  内参: 49
+
+nei sao:
+  内嫂: 0
+
+nei shang:
+  内伤: 18
+
+nei shang bo re:
+  内伤发热: 0
+
+nei shang fa re:
+  内伤发热: 0
+
+nei shao:
+  内招: 5
+
+nei she:
+  内设: 52
+
+nei shen:
+  内参: 49
+
+nei sheng:
+  内省: 42
+
+nei sheng bao zi:
+  内生孢子: 0
+
+nei sheng bu jiu:
+  内省不疚: 0
+
+nei sheng fou jiu:
+  内省不疚: 0
+
+nei sheng jun gen:
+  内生菌根: 0
+
+nei sheng wai wang:
+  内圣外王: 1
+
+nei sheng wai yu:
+  内圣外王: 1
+
+nei sheng zhi wu:
+  内生植物: 0
+
+nei shi:
+  那是: 9303
+  那时: 8371
+  内室: 37
+  内史: 5
+
+nei shi fan ting:
+  内视反听: 0
+
+nei shi fan yin:
+  内视反听: 0
+
+nei shi hou:
+  那时候: 2172
+
+nei shou:
+  那首: 383
+
+nei shou dan bai:
+  内收蛋白: 0
+
+nei shou dan bo:
+  内收蛋白: 0
+
+nei shuang:
+  那双: 978
+
+nei suo:
+  那些: 16376
+  哪些: 848
+
+nei suo fang mian:
+  哪些方面: 16
+
+nei suo feng mian:
+  哪些方面: 16
+
+nei suo gong zuo:
+  那些工作: 8
+
+nei suo pang mian:
+  哪些方面: 16
+
+nei suo qing kuang:
+  那些情况: 2
+
+nei suo shi qing:
+  那些事情: 26
+
+nei suo wang mian:
+  哪些方面: 16
+
+nei suo wen di:
+  那些问题: 30
+
+nei suo wen ti:
+  那些问题: 30
+
+nei tai:
+  哪能: 266
+  那台: 138
+  内能: 61
+  内胎: 6
+
+nei tai mei:
+  内肽酶: 0
+
+nei ti:
+  内弟: 19
+  内体: 4
+
+nei ti xiao pao:
+  内体小泡: 0
+
+nei tian:
+  那天: 5592
+  哪天: 313
+
+nei tiao:
+  哪条: 104
+
+nei ting:
+  内庭: 3
+
+nei tou:
+  那头: 511
+
+nei wai:
+  内外: 909
+
+nei wai gou ji:
+  内外勾结: 8
+
+nei wai gou jie:
+  内外勾结: 8
+
+nei wai hu ying:
+  内外呼应: 0
+
+nei wai jia gong:
+  内外夹攻: 6
+
+nei wai jiao kun:
+  内外交困: 20
+
+nei wai xu ying:
+  内外呼应: 0
+
+nei wai you bie:
+  内外有别: 5
+
+nei wan:
+  内关: 8
+
+nei wang:
+  内网: 36
+
+nei wang mian:
+  那方面: 72
+  哪方面: 45
+
+nei wei:
+  那位: 3102
+  哪位: 426
+
+nei wo pi:
+  内果皮: 0
+
+nei wu:
+  内务: 292
+
+nei wu bu:
+  内务部: 34
+
+nei wu fu:
+  内务府: 219
+
+nei wu pou:
+  内务部: 34
+
+nei xi ben:
+  内膝体: 0
+
+nei xi ti:
+  内膝体: 0
+
+nei xian:
+  内线: 76
+  内省: 42
+  内陷: 0
+
+nei xian an:
+  内酰胺: 0
+
+nei xian bu jiu:
+  内省不疚: 0
+
+nei xian e:
+  内酰胺: 0
+
+nei xian fou jiu:
+  内省不疚: 0
+
+nei xiang:
+  那样: 11346
+  内向: 168
+  哪像: 38
+  哪样: 37
+  那项: 32
+  内项: 4
+  内详: 3
+  内乡: 0
+
+nei xiang de:
+  那样的: 2208
+
+nei xiang di:
+  那样的: 2208
+
+nei xiang dian liu:
+  内向电流: 0
+
+nei xiang xian:
+  内乡县: 0
+
+nei xiang xing:
+  内向型: 2
+
+nei xiang xuan:
+  内乡县: 0
+
+nei xiao:
+  内销: 25
+
+nei xie:
+  那些: 16376
+  哪些: 848
+
+nei xie fang mian:
+  哪些方面: 16
+
+nei xie feng mian:
+  哪些方面: 16
+
+nei xie gong zuo:
+  那些工作: 8
+
+nei xie pang mian:
+  哪些方面: 16
+
+nei xie qing kuang:
+  那些情况: 2
+
+nei xie shi qing:
+  那些事情: 26
+
+nei xie wang mian:
+  哪些方面: 16
+
+nei xie wen di:
+  那些问题: 30
+
+nei xie wen ti:
+  那些问题: 30
+
+nei xin:
+  内心: 3050
+  内亲: 9
+  那款: 4
+
+nei xin du bai:
+  内心独白: 17
+
+nei xin du bo:
+  内心独白: 17
+
+nei xin shen chu:
+  内心深处: 252
+
+nei xin shi jie:
+  内心世界: 183
+
+nei xing:
+  内行: 141
+  内省: 42
+
+nei xing bu jiu:
+  内省不疚: 0
+
+nei xing fou jiu:
+  内省不疚: 0
+
+nei xing ren:
+  内行人: 12
+
+nei xiong:
+  哪能: 266
+  内能: 61
+  内兄: 7
+
+nei xiu:
+  内秀: 12
+
+nei xu:
+  内需: 100
+
+nei xuan:
+  那还: 553
+
+nei xuan yong shui:
+  那还用说: 39
+
+nei xuan yong shuo:
+  那还用说: 39
+
+nei xuan yong tuo:
+  那还用说: 39
+
+nei xuan yong yue:
+  那还用说: 39
+
+nei xue:
+  内学: 35
+
+nei yan:
+  内焰: 0
+
+nei yang:
+  那样: 11346
+  哪样: 37
+  那英: 29
+  内详: 3
+
+nei yang de:
+  那样的: 2208
+
+nei yang di:
+  那样的: 2208
+
+nei yao:
+  那么: 25055
+  那要: 158
+
+nei yao dian:
+  那么点: 75
+
+nei yao dian er:
+  那么点儿: 25
+
+nei yao duo:
+  那么多: 2407
+  哪么多: 0
+
+nei yao hui shi:
+  那么回事: 148
+
+nei yao sa:
+  那么些: 44
+
+nei yao suo:
+  那么些: 44
+
+nei yao wo:
+  那么我: 646
+
+nei yao xiang:
+  那么样: 16
+
+nei yao xie:
+  那么些: 44
+
+nei yao yang:
+  那么样: 16
+
+nei yao zhao:
+  那么着: 21
+
+nei yao zhe:
+  那么着: 21
+
+nei yao zhuo:
+  那么着: 21
+
+nei ye:
+  那也: 960
+  内野: 1
+
+nei yi:
+  那一: 8991
+  哪一: 2125
+  内衣: 374
+  那台: 138
+  内移: 9
+
+nei yi bu:
+  那一步: 47
+  哪一部: 32
+
+nei yi chong:
+  哪一种: 245
+
+nei yi ci:
+  哪一次: 44
+
+nei yi dian:
+  那一点: 165
+  哪一点: 72
+
+nei yi fang mian:
+  哪一方面: 14
+
+nei yi feng mian:
+  哪一方面: 14
+
+nei yi ge:
+  哪一个: 569
+  那一个: 504
+
+nei yi ke:
+  哪一刻: 0
+
+nei yi ku:
+  内衣裤: 31
+
+nei yi kuai:
+  哪一块: 15
+
+nei yi lei:
+  那一类: 52
+
+nei yi li:
+  那一类: 52
+
+nei yi nian:
+  那一年: 385
+  哪一年: 54
+
+nei yi pang mian:
+  哪一方面: 14
+
+nei yi pian:
+  哪一篇: 8
+
+nei yi pou:
+  哪一部: 32
+
+nei yi sa:
+  哪一些: 3
+
+nei yi shou:
+  哪一首: 7
+
+nei yi suo:
+  哪一些: 3
+
+nei yi tian:
+  那一天: 987
+  哪一天: 177
+
+nei yi tiao:
+  哪一条: 40
+
+nei yi wang mian:
+  哪一方面: 14
+
+nei yi wei:
+  哪一位: 92
+
+nei yi xie:
+  哪一些: 3
+
+nei yi zhi:
+  哪一只: 23
+
+nei yi zhong:
+  哪一种: 245
+
+nei yin:
+  内因: 42
+
+nei ying:
+  内景: 37
+  内应: 34
+  那英: 29
+  内颖: 0
+
+nei ying li:
+  内应力: 6
+  内营力: 0
+
+nei ying xiang:
+  内影像: 0
+
+nei you:
+  哪有: 777
+  那有: 417
+  内有: 413
+  那又: 368
+  内忧: 33
+
+nei you wai huan:
+  内忧外患: 18
+
+nei yuan:
+  内源: 7
+
+nei yue:
+  内岳: 1
+
+nei yun:
+  内蕴: 14
+
+nei za:
+  那咱: 74
+
+nei zai:
+  内在: 525
+
+nei zai hua:
+  内在化: 1
+
+nei zai lian ji:
+  内在联系: 24
+
+nei zai lian xi:
+  内在联系: 24
+
+nei zai xing:
+  内在性: 9
+
+nei zan:
+  那咱: 74
+
+nei zang:
+  内脏: 141
+  内藏: 17
+
+nei zha:
+  哪吒: 224
+
+nei zha nao hai:
+  哪吒闹海: 2
+
+nei zha wai diao:
+  内查外调: 4
+
+nei zha wai tiao:
+  内查外调: 4
+
+nei zha wai zhou:
+  内查外调: 4
+
+nei zhai:
+  内债: 6
+  内宅: 2
+
+nei zhan:
+  内战: 522
+
+nei zhang:
+  那张: 1916
+  内障: 16
+
+nei zhang gui:
+  内掌柜: 7
+
+nei zhang ju:
+  内掌柜: 7
+
+nei zhao:
+  内招: 5
+
+nei zhen zi:
+  那阵子: 91
+
+nei zheng:
+  内政: 535
+  内争: 7
+
+nei zheng bu:
+  内政部: 63
+
+nei zheng pou:
+  内政部: 63
+
+nei zheng wai jiao:
+  内政外交: 8
+
+nei zhi:
+  那只: 2297
+  内置: 77
+  那枝: 50
+  内制: 19
+  内质: 5
+  内痔: 2
+  内脂: 0
+  内酯: 0
+
+nei zhi ben:
+  内质体: 0
+
+nei zhi dao:
+  哪知道: 60
+
+nei zhi shi:
+  那只是: 234
+
+nei zhi ti:
+  内质体: 0
+
+nei zhi wang:
+  内质网: 0
+
+nei zhong:
+  那种: 8148
+  哪种: 219
+  内中: 129
+
+nei zhu:
+  内助: 22
+  内主: 20
+  内阻: 8
+
+nei zhuan:
+  内转: 16
+
+nei zhuang:
+  内装: 54
+
+nei zi:
+  内资: 18
+  内子: 12
+
+nei zu:
+  内阻: 8
+
+nen:
+  嫩: 28600000
+
+nen bai:
+  嫩白: 12
+
+nen bo:
+  嫩白: 12
+
+nen cao:
+  嫩草: 17
+
+nen de:
+  嫩的: 352
+
+nen di:
+  嫩的: 352
+
+nen hu lu:
+  嫩葫芦: 0
+
+nen huang:
+  嫩黄: 21
+
+nen huang gua:
+  嫩黄瓜: 0
+
+nen jiang:
+  嫩江: 15
+
+nen jiang xian:
+  嫩江县: 0
+
+nen jiang xuan:
+  嫩江县: 0
+
+nen jing:
+  嫩茎: 1
+
+nen lu:
+  嫩绿: 70
+
+nen lv:
+  嫩绿: 70
+
+nen she:
+  嫩叶: 24
+
+nen sheng sheng:
+  嫩生生: 0
+
+nen xie:
+  嫩叶: 24
+
+nen ya:
+  嫩芽: 39
+
+nen ye:
+  嫩叶: 24
+
+nen zao:
+  嫩草: 17
+
+nen zhi:
+  嫩稚: 2
+
+neng:
+  能: 1820000000
+
+neng ba:
+  能把: 1942
+
+neng bei tong guo:
+  能被通过: 0
+
+neng bi tong guo:
+  能被通过: 0
+
+neng bie:
+  而别: 141
+
+neng bo li hua:
+  能玻璃化: 0
+
+neng bu:
+  而不: 7423
+
+neng bu chen guan:
+  能不称官: 0
+
+neng bu cheng guan:
+  能不称官: 0
+
+neng bu nai:
+  能不能: 1544
+
+neng bu neng:
+  能不能: 1544
+
+neng bu shi:
+  而不是: 2726
+
+neng bu tai:
+  能不能: 1544
+
+neng bu xiong:
+  能不能: 1544
+
+neng bu zhu:
+  耐不住: 115
+
+neng chan:
+  能产: 257
+
+neng cheng:
+  而成: 796
+
+neng chu:
+  而出: 1300
+
+neng chuan:
+  耐穿: 3
+
+neng chuan kong:
+  能穿孔: 0
+
+neng chuan song:
+  能传送: 10
+
+neng dai:
+  能带: 343
+
+neng de zhu:
+  耐得住: 15
+
+neng dei zhu:
+  耐得住: 15
+
+neng ding:
+  而定: 199
+
+neng dong:
+  能动: 343
+
+neng dong xing:
+  能动性: 18
+
+neng dui:
+  能对: 825
+  而对: 801
+
+neng fan:
+  耐烦: 838
+
+neng fei:
+  而非: 761
+
+neng fou:
+  而不: 7423
+  能否: 1171
+
+neng fou chen guan:
+  能不称官: 0
+
+neng fou cheng guan:
+  能不称官: 0
+
+neng fou nai:
+  能不能: 1544
+
+neng fou neng:
+  能不能: 1544
+
+neng fou shi:
+  而不是: 2726
+
+neng fou tai:
+  能不能: 1544
+
+neng fou xiong:
+  能不能: 1544
+
+neng fou zhu:
+  耐不住: 115
+
+neng gai bian:
+  能改变: 216
+
+neng gan:
+  能干: 762
+  能感: 597
+
+neng gao wen:
+  耐高温: 6
+
+neng gao yun:
+  耐高温: 6
+
+neng ge shan wu:
+  能歌善舞: 12
+
+neng gong qiao jiang:
+  能工巧匠: 19
+
+neng gong shan shou:
+  能攻善守: 1
+
+neng gou:
+  能够: 10051
+
+neng guan nai min:
+  能官能民: 0
+
+neng guan neng min:
+  能官能民: 0
+
+neng guan tai min:
+  能官能民: 0
+
+neng guan xiong min:
+  能官能民: 0
+
+neng gui:
+  而归: 154
+
+neng guo:
+  而过: 999
+
+neng han:
+  能干: 762
+  耐寒: 10
+  耐旱: 2
+
+neng han xing:
+  耐寒性: 0
+
+neng han zhi wu:
+  耐旱植物: 0
+
+neng hang:
+  而行: 500
+  能行: 194
+
+neng hao:
+  能耗: 28
+
+neng heng:
+  而行: 500
+  能行: 194
+
+neng hou:
+  而后: 846
+
+neng hua xue:
+  耐化学: 0
+
+neng huo:
+  耐火: 11
+
+neng huo cai liao:
+  耐火材料: 1
+
+neng huo du:
+  耐火度: 0
+
+neng huo duo:
+  耐火度: 0
+
+neng huo nian tu:
+  耐火黏土: 0
+
+neng huo tuan:
+  耐火砖: 2
+
+neng huo tuo:
+  耐火砖: 2
+
+neng huo zhan tu:
+  耐火黏土: 0
+
+neng huo zhuan:
+  耐火砖: 2
+
+neng ji:
+  能级: 247
+
+neng ji qu pi:
+  能近取譬: 2
+
+neng jian:
+  能见: 616
+  耐碱: 0
+
+neng jian du:
+  能见度: 144
+
+neng jian duo:
+  能见度: 144
+
+neng jiang:
+  能将: 525
+  而降: 169
+
+neng jin:
+  而今: 449
+
+neng jin er hou:
+  而今而后: 1
+
+neng jin neng hou:
+  而今而后: 1
+
+neng jin qu pi:
+  能近取譬: 2
+
+neng jiu:
+  耐久: 12
+
+neng jiu mei su:
+  耐久霉素: 0
+
+neng jiu xing:
+  耐久性: 0
+
+neng ju:
+  而且: 17997
+
+neng ju yong:
+  能租用: 4
+
+neng kai:
+  能开: 278
+
+neng kan:
+  耐看: 31
+
+neng ke bi:
+  能克服: 35
+
+neng ke fu:
+  能克服: 35
+
+neng kuang:
+  而况: 34
+
+neng kui:
+  而归: 154
+
+neng lai:
+  而来: 2037
+
+neng lao:
+  耐劳: 50
+
+neng le jie:
+  能了解: 183
+
+neng le xie:
+  能了解: 183
+
+neng li:
+  能力: 5249
+  而立: 267
+  耐力: 63
+
+neng li zhi nian:
+  而立之年: 22
+
+neng liang:
+  能量: 1855
+
+neng liang shou heng:
+  能量守恒: 53
+
+neng liang xiao hao:
+  能量消耗: 1
+
+neng liang xiao mao:
+  能量消耗: 1
+
+neng liang zhuan chi:
+  能量转移: 1
+
+neng liang zhuan yi:
+  能量转移: 1
+
+neng liang zui you:
+  能量最优: 0
+
+neng liao jie:
+  能了解: 183
+
+neng liao xie:
+  能了解: 183
+
+neng lun:
+  而论: 260
+
+neng mao:
+  能耗: 28
+
+neng mo:
+  耐磨: 6
+
+neng mo xing:
+  耐磨性: 0
+
+neng mo xing nai:
+  耐磨性能: 0
+
+neng mo xing neng:
+  耐磨性能: 0
+
+neng mo xing tai:
+  耐磨性能: 0
+
+neng mo xing xiong:
+  耐磨性能: 0
+
+neng nai:
+  能耐: 243
+  而能: 172
+
+neng neng:
+  能耐: 243
+  而能: 172
+
+neng pi:
+  能否: 1171
+
+neng pi tong guo:
+  能被通过: 0
+
+neng qi:
+  而起: 658
+
+neng qia gui suan:
+  能掐会算: 2
+
+neng qia hui suan:
+  能掐会算: 2
+
+neng qia kuai suan:
+  能掐会算: 2
+
+neng qiang:
+  能将: 525
+
+neng qie:
+  而且: 17997
+
+neng qu:
+  而去: 1957
+
+neng qu nai shen:
+  能屈能伸: 16
+
+neng qu neng shen:
+  能屈能伸: 16
+
+neng qu tai shen:
+  能屈能伸: 16
+
+neng qu xiong shen:
+  能屈能伸: 16
+
+neng re:
+  耐热: 4
+
+neng re gang:
+  耐热钢: 0
+
+neng re ge jin:
+  耐热合金: 0
+
+neng re he jin:
+  耐热合金: 0
+
+neng ren:
+  能人: 141
+
+neng ren xin wei:
+  耐人寻味: 61
+
+neng ren xun wei:
+  耐人寻味: 61
+
+neng ru:
+  而入: 390
+
+neng shang:
+  能上: 402
+
+neng shang nai xia:
+  能上能下: 5
+
+neng shang neng xia:
+  能上能下: 5
+
+neng shang tai xia:
+  能上能下: 5
+
+neng shang xiong xia:
+  能上能下: 5
+
+neng sheng:
+  而生: 647
+
+neng sheng cun:
+  能生存: 41
+
+neng shi:
+  而是: 7746
+  能使: 1427
+  而使: 617
+  能事: 94
+
+neng shou:
+  能手: 80
+  耐受: 5
+
+neng shou yuan:
+  耐受原: 0
+
+neng shui:
+  能说: 2544
+  而睡: 42
+
+neng shui gui dao:
+  能说会道: 32
+
+neng shui hui dao:
+  能说会道: 32
+
+neng shui kuai dao:
+  能说会道: 32
+
+neng shuo:
+  能说: 2544
+
+neng shuo gui dao:
+  能说会道: 32
+
+neng shuo hui dao:
+  能说会道: 32
+
+neng shuo kuai dao:
+  能说会道: 32
+
+neng suan:
+  耐酸: 1
+
+neng tai:
+  而能: 172
+
+neng tong guo:
+  能通过: 298
+
+neng tuo:
+  能说: 2544
+
+neng tuo gui dao:
+  能说会道: 32
+
+neng tuo hui dao:
+  能说会道: 32
+
+neng tuo kuai dao:
+  能说会道: 32
+
+neng wai:
+  而外: 155
+
+neng wei:
+  能为: 1010
+  而立: 267
+
+neng wei zhi nian:
+  而立之年: 22
+
+neng wen nai wu:
+  能文能武: 8
+
+neng wen neng wu:
+  能文能武: 8
+
+neng wen tai wu:
+  能文能武: 8
+
+neng wen xiong wu:
+  能文能武: 8
+
+neng xia:
+  而下: 569
+
+neng xian:
+  能见: 616
+  耐碱: 0
+
+neng xian du:
+  能见度: 144
+
+neng xian duo:
+  能见度: 144
+
+neng xiang:
+  而降: 169
+
+neng xin:
+  耐心: 1037
+
+neng xin de:
+  耐心的: 80
+
+neng xin di:
+  耐心的: 80
+
+neng xing:
+  而行: 500
+  能行: 194
+  耐性: 113
+
+neng xing fan:
+  耐性烦: 0
+
+neng xiong:
+  而能: 172
+
+neng yan:
+  而言: 2686
+
+neng yan shan bian:
+  能言善辩: 22
+
+neng yan shan pian:
+  能言善辩: 22
+
+neng yang jun:
+  耐氧菌: 0
+
+neng yao:
+  而要: 359
+
+neng yi:
+  而已: 4008
+  能以: 566
+  能译: 9
+
+neng yin:
+  而言: 2686
+
+neng yin shan bian:
+  能言善辩: 22
+
+neng yin shan pian:
+  能言善辩: 22
+
+neng yong:
+  能用: 1369
+  耐用: 25
+
+neng yong pin:
+  耐用品: 0
+
+neng you:
+  能有: 2558
+  而又: 2227
+
+neng yuan:
+  能源: 488
+
+neng yuan bu:
+  能源部: 85
+
+neng yuan gong ye:
+  能源工业: 5
+
+neng yuan gong ying:
+  能源供应: 9
+
+neng yuan jian she:
+  能源建设: 0
+
+neng yuan pou:
+  能源部: 85
+
+neng yue:
+  能说: 2544
+
+neng yue gui dao:
+  能说会道: 32
+
+neng yue hui dao:
+  能说会道: 32
+
+neng yue kuai dao:
+  能说会道: 32
+
+neng zai:
+  能在: 3278
+  而在: 2150
+
+neng zai xu:
+  而在于: 81
+
+neng zai yu:
+  而在于: 81
+
+neng zang:
+  耐脏: 1
+
+neng zhe:
+  能者: 80
+
+neng zhe duo lao:
+  能者多劳: 7
+
+neng zhe wei shi:
+  能者为师: 0
+
+neng zhen dong:
+  能振动: 0
+
+neng zheng guan zhan:
+  能征惯战: 4
+
+neng zheng shan zhan:
+  能征善战: 12
+
+neng zhi:
+  能知: 498
+  而知: 463
+  能指: 184
+
+neng zhu:
+  能者: 80
+
+neng zhu duo lao:
+  能者多劳: 7
+
+neng zhu wei shi:
+  能者为师: 0
+
+neng zhuan song:
+  能传送: 10
+
+neng zu yong:
+  能租用: 4
+
+neng zuo:
+  能做: 1546
+
+ni:
+  你: 1490000000
+  呢: 457000000
+  尼: 166000000
+  逆: 81200000
+  妮: 79500000
+  泥: 63300000
+  拟: 40800000
+  腻: 12900000
+  倪: 12700000
+
+ni ai:
+  溺爱: 54
+
+ni an:
+  尼庵: 22
+  疑案: 20
+
+ni ao luo:
+  尼奥罗: 0
+
+ni ba:
+  泥巴: 179
+
+ni ba ku:
+  泥巴库: 0
+
+ni ban:
+  拟办: 1
+
+ni bao:
+  拟报: 2
+
+ni bei:
+  你被: 184
+
+ni bei sa:
+  泥菩萨: 17
+
+ni bi:
+  你被: 184
+  泥肥: 0
+
+ni biao xing:
+  拟表型: 0
+
+ni bie:
+  你别: 1634
+
+ni bing:
+  疑兵: 7
+
+ni bing dai:
+  拟病毒: 0
+
+ni bing du:
+  拟病毒: 0
+
+ni bo er:
+  尼泊尔: 783
+
+ni bo er ren:
+  尼泊尔人: 44
+
+ni bo er yu:
+  尼泊尔语: 1
+
+ni bo sa:
+  泥菩萨: 17
+
+ni bu sa:
+  泥菩萨: 17
+
+ni bu shi:
+  你不是: 1512
+
+ni cai:
+  尼采: 253
+
+ni cang:
+  匿藏: 9
+
+ni cha:
+  逆差: 44
+
+ni chai:
+  逆差: 44
+
+ni chang:
+  霓裳: 22
+
+ni chen:
+  昵称: 342
+  呢称: 26
+
+ni cheng:
+  昵称: 342
+  呢称: 26
+  泥城: 1
+
+ni chong:
+  腻虫: 2
+
+ni chu:
+  你处: 108
+
+ni chu jun:
+  倪淑君: 0
+
+ni chuo:
+  泥淖: 52
+
+ni dan:
+  泥潭: 109
+
+ni dan liu:
+  泥石流: 18
+
+ni de:
+  你的: 25927
+  拟的: 310
+
+ni deng:
+  你等: 455
+
+ni di:
+  你的: 25927
+  拟的: 310
+  你弟: 66
+  拟题: 6
+
+ni dian:
+  疑点: 127
+
+ni dian chong chong:
+  疑点重重: 6
+
+ni dian chong tong:
+  疑点重重: 6
+
+ni dian chong zhong:
+  疑点重重: 6
+
+ni dian tong chong:
+  疑点重重: 6
+
+ni dian tong tong:
+  疑点重重: 6
+
+ni dian tong zhong:
+  疑点重重: 6
+
+ni dian zhong chong:
+  疑点重重: 6
+
+ni dian zhong tong:
+  疑点重重: 6
+
+ni dian zhong zhong:
+  疑点重重: 6
+
+ni die:
+  你爹: 298
+
+ni ding:
+  拟定: 115
+  拟订: 24
+
+ni ding li:
+  逆定理: 0
+
+ni dou:
+  你都: 810
+  疑窦: 31
+
+ni dou cong sheng:
+  疑窦丛生: 4
+
+ni du:
+  你都: 810
+
+ni duan:
+  疑端: 1
+
+ni dui wo gan:
+  你追我赶: 4
+
+ni dui wo qian:
+  你追我赶: 4
+
+ni duo fo da:
+  泥多佛大: 0
+
+ni duo fo dai:
+  泥多佛大: 0
+
+ni duo fo tai:
+  泥多佛大: 0
+
+ni duo fu da:
+  泥多佛大: 0
+
+ni duo fu dai:
+  泥多佛大: 0
+
+ni duo fu tai:
+  泥多佛大: 0
+
+ni e:
+  你哦: 18
+
+ni er:
+  逆耳: 10
+  妮儿: 2
+
+ni er sen:
+  尼尔森: 36
+
+ni er zhi yan:
+  逆耳之言: 2
+
+ni er zhi yin:
+  逆耳之言: 2
+
+ni fan:
+  疑犯: 215
+  腻烦: 35
+  逆反: 31
+
+ni fan bu zi:
+  泥蟠不滓: 0
+
+ni fan fou zi:
+  泥蟠不滓: 0
+
+ni fan xin li:
+  逆反心理: 19
+
+ni fang:
+  你方: 110
+
+ni fei:
+  泥肥: 0
+
+ni feng:
+  逆风: 114
+  你方: 110
+
+ni fou shi:
+  你不是: 1512
+
+ni fu:
+  匿伏: 0
+
+ni gan:
+  你敢: 280
+
+ni gao:
+  拟稿: 2
+
+ni ge:
+  拟合: 23
+  呢个: 0
+
+ni ge ge:
+  你哥哥: 112
+
+ni ge luo he:
+  尼格罗黑: 0
+
+ni ge luo hei:
+  尼格罗黑: 0
+
+ni gong:
+  霓虹: 231
+  泥工: 4
+
+ni gong deng:
+  霓虹灯: 159
+
+ni gou:
+  泥垢: 14
+
+ni gu:
+  你家: 894
+  尼姑: 210
+  泥古: 8
+
+ni gu an:
+  尼姑庵: 26
+
+ni gu bu hua:
+  泥古不化: 4
+
+ni gu ding:
+  尼古丁: 29
+
+ni gu fou hua:
+  泥古不化: 4
+
+ni gu la:
+  尼古拉: 134
+
+ni gu zheng:
+  尼古丁: 29
+
+ni guang:
+  逆光: 16
+
+ni gui:
+  你会: 2519
+
+ni gui hua yuan:
+  拟规画圆: 0
+
+ni gui ni shen:
+  疑鬼疑神: 1
+
+ni gui ning shen:
+  疑鬼疑神: 1
+
+ni gui yi shen:
+  疑鬼疑神: 1
+
+ni hai:
+  你还: 4897
+
+ni hang:
+  逆行: 32
+
+ni hang chong dong:
+  逆行冲动: 0
+
+ni hang mo cheng:
+  疑行无成: 0
+
+ni hang wu cheng:
+  疑行无成: 0
+
+ni hao:
+  你好: 2171
+
+ni hao ao ye:
+  你好熬夜: 0
+
+ni hao e a:
+  你好哦啊: 0
+
+ni hao o a:
+  你好哦啊: 0
+
+ni hao ya:
+  你好呀: 8
+
+ni hao ya ta:
+  你好呀她: 0
+
+ni hao yi:
+  你好一: 5
+
+ni he:
+  拟合: 23
+  拟核: 4
+
+ni he lu:
+  尼赫鲁: 8
+
+ni heng:
+  逆行: 32
+
+ni heng chong dong:
+  逆行冲动: 0
+
+ni heng mo cheng:
+  疑行无成: 0
+
+ni heng wu cheng:
+  疑行无成: 0
+
+ni hong:
+  霓虹: 231
+
+ni hong deng:
+  霓虹灯: 159
+
+ni hu:
+  拟核: 4
+
+ni huan:
+  你还: 4897
+
+ni hui:
+  你会: 2519
+  泥灰: 7
+  腻虫: 2
+
+ni hui yan:
+  泥灰岩: 1
+
+ni huo:
+  疑惑: 916
+  逆火: 3
+
+ni ji:
+  匿迹: 68
+  疑忌: 19
+
+ni ji yin xing:
+  拟基因型: 0
+
+ni jia:
+  你家: 894
+
+ni jia la gua:
+  尼加拉瓜: 9
+
+ni jian:
+  拟建: 6
+
+ni jiang:
+  霓虹: 231
+  泥浆: 82
+  泥桨: 2
+
+ni jiang deng:
+  霓虹灯: 159
+
+ni jie:
+  你家: 894
+
+ni jin:
+  泥金: 22
+
+ni jing:
+  逆境: 60
+
+ni jiu:
+  你就: 5422
+
+ni ju:
+  疑惧: 61
+
+ni ju ju ren:
+  泥足巨人: 0
+
+ni kan:
+  你看: 4592
+
+ni ke:
+  尼克: 413
+
+ni ke song:
+  尼克松: 126
+
+ni ke xi ya:
+  尼科希亚: 0
+
+ni ke zhen:
+  你可真: 104
+
+ni keng:
+  泥坑: 31
+
+ni kuai:
+  你会: 2519
+  泥块: 25
+
+ni lai:
+  你来: 1821
+
+ni lai guang shou:
+  逆来横受: 0
+
+ni lai heng shou:
+  逆来横受: 0
+
+ni lai huang shou:
+  逆来横受: 0
+
+ni lai shun shou:
+  逆来顺受: 35
+
+ni lai wo wang:
+  你来我往: 39
+
+ni le:
+  腻了: 140
+
+ni le ke:
+  尼勒克: 6
+
+ni le ke xian:
+  尼勒克县: 0
+
+ni le ke xuan:
+  尼勒克县: 0
+
+ni lei ke:
+  尼勒克: 6
+
+ni lei ke xian:
+  尼勒克县: 0
+
+ni lei ke xuan:
+  尼勒克县: 0
+
+ni lia:
+  你俩: 88
+
+ni liang:
+  你俩: 88
+
+ni liao:
+  腻了: 140
+  逆料: 18
+  呢料: 8
+
+ni liu:
+  逆流: 109
+  泥流: 3
+
+ni liu ceng xi:
+  逆流层析: 0
+
+ni liu cui qu:
+  逆流萃取: 0
+
+ni liu de:
+  逆流地: 0
+
+ni liu di:
+  逆流地: 0
+
+ni liu fen pei:
+  逆流分配: 0
+
+ni long:
+  尼龙: 85
+
+ni long mo:
+  尼龙袜: 10
+
+ni long wa:
+  尼龙袜: 10
+
+ni luo gong:
+  尼罗红: 0
+
+ni luo he:
+  尼罗河: 55
+
+ni luo hong:
+  尼罗红: 0
+
+ni luo la:
+  尼罗蓝: 0
+
+ni luo lan:
+  尼罗蓝: 0
+
+ni lv:
+  疑虑: 254
+
+ni ma:
+  你妈: 715
+  尼玛: 34
+
+ni ma xian:
+  尼玛县: 0
+
+ni ma xuan:
+  尼玛县: 0
+
+ni mang:
+  尼龙: 85
+
+ni mang mo:
+  尼龙袜: 10
+
+ni mang wa:
+  尼龙袜: 10
+
+ni mei:
+  泥煤: 3
+
+ni men:
+  你们: 20078
+
+ni men bei:
+  你们被: 19
+
+ni men bi:
+  你们被: 19
+
+ni men de:
+  你们的: 1517
+
+ni men di:
+  你们的: 1517
+
+ni men hao:
+  你们好: 105
+
+ni men pi:
+  你们被: 19
+
+ni mi er:
+  尼日尔: 4
+
+ni mi li ya:
+  尼日利亚: 215
+
+ni ming:
+  匿名: 251
+  逆命: 3
+
+ni ming ju bao:
+  匿名举报: 0
+
+ni ming shen:
+  匿名信: 20
+
+ni ming xin:
+  匿名信: 20
+
+ni mo de ping:
+  尼莫地平: 0
+
+ni mo di ping:
+  尼莫地平: 0
+
+ni mu:
+  尼木: 0
+
+ni mu da:
+  尼姆达: 0
+
+ni mu de ping:
+  尼莫地平: 0
+
+ni mu di ping:
+  尼莫地平: 0
+
+ni mu ta:
+  尼姆达: 0
+
+ni mu ti:
+  尼姆达: 0
+
+ni mu xian:
+  尼木县: 0
+
+ni mu xuan:
+  尼木县: 0
+
+ni na gai:
+  拟南芥: 15
+
+ni na jie:
+  拟南芥: 15
+
+ni nai:
+  你能: 2179
+
+ni nan:
+  呢喃: 93
+  疑难: 79
+
+ni nan an jian:
+  疑难案件: 0
+
+ni nan gai:
+  拟南芥: 15
+
+ni nan jie:
+  拟南芥: 15
+
+ni nan wen di:
+  疑难问题: 11
+
+ni nan wen ti:
+  疑难问题: 11
+
+ni nan xi yu:
+  呢喃细语: 0
+
+ni nan za zheng:
+  疑难杂症: 15
+
+ni nao:
+  泥淖: 52
+
+ni ne:
+  你呢: 1035
+
+ni ne bu:
+  你呢不: 0
+
+ni ne fou:
+  你呢不: 0
+
+ni neng:
+  你能: 2179
+
+ni ni:
+  你呢: 1035
+
+ni ni bu:
+  你呢不: 0
+
+ni ni fou:
+  你呢不: 0
+
+ni nian:
+  疑念: 9
+
+ni ning:
+  泥泞: 180
+
+ni niu ru hai:
+  泥牛入海: 11
+
+ni nuo:
+  疑难: 79
+
+ni nuo an jian:
+  疑难案件: 0
+
+ni nuo wen di:
+  疑难问题: 11
+
+ni nuo wen ti:
+  疑难问题: 11
+
+ni nuo za zheng:
+  疑难杂症: 15
+
+ni o:
+  你哦: 18
+
+ni pan bu zi:
+  泥蟠不滓: 0
+
+ni pan fou zi:
+  泥蟠不滓: 0
+
+ni pang:
+  你方: 110
+
+ni pen ji:
+  泥盆纪: 3
+
+ni pi:
+  你被: 184
+
+ni pin:
+  拟品: 1
+
+ni ping:
+  倪平: 37
+  倪萍: 4
+
+ni po er:
+  尼泊尔: 783
+
+ni po er ren:
+  尼泊尔人: 44
+
+ni po er yu:
+  尼泊尔语: 1
+
+ni pu sa:
+  泥菩萨: 17
+
+ni qiu:
+  泥鳅: 72
+
+ni qu:
+  你去: 2327
+
+ni qun de ping:
+  尼群地平: 0
+
+ni qun di ping:
+  尼群地平: 0
+
+ni ren:
+  拟人: 29
+  泥人: 23
+
+ni ren hua:
+  拟人化: 9
+
+ni ren wu yong:
+  疑人勿用: 0
+
+ni reng:
+  逆耳: 10
+
+ni reng zhi yan:
+  逆耳之言: 2
+
+ni reng zhi yin:
+  逆耳之言: 2
+
+ni ri er:
+  尼日尔: 4
+
+ni ri li ya:
+  尼日利亚: 215
+
+ni rong:
+  呢绒: 13
+
+ni sha:
+  泥沙: 238
+
+ni sha ju xia:
+  泥沙俱下: 13
+
+ni shang:
+  霓裳: 22
+
+ni shei:
+  你谁: 26
+
+ni shen can ban:
+  疑信参半: 5
+
+ni shen cen ban:
+  疑信参半: 5
+
+ni shen den ban:
+  疑信参半: 5
+
+ni shen ni gui:
+  疑神疑鬼: 39
+
+ni shen ning gui:
+  疑神疑鬼: 39
+
+ni shen san ban:
+  疑信参半: 5
+
+ni shen shen ban:
+  疑信参半: 5
+
+ni shen yi gui:
+  疑神疑鬼: 39
+
+ni shi:
+  你是: 9250
+  疑似: 29
+  睨视: 6
+  逆势: 4
+
+ni shi fou:
+  你是否: 671
+
+ni shi liu:
+  泥石流: 18
+
+ni shi lu:
+  尼赫鲁: 8
+
+ni shi pi:
+  你是否: 671
+
+ni shi zhen:
+  逆时针: 106
+
+ni shu jun:
+  倪淑君: 0
+
+ni shui:
+  你说: 7836
+  泥水: 148
+  溺水: 99
+  你谁: 26
+  逆水: 19
+
+ni shui hang zhou:
+  逆水行舟: 4
+
+ni shui heng zhou:
+  逆水行舟: 4
+
+ni shui jiang:
+  泥水匠: 26
+
+ni shui shun zhou:
+  逆水顺舟: 0
+
+ni shui xing zhou:
+  逆水行舟: 4
+
+ni shuo:
+  你说: 7836
+
+ni si:
+  尼斯: 622
+  溺死: 69
+  疑似: 29
+
+ni si wo guo:
+  你死我活: 72
+
+ni si wo huo:
+  你死我活: 72
+
+ni su:
+  泥塑: 131
+
+ni su mu diao:
+  泥塑木雕: 81
+
+ni suo:
+  你所: 1084
+  泥沙: 238
+
+ni suo ju xia:
+  泥沙俱下: 13
+
+ni ta gai:
+  你她改: 0
+
+ni tai:
+  你能: 2179
+  拟态: 0
+
+ni tan:
+  泥潭: 109
+  泥炭: 18
+
+ni tang:
+  泥塘: 26
+
+ni ti:
+  你弟: 66
+  拟题: 6
+
+ni tian xi mi:
+  疑天徙日: 0
+
+ni tian xi ri:
+  疑天徙日: 0
+
+ni tian zhe wang:
+  逆天者亡: 1
+
+ni tian zhe wu:
+  逆天者亡: 1
+
+ni tian zhu wang:
+  逆天者亡: 1
+
+ni tian zhu wu:
+  逆天者亡: 1
+
+ni tu:
+  泥土: 579
+
+ni tuan:
+  疑团: 59
+  泥砖: 5
+
+ni tuan du shi:
+  疑团顿释: 1
+
+ni tuan du yi:
+  疑团顿释: 1
+
+ni tuan dun shi:
+  疑团顿释: 1
+
+ni tuan dun yi:
+  疑团顿释: 1
+
+ni tuan mo shi:
+  疑团莫释: 0
+
+ni tuan mo yi:
+  疑团莫释: 0
+
+ni tuan mu shi:
+  疑团莫释: 0
+
+ni tuan mu yi:
+  疑团莫释: 0
+
+ni tuan zhun shi:
+  疑团顿释: 1
+
+ni tuan zhun yi:
+  疑团顿释: 1
+
+ni tui wo gan:
+  你追我赶: 4
+
+ni tui wo qian:
+  你追我赶: 4
+
+ni tui zi:
+  泥腿子: 4
+
+ni tuo:
+  你说: 7836
+  泥砖: 5
+
+ni wa:
+  泥污: 20
+
+ni wa jiang:
+  泥瓦匠: 20
+  泥瓦浆: 0
+
+ni wai:
+  腻歪: 39
+
+ni wan:
+  泥丸: 7
+
+ni wang:
+  你方: 110
+
+ni wei:
+  腻味: 65
+  疑为: 34
+
+ni wen:
+  疑问: 1347
+
+ni wen gou:
+  疑问句: 8
+
+ni wen ju:
+  疑问句: 8
+
+ni wo:
+  你我: 1404
+
+ni wo zhe wang:
+  逆我者亡: 3
+
+ni wo zhe wu:
+  逆我者亡: 3
+
+ni wo zhu wang:
+  逆我者亡: 3
+
+ni wo zhu wu:
+  逆我者亡: 3
+
+ni wu:
+  泥污: 20
+
+ni xi lu:
+  尼赫鲁: 8
+
+ni xiang:
+  你想: 3070
+  逆向: 39
+  拟向: 15
+
+ni xiang chuan dao:
+  逆向传导: 0
+
+ni xiang fan ying:
+  逆向反应: 0
+
+ni xiang gong cheng:
+  逆向工程: 1
+
+ni xiang jie xi:
+  逆向解析: 0
+
+ni xiang xie xi:
+  逆向解析: 0
+
+ni xiang yi zhi:
+  逆向抑制: 0
+
+ni xiang zhuan dao:
+  逆向传导: 0
+
+ni xin:
+  疑心: 375
+
+ni xin bing:
+  疑心病: 7
+
+ni xin can ban:
+  疑信参半: 5
+
+ni xin cen ban:
+  疑信参半: 5
+
+ni xin den ban:
+  疑信参半: 5
+
+ni xin san ban:
+  疑信参半: 5
+
+ni xin shen ban:
+  疑信参半: 5
+
+ni xing:
+  逆行: 32
+
+ni xing chong dong:
+  逆行冲动: 0
+
+ni xing mo cheng:
+  疑行无成: 0
+
+ni xing wu cheng:
+  疑行无成: 0
+
+ni xiong:
+  你能: 2179
+  疑凶: 10
+
+ni xu:
+  拟于: 2
+
+ni xu bu lun:
+  拟于不伦: 0
+
+ni xu fou lun:
+  拟于不伦: 0
+
+ni xuan:
+  你还: 4897
+
+ni xun:
+  泥潭: 109
+
+ni ya:
+  尼亚: 1068
+  你呀: 426
+  疑讶: 0
+
+ni ya ge:
+  尼亚哥: 0
+
+ni ya mei:
+  尼亚美: 0
+
+ni yan:
+  泥岩: 0
+
+ni yang wei ji:
+  尼扬维齐: 0
+
+ni yang wei jian:
+  尼扬维齐: 0
+
+ni yang wei qi:
+  尼扬维齐: 0
+
+ni yang wei zhai:
+  尼扬维齐: 0
+
+ni yang wei zi:
+  尼扬维齐: 0
+
+ni yao:
+  你要: 4953
+
+ni ye:
+  你也: 4657
+
+ni yi:
+  疑义: 35
+  拟议: 10
+  疑意: 5
+
+ni yi jing:
+  你已经: 794
+
+ni yin:
+  泥潭: 109
+  拟音: 3
+
+ni yin shi:
+  拟音师: 0
+
+ni ying:
+  溺婴: 2
+
+ni ying cang xing:
+  匿影藏形: 1
+
+ni ying zang xing:
+  匿影藏形: 1
+
+ni you:
+  你有: 3392
+  你又: 1315
+
+ni yu:
+  泥污: 20
+  拟语: 3
+  拟于: 2
+
+ni yu bu lun:
+  拟于不伦: 0
+
+ni yu fou lun:
+  拟于不伦: 0
+
+ni yue:
+  你说: 7836
+
+ni yun:
+  疑云: 41
+
+ni yun nan xiao:
+  疑云难消: 0
+
+ni yun nuo xiao:
+  疑云难消: 0
+
+ni yun suan:
+  逆运算: 1
+
+ni zai:
+  你在: 4363
+
+ni zang:
+  匿藏: 9
+
+ni zao:
+  你早: 288
+
+ni ze:
+  逆贼: 24
+
+ni zei:
+  逆贼: 24
+
+ni zhao:
+  泥沼: 110
+  泥淖: 52
+
+ni zhen:
+  疑阵: 9
+
+ni zheng wo duo:
+  你争我夺: 16
+
+ni zhi:
+  拟制: 3
+
+ni zhu:
+  泥泞: 180
+
+ni zhuan:
+  逆转: 141
+  泥砖: 5
+
+ni zhuan lu:
+  逆转录: 6
+
+ni zhuan lu zi:
+  逆转录子: 0
+
+ni zhuan lv:
+  逆转录: 6
+
+ni zhuan lv zi:
+  逆转录子: 0
+
+ni zhuan mei:
+  逆转每: 0
+
+ni zhui wo gan:
+  你追我赶: 4
+
+ni zhui wo qian:
+  你追我赶: 4
+
+ni zhuo:
+  泥淖: 52
+
+ni zi:
+  妮子: 77
+  逆子: 26
+  呢子: 17
+  腻子: 6
+  泥滓: 0
+
+ni zi da yi:
+  呢子大衣: 6
+
+ni zi dai yi:
+  呢子大衣: 6
+
+ni zi ji:
+  你自己: 1991
+
+ni zi tai yi:
+  呢子大衣: 6
+
+ni zu ju ren:
+  泥足巨人: 0
+
+ni zui cong mo:
+  疑罪从无: 0
+
+ni zui cong wu:
+  疑罪从无: 0
+
+ni zui zong mo:
+  疑罪从无: 0
+
+ni zui zong wu:
+  疑罪从无: 0
+
+ni zuo:
+  拟作: 8
+
+nian:
+  年: 3780000000
+  念: 93700000
+  粘: 60400000
+  廿: 11100000
+
+nian ai:
+  年爱: 27
+
+nian bai:
+  念白: 13
+
+nian ban:
+  年版: 219
+
+nian bao:
+  年报: 485
+
+nian bi:
+  年费: 4
+
+nian biao:
+  年表: 39
+
+nian bin:
+  年份: 103
+
+nian bo:
+  念白: 13
+
+nian bu:
+  黏附: 14
+  粘附: 11
+
+nian bu chu liu:
+  蔫不出溜: 0
+
+nian bu fen zi:
+  粘附分子: 0
+
+nian bu ji er:
+  蔫不唧儿: 0
+
+nian cai:
+  年菜: 3
+
+nian chan:
+  年产: 65
+
+nian chan liang:
+  年产量: 12
+
+nian chan nai li:
+  年产能力: 0
+
+nian chan neng li:
+  年产能力: 0
+
+nian chan tai li:
+  年产能力: 0
+
+nian chan xiong li:
+  年产能力: 0
+
+nian chan zhi:
+  年产值: 5
+
+nian chang:
+  年长: 271
+
+nian chang de:
+  年长的: 90
+
+nian chang di:
+  年长的: 90
+
+nian cheng:
+  年成: 171
+  念成: 37
+
+nian chong:
+  黏虫: 0
+
+nian chou:
+  黏稠: 6
+
+nian chu:
+  年初: 683
+
+nian chu yi:
+  年初一: 32
+
+nian ci:
+  年次: 12
+
+nian ci zai ci:
+  念兹在兹: 0
+  念慈在兹: 0
+
+nian ci zai zi:
+  念兹在兹: 0
+  念慈在兹: 0
+
+nian cu:
+  年数: 27
+
+nian dai:
+  年代: 4482
+
+nian dan xing:
+  粘弹性: 1
+
+nian dao:
+  念叨: 181
+  念道: 113
+
+nian de:
+  年底: 723
+
+nian di:
+  年底: 723
+
+nian diao:
+  黏稠: 6
+
+nian dou gu xi:
+  年逾古稀: 5
+
+nian dou hua jia:
+  年逾花甲: 2
+
+nian du:
+  年度: 375
+  粘度: 1
+  黏度: 1
+  拈度: 0
+  捻度: 0
+
+nian du bao gao:
+  年度报告: 2
+
+nian du ji hua:
+  年度计划: 5
+
+nian du yu suan:
+  年度预算: 8
+
+nian duo:
+  年度: 375
+  粘度: 1
+  黏度: 1
+  拈度: 0
+  捻度: 0
+
+nian duo bao gao:
+  年度报告: 2
+
+nian duo ji hua:
+  年度计划: 5
+
+nian duo yu suan:
+  年度预算: 8
+
+nian er huai:
+  蔫儿坏: 0
+
+nian er pei:
+  蔫儿坏: 0
+
+nian er pi:
+  蔫儿坏: 0
+
+nian fan:
+  年饭: 25
+
+nian fang:
+  碾坊: 42
+
+nian fei:
+  年费: 4
+
+nian fen:
+  年份: 103
+  年分: 50
+
+nian feng:
+  年丰: 18
+  年俸: 7
+
+nian fo:
+  念佛: 86
+
+nian fou chu liu:
+  蔫不出溜: 0
+
+nian fou ji er:
+  蔫不唧儿: 0
+
+nian fu:
+  念佛: 86
+  黏附: 14
+  粘附: 11
+
+nian fu fen zi:
+  粘附分子: 0
+
+nian fu li jiang:
+  年富力强: 19
+
+nian fu li qiang:
+  年富力强: 19
+
+nian fu yi nian:
+  年复一年: 80
+
+nian gao:
+  年高: 111
+  年糕: 86
+
+nian gao de shao:
+  年高德劭: 2
+
+nian gao de xun:
+  年高德勋: 0
+
+nian gao wang chong:
+  年高望重: 0
+
+nian gao wang tong:
+  年高望重: 0
+
+nian gao wang zhong:
+  年高望重: 0
+
+nian ge:
+  粘合: 27
+  黏合: 1
+
+nian ge ban:
+  粘合斑: 0
+
+nian ge ji:
+  粘合剂: 6
+  黏合剂: 1
+
+nian gen:
+  年根: 19
+
+nian geng:
+  年庚: 4
+
+nian gu:
+  粘固: 0
+
+nian guan:
+  年关: 53
+
+nian guang:
+  年光: 40
+
+nian gui:
+  年会: 328
+
+nian guo:
+  年过: 516
+
+nian guo ban bai:
+  年过半百: 14
+
+nian guo ban bo:
+  年过半百: 14
+
+nian guo ban mo:
+  年过半百: 14
+
+nian guo hua jia:
+  年过花甲: 9
+
+nian hao:
+  年号: 32
+
+nian he:
+  粘合: 27
+  黏合: 1
+  粘和: 0
+
+nian he ban:
+  粘合斑: 0
+
+nian he ji:
+  粘合剂: 6
+  黏合剂: 1
+
+nian hou:
+  年后: 1887
+
+nian hu:
+  黏糊: 48
+
+nian hu hu:
+  粘乎乎: 32
+  蔫呼呼: 0
+
+nian hu xu:
+  蔫呼呼: 0
+
+nian hua:
+  年华: 725
+  年画: 29
+
+nian hua re cao:
+  拈花惹草: 12
+  粘花惹草: 1
+
+nian hua re zao:
+  拈花惹草: 12
+  粘花惹草: 1
+
+nian hua wei xiao:
+  拈花微笑: 2
+
+nian hui:
+  年会: 328
+  黏虫: 0
+
+nian huo:
+  年货: 25
+  粘和: 0
+
+nian ji:
+  年纪: 1906
+  年级: 1173
+  年祭: 19
+  粘结: 3
+  黏结: 3
+
+nian ji ban bai:
+  年近半百: 6
+
+nian ji ban bo:
+  年近半百: 6
+
+nian ji ban mo:
+  年近半百: 6
+
+nian ji hua jia:
+  年近花甲: 5
+
+nian jia:
+  年假: 23
+
+nian jian:
+  年间: 895
+  年鉴: 30
+  年检: 6
+
+nian jiao:
+  粘胶: 3
+  黏胶: 1
+
+nian jiao dan bai:
+  粘胶蛋白: 0
+
+nian jiao dan bo:
+  粘胶蛋白: 0
+
+nian jiao jian wei:
+  黏胶纤维: 0
+
+nian jiao qian wei:
+  黏胶纤维: 0
+
+nian jiao xian wei:
+  黏胶纤维: 0
+
+nian jie:
+  年节: 56
+  粘结: 3
+  黏结: 3
+
+nian jie lv:
+  年节律: 0
+
+nian jin:
+  年仅: 140
+  年金: 34
+  粘紧: 1
+
+nian jin ban bai:
+  年近半百: 6
+
+nian jin ban bo:
+  年近半百: 6
+
+nian jin ban mo:
+  年近半百: 6
+
+nian jin hua jia:
+  年近花甲: 5
+
+nian jing:
+  年青: 521
+  念经: 138
+  年景: 27
+  念青: 4
+
+nian jing hua:
+  年青化: 2
+
+nian jing ren:
+  年青人: 145
+
+nian jiu:
+  念旧: 26
+
+nian jiu er:
+  拈阄儿: 0
+
+nian jiu shi xiu:
+  年久失修: 21
+
+nian ju:
+  年租: 15
+
+nian jun:
+  年均: 55
+  捻军: 2
+
+nian kan:
+  年刊: 10
+
+nian kuai:
+  年会: 328
+
+nian lai:
+  年来: 3899
+
+nian lao:
+  年老: 396
+
+nian lao ben cui:
+  年老体衰: 7
+
+nian lao ben ruo:
+  年老体弱: 11
+
+nian lao ben shuai:
+  年老体衰: 7
+
+nian lao ben suo:
+  年老体衰: 7
+
+nian lao de:
+  年老的: 76
+
+nian lao di:
+  年老的: 76
+
+nian lao se cui:
+  年老色衰: 9
+
+nian lao se shuai:
+  年老色衰: 9
+
+nian lao se suo:
+  年老色衰: 9
+
+nian lao shai cui:
+  年老色衰: 9
+
+nian lao shai shuai:
+  年老色衰: 9
+
+nian lao shai suo:
+  年老色衰: 9
+
+nian lao ti cui:
+  年老体衰: 7
+
+nian lao ti ruo:
+  年老体弱: 11
+
+nian lao ti shuai:
+  年老体衰: 7
+
+nian lao ti suo:
+  年老体衰: 7
+
+nian li:
+  年历: 141
+  年利: 25
+  粘粒: 0
+
+nian li run:
+  年利润: 3
+
+nian lian:
+  粘连: 7
+
+nian liang:
+  拈量: 1
+
+nian ling:
+  年龄: 1902
+
+nian ling ji gou:
+  年龄结构: 5
+
+nian ling jie gou:
+  年龄结构: 5
+
+nian ling te zheng:
+  年龄特征: 1
+
+nian ling zu:
+  年龄组: 4
+
+nian lun:
+  年轮: 55
+
+nian mai:
+  年迈: 102
+
+nian mai ben ruo:
+  年迈体弱: 2
+
+nian mai ti ruo:
+  年迈体弱: 2
+
+nian man:
+  年满: 36
+
+nian mao:
+  年貌: 7
+
+nian men:
+  年满: 36
+
+nian mi:
+  碾米: 9
+  黏米: 0
+
+nian mo:
+  年末: 140
+  粘膜: 13
+  黏膜: 8
+  碾磨: 4
+
+nian mo mian yi:
+  粘膜免疫: 0
+
+nian mo tan:
+  黏膜炎: 6
+  粘膜炎: 0
+
+nian mo yan:
+  黏膜炎: 6
+  粘膜炎: 0
+
+nian nei:
+  年内: 684
+
+nian nian:
+  年年: 567
+  念念: 321
+
+nian nian bu wang:
+  念念不忘: 128
+
+nian nian fou wang:
+  念念不忘: 128
+
+nian nian ru ci:
+  年年如此: 3
+
+nian nian you ci:
+  念念有词: 102
+
+nian nian you xu:
+  年年有余: 1
+
+nian nian you yu:
+  年年有余: 1
+
+nian pi dai gu:
+  粘皮带骨: 0
+
+nian piao:
+  年票: 0
+
+nian ping jun:
+  年平均: 46
+
+nian ping yun:
+  年平均: 46
+
+nian pou:
+  黏附: 14
+  粘附: 11
+
+nian pou fen zi:
+  粘附分子: 0
+
+nian pu:
+  年谱: 19
+
+nian qi:
+  念起: 145
+
+nian qian:
+  年前: 4910
+
+nian qing:
+  年轻: 8344
+  年青: 521
+  念青: 4
+
+nian qing biao liang:
+  年轻漂亮: 46
+
+nian qing de:
+  年轻的: 1865
+
+nian qing di:
+  年轻的: 1865
+
+nian qing fu fu:
+  年轻夫妇: 20
+
+nian qing fu qi:
+  年轻夫妻: 6
+
+nian qing gan bu:
+  年轻干部: 45
+
+nian qing gan pou:
+  年轻干部: 45
+
+nian qing han bu:
+  年轻干部: 45
+
+nian qing han pou:
+  年轻干部: 45
+
+nian qing hua:
+  年轻化: 55
+  年青化: 2
+
+nian qing li zhuang:
+  年轻力壮: 34
+
+nian qing mao mei:
+  年轻貌美: 39
+
+nian qing mei mao:
+  年轻美貌: 14
+
+nian qing nv lang:
+  年轻女郎: 7
+
+nian qing pa chong:
+  拈轻怕重: 1
+
+nian qing pa tong:
+  拈轻怕重: 1
+
+nian qing pa zhong:
+  拈轻怕重: 1
+
+nian qing piao liang:
+  年轻漂亮: 46
+
+nian qing qi cheng:
+  年轻气盛: 36
+
+nian qing qi sheng:
+  年轻气盛: 36
+
+nian qing ren:
+  年轻人: 2152
+  年青人: 145
+
+nian qing ru lang:
+  年轻女郎: 7
+
+nian qing shi:
+  年轻是: 10
+
+nian qing yi dai:
+  年轻一代: 65
+
+nian qing you wei:
+  年轻有为: 30
+
+nian shang qu:
+  粘上去: 7
+
+nian shao:
+  年少: 394
+
+nian shao ma bo:
+  年溲马勃: 0
+
+nian shao qi cheng:
+  年少气盛: 14
+
+nian shao qi sheng:
+  年少气盛: 14
+
+nian shen:
+  年审: 5
+
+nian shen mi jiu:
+  年深日久: 11
+
+nian shen ri jiu:
+  年深日久: 11
+
+nian shen yue jiu:
+  年深月久: 7
+
+nian shi:
+  年时: 1338
+  年事: 62
+  粘液: 29
+  念诗: 26
+  黏液: 13
+
+nian shi yi gao:
+  年事已高: 28
+
+nian shou ru:
+  年收入: 52
+
+nian shu:
+  念书: 509
+  年数: 27
+
+nian shuo:
+  年数: 27
+
+nian si ben:
+  粘丝体: 0
+
+nian si ti:
+  粘丝体: 0
+
+nian song:
+  念诵: 33
+
+nian sou ma bo:
+  年溲马勃: 0
+
+nian sui:
+  年岁: 184
+  碾碎: 28
+
+nian suo:
+  年所: 144
+
+nian tan xing:
+  粘弹性: 1
+
+nian tao:
+  念叨: 181
+
+nian tiao:
+  黏稠: 6
+
+nian tie:
+  粘贴: 56
+
+nian tou:
+  念头: 1464
+  年头: 588
+
+nian tou da nao:
+  蔫头耷脑: 7
+
+nian tou er:
+  年头儿: 31
+
+nian tou zhe nao:
+  蔫头耷脑: 7
+
+nian tu:
+  粘土: 36
+  黏土: 17
+
+nian tuo:
+  碾砣: 0
+
+nian wan:
+  年关: 53
+
+nian wei:
+  年尾: 8
+
+nian wen:
+  年限: 30
+
+nian wu:
+  念物: 31
+
+nian xi:
+  年息: 6
+  念惜: 0
+
+nian xia:
+  年下: 276
+  年假: 23
+
+nian xian:
+  年限: 30
+
+nian xiao:
+  粘胶: 3
+  黏胶: 1
+  年宵: 0
+
+nian xiao dan bai:
+  粘胶蛋白: 0
+
+nian xiao dan bo:
+  粘胶蛋白: 0
+
+nian xiao jian wei:
+  黏胶纤维: 0
+
+nian xiao qian wei:
+  黏胶纤维: 0
+
+nian xiao shou e:
+  年销售额: 8
+
+nian xiao xian wei:
+  黏胶纤维: 0
+
+nian xin:
+  年薪: 93
+
+nian xing:
+  粘性: 87
+  黏性: 17
+
+nian xiong:
+  年兄: 35
+
+nian xu hu:
+  蔫呼呼: 0
+
+nian xu xu:
+  蔫呼呼: 0
+
+nian ya:
+  碾压: 8
+
+nian yao:
+  年幼: 181
+
+nian yao mo zhi:
+  年幼无知: 20
+
+nian yao wu zhi:
+  年幼无知: 20
+
+nian ye:
+  年夜: 69
+  粘液: 29
+  黏液: 13
+
+nian ye fan:
+  年夜饭: 37
+
+nian yi:
+  粘液: 29
+  黏液: 13
+  年尾: 8
+
+nian ying:
+  年景: 27
+
+nian you:
+  年幼: 181
+
+nian you mo zhi:
+  年幼无知: 20
+
+nian you wu zhi:
+  年幼无知: 20
+
+nian yu:
+  鲇鱼: 22
+  鲶鱼: 11
+
+nian yu gu xi:
+  年逾古稀: 5
+
+nian yu hua jia:
+  年逾花甲: 2
+
+nian yu shang zhu:
+  鲇鱼上竹: 0
+
+nian yuan:
+  年原: 12
+
+nian yue:
+  年月: 287
+  念曰: 3
+
+nian yue mi:
+  年月日: 53
+
+nian yue mi shi:
+  年月日时: 8
+
+nian yue ri:
+  年月日: 53
+
+nian yue ri shi:
+  年月日时: 8
+
+nian yun:
+  年均: 55
+
+nian zeng chang lv:
+  年增长率: 10
+
+nian zeng chang lve:
+  年增长率: 10
+
+nian zeng chang shuai:
+  年增长率: 10
+
+nian zeng zhang lv:
+  年增长率: 10
+
+nian zeng zhang lve:
+  年增长率: 10
+
+nian zeng zhang shuai:
+  年增长率: 10
+
+nian zhai:
+  年祭: 19
+
+nian zhang:
+  年长: 271
+
+nian zhang de:
+  年长的: 90
+
+nian zhang di:
+  年长的: 90
+
+nian zhao:
+  粘着: 64
+  黏着: 7
+
+nian zhao li:
+  黏着力: 0
+
+nian zhe:
+  粘着: 64
+  黏着: 7
+
+nian zhe li:
+  黏着力: 0
+
+nian zhi:
+  粘质: 0
+
+nian zhong:
+  年中: 1183
+  年终: 77
+
+nian zhong jiang:
+  年终奖: 8
+
+nian zhong kao ping:
+  年终考评: 0
+
+nian zhong zong ji:
+  年终总结: 3
+
+nian zhong zong jie:
+  年终总结: 3
+
+nian zhou:
+  念咒: 39
+
+nian zhu:
+  念珠: 33
+
+nian zhu jun:
+  念珠菌: 0
+
+nian zhuan:
+  辗转: 285
+  捻转: 0
+
+nian zhuan bu an:
+  辗转不安: 2
+
+nian zhuan bu mian:
+  辗转不眠: 2
+
+nian zhuan bu min:
+  辗转不眠: 2
+
+nian zhuan bu xie:
+  捻转补泻: 0
+
+nian zhuan fan ce:
+  辗转反侧: 80
+
+nian zhuan fan ze:
+  辗转反侧: 80
+
+nian zhuan fou an:
+  辗转不安: 2
+
+nian zhuan fou mian:
+  辗转不眠: 2
+
+nian zhuan fou min:
+  辗转不眠: 2
+
+nian zhuan liu chuan:
+  辗转流传: 3
+
+nian zhuan liu zhuan:
+  辗转流传: 3
+
+nian zhuo:
+  粘着: 64
+  黏着: 7
+
+nian zhuo li:
+  黏着力: 0
+
+nian zi:
+  碾子: 17
+
+nian zi zai ci:
+  念兹在兹: 0
+
+nian zi zai zi:
+  念兹在兹: 0
+
+nian zong chan:
+  年总产: 3
+
+nian zou:
+  撵走: 54
+
+nian zu:
+  年租: 15
+
+nian zun:
+  年尊: 1
+
+niang:
+  娘: 86000000
+  嬢: 13900000
+  酿: 13500000
+
+niang cao:
+  酿造: 72
+
+niang cao xue:
+  酿造学: 0
+
+niang cheng:
+  酿成: 122
+
+niang er:
+  娘儿: 222
+
+niang er men:
+  娘儿们: 136
+
+niang gu:
+  娘家: 372
+
+niang jia:
+  娘家: 372
+
+niang jie:
+  娘家: 372
+
+niang jiu:
+  酿酒: 52
+  娘舅: 19
+  娘酒: 0
+
+niang lao zi:
+  娘老子: 10
+
+niang mi:
+  酿蜜: 1
+
+niang niang:
+  娘娘: 509
+
+niang niang kong:
+  娘娘腔: 24
+
+niang niang qiang:
+  娘娘腔: 24
+
+niang qin:
+  娘亲: 39
+
+niang qing:
+  娘亲: 39
+
+niang tai:
+  娘胎: 34
+
+niang xin:
+  娘亲: 39
+
+niang yi:
+  娘姨: 21
+
+niang zao:
+  酿造: 72
+
+niang zao xue:
+  酿造学: 0
+
+niang zi:
+  娘子: 1405
+
+niang zi jun:
+  娘子军: 23
+
+niao:
+  鸟: 111000000
+  鳥: 47400000
+  尿: 29300000
+
+niao ai:
+  溺爱: 54
+
+niao an suan:
+  鸟氨酸: 0
+
+niao bao:
+  尿脬: 2
+
+niao beng zheng:
+  尿崩症: 0
+
+niao bi:
+  尿闭: 0
+
+niao bin:
+  尿频: 3
+
+niao bu:
+  尿布: 84
+
+niao bu lan:
+  尿卟啉: 0
+
+niao bu lan yuan:
+  尿卟啉原: 0
+
+niao bu lin:
+  尿卟啉: 0
+
+niao bu lin yuan:
+  尿卟啉原: 0
+
+niao chang gui:
+  尿常规: 0
+
+niao chao:
+  鸟巢: 24
+  鸟巣: 0
+
+niao cheng:
+  鸟枪: 40
+
+niao cheng fa:
+  鸟枪法: 12
+
+niao cheng huan bao:
+  鸟枪换炮: 9
+
+niao cheng huan pao:
+  鸟枪换炮: 9
+
+niao chi su:
+  尿赤素: 0
+
+niao chuang:
+  尿床: 41
+
+niao da su:
+  尿胆素: 0
+
+niao da su yuan:
+  尿胆素原: 0
+
+niao dai zheng:
+  尿毒症: 11
+
+niao dan:
+  鸟蛋: 30
+
+niao dan su:
+  尿胆素: 0
+
+niao dan su yuan:
+  尿胆素原: 0
+
+niao dao:
+  尿道: 18
+
+niao dao gan ran:
+  尿道感染: 0
+
+niao dao tan:
+  尿道炎: 1
+
+niao dao yan:
+  尿道炎: 1
+
+niao du zheng:
+  尿毒症: 11
+
+niao e:
+  鸟蛤: 0
+
+niao er:
+  鸟儿: 681
+
+niao fen:
+  鸟粪: 36
+
+niao gan dan bai:
+  鸟苷蛋白: 0
+
+niao gan dan bo:
+  鸟苷蛋白: 0
+
+niao gan suan:
+  尿苷酸: 0
+
+niao gang:
+  鸟纲: 1
+
+niao ge:
+  鸟蛤: 0
+
+niao guan:
+  鸟冠: 0
+
+niao ha:
+  鸟蛤: 0
+
+niao hai:
+  鸟害: 0
+
+niao he:
+  鸟害: 0
+
+niao hu:
+  尿壶: 7
+
+niao huang su:
+  尿黄素: 0
+
+niao ji mei:
+  尿激酶: 1
+
+niao ji mei yuan:
+  尿激酶原: 0
+
+niao jiao:
+  鸟叫: 83
+
+niao jiao mei:
+  尿激酶: 1
+
+niao jiao mei yuan:
+  尿激酶原: 0
+
+niao jin gong cang:
+  鸟尽弓藏: 9
+
+niao jin gong zang:
+  鸟尽弓藏: 9
+
+niao kan:
+  鸟瞰: 33
+
+niao kan suan mei:
+  尿刊酸酶: 0
+
+niao lei:
+  鸟类: 122
+
+niao li:
+  鸟类: 122
+
+niao liang:
+  尿量: 1
+
+niao long:
+  鸟笼: 87
+
+niao lu gan ran:
+  尿路感染: 0
+
+niao luo gan ran:
+  尿路感染: 0
+
+niao mei:
+  脲酶: 0
+  鸟媒: 0
+
+niao ming:
+  鸟鸣: 89
+
+niao na:
+  袅娜: 30
+
+niao nan fei:
+  鸟难飞: 0
+
+niao nang su:
+  尿囊素: 0
+
+niao nang suan:
+  尿囊酸: 0
+
+niao niao:
+  袅袅: 205
+
+niao niao ting ting:
+  袅袅婷婷: 15
+
+niao nuo:
+  袅娜: 30
+
+niao nuo fei:
+  鸟难飞: 0
+
+niao pan:
+  尿片: 2
+
+niao pao:
+  尿泡: 18
+  尿脬: 2
+
+niao pen:
+  尿盆: 46
+
+niao pian:
+  尿片: 2
+
+niao piao ling mei:
+  鸟嘌呤酶: 0
+
+niao pin:
+  尿频: 3
+
+niao qi:
+  鸟气: 13
+
+niao qiang:
+  鸟枪: 40
+
+niao qiang fa:
+  鸟枪法: 12
+
+niao qiang huan bao:
+  鸟枪换炮: 9
+
+niao qiang huan pao:
+  鸟枪换炮: 9
+
+niao qiao:
+  鸟雀: 29
+
+niao qiao dan bai:
+  尿桥蛋白: 0
+
+niao qiao dan bo:
+  尿桥蛋白: 0
+
+niao qiong ze zhou:
+  鸟穷则啄: 0
+
+niao qiong ze zhuo:
+  鸟穷则啄: 0
+
+niao que:
+  鸟雀: 29
+
+niao qun:
+  鸟群: 52
+
+niao rao:
+  袅绕: 7
+
+niao ren:
+  鸟人: 37
+
+niao san:
+  鸟粪: 36
+  鸟散: 0
+
+niao se su:
+  尿色素: 0
+
+niao se su yuan:
+  尿色素原: 0
+
+niao shai su:
+  尿色素: 0
+
+niao shai su yuan:
+  尿色素原: 0
+
+niao sheng:
+  鸟声: 22
+
+niao shi:
+  尿液: 16
+
+niao shou:
+  鸟兽: 78
+
+niao shou san:
+  鸟兽散: 35
+
+niao shu zhang tai:
+  尿舒张肽: 0
+
+niao shui:
+  溺水: 99
+
+niao si:
+  溺死: 69
+
+niao su:
+  尿素: 17
+
+niao su sheng cheng:
+  尿素生成: 0
+
+niao su yuan ben:
+  尿素原体: 0
+
+niao su yuan ti:
+  尿素原体: 0
+
+niao suan:
+  尿酸: 5
+
+niao suan mei:
+  尿酸酶: 0
+
+niao tan su:
+  尿胆素: 0
+
+niao tan su yuan:
+  尿胆素原: 0
+
+niao tang:
+  尿糖: 8
+
+niao tong:
+  尿桶: 29
+
+niao wo:
+  鸟窝: 32
+
+niao ye:
+  尿液: 16
+
+niao yi:
+  尿液: 16
+  鸟翼: 6
+
+niao yi wei su:
+  尿抑胃素: 0
+
+niao ying:
+  溺婴: 2
+
+niao yu:
+  鸟语: 62
+
+niao yu hua xiang:
+  鸟语花香: 25
+
+niao yu zhang tai:
+  尿舒张肽: 0
+
+niao zhuo:
+  尿浊: 0
+
+niao zui:
+  鸟嘴: 11
+
+nie:
+  捏: 23900000
+
+nie ba:
+  泥巴: 179
+
+nie ba ku:
+  泥巴库: 0
+
+nie bei sa:
+  泥菩萨: 17
+
+nie bi:
+  泥肥: 0
+
+nie bo gou hun:
+  摄魄钩魂: 0
+
+nie bo sa:
+  泥菩萨: 17
+
+nie bu sa:
+  泥菩萨: 17
+
+nie cao:
+  捏造: 165
+
+nie cao shi shi:
+  捏造事实: 7
+
+nie cao zhe:
+  捏造者: 1
+
+nie cao zhu:
+  捏造者: 1
+
+nie cao zui ming:
+  捏造罪名: 2
+
+nie cheng:
+  泥城: 1
+
+nie chi:
+  啮齿: 9
+
+nie chong:
+  孽种: 18
+
+nie chuo:
+  泥淖: 52
+
+nie dan:
+  泥潭: 109
+
+nie dan liu:
+  泥石流: 18
+
+nie dian:
+  摄电: 9
+
+nie du:
+  捻度: 0
+
+nie duo:
+  捻度: 0
+
+nie duo fo da:
+  泥多佛大: 0
+
+nie duo fo dai:
+  泥多佛大: 0
+
+nie duo fo tai:
+  泥多佛大: 0
+
+nie duo fu da:
+  泥多佛大: 0
+
+nie duo fu dai:
+  泥多佛大: 0
+
+nie duo fu tai:
+  泥多佛大: 0
+
+nie er bu zi:
+  涅而不缁: 2
+
+nie er fou zi:
+  涅而不缁: 2
+
+nie fan bu zi:
+  泥蟠不滓: 0
+
+nie fan fou zi:
+  泥蟠不滓: 0
+
+nie fei:
+  泥肥: 0
+
+nie ge:
+  啮合: 4
+  捏合: 3
+  镍铬: 3
+
+nie gen:
+  孽根: 2
+
+nie gong:
+  泥工: 4
+
+nie gou:
+  泥垢: 14
+
+nie gu:
+  泥古: 8
+  颞骨: 0
+
+nie gu bu hua:
+  泥古不化: 4
+
+nie gu fou hua:
+  泥古不化: 4
+
+nie he:
+  啮合: 4
+  捏合: 3
+
+nie hu xian:
+  摄护腺: 0
+
+nie hu xian tan:
+  摄护腺炎: 0
+
+nie hu xian yan:
+  摄护腺炎: 0
+
+nie huai:
+  捏坏: 1
+
+nie hui:
+  泥灰: 7
+
+nie hui yan:
+  泥灰岩: 1
+
+nie ji:
+  捏积: 0
+
+nie jiang:
+  泥浆: 82
+  泥桨: 2
+
+nie jin:
+  泥金: 22
+
+nie jing:
+  摄氏: 151
+
+nie jing du:
+  摄氏度: 99
+
+nie jing duo:
+  摄氏度: 99
+
+nie ju:
+  蹑足: 19
+
+nie ju er hang:
+  蹑足而行: 0
+
+nie ju er heng:
+  蹑足而行: 0
+
+nie ju er xing:
+  蹑足而行: 0
+
+nie ju ji jian:
+  蹑足其间: 0
+
+nie ju ju ren:
+  泥足巨人: 0
+
+nie ju neng hang:
+  蹑足而行: 0
+
+nie ju neng heng:
+  蹑足而行: 0
+
+nie ju neng xing:
+  蹑足而行: 0
+
+nie ju qi jian:
+  蹑足其间: 0
+
+nie ju qian zong:
+  蹑足潜踪: 3
+
+nie jun:
+  捻军: 2
+
+nie keng:
+  泥坑: 31
+
+nie kong na diao:
+  捏腔拿调: 0
+
+nie kong na tiao:
+  捏腔拿调: 0
+
+nie kong na zhou:
+  捏腔拿调: 0
+
+nie kuai:
+  泥块: 25
+
+nie la mu:
+  聂拉木: 3
+
+nie la mu xian:
+  聂拉木县: 0
+
+nie la mu xuan:
+  聂拉木县: 0
+
+nie li:
+  摄理: 0
+
+nie liu:
+  泥流: 3
+
+nie lu:
+  摄录: 2
+
+nie luo:
+  镍铬: 3
+
+nie lv:
+  摄录: 2
+
+nie mei:
+  泥煤: 3
+
+nie nao:
+  泥淖: 52
+
+nie neng bu zi:
+  涅而不缁: 2
+
+nie neng fou zi:
+  涅而不缁: 2
+
+nie ning:
+  泥泞: 180
+
+nie niu ru hai:
+  泥牛入海: 11
+
+nie pan:
+  涅磐: 159
+  涅槃: 32
+
+nie pan bu zi:
+  泥蟠不滓: 0
+
+nie pan fou zi:
+  泥蟠不滓: 0
+
+nie pei:
+  捏坏: 1
+
+nie pen ji:
+  泥盆纪: 3
+
+nie pi:
+  捏坏: 1
+
+nie po gou hun:
+  摄魄钩魂: 0
+
+nie pu sa:
+  泥菩萨: 17
+
+nie pu yi:
+  摄谱仪: 3
+
+nie qi:
+  捏起: 30
+
+nie qiang na diao:
+  捏腔拿调: 0
+
+nie qiang na tiao:
+  捏腔拿调: 0
+
+nie qiang na zhou:
+  捏腔拿调: 0
+
+nie qiu:
+  泥鳅: 72
+
+nie qu:
+  摄取: 31
+
+nie ren:
+  泥人: 23
+
+nie ren hun bo:
+  摄人魂魄: 3
+
+nie ren hun po:
+  摄人魂魄: 3
+
+nie ren hun tuo:
+  摄人魂魄: 3
+
+nie rong:
+  聂荣: 104
+
+nie rong xian:
+  聂荣县: 0
+
+nie rong xuan:
+  聂荣县: 0
+
+nie rou:
+  捏揉: 1
+
+nie ru:
+  嗫嚅: 160
+  摄入: 38
+  颞颥: 3
+
+nie sha:
+  泥沙: 238
+
+nie sha ju xia:
+  泥沙俱下: 13
+
+nie sheng:
+  摄生: 8
+
+nie shi:
+  摄氏: 151
+  摄食: 0
+
+nie shi du:
+  摄氏度: 99
+
+nie shi duo:
+  摄氏度: 99
+
+nie shi liu:
+  泥石流: 18
+
+nie shou nie jiao:
+  蹑手蹑脚: 141
+  捏手捏脚: 0
+
+nie shou nie jue:
+  蹑手蹑脚: 141
+  捏手捏脚: 0
+
+nie shui:
+  泥水: 148
+
+nie shui jiang:
+  泥水匠: 26
+
+nie si:
+  摄食: 0
+
+nie su:
+  泥塑: 131
+
+nie su mu diao:
+  泥塑木雕: 81
+
+nie sui:
+  捏碎: 17
+
+nie suo:
+  泥沙: 238
+
+nie suo ju xia:
+  泥沙俱下: 13
+
+nie tan:
+  泥潭: 109
+  泥炭: 18
+
+nie tang:
+  泥塘: 26
+
+nie tu:
+  泥土: 579
+
+nie tuan:
+  泥砖: 5
+
+nie tui zi:
+  泥腿子: 4
+
+nie tuo:
+  泥砖: 5
+
+nie tuo gou hun:
+  摄魄钩魂: 0
+
+nie wa:
+  泥污: 20
+
+nie wa jiang:
+  泥瓦匠: 20
+  泥瓦浆: 0
+
+nie wan:
+  泥丸: 7
+
+nie wei shan shi:
+  摄威擅势: 0
+
+nie wu:
+  泥污: 20
+
+nie xia:
+  乜斜: 25
+
+nie xiang:
+  摄像: 175
+
+nie xiang ji:
+  摄像机: 112
+  摄相机: 0
+
+nie xiang tou:
+  摄像头: 12
+
+nie xie:
+  乜斜: 25
+
+nie xun:
+  泥潭: 109
+
+nie yan:
+  泥岩: 0
+
+nie ye:
+  乜斜: 25
+
+nie yi:
+  摄食: 0
+
+nie yi ba gan:
+  捏一把汗: 14
+
+nie yi ba han:
+  捏一把汗: 14
+
+nie yin:
+  泥潭: 109
+
+nie ying:
+  摄影: 580
+
+nie ying ji:
+  摄影机: 90
+
+nie ying ji zhe:
+  摄影记者: 31
+
+nie ying ji zhu:
+  摄影记者: 31
+
+nie ying peng:
+  摄影棚: 17
+
+nie ying shi:
+  摄影师: 139
+  摄影室: 5
+
+nie ying yi shu:
+  摄影艺术: 3
+
+nie ying yi zhu:
+  摄影艺术: 3
+
+nie ying zhan lan:
+  摄影展览: 0
+
+nie yu:
+  泥污: 20
+
+nie yuan:
+  孽怨: 0
+  聂远: 0
+
+nie zao:
+  捏造: 165
+
+nie zao shi shi:
+  捏造事实: 7
+
+nie zao zhe:
+  捏造者: 1
+
+nie zao zhu:
+  捏造者: 1
+
+nie zao zui ming:
+  捏造罪名: 2
+
+nie zhai:
+  孽债: 8
+
+nie zhang:
+  孽障: 21
+
+nie zhao:
+  泥沼: 110
+  泥淖: 52
+
+nie zheng:
+  摄政: 112
+
+nie zheng wang:
+  摄政王: 89
+
+nie zheng yu:
+  摄政王: 89
+
+nie zhi:
+  摄氏: 151
+  摄制: 49
+
+nie zhi du:
+  摄氏度: 99
+
+nie zhi duo:
+  摄氏度: 99
+
+nie zhi ji hua:
+  摄制计划: 0
+
+nie zhi zu:
+  摄制组: 11
+
+nie zhong:
+  孽种: 18
+
+nie zhu:
+  泥泞: 180
+  捏住: 132
+
+nie zhuan:
+  泥砖: 5
+  捻转: 0
+
+nie zhuan bu xie:
+  捻转补泻: 0
+
+nie zhuo:
+  泥淖: 52
+
+nie zi:
+  镊子: 17
+  泥滓: 0
+
+nie zong:
+  蹑踪: 0
+
+nie zu:
+  蹑足: 19
+
+nie zu er hang:
+  蹑足而行: 0
+
+nie zu er heng:
+  蹑足而行: 0
+
+nie zu er xing:
+  蹑足而行: 0
+
+nie zu ji jian:
+  蹑足其间: 0
+
+nie zu ju ren:
+  泥足巨人: 0
+
+nie zu neng hang:
+  蹑足而行: 0
+
+nie zu neng heng:
+  蹑足而行: 0
+
+nie zu neng xing:
+  蹑足而行: 0
+
+nie zu qi jian:
+  蹑足其间: 0
+
+nie zu qian zong:
+  蹑足潜踪: 3
+
+nin:
+  您: 3090000000
+
+nin bu:
+  您不: 521
+
+nin de:
+  您的: 2164
+
+nin di:
+  您的: 2164
+
+nin fou:
+  您不: 521
+
+nin gu:
+  您家: 21
+
+nin hao:
+  您好: 184
+
+nin jia:
+  您家: 21
+
+nin jiang:
+  您将: 123
+
+nin jie:
+  您家: 21
+
+nin ke:
+  您可: 739
+
+nin lao:
+  您老: 329
+
+nin men:
+  您们: 75
+
+nin men de:
+  您们的: 16
+
+nin men di:
+  您们的: 16
+
+nin men hao:
+  您们好: 2
+
+nin nai:
+  您能: 196
+
+nin neng:
+  您能: 196
+
+nin qiang:
+  您将: 123
+
+nin qiao:
+  您瞧: 109
+
+nin rang:
+  您让: 26
+
+nin shi:
+  您是: 692
+
+nin shui:
+  您说: 434
+
+nin shuo:
+  您说: 434
+
+nin tai:
+  您能: 196
+
+nin tuo:
+  您说: 434
+
+nin xiang:
+  您想: 260
+
+nin xiong:
+  您能: 196
+
+nin ye:
+  您也: 250
+
+nin yue:
+  您说: 434
+
+nin zao:
+  您早: 15
+
+ning:
+  宁: 90900000
+  凝: 29700000
+  柠: 14300000
+  寧: 13600000
+
+ning an:
+  疑案: 20
+  宁安: 7
+
+ning an xian:
+  宁安县: 2
+
+ning an xuan:
+  宁安县: 2
+
+ning ao:
+  冰棍: 112
+
+ning ao er:
+  冰棍儿: 4
+
+ning ba:
+  泥巴: 179
+
+ning ba ku:
+  泥巴库: 0
+
+ning bang:
+  冰棒: 10
+
+ning bao:
+  冰雹: 77
+
+ning bei:
+  宁波: 101
+  冰排: 5
+  攘臂: 1
+
+ning bei er qi:
+  攘臂而起: 0
+
+ning bei neng qi:
+  攘臂而起: 0
+
+ning bei sa:
+  泥菩萨: 17
+
+ning bei shi:
+  宁波市: 15
+
+ning bi:
+  宁波: 101
+  攘臂: 1
+  泥肥: 0
+
+ning bi er qi:
+  攘臂而起: 0
+
+ning bi neng qi:
+  攘臂而起: 0
+
+ning bi shi:
+  宁波市: 15
+
+ning bing:
+  疑兵: 7
+
+ning bo:
+  宁波: 101
+  冰雹: 77
+
+ning bo sa:
+  泥菩萨: 17
+
+ning bo shi:
+  宁波市: 15
+
+ning bu sa:
+  泥菩萨: 17
+
+ning ceng:
+  冰层: 50
+
+ning cha:
+  冰茶: 7
+
+ning chang:
+  冰场: 25
+
+ning chen:
+  佞臣: 20
+
+ning cheng:
+  凝成: 64
+  宁城: 17
+  泥城: 1
+
+ning cheng xian:
+  宁城县: 0
+
+ning cheng xuan:
+  宁城县: 0
+
+ning chong:
+  凝重: 202
+
+ning chu:
+  攘除: 0
+
+ning chuan:
+  冰川: 118
+
+ning chuan dai:
+  冰川带: 0
+
+ning chuan ji:
+  冰川期: 8
+
+ning chuan qi:
+  冰川期: 8
+
+ning chuo:
+  泥淖: 52
+
+ning cu suan:
+  冰醋酸: 1
+
+ning cuan:
+  冰镩: 1
+
+ning dai:
+  冰毒: 63
+  冰袋: 5
+
+ning dan:
+  泥潭: 109
+
+ning dan liu:
+  泥石流: 18
+
+ning dao:
+  冰岛: 28
+  冰刀: 10
+
+ning dao ke lang:
+  冰岛克朗: 0
+
+ning dao ren:
+  冰岛人: 3
+
+ning dao wa:
+  冰刀鞋: 0
+
+ning dao xie:
+  冰刀鞋: 0
+
+ning dao yu:
+  冰岛语: 2
+
+ning de:
+  宁德: 2
+
+ning de shi:
+  宁德市: 0
+
+ning deng:
+  冰灯: 0
+
+ning dian:
+  疑点: 127
+  冰点: 36
+
+ning dian chong chong:
+  疑点重重: 6
+
+ning dian chong tong:
+  疑点重重: 6
+
+ning dian chong zhong:
+  疑点重重: 6
+
+ning dian tong chong:
+  疑点重重: 6
+
+ning dian tong tong:
+  疑点重重: 6
+
+ning dian tong zhong:
+  疑点重重: 6
+
+ning dian zhong chong:
+  疑点重重: 6
+
+ning dian zhong tong:
+  疑点重重: 6
+
+ning dian zhong zhong:
+  疑点重重: 6
+
+ning diao:
+  冰雕: 15
+
+ning dong:
+  冰冻: 113
+
+ning dong san che:
+  冰冻三尺: 5
+
+ning dong san chi:
+  冰冻三尺: 5
+
+ning dong shi ke:
+  冰冻蚀刻: 0
+
+ning dou:
+  疑窦: 31
+  宁都: 19
+
+ning dou cong sheng:
+  疑窦丛生: 4
+
+ning du:
+  冰毒: 63
+  宁都: 19
+
+ning duan:
+  疑端: 1
+
+ning duo:
+  攘夺: 0
+
+ning duo fo da:
+  泥多佛大: 0
+
+ning duo fo dai:
+  泥多佛大: 0
+
+ning duo fo tai:
+  泥多佛大: 0
+
+ning duo fu da:
+  泥多佛大: 0
+
+ning duo fu dai:
+  泥多佛大: 0
+
+ning duo fu tai:
+  泥多佛大: 0
+
+ning fan:
+  疑犯: 215
+
+ning fan bu zi:
+  泥蟠不滓: 0
+
+ning fan fou zi:
+  泥蟠不滓: 0
+
+ning fei:
+  泥肥: 0
+
+ning feng:
+  冰封: 57
+  冰峰: 2
+
+ning gai:
+  冰盖: 5
+
+ning gai qi:
+  凝汽器: 0
+
+ning gang:
+  宁冈: 7
+
+ning gao:
+  冰糕: 9
+
+ning ge:
+  冰盖: 5
+
+ning gong:
+  泥工: 4
+
+ning gou:
+  泥垢: 14
+
+ning gu:
+  凝固: 343
+  泥古: 8
+
+ning gu bu hua:
+  泥古不化: 4
+
+ning gu dian:
+  凝固点: 10
+
+ning gu fou hua:
+  泥古不化: 4
+
+ning gu gai you:
+  凝固汽油: 7
+
+ning gu qi you:
+  凝固汽油: 7
+
+ning gu yi you:
+  凝固汽油: 7
+
+ning gui:
+  冰柜: 20
+
+ning gui ni shen:
+  疑鬼疑神: 1
+
+ning gui ning shen:
+  疑鬼疑神: 1
+
+ning gui yi shen:
+  疑鬼疑神: 1
+
+ning gun:
+  冰棍: 112
+
+ning gun er:
+  冰棍儿: 4
+
+ning guo:
+  宁国: 2
+
+ning guo xian:
+  宁国县: 0
+
+ning guo xuan:
+  宁国县: 0
+
+ning hai:
+  宁海: 48
+
+ning hai xian:
+  宁海县: 0
+
+ning hai xuan:
+  宁海县: 0
+
+ning hang mo cheng:
+  疑行无成: 0
+
+ning hang wu cheng:
+  疑行无成: 0
+
+ning he:
+  宁和: 104
+  冰河: 41
+  宁河: 7
+  冰盖: 5
+
+ning he ji:
+  冰河纪: 0
+
+ning he jie dong:
+  冰河解冻: 0
+
+ning he xie dong:
+  冰河解冻: 0
+
+ning he zuo yong:
+  冰河作用: 1
+
+ning heng mo cheng:
+  疑行无成: 0
+
+ning heng wu cheng:
+  疑行无成: 0
+
+ning hu qiu yue:
+  冰壶秋月: 0
+
+ning hu yu che:
+  冰壶玉尺: 0
+
+ning hu yu chi:
+  冰壶玉尺: 0
+
+ning hua:
+  冰花: 38
+  宁化: 1
+  凝华: 0
+
+ning hua xian:
+  宁化县: 0
+
+ning hua xuan:
+  宁化县: 0
+
+ning hui:
+  泥灰: 7
+
+ning hui yan:
+  泥灰岩: 1
+
+ning hun:
+  冰棍: 112
+
+ning hun er:
+  冰棍儿: 4
+
+ning hun xue bo:
+  冰魂雪魄: 0
+
+ning hun xue po:
+  冰魂雪魄: 0
+
+ning hun xue tuo:
+  冰魂雪魄: 0
+
+ning huo:
+  疑惑: 916
+  宁和: 104
+
+ning ji:
+  凝结: 256
+  疑忌: 19
+  冰肌: 14
+  冰期: 10
+  凝集: 8
+
+ning ji fan ying:
+  凝集反应: 0
+
+ning ji ji:
+  凝结剂: 0
+
+ning ji lin:
+  冰激淋: 22
+  冰其淋: 1
+
+ning ji ling:
+  冰激凌: 111
+
+ning ji shui:
+  凝结水: 0
+
+ning ji su:
+  凝集素: 0
+
+ning ji wei liu:
+  凝结尾流: 0
+
+ning ji xue chang:
+  冰肌雪肠: 0
+
+ning ji yi liu:
+  凝结尾流: 0
+
+ning ji yu gu:
+  冰肌玉骨: 5
+
+ning jia:
+  宁夏: 121
+
+ning jia hui cou:
+  宁夏回族: 19
+
+ning jia hui zou:
+  宁夏回族: 19
+
+ning jia hui zu:
+  宁夏回族: 19
+
+ning jian:
+  冰剑: 4
+
+ning jiang:
+  泥浆: 82
+  宁强: 2
+  泥桨: 2
+
+ning jiang xian:
+  宁强县: 0
+
+ning jiang xuan:
+  宁强县: 0
+
+ning jiao:
+  冰窖: 19
+  凝胶: 2
+
+ning jiao ben:
+  凝胶体: 0
+
+ning jiao dian yong:
+  凝胶电泳: 0
+
+ning jiao guan zhi:
+  凝胶灌制: 0
+
+ning jiao huan zhi:
+  凝胶灌制: 0
+
+ning jiao lin:
+  冰激淋: 22
+
+ning jiao ling:
+  冰激凌: 111
+
+ning jiao ti:
+  凝胶体: 0
+
+ning jie:
+  凝结: 256
+
+ning jie dong shi:
+  冰解冻释: 0
+
+ning jie dong yi:
+  冰解冻释: 0
+
+ning jie ji:
+  凝结剂: 0
+
+ning jie shui:
+  凝结水: 0
+
+ning jie wei liu:
+  凝结尾流: 0
+
+ning jie yi liu:
+  凝结尾流: 0
+
+ning jin:
+  泥金: 22
+  拧紧: 20
+  宁晋: 4
+  宁津: 0
+
+ning jin xian:
+  宁津县: 0
+
+ning jin xuan:
+  宁津县: 0
+
+ning jing:
+  宁静: 954
+  冰晶: 59
+  宁靖: 0
+
+ning jing dan:
+  冰晶石: 1
+
+ning jing shi:
+  冰晶石: 1
+
+ning jing zhi yuan:
+  宁静致远: 6
+
+ning jing zhui yuan:
+  宁静致远: 6
+
+ning ju:
+  凝聚: 470
+  疑惧: 61
+  冰柜: 20
+
+ning ju ji:
+  凝聚剂: 0
+
+ning ju ji tong:
+  凝聚系统: 0
+
+ning ju ju ren:
+  泥足巨人: 0
+
+ning ju li:
+  凝聚力: 117
+
+ning ju xi tong:
+  凝聚系统: 0
+
+ning kai:
+  拧开: 73
+
+ning ke:
+  宁可: 458
+
+ning ken:
+  宁肯: 113
+
+ning keng:
+  泥坑: 31
+
+ning kuai:
+  冰块: 183
+  泥块: 25
+
+ning lai xi wang:
+  攘来熙往: 0
+
+ning lai yi wang:
+  攘来熙往: 0
+
+ning leng:
+  冰冷: 1059
+
+ning lian:
+  凝练: 2
+
+ning liang:
+  冰凉: 713
+
+ning liang hua:
+  冰凉花: 0
+
+ning ling:
+  冰凌: 24
+  宁陵: 1
+
+ning ling xian:
+  宁陵县: 0
+
+ning ling xuan:
+  宁陵县: 0
+
+ning liu:
+  泥流: 3
+
+ning lv:
+  疑虑: 254
+
+ning mei:
+  泥煤: 3
+
+ning meng:
+  柠檬: 229
+
+ning meng se:
+  柠檬色: 5
+
+ning meng shai:
+  柠檬色: 5
+
+ning meng shi:
+  柠檬汁: 15
+
+ning meng shuang:
+  柠檬霜: 0
+
+ning meng shui:
+  柠檬水: 14
+
+ning meng suan:
+  柠檬酸: 11
+
+ning meng xie:
+  柠檬汁: 15
+
+ning meng yuan shi:
+  柠檬原汁: 0
+
+ning meng yuan xie:
+  柠檬原汁: 0
+
+ning meng yuan zhi:
+  柠檬原汁: 0
+
+ning meng zhi:
+  柠檬汁: 15
+
+ning mi:
+  宁日: 33
+
+ning ming xian:
+  宁明县: 1
+
+ning ming xuan:
+  宁明县: 1
+
+ning mu:
+  凝目: 11
+
+ning na:
+  宁南: 2
+
+ning na xian:
+  宁南县: 0
+
+ning na xuan:
+  宁南县: 0
+
+ning nan:
+  疑难: 79
+  宁南: 2
+
+ning nan an jian:
+  疑难案件: 0
+
+ning nan wen di:
+  疑难问题: 11
+
+ning nan wen ti:
+  疑难问题: 11
+
+ning nan xian:
+  宁南县: 0
+
+ning nan xuan:
+  宁南县: 0
+
+ning nan za zheng:
+  疑难杂症: 15
+
+ning nao:
+  泥淖: 52
+
+ning nian:
+  疑念: 9
+
+ning ning:
+  泥泞: 180
+  柠柠: 0
+
+ning niu ru hai:
+  泥牛入海: 11
+
+ning nuo:
+  疑难: 79
+
+ning nuo an jian:
+  疑难案件: 0
+
+ning nuo wen di:
+  疑难问题: 11
+
+ning nuo wen ti:
+  疑难问题: 11
+
+ning nuo za zheng:
+  疑难杂症: 15
+
+ning pai:
+  冰排: 5
+
+ning pan:
+  冰片: 17
+
+ning pan bu zi:
+  泥蟠不滓: 0
+
+ning pan fou zi:
+  泥蟠不滓: 0
+
+ning pao xiao:
+  冰咆哮: 0
+
+ning pen ji:
+  泥盆纪: 3
+
+ning pian:
+  冰片: 17
+
+ning pu:
+  宁普: 0
+
+ning pu sa:
+  泥菩萨: 17
+
+ning pu xian:
+  宁普县: 0
+
+ning pu xuan:
+  宁普县: 0
+
+ning qi:
+  冰期: 10
+
+ning qi lin:
+  冰淇淋: 216
+  冰其淋: 1
+
+ning qi qi:
+  凝汽器: 0
+
+ning qiang:
+  宁强: 2
+
+ning qiang xian:
+  宁强县: 0
+
+ning qiang xuan:
+  宁强县: 0
+
+ning qing yu ji:
+  冰清玉洁: 23
+
+ning qing yu jie:
+  冰清玉洁: 23
+
+ning qing yu run:
+  冰清玉润: 0
+
+ning qiu:
+  泥鳅: 72
+  冰球: 6
+
+ning que:
+  宁缺: 4
+
+ning que mou lan:
+  宁缺毋滥: 2
+
+ning que wu lan:
+  宁缺毋滥: 2
+
+ning ren:
+  泥人: 23
+  冰人: 9
+  冰任: 0
+
+ning ren wu yong:
+  疑人勿用: 0
+
+ning ri:
+  宁日: 33
+
+ning rong pian fu:
+  冰容偏覆: 0
+
+ning ru:
+  凝乳: 7
+
+ning sai:
+  凝思: 27
+
+ning sha:
+  泥沙: 238
+
+ning sha ju xia:
+  泥沙俱下: 13
+
+ning shan:
+  冰山: 107
+  宁陕: 0
+
+ning shan ji gou:
+  冰山结构: 0
+
+ning shan jie gou:
+  冰山结构: 0
+
+ning shan nan kao:
+  冰山难靠: 0
+
+ning shan nuo kao:
+  冰山难靠: 0
+
+ning shan xian:
+  宁陕县: 0
+
+ning shan xuan:
+  宁陕县: 0
+
+ning shang:
+  冰上: 62
+
+ning she bu wan:
+  宁折不弯: 5
+
+ning she fou wan:
+  宁折不弯: 5
+
+ning shen:
+  凝神: 266
+
+ning shen can ban:
+  疑信参半: 5
+
+ning shen cen ban:
+  疑信参半: 5
+
+ning shen den ban:
+  疑信参半: 5
+
+ning shen ni gui:
+  疑神疑鬼: 39
+
+ning shen ning gui:
+  疑神疑鬼: 39
+
+ning shen san ban:
+  疑信参半: 5
+
+ning shen shen ban:
+  疑信参半: 5
+
+ning shen yi gui:
+  疑神疑鬼: 39
+
+ning shi:
+  凝视: 1370
+  疑似: 29
+  冰释: 15
+  冰室: 10
+
+ning shi jing jie:
+  冰室京介: 0
+
+ning shi li shun:
+  冰释理顺: 0
+
+ning shi liu:
+  泥石流: 18
+
+ning shi qian xian:
+  冰释前嫌: 4
+
+ning shi zhe:
+  凝视者: 0
+
+ning shi zhu:
+  凝视者: 0
+
+ning shu:
+  攘除: 0
+
+ning shuang:
+  冰霜: 55
+
+ning shui:
+  冰水: 176
+  泥水: 148
+
+ning shui jiang:
+  泥水匠: 26
+
+ning si:
+  疑似: 29
+  凝思: 27
+
+ning si bu jiang:
+  宁死不降: 5
+
+ning si bu qu:
+  宁死不屈: 25
+
+ning si bu xiang:
+  宁死不降: 5
+
+ning si fou jiang:
+  宁死不降: 5
+
+ning si fou qu:
+  宁死不屈: 25
+
+ning si fou xiang:
+  宁死不降: 5
+
+ning su:
+  泥塑: 131
+  凝缩: 9
+
+ning su mu diao:
+  泥塑木雕: 81
+
+ning suo:
+  泥沙: 238
+  凝缩: 9
+
+ning suo ju xia:
+  泥沙俱下: 13
+
+ning tan:
+  泥潭: 109
+  泥炭: 18
+
+ning tan bu tou:
+  冰炭不投: 0
+
+ning tan fou tou:
+  冰炭不投: 0
+
+ning tang:
+  冰糖: 77
+  泥塘: 26
+
+ning tang hu lu:
+  冰糖葫芦: 34
+
+ning tian:
+  冰天: 96
+
+ning tian xi mi:
+  疑天徙日: 0
+
+ning tian xi ri:
+  疑天徙日: 0
+
+ning tian xue de:
+  冰天雪地: 87
+
+ning tian xue di:
+  冰天雪地: 87
+
+ning tian xue yao:
+  冰天雪窑: 0
+
+ning tong:
+  凝重: 202
+
+ning tu:
+  泥土: 579
+
+ning tuan:
+  疑团: 59
+  泥砖: 5
+  冰砖: 1
+
+ning tuan du shi:
+  疑团顿释: 1
+
+ning tuan du yi:
+  疑团顿释: 1
+
+ning tuan dun shi:
+  疑团顿释: 1
+
+ning tuan dun yi:
+  疑团顿释: 1
+
+ning tuan mo shi:
+  疑团莫释: 0
+
+ning tuan mo yi:
+  疑团莫释: 0
+
+ning tuan mu shi:
+  疑团莫释: 0
+
+ning tuan mu yi:
+  疑团莫释: 0
+
+ning tuan zhun shi:
+  疑团顿释: 1
+
+ning tuan zhun yi:
+  疑团顿释: 1
+
+ning tui zi:
+  泥腿子: 4
+
+ning tuo:
+  泥砖: 5
+  冰砖: 1
+
+ning wa:
+  冰鞋: 22
+  泥污: 20
+
+ning wa jiang:
+  泥瓦匠: 20
+  泥瓦浆: 0
+
+ning wai:
+  攘外: 40
+
+ning wai an nei:
+  攘外安内: 4
+
+ning wan:
+  泥丸: 7
+
+ning wang:
+  凝望: 297
+
+ning wei:
+  疑为: 34
+
+ning wei ji kou:
+  宁为鸡口: 0
+
+ning wei ji shou:
+  宁为鸡首: 1
+
+ning wei yu sui:
+  宁为玉碎: 9
+
+ning wen:
+  疑问: 1347
+
+ning wen gou:
+  疑问句: 8
+
+ning wen ju:
+  疑问句: 8
+
+ning wu:
+  泥污: 20
+  宁武: 4
+  冰雾: 0
+
+ning wu xian:
+  宁武县: 0
+
+ning wu xuan:
+  宁武县: 0
+
+ning xia:
+  宁夏: 121
+
+ning xia hui cou:
+  宁夏回族: 19
+
+ning xia hui zou:
+  宁夏回族: 19
+
+ning xia hui zu:
+  宁夏回族: 19
+
+ning xiang:
+  冰箱: 640
+  冰洋: 64
+  凝想: 4
+  宁乡: 4
+
+ning xiang xian:
+  宁乡县: 4
+
+ning xiang xuan:
+  宁乡县: 4
+
+ning xiao:
+  狞笑: 106
+  凝胶: 2
+  佞笑: 0
+
+ning xiao ben:
+  凝胶体: 0
+
+ning xiao dian yong:
+  凝胶电泳: 0
+
+ning xiao guan zhi:
+  凝胶灌制: 0
+
+ning xiao huan zhi:
+  凝胶灌制: 0
+
+ning xiao ti:
+  凝胶体: 0
+
+ning xiao wa jie:
+  冰消瓦解: 2
+
+ning xiao wa xie:
+  冰消瓦解: 2
+
+ning xie:
+  冰鞋: 22
+  凝血: 16
+
+ning xie dong shi:
+  冰解冻释: 0
+
+ning xie dong yi:
+  冰解冻释: 0
+
+ning xie mei:
+  凝血酶: 0
+
+ning xie mei yuan:
+  凝血酶原: 0
+
+ning xie wan:
+  凝血烷: 0
+
+ning xie yin zi:
+  凝血因子: 1
+
+ning xin:
+  疑心: 375
+  冰心: 201
+
+ning xin an shen:
+  宁心安神: 0
+
+ning xin bing:
+  疑心病: 7
+
+ning xin can ban:
+  疑信参半: 5
+
+ning xin cen ban:
+  疑信参半: 5
+
+ning xin den ban:
+  疑信参半: 5
+
+ning xin san ban:
+  疑信参半: 5
+
+ning xin shen ban:
+  疑信参半: 5
+
+ning xing mo cheng:
+  疑行无成: 0
+
+ning xing wu cheng:
+  疑行无成: 0
+
+ning xiong:
+  疑凶: 10
+
+ning xue:
+  冰雪: 173
+  凝血: 16
+
+ning xue cong ming:
+  冰雪聪明: 21
+
+ning xue jie:
+  冰雪节: 1
+
+ning xue mei:
+  凝血酶: 0
+
+ning xue mei yuan:
+  凝血酶原: 0
+
+ning xue wan:
+  凝血烷: 0
+
+ning xue xiao rong:
+  冰雪消融: 3
+
+ning xue yin zi:
+  凝血因子: 1
+
+ning xun:
+  泥潭: 109
+
+ning ya:
+  疑讶: 0
+
+ning yan:
+  泥岩: 0
+
+ning yang:
+  冰洋: 64
+  宁阳: 2
+
+ning yang xian:
+  宁阳县: 0
+
+ning yang xuan:
+  宁阳县: 0
+
+ning yao:
+  宁要: 8
+
+ning yi:
+  疑义: 35
+  冰释: 15
+  疑意: 5
+
+ning yi li shun:
+  冰释理顺: 0
+
+ning yi qi:
+  凝汽器: 0
+
+ning yi qian xian:
+  冰释前嫌: 4
+
+ning yi suan:
+  冰乙酸: 0
+
+ning yin:
+  泥潭: 109
+
+ning yu:
+  泥污: 20
+  冰浴: 2
+
+ning yuan:
+  宁愿: 688
+  宁远: 12
+
+ning yuan xian:
+  宁远县: 0
+
+ning yuan xuan:
+  宁远县: 0
+
+ning yun:
+  疑云: 41
+
+ning yun nan xiao:
+  疑云难消: 0
+
+ning yun nuo xiao:
+  疑云难消: 0
+
+ning zao:
+  冰窖: 19
+
+ning zhao:
+  泥沼: 110
+  泥淖: 52
+
+ning zhe bu wan:
+  宁折不弯: 5
+
+ning zhe fou wan:
+  宁折不弯: 5
+
+ning zhen:
+  冰镇: 41
+  疑阵: 9
+
+ning zhi:
+  凝滞: 46
+  凝脂: 26
+
+ning zhi dian qi:
+  凝脂点漆: 0
+
+ning zhong:
+  凝重: 202
+
+ning zhu:
+  泥泞: 180
+  冰柱: 16
+  攘除: 0
+
+ning zhu xue che:
+  冰柱雪车: 0
+
+ning zhu xue ju:
+  冰柱雪车: 0
+
+ning zhuan:
+  泥砖: 5
+  冰砖: 1
+
+ning zhui:
+  冰锥: 11
+
+ning zhuo:
+  泥淖: 52
+
+ning zi:
+  泥滓: 0
+
+ning zi yu gu:
+  冰姿玉骨: 0
+
+ning zu ju ren:
+  泥足巨人: 0
+
+ning zui cong mo:
+  疑罪从无: 0
+
+ning zui cong wu:
+  疑罪从无: 0
+
+ning zui zong mo:
+  疑罪从无: 0
+
+ning zui zong wu:
+  疑罪从无: 0
+
+niu:
+  牛: 182000000
+  扭: 28600000
+  妞: 18300000
+  紐: 16200000
+  纽: 15300000
+
+niu ai:
+  纽埃: 1
+
+niu bai:
+  扭摆: 17
+
+niu bang zi:
+  牛蒡子: 0
+
+niu bao jun:
+  牛宝军: 0
+
+niu bei:
+  牛排: 122
+
+niu ben:
+  拗体: 0
+  牛犇: 0
+
+niu bi:
+  牛鼻: 16
+
+niu bi qi:
+  牛脾气: 9
+
+niu bi zi:
+  牛鼻子: 14
+
+niu bu guo:
+  拗不过: 47
+
+niu che:
+  牛车: 74
+
+niu chi:
+  牛莉: 0
+
+niu da:
+  扭打: 40
+  扭搭: 5
+
+niu dai:
+  纽带: 73
+
+niu dao:
+  扭到: 26
+
+niu dao ge ji:
+  牛刀割鸡: 0
+
+niu dao xiao shi:
+  牛刀小试: 4
+
+niu de cao:
+  牛得草: 0
+
+niu de zao:
+  牛得草: 0
+
+niu dei cao:
+  牛得草: 0
+
+niu dei zao:
+  牛得草: 0
+
+niu di:
+  牛蹄: 3
+
+niu die:
+  牛至: 7
+
+niu ding peng ji:
+  牛鼎烹鸡: 0
+
+niu dong:
+  扭动: 238
+
+niu dou:
+  牛痘: 10
+
+niu du:
+  牛顿: 1004
+  牛犊: 62
+  牛肚: 11
+
+niu du zi:
+  牛犊子: 9
+
+niu duan:
+  拗断: 7
+
+niu dun:
+  牛顿: 1004
+
+niu er:
+  牛耳: 17
+
+niu er xi su:
+  狃儿习俗: 0
+
+niu fen:
+  牛粪: 98
+
+niu fou guo:
+  拗不过: 47
+
+niu gu:
+  牛角: 137
+
+niu gu dao:
+  牛角刀: 0
+
+niu gu jian:
+  牛角尖: 73
+
+niu gu ling:
+  扭角羚: 0
+
+niu guan:
+  牛倌: 3
+
+niu gui chi shen:
+  牛鬼蛇神: 60
+
+niu gui she shen:
+  牛鬼蛇神: 60
+
+niu gui tuo shen:
+  牛鬼蛇神: 60
+
+niu gui yi shen:
+  牛鬼蛇神: 60
+
+niu guo:
+  牛过: 2
+
+niu he:
+  蚴黑: 0
+
+niu hei:
+  蚴黑: 0
+
+niu huang:
+  牛黄: 14
+
+niu huang suan:
+  牛磺酸: 0
+
+niu ji:
+  扭结: 20
+  纽结: 5
+
+niu ji rou:
+  牛脊肉: 0
+
+niu ji ru:
+  牛脊肉: 0
+
+niu jiao:
+  牛角: 137
+  扭绞: 0
+
+niu jiao dao:
+  牛角刀: 0
+
+niu jiao jian:
+  牛角尖: 73
+
+niu jiao ling:
+  扭角羚: 0
+
+niu jie:
+  扭结: 20
+  纽结: 5
+
+niu jin:
+  牛津: 161
+  牛劲: 10
+  牛筋: 6
+  拗劲: 5
+
+niu jin da xue:
+  牛津大学: 45
+
+niu jin dai xue:
+  牛津大学: 45
+
+niu jin tai xue:
+  牛津大学: 45
+
+niu jing:
+  牛劲: 10
+  拗劲: 5
+
+niu ju:
+  牛车: 74
+  扭矩: 2
+  扭榘: 0
+
+niu jue:
+  牛角: 137
+  牛蛙: 9
+
+niu jue dao:
+  牛角刀: 0
+
+niu jue jian:
+  牛角尖: 73
+
+niu jue ling:
+  扭角羚: 0
+
+niu ka si er:
+  纽卡斯尔: 8
+
+niu kou:
+  钮扣: 157
+  纽扣: 109
+  拗口: 13
+  扭扣: 0
+
+niu kou er:
+  纽扣儿: 3
+
+niu kou kong:
+  钮扣孔: 1
+
+niu kuang suan:
+  牛磺酸: 0
+
+niu kui:
+  扭亏: 22
+
+niu kui wei ying:
+  扭亏为盈: 5
+
+niu kui zeng ying:
+  扭亏增盈: 9
+
+niu lan:
+  牛栏: 5
+  拗烂: 0
+
+niu lang:
+  牛郎: 91
+
+niu lang xing:
+  牛郎星: 6
+
+niu lang zhi nv:
+  牛郎织女: 31
+
+niu lang zhi ru:
+  牛郎织女: 31
+
+niu lao:
+  牛酪: 0
+
+niu li:
+  扭力: 5
+  牛莉: 0
+
+niu lian:
+  牛栏: 5
+
+niu lu:
+  牛角: 137
+  牛酪: 0
+
+niu lu dao:
+  牛角刀: 0
+
+niu lu jian:
+  牛角尖: 73
+
+niu lu ling:
+  扭角羚: 0
+
+niu lun bao:
+  纽伦堡: 14
+
+niu lun bu:
+  纽伦堡: 14
+
+niu lun pu:
+  纽伦堡: 14
+
+niu luo:
+  牛酪: 0
+
+niu ma:
+  牛马: 78
+
+niu mang mang:
+  牛蒙蒙: 0
+
+niu mang meng:
+  牛蒙蒙: 0
+
+niu mao:
+  牛毛: 38
+
+niu mao sheng:
+  钮茂生: 3
+
+niu mao xi yu:
+  牛毛细雨: 0
+
+niu meng mang:
+  牛蒙蒙: 0
+
+niu meng meng:
+  牛蒙蒙: 0
+
+niu min:
+  牛绳: 3
+
+niu nai:
+  牛奶: 780
+
+niu nai fang:
+  牛奶房: 1
+
+niu nai pang:
+  牛奶房: 1
+
+niu nai tian jiu:
+  牛奶甜酒: 0
+
+niu nan:
+  牛腩: 6
+
+niu ni:
+  忸怩: 64
+
+niu ni bu an:
+  忸怩不安: 6
+
+niu ni fou an:
+  忸怩不安: 6
+
+niu ni hao:
+  忸怩好: 0
+
+niu ni zuo tai:
+  忸怩作态: 5
+
+niu nian ma yue:
+  牛年马月: 1
+
+niu nie:
+  扭捏: 71
+
+niu niu:
+  妞妞: 69
+  拗扭: 0
+
+niu niu nie nie:
+  扭扭捏捏: 26
+
+niu nong dui li:
+  牛农对泣: 0
+
+niu nong dui qi:
+  牛农对泣: 0
+
+niu nong dui se:
+  牛农对泣: 0
+
+niu pai:
+  牛排: 122
+
+niu pai qi:
+  牛脾气: 9
+
+niu pan:
+  纽襻: 0
+
+niu pang zi:
+  牛蒡子: 0
+
+niu peng:
+  牛棚: 74
+
+niu pi:
+  牛皮: 268
+
+niu pi cai:
+  牛皮菜: 3
+
+niu pi qi:
+  牛脾气: 9
+
+niu pi xian:
+  牛皮癣: 0
+
+niu pi xuan:
+  牛皮癣: 0
+
+niu pi zhi:
+  牛皮纸: 44
+
+niu piao:
+  牛飘: 1
+
+niu qi:
+  牛气: 35
+
+niu qia si er:
+  纽卡斯尔: 8
+
+niu qian:
+  牛筋: 6
+
+niu qing feng:
+  牛清峰: 0
+
+niu qu:
+  扭曲: 429
+
+niu qu zuo zhi:
+  拗曲作直: 0
+
+niu reng:
+  牛耳: 17
+
+niu rou:
+  牛肉: 538
+
+niu rou gan:
+  牛肉干: 29
+
+niu rou gao:
+  牛肉糕: 0
+
+niu rou han:
+  牛肉干: 29
+
+niu ru:
+  牛肉: 538
+  牛乳: 24
+
+niu ru gan:
+  牛肉干: 29
+
+niu ru gao:
+  牛肉糕: 0
+
+niu ru han:
+  牛肉干: 29
+
+niu san:
+  牛粪: 98
+
+niu shang:
+  扭伤: 32
+
+niu shao ma bo:
+  牛溲马勃: 0
+
+niu she:
+  拗折: 1
+  牛舍: 0
+
+niu sheng:
+  牛绳: 3
+
+niu shi:
+  牛市: 12
+  牛舍: 0
+
+niu song:
+  扭送: 13
+
+niu sou ma bo:
+  牛溲马勃: 0
+
+niu ta:
+  扭搭: 5
+
+niu ti:
+  牛蹄: 3
+  拗体: 0
+
+niu tou:
+  扭头: 434
+
+niu tou ma mian:
+  牛头马面: 12
+
+niu wa:
+  牛蛙: 9
+  牛哇: 2
+
+niu xi:
+  牛膝: 1
+
+niu xing:
+  牛性: 2
+
+niu yang ge:
+  扭秧歌: 11
+
+niu yang rou:
+  牛羊肉: 10
+
+niu yang ru:
+  牛羊肉: 10
+
+niu yao:
+  扭腰: 24
+
+niu yao rou:
+  牛腰肉: 1
+
+niu yao ru:
+  牛腰肉: 1
+
+niu yin:
+  牛饮: 10
+
+niu ying:
+  牛绳: 3
+  牛蝇: 3
+
+niu you:
+  牛油: 30
+
+niu yu:
+  扭亏: 22
+
+niu yu wei ying:
+  扭亏为盈: 5
+
+niu yu zeng ying:
+  扭亏增盈: 9
+
+niu yue:
+  纽约: 1656
+
+niu yue mi bao:
+  纽约日报: 1
+
+niu yue ri bao:
+  纽约日报: 1
+
+niu yue zhou:
+  纽约州: 57
+
+niu zai:
+  牛仔: 669
+
+niu zai ku:
+  牛仔裤: 384
+
+niu zhe:
+  拗折: 1
+
+niu zhen hua:
+  牛振华: 0
+
+niu zhen peng ji:
+  牛鼎烹鸡: 0
+
+niu zhi:
+  牛至: 7
+
+niu zhi zuo qu:
+  扭直作曲: 0
+
+niu zhuan:
+  扭转: 238
+
+niu zhuan gan kun:
+  扭转乾坤: 14
+
+niu zhuan ju mian:
+  扭转局面: 1
+
+niu zhuan qian kun:
+  扭转乾坤: 14
+
+niu zhuang ou:
+  牛庄区: 0
+
+niu zhuang qu:
+  牛庄区: 0
+
+niu zhun:
+  牛顿: 1004
+
+niu zi:
+  牛仔: 669
+  纽子: 7
+
+niu zi ku:
+  牛仔裤: 384
+
+nong:
+  农: 191000000
+  弄: 190000000
+  浓: 87300000
+  濃: 18400000
+  農: 17400000
+
+nong an:
+  农安: 9
+
+nong an xian:
+  农安县: 1
+
+nong an xuan:
+  农安县: 1
+
+nong bao:
+  脓包: 24
+
+nong bian:
+  弄扁: 3
+
+nong bing:
+  脓病: 0
+
+nong bo ji jin:
+  农发基金: 0
+
+nong bu qing:
+  弄不清: 212
+
+nong cha:
+  浓茶: 18
+
+nong chan:
+  农产: 219
+
+nong chan pin:
+  农产品: 207
+
+nong chang:
+  农场: 545
+
+nong chang nong cun:
+  农场农村: 0
+
+nong chang zhu:
+  农场主: 23
+
+nong chao:
+  弄潮: 66
+
+nong chao er:
+  弄潮儿: 59
+
+nong chen:
+  弄臣: 10
+
+nong cheng:
+  弄醒: 60
+
+nong cheng yi tuan:
+  弄成一团: 0
+
+nong chong:
+  浓重: 226
+
+nong chu chan pin:
+  农畜产品: 1
+
+nong chuang:
+  脓疮: 26
+
+nong cu:
+  弄错: 210
+
+nong cun:
+  农村: 2004
+
+nong cun de ou:
+  农村地区: 13
+
+nong cun de qu:
+  农村地区: 13
+
+nong cun di ou:
+  农村地区: 13
+
+nong cun di qu:
+  农村地区: 13
+
+nong cun gai ge:
+  农村改革: 52
+
+nong cun gai ji:
+  农村改革: 52
+
+nong cun gan bu:
+  农村干部: 8
+
+nong cun gan pou:
+  农村干部: 8
+
+nong cun gong she:
+  农村公社: 2
+
+nong cun han bu:
+  农村干部: 8
+
+nong cun han pou:
+  农村干部: 8
+
+nong cun hu kou:
+  农村户口: 9
+
+nong cun jian she:
+  农村建设: 4
+
+nong cun jin rong:
+  农村金融: 2
+
+nong cun jing ji:
+  农村经济: 86
+
+nong cun mian mao:
+  农村面貌: 3
+
+nong cun ren kou:
+  农村人口: 8
+
+nong cun sheng guo:
+  农村生活: 13
+
+nong cun sheng huo:
+  农村生活: 13
+
+nong cun yong dian:
+  农村用电: 2
+
+nong cun zheng ce:
+  农村政策: 19
+
+nong cuo:
+  弄错: 210
+
+nong da:
+  农大: 79
+
+nong dai:
+  农大: 79
+  农贷: 1
+
+nong dan:
+  浓淡: 22
+
+nong dao:
+  弄到: 458
+
+nong de:
+  弄得: 1491
+  农地: 3
+
+nong de hao:
+  弄得好: 13
+
+nong dei:
+  弄得: 1491
+
+nong dei hao:
+  弄得好: 13
+
+nong di:
+  农地: 3
+
+nong dian:
+  农电: 2
+
+nong diu:
+  弄丢: 71
+
+nong dong:
+  弄懂: 81
+
+nong du:
+  浓度: 128
+
+nong du ti du:
+  浓度梯度: 4
+
+nong du ti duo:
+  浓度梯度: 4
+
+nong duo:
+  浓度: 128
+
+nong duo ti du:
+  浓度梯度: 4
+
+nong duo ti duo:
+  浓度梯度: 4
+
+nong fa ji jin:
+  农发基金: 0
+
+nong fan:
+  弄翻: 15
+  弄反: 7
+
+nong fou qing:
+  弄不清: 212
+
+nong fu:
+  农夫: 163
+  农妇: 90
+
+nong fu chan pin:
+  农副产品: 33
+
+nong fu ye:
+  农副业: 3
+
+nong gan an suan:
+  农杆氨酸: 0
+
+nong gan jun su:
+  农杆菌素: 0
+
+nong gan su:
+  农杆素: 0
+
+nong gan tang zhi:
+  农杆糖酯: 0
+
+nong geng:
+  农耕: 28
+
+nong geng she gui:
+  农耕社会: 0
+
+nong geng she hui:
+  农耕社会: 0
+
+nong geng she kuai:
+  农耕社会: 0
+
+nong gong:
+  农工: 96
+
+nong gong dang:
+  农工党: 0
+
+nong gong shang:
+  农工商: 14
+
+nong gu:
+  农家: 184
+
+nong gu bi liao:
+  农家肥料: 0
+
+nong gu fei liao:
+  农家肥料: 0
+
+nong gu pin chong:
+  农家品种: 0
+
+nong gu pin zhong:
+  农家品种: 0
+
+nong gua:
+  弄舌: 4
+
+nong gui:
+  弄鬼: 59
+  农会: 32
+
+nong gui diao hou:
+  弄鬼掉猴: 0
+
+nong guo:
+  农活: 55
+
+nong hang:
+  农行: 12
+
+nong hao:
+  弄好: 106
+
+nong he bing dai:
+  浓核病毒: 0
+
+nong he bing du:
+  浓核病毒: 0
+
+nong heng:
+  农行: 12
+
+nong hou:
+  浓厚: 284
+
+nong hou xing cou:
+  浓厚兴趣: 37
+
+nong hou xing cu:
+  浓厚兴趣: 37
+
+nong hou xing qu:
+  浓厚兴趣: 37
+
+nong hou xing zou:
+  浓厚兴趣: 37
+
+nong hu:
+  农户: 29
+
+nong hu bing dai:
+  浓核病毒: 0
+
+nong hu bing du:
+  浓核病毒: 0
+
+nong huai:
+  弄坏: 58
+
+nong hui:
+  农会: 32
+
+nong huo:
+  农活: 55
+
+nong ji:
+  农机: 12
+  农技: 6
+
+nong ji an:
+  农机厂: 0
+
+nong ji chang:
+  农机厂: 0
+
+nong ji han:
+  农机厂: 0
+
+nong ji ju:
+  农机具: 1
+
+nong ji li:
+  农吉利: 0
+
+nong ji zhan:
+  农技站: 1
+  农机站: 1
+
+nong jia:
+  农家: 184
+  弄假: 31
+
+nong jia bi liao:
+  农家肥料: 0
+
+nong jia cheng zhen:
+  弄假成真: 27
+
+nong jia fei liao:
+  农家肥料: 0
+
+nong jia pin chong:
+  农家品种: 0
+
+nong jia pin zhong:
+  农家品种: 0
+
+nong jian:
+  弄奸: 1
+
+nong jiang:
+  弄僵: 6
+
+nong jiao:
+  农校: 4
+
+nong jie:
+  农家: 184
+  农械: 0
+
+nong jie bi liao:
+  农家肥料: 0
+
+nong jie fei liao:
+  农家肥料: 0
+
+nong jie pin chong:
+  农家品种: 0
+
+nong jie pin zhong:
+  农家品种: 0
+
+nong jing:
+  弄醒: 60
+
+nong jing ji:
+  农经系: 2
+
+nong jing xi:
+  农经系: 2
+
+nong jiu gui:
+  农救会: 0
+
+nong jiu hui:
+  农救会: 0
+
+nong jiu kuai:
+  农救会: 0
+
+nong ju:
+  农具: 49
+  农渠: 0
+
+nong ju an:
+  农具厂: 1
+
+nong ju chang:
+  农具厂: 1
+
+nong ju han:
+  农具厂: 1
+
+nong ke:
+  农科: 29
+
+nong ke yuan:
+  农科院: 7
+
+nong ken:
+  农垦: 5
+
+nong ken bu:
+  农垦部: 1
+
+nong ken pou:
+  农垦部: 1
+
+nong kuai:
+  农会: 32
+
+nong li:
+  农历: 84
+
+nong li er yue:
+  农历二月: 1
+
+nong li zheng yue:
+  农历正月: 13
+
+nong lie:
+  浓烈: 200
+
+nong lin:
+  农林: 21
+
+nong lu:
+  浓绿: 36
+
+nong luan:
+  弄乱: 38
+
+nong lv:
+  浓绿: 36
+
+nong mang:
+  农忙: 16
+
+nong mao:
+  农贸: 27
+
+nong mao shi chang:
+  农贸市场: 23
+
+nong mei:
+  浓眉: 117
+
+nong mei da wen:
+  浓眉大眼: 32
+
+nong mei da yan:
+  浓眉大眼: 32
+
+nong mei dai wen:
+  浓眉大眼: 32
+
+nong mei dai yan:
+  浓眉大眼: 32
+
+nong mei tai wen:
+  浓眉大眼: 32
+
+nong mei tai yan:
+  浓眉大眼: 32
+
+nong mi:
+  浓密: 218
+
+nong min:
+  农民: 2379
+
+nong min ge ming:
+  农民革命: 9
+
+nong min ji ming:
+  农民革命: 9
+
+nong min jie ji:
+  农民阶级: 3
+
+nong min mi bao:
+  农民日报: 2
+
+nong min qi yi:
+  农民起义: 153
+
+nong min ri bao:
+  农民日报: 2
+
+nong min xie gui:
+  农民协会: 22
+
+nong min xie hui:
+  农民协会: 22
+
+nong min xie kuai:
+  农民协会: 22
+
+nong min zhan zheng:
+  农民战争: 4
+
+nong ming bai:
+  弄明白: 203
+
+nong ming bo:
+  弄明白: 203
+
+nong mo:
+  浓墨: 31
+  农膜: 2
+
+nong mo chong cai:
+  浓墨重彩: 12
+
+nong mo tong cai:
+  浓墨重彩: 12
+
+nong mo zhong cai:
+  浓墨重彩: 12
+
+nong mu:
+  农牧: 38
+
+nong mu chang:
+  农牧场: 1
+
+nong mu min:
+  农牧民: 7
+
+nong mu ou:
+  农牧区: 6
+
+nong mu qu:
+  农牧区: 6
+
+nong mu ye:
+  农牧业: 5
+
+nong mu yu ye:
+  农牧渔业: 7
+
+nong nong:
+  浓浓: 206
+
+nong nu:
+  农奴: 68
+
+nong nu jie ji:
+  农奴阶级: 0
+
+nong nu zhi:
+  农奴制: 18
+
+nong nu zhu:
+  农奴主: 8
+
+nong ou:
+  农区: 2
+
+nong pao:
+  脓泡: 0
+
+nong pei:
+  弄坏: 58
+
+nong pi:
+  弄坏: 58
+
+nong pian:
+  弄扁: 3
+
+nong qi:
+  弄湿: 57
+
+nong qiao cheng zhuo:
+  弄巧成拙: 23
+
+nong qing:
+  弄清: 541
+
+nong qing chu:
+  弄清楚: 243
+
+nong qing qing kuang:
+  弄清情况: 0
+
+nong qing wen di:
+  弄清问题: 1
+
+nong qing wen ti:
+  弄清问题: 1
+
+nong qing yuan yin:
+  弄清原因: 0
+
+nong qu:
+  农区: 2
+  农渠: 0
+
+nong qu zuo jia:
+  弄虚作假: 71
+
+nong qu zuo xia:
+  弄虚作假: 71
+
+nong quan:
+  弄权: 21
+
+nong ren:
+  弄人: 129
+
+nong sang:
+  农桑: 4
+
+nong she:
+  农舍: 61
+  弄舌: 4
+
+nong shen:
+  农神: 6
+
+nong shi:
+  农舍: 61
+  弄湿: 57
+  农事: 20
+  农时: 14
+
+nong shui:
+  浓睡: 8
+  弄水: 3
+
+nong si:
+  弄死: 94
+
+nong su:
+  浓缩: 94
+
+nong su qi:
+  浓缩器: 0
+
+nong su wu:
+  浓缩物: 4
+
+nong su you:
+  浓缩铀: 11
+
+nong sui:
+  弄碎: 19
+
+nong suo:
+  浓缩: 94
+
+nong suo qi:
+  浓缩器: 0
+
+nong suo wu:
+  浓缩物: 4
+
+nong suo you:
+  浓缩铀: 11
+
+nong tai:
+  农大: 79
+
+nong tan:
+  浓淡: 22
+  浓痰: 19
+
+nong tang:
+  弄堂: 55
+
+nong te:
+  农贷: 1
+
+nong tian:
+  农田: 99
+
+nong tian guan gai:
+  农田灌溉: 0
+
+nong tian guan xie:
+  农田灌溉: 0
+
+nong tian huan gai:
+  农田灌溉: 0
+
+nong tian huan xie:
+  农田灌溉: 0
+
+nong tian shui li:
+  农田水利: 3
+
+nong tong:
+  浓重: 226
+  弄通: 8
+
+nong wa:
+  弄污: 6
+  农鞋: 0
+
+nong wu:
+  浓雾: 100
+  弄污: 6
+
+nong wu mei mang:
+  浓雾迷蒙: 0
+
+nong wu mei meng:
+  浓雾迷蒙: 0
+
+nong wu mi mang:
+  浓雾迷蒙: 0
+
+nong wu mi meng:
+  浓雾迷蒙: 0
+
+nong xia:
+  弄假: 31
+
+nong xia cheng zhen:
+  弄假成真: 27
+
+nong xian:
+  农闲: 14
+  弄险: 2
+
+nong xiang:
+  浓香: 17
+
+nong xiao:
+  农校: 4
+
+nong xie:
+  农协: 10
+  农械: 0
+  农鞋: 0
+
+nong xing:
+  弄醒: 60
+  农行: 12
+
+nong xing chang qi:
+  弄性尚气: 0
+
+nong xing shang qi:
+  弄性尚气: 0
+
+nong xiong:
+  脓胸: 0
+
+nong xu chan pin:
+  农畜产品: 1
+
+nong xu zuo jia:
+  弄虚作假: 71
+
+nong xu zuo xia:
+  弄虚作假: 71
+
+nong xue:
+  农学: 44
+
+nong xue yuan:
+  农学院: 23
+
+nong yan:
+  浓烟: 174
+  浓淡: 22
+  浓艳: 15
+  弄险: 2
+  农谚: 0
+
+nong yao:
+  农药: 61
+
+nong ye:
+  农业: 1384
+
+nong ye bu:
+  农业部: 35
+
+nong ye bu men:
+  农业部门: 5
+
+nong ye da xue:
+  农业大学: 23
+
+nong ye dai kuan:
+  农业贷款: 1
+
+nong ye dai xin:
+  农业贷款: 1
+
+nong ye dai xue:
+  农业大学: 23
+
+nong ye diao lian:
+  农业凋零: 0
+
+nong ye diao ling:
+  农业凋零: 0
+
+nong ye feng shou:
+  农业丰收: 2
+
+nong ye gong ren:
+  农业工人: 1
+
+nong ye guo:
+  农业国: 7
+
+nong ye ji jie:
+  农业机械: 6
+
+nong ye ji qi:
+  农业机器: 1
+
+nong ye ji shu:
+  农业技术: 4
+
+nong ye ji xie:
+  农业机械: 6
+
+nong ye ji zhu:
+  农业技术: 4
+
+nong ye jing ji:
+  农业经济: 14
+
+nong ye ju:
+  农业局: 12
+
+nong ye ke ji:
+  农业科技: 18
+
+nong ye lao dong:
+  农业劳动: 9
+
+nong ye ou hua:
+  农业区划: 0
+
+nong ye pou:
+  农业部: 35
+
+nong ye pou men:
+  农业部门: 5
+
+nong ye qu hua:
+  农业区划: 0
+
+nong ye ren kou:
+  农业人口: 17
+
+nong ye she:
+  农业社: 19
+
+nong ye sheng chan:
+  农业生产: 140
+
+nong ye shui:
+  农业税: 7
+
+nong ye tai xue:
+  农业大学: 23
+
+nong ye te kuan:
+  农业贷款: 1
+
+nong ye te xin:
+  农业贷款: 1
+
+nong ye tou ru:
+  农业投入: 7
+
+nong ye tuan:
+  农业税: 7
+
+nong ye tui:
+  农业税: 7
+
+nong ye tuo:
+  农业税: 7
+
+nong ye yin hang:
+  农业银行: 8
+
+nong ye yin heng:
+  农业银行: 8
+
+nong ye yin xing:
+  农业银行: 8
+
+nong ye yong de:
+  农业用地: 1
+
+nong ye yong di:
+  农业用地: 1
+
+nong ye yuan jiao:
+  农业院校: 0
+
+nong ye yuan xiao:
+  农业院校: 0
+
+nong ye zheng ce:
+  农业政策: 5
+
+nong ye zhong xue:
+  农业中学: 0
+
+nong yi:
+  农艺: 39
+
+nong yi shi:
+  农艺师: 10
+
+nong yin:
+  浓烟: 174
+  浓荫: 43
+
+nong yong:
+  农用: 7
+
+nong yong che:
+  农用车: 1
+
+nong yong ju:
+  农用车: 1
+
+nong yong wu zi:
+  农用物资: 0
+
+nong you:
+  农友: 2
+
+nong yu:
+  浓郁: 183
+  弄污: 6
+
+nong yue:
+  农药: 61
+
+nong yun:
+  浓云: 31
+
+nong yun gui:
+  农运会: 0
+
+nong yun hui:
+  农运会: 0
+
+nong yun kuai:
+  农运会: 0
+
+nong za:
+  弄砸: 7
+
+nong zang:
+  弄脏: 143
+
+nong zang le:
+  弄脏了: 75
+
+nong zang liao:
+  弄脏了: 75
+
+nong zao:
+  弄糟: 17
+
+nong zhan guan:
+  农展馆: 2
+
+nong zhong:
+  浓重: 226
+  脓肿: 2
+  农中: 1
+
+nong zhou:
+  弄皱: 8
+
+nong zhuan fei:
+  农转非: 6
+
+nong zhuang:
+  浓妆: 91
+  农庄: 64
+
+nong zhuang yan guo:
+  浓妆艳裹: 0
+
+nong zhuang yan ma:
+  浓妆艳抹: 42
+
+nong zhuang yan mo:
+  浓妆艳抹: 42
+
+nong zi:
+  浓紫: 6
+  农资: 2
+
+nong zuo wu:
+  农作物: 31
+
+nu:
+  怒: 62200000
+  奴: 53700000
+  努: 23800000
+
+nu bi:
+  奴婢: 148
+
+nu bi ya:
+  努比亚: 8
+
+nu bing:
+  怒冰: 0
+
+nu bo chong guan:
+  怒发冲冠: 114
+
+nu bu ke e:
+  怒不可遏: 78
+
+nu cai:
+  奴才: 2518
+
+nu cai xiang:
+  奴才相: 7
+
+nu chan:
+  褥单: 10
+
+nu chao:
+  怒潮: 4
+
+nu chi:
+  怒斥: 64
+  怒叱: 3
+
+nu chong chong:
+  怒冲冲: 20
+
+nu chuang:
+  褥疮: 5
+
+nu cou:
+  怒族: 2
+
+nu dai:
+  奴隶: 528
+
+nu dai lao dong:
+  奴隶劳动: 0
+
+nu dai qi yi:
+  奴隶起义: 2
+
+nu dai she gui:
+  奴隶社会: 5
+
+nu dai she hui:
+  奴隶社会: 5
+
+nu dai she kuai:
+  奴隶社会: 5
+
+nu dai xing:
+  奴隶性: 3
+
+nu dai zhi:
+  奴隶制: 22
+
+nu dai zhi du:
+  奴隶制度: 8
+
+nu dai zhi duo:
+  奴隶制度: 8
+
+nu dai zhu:
+  奴隶主: 12
+
+nu dai zhu yi:
+  奴隶主义: 1
+
+nu dan:
+  褥单: 10
+
+nu di:
+  奴隶: 528
+
+nu di lao dong:
+  奴隶劳动: 0
+
+nu di qi yi:
+  奴隶起义: 2
+
+nu di she gui:
+  奴隶社会: 5
+
+nu di she hui:
+  奴隶社会: 5
+
+nu di she kuai:
+  奴隶社会: 5
+
+nu di xing:
+  奴隶性: 3
+
+nu di zhi:
+  奴隶制: 22
+
+nu di zhi du:
+  奴隶制度: 8
+
+nu di zhi duo:
+  奴隶制度: 8
+
+nu di zhu:
+  奴隶主: 12
+
+nu di zhu yi:
+  奴隶主义: 1
+
+nu dian:
+  褥垫: 11
+
+nu dun:
+  驽钝: 9
+
+nu er ha chi:
+  努尔哈赤: 19
+
+nu fa chong guan:
+  怒发冲冠: 114
+
+nu fang:
+  怒放: 154
+
+nu fou ke e:
+  怒不可遏: 78
+
+nu fu:
+  奴仆: 98
+
+nu gong:
+  奴工: 2
+  弩弓: 2
+  驽弓: 0
+
+nu hao:
+  怒号: 15
+
+nu he:
+  怒喝: 45
+
+nu hou:
+  怒吼: 197
+
+nu hua:
+  奴化: 8
+
+nu huo:
+  怒火: 368
+
+nu huo chong tian:
+  怒火冲天: 7
+
+nu huo zhong shao:
+  怒火中烧: 42
+
+nu jian chi xian:
+  驽箭离弦: 0
+
+nu jian li xian:
+  驽箭离弦: 0
+
+nu jiang:
+  怒江: 18
+
+nu li:
+  努力: 5216
+  奴隶: 528
+
+nu li chuang cao:
+  努力创造: 5
+
+nu li chuang zao:
+  努力创造: 5
+
+nu li de:
+  努力地: 212
+
+nu li di:
+  努力地: 212
+
+nu li di gao:
+  努力提高: 27
+
+nu li fen dou:
+  努力奋斗: 50
+
+nu li gong zuo:
+  努力工作: 71
+
+nu li lao dong:
+  奴隶劳动: 0
+
+nu li qi yi:
+  奴隶起义: 2
+
+nu li she gui:
+  奴隶社会: 5
+
+nu li she hui:
+  奴隶社会: 5
+
+nu li she kuai:
+  奴隶社会: 5
+
+nu li shi gao:
+  努力提高: 27
+
+nu li shi xian:
+  努力实现: 42
+
+nu li ti gao:
+  努力提高: 27
+
+nu li wan cheng:
+  努力完成: 10
+
+nu li xing:
+  奴隶性: 3
+
+nu li xue xi:
+  努力学习: 49
+
+nu li zheng qu:
+  努力争取: 29
+
+nu li zhi:
+  奴隶制: 22
+
+nu li zhi du:
+  奴隶制度: 8
+
+nu li zhi duo:
+  奴隶制度: 8
+
+nu li zhu:
+  奴隶主: 12
+
+nu li zhu yi:
+  奴隶主义: 1
+
+nu li zuo dao:
+  努力做到: 6
+
+nu ma:
+  怒骂: 53
+  驽马: 25
+
+nu ma shi jia:
+  驽马十驾: 0
+
+nu mu:
+  怒目: 140
+
+nu mu er shi:
+  怒目而视: 42
+
+nu mu guang mei:
+  怒目横眉: 1
+
+nu mu heng mei:
+  怒目横眉: 1
+
+nu mu huang mei:
+  怒目横眉: 1
+
+nu mu neng shi:
+  怒目而视: 42
+
+nu mu qi chi:
+  怒目切齿: 1
+
+nu mu qie chi:
+  怒目切齿: 1
+
+nu mu yuan zheng:
+  怒目圆睁: 21
+
+nu ning:
+  怒冰: 0
+
+nu pei:
+  努佩: 0
+
+nu pi ya:
+  努比亚: 8
+
+nu pu:
+  奴仆: 98
+
+nu qi:
+  怒气: 366
+
+nu qi chong chong:
+  怒气冲冲: 107
+
+nu qi chong tian:
+  怒气冲天: 17
+
+nu rong:
+  怒容: 54
+
+nu se:
+  怒色: 22
+
+nu shai:
+  怒色: 22
+
+nu shan:
+  褥单: 10
+
+nu shi:
+  怒视: 40
+
+nu si:
+  奴斯: 30
+
+nu tai:
+  驽骀: 0
+
+nu tao:
+  怒涛: 23
+  褥套: 3
+
+nu tao peng ba:
+  怒涛澎湃: 1
+
+nu tao peng pai:
+  怒涛澎湃: 1
+
+nu xing:
+  奴性: 66
+
+nu xing shi ju:
+  奴性十足: 1
+
+nu xing shi zu:
+  奴性十足: 1
+
+nu xing xu se:
+  怒形于色: 8
+
+nu xing xu shai:
+  怒形于色: 8
+
+nu xing yu se:
+  怒形于色: 8
+
+nu xing yu shai:
+  怒形于色: 8
+
+nu yan:
+  奴颜: 13
+
+nu yan bi xi:
+  奴颜婢膝: 7
+
+nu yan mei gu:
+  奴颜媚骨: 1
+
+nu yi:
+  奴隶: 528
+  奴役: 114
+
+nu yi lao dong:
+  奴隶劳动: 0
+
+nu yi qi yi:
+  奴隶起义: 2
+
+nu yi she gui:
+  奴隶社会: 5
+
+nu yi she hui:
+  奴隶社会: 5
+
+nu yi she kuai:
+  奴隶社会: 5
+
+nu yi xing:
+  奴隶性: 3
+
+nu yi zhi:
+  奴隶制: 22
+
+nu yi zhi du:
+  奴隶制度: 8
+
+nu yi zhi duo:
+  奴隶制度: 8
+
+nu yi zhu:
+  奴隶主: 12
+
+nu yi zhu yi:
+  奴隶主义: 1
+
+nu ze:
+  怒责: 0
+
+nu zhai:
+  怒责: 0
+
+nu zhi tie quan:
+  怒之铁拳: 0
+
+nu zi:
+  褥子: 92
+
+nu zou:
+  怒族: 2
+
+nu zu:
+  怒族: 2
+
+nu zui:
+  努嘴: 50
+
+nuan:
+  暖: 57300000
+
+nuan bi:
+  濡笔: 4
+
+nuan chong:
+  暖种: 0
+
+nuan du:
+  暖肚: 2
+
+nuan fang:
+  暖房: 11
+
+nuan feng:
+  暖风: 34
+  暖峰: 0
+
+nuan feng ji:
+  暖风机: 2
+
+nuan he:
+  暖和: 421
+
+nuan hong hong:
+  暖烘烘: 51
+
+nuan hu:
+  暖壶: 24
+
+nuan hu hu:
+  暖乎乎: 2
+
+nuan huo:
+  暖和: 421
+
+nuan jiao qi:
+  暖脚器: 0
+
+nuan jue qi:
+  暖脚器: 0
+
+nuan lian:
+  暖帘: 7
+
+nuan liu:
+  暖流: 61
+
+nuan lu:
+  暖炉: 25
+
+nuan pang:
+  暖房: 11
+
+nuan ping:
+  暖瓶: 57
+
+nuan qi:
+  暖气: 217
+  濡湿: 63
+
+nuan qi bao:
+  暖气包: 0
+
+nuan qi pan:
+  暖气片: 19
+
+nuan qi pian:
+  暖气片: 19
+
+nuan ran:
+  濡染: 3
+
+nuan ren xin fang:
+  暖人心房: 0
+
+nuan ren xin pang:
+  暖人心房: 0
+
+nuan rong rong:
+  暖融融: 39
+
+nuan se:
+  暖色: 19
+
+nuan se diao:
+  暖色调: 8
+
+nuan se tiao:
+  暖色调: 8
+
+nuan se zhou:
+  暖色调: 8
+
+nuan shai:
+  暖色: 19
+
+nuan shai diao:
+  暖色调: 8
+
+nuan shai tiao:
+  暖色调: 8
+
+nuan shai zhou:
+  暖色调: 8
+
+nuan shi:
+  濡湿: 63
+
+nuan shui dai:
+  暖水袋: 8
+
+nuan shui ping:
+  暖水瓶: 24
+
+nuan wen dai:
+  暖温带: 0
+
+nuan xiang xiang:
+  暖洋洋: 51
+
+nuan xiang yang:
+  暖洋洋: 51
+
+nuan yang xiang:
+  暖洋洋: 51
+
+nuan yang yang:
+  暖洋洋: 51
+
+nuan yi:
+  暖意: 82
+
+nuan yi bao shi:
+  暖衣饱食: 0
+
+nuan yi bao si:
+  暖衣饱食: 0
+
+nuan yi bao yi:
+  暖衣饱食: 0
+
+nuan yun dai:
+  暖温带: 0
+
+nuan zhong:
+  暖种: 0
+
+nun bai:
+  嫩白: 12
+
+nun bo:
+  嫩白: 12
+
+nun cao:
+  嫩草: 17
+
+nun de:
+  嫩的: 352
+
+nun di:
+  嫩的: 352
+
+nun hu lu:
+  嫩葫芦: 0
+
+nun huang:
+  嫩黄: 21
+
+nun huang gua:
+  嫩黄瓜: 0
+
+nun jiang:
+  嫩江: 15
+
+nun jiang xian:
+  嫩江县: 0
+
+nun jiang xuan:
+  嫩江县: 0
+
+nun jing:
+  嫩茎: 1
+
+nun lu:
+  嫩绿: 70
+
+nun lv:
+  嫩绿: 70
+
+nun she:
+  嫩叶: 24
+
+nun sheng sheng:
+  嫩生生: 0
+
+nun xie:
+  嫩叶: 24
+
+nun ya:
+  嫩芽: 39
+
+nun ye:
+  嫩叶: 24
+
+nun zao:
+  嫩草: 17
+
+nun zhi:
+  嫩稚: 2
+
+nuo:
+  诺: 87900000
+  娜: 63800000
+  諾: 18400000
+
+nuo ao:
+  难熬: 102
+
+nuo ban:
+  那般: 248
+  难办: 131
+
+nuo bao:
+  难保: 142
+
+nuo bei:
+  难被: 46
+
+nuo bei er:
+  诺贝尔: 911
+
+nuo bei er jiang:
+  诺贝尔奖: 424
+
+nuo ben:
+  那本: 798
+
+nuo bi:
+  难被: 46
+  难避: 16
+  濡笔: 4
+
+nuo bian:
+  那边: 3232
+
+nuo bin:
+  那份: 681
+
+nuo bo:
+  那般: 248
+
+nuo bu:
+  那不: 1593
+  那部: 256
+
+nuo bu cheng:
+  难不成: 54
+
+nuo bu dao:
+  难不倒: 24
+
+nuo bu le si:
+  那不勒斯: 40
+
+nuo bu lei si:
+  那不勒斯: 40
+
+nuo cai:
+  那才: 355
+
+nuo chan:
+  难产: 61
+  难缠: 48
+
+nuo cheng ge tong:
+  诺成合同: 0
+
+nuo cheng he tong:
+  诺成合同: 0
+
+nuo chi:
+  挪移: 24
+
+nuo chong:
+  那种: 8148
+
+nuo chu:
+  难处: 282
+  挪出: 23
+
+nuo chu li:
+  难处理: 37
+
+nuo ci:
+  那次: 961
+
+nuo dang:
+  难当: 130
+
+nuo dang ran:
+  那当然: 187
+
+nuo dao:
+  难道: 4861
+  难倒: 61
+  难到: 61
+  糯稻: 1
+
+nuo dao gen:
+  糯稻根: 0
+
+nuo dao shui:
+  难道说: 55
+
+nuo dao shuo:
+  难道说: 55
+
+nuo dao tuo:
+  难道说: 55
+
+nuo dao yue:
+  难道说: 55
+
+nuo de:
+  难得: 1394
+
+nuo de dao:
+  难得到: 30
+
+nuo de yi jian:
+  难得一见: 43
+
+nuo de yi xian:
+  难得一见: 43
+
+nuo dei:
+  难得: 1394
+
+nuo dei dao:
+  难得到: 30
+
+nuo dei yi jian:
+  难得一见: 43
+
+nuo dei yi xian:
+  难得一见: 43
+
+nuo di:
+  难题: 665
+
+nuo dian:
+  那点: 481
+  难点: 46
+
+nuo dong:
+  挪动: 188
+  难懂: 118
+
+nuo dong bu xi:
+  挪东补西: 0
+
+nuo du:
+  难度: 377
+
+nuo du hen da:
+  难度很大: 9
+
+nuo du hen dai:
+  难度很大: 9
+
+nuo du hen tai:
+  难度很大: 9
+
+nuo duan:
+  那段: 765
+
+nuo dui zong:
+  难追踪: 11
+
+nuo duo:
+  难度: 377
+
+nuo duo hen da:
+  难度很大: 9
+
+nuo duo hen dai:
+  难度很大: 9
+
+nuo duo hen tai:
+  难度很大: 9
+
+nuo er:
+  那儿: 4600
+  诺尔: 38
+
+nuo fang:
+  需方: 2
+
+nuo fang mian:
+  那方面: 72
+
+nuo fen:
+  那份: 681
+  难分: 139
+
+nuo fen ba zhong:
+  难分伯仲: 1
+
+nuo fen bai zhong:
+  难分伯仲: 1
+
+nuo fen bo zhong:
+  难分伯仲: 1
+
+nuo fen gao xia:
+  难分高下: 3
+
+nuo fen nan jie:
+  难分难解: 21
+
+nuo fen nan she:
+  难分难舍: 10
+
+nuo fen nan shi:
+  难分难舍: 10
+
+nuo fen nan xie:
+  难分难解: 21
+
+nuo fen nuo jie:
+  难分难解: 21
+
+nuo fen nuo she:
+  难分难舍: 10
+
+nuo fen nuo shi:
+  难分难舍: 10
+
+nuo fen nuo xie:
+  难分难解: 21
+
+nuo fen shang xia:
+  难分上下: 2
+
+nuo feng:
+  难逢: 84
+  需方: 2
+
+nuo feng mian:
+  那方面: 72
+
+nuo fou:
+  那不: 1593
+
+nuo fou cheng:
+  难不成: 54
+
+nuo fou dao:
+  难不倒: 24
+
+nuo fou le si:
+  那不勒斯: 40
+
+nuo fou lei si:
+  那不勒斯: 40
+
+nuo fu:
+  懦夫: 97
+  难覆: 0
+
+nuo fu ke dao:
+  诺福克岛: 0
+
+nuo fu sha xing:
+  诺氟沙星: 0
+
+nuo fu suo xing:
+  诺氟沙星: 0
+
+nuo ge:
+  那个: 25496
+
+nuo ge de fang:
+  那个地方: 652
+
+nuo ge de feng:
+  那个地方: 652
+
+nuo ge de pang:
+  那个地方: 652
+
+nuo ge de wang:
+  那个地方: 652
+
+nuo ge di fang:
+  那个地方: 652
+
+nuo ge di feng:
+  那个地方: 652
+
+nuo ge di pang:
+  那个地方: 652
+
+nuo ge di wang:
+  那个地方: 652
+
+nuo ge qing kuang:
+  那个情况: 4
+
+nuo ge ren:
+  那个人: 1275
+
+nuo ge shi hou:
+  那个时候: 557
+
+nuo ge wen di:
+  那个问题: 38
+
+nuo ge wen ti:
+  那个问题: 38
+
+nuo gou:
+  那句: 715
+
+nuo gu:
+  那家: 881
+  那股: 328
+  难顾: 12
+
+nuo guai:
+  难怪: 728
+
+nuo guan:
+  难关: 81
+
+nuo guan li:
+  难管理: 2
+
+nuo gui:
+  那会: 483
+
+nuo gui er:
+  那会儿: 280
+
+nuo guo:
+  难过: 1352
+
+nuo guo de:
+  难过地: 56
+
+nuo guo di:
+  难过地: 56
+
+nuo hai:
+  那还: 553
+
+nuo hai yong shui:
+  那还用说: 39
+
+nuo hai yong shuo:
+  那还用说: 39
+
+nuo hai yong tuo:
+  那还用说: 39
+
+nuo hai yong yue:
+  那还用说: 39
+
+nuo he:
+  难喝: 25
+
+nuo hu wei ji:
+  难乎为继: 0
+
+nuo huan:
+  那还: 553
+
+nuo huan yong shui:
+  那还用说: 39
+
+nuo huan yong shuo:
+  那还用说: 39
+
+nuo huan yong tuo:
+  那还用说: 39
+
+nuo huan yong yue:
+  那还用说: 39
+
+nuo hui:
+  那会: 483
+
+nuo hui er:
+  那会儿: 280
+
+nuo ji:
+  难记: 47
+
+nuo ji nian:
+  那几年: 52
+
+nuo ji ya:
+  诺基亚: 17
+
+nuo jia:
+  那家: 881
+  需加: 26
+  难嫁: 1
+
+nuo jia yu:
+  难驾驭: 3
+
+nuo jian:
+  那件: 831
+
+nuo jiang:
+  那将: 166
+
+nuo jiao:
+  那叫: 197
+
+nuo jie:
+  那家: 881
+  难解: 201
+  挪借: 9
+
+nuo jie ji:
+  难接近: 6
+
+nuo jie jin:
+  难接近: 6
+
+nuo jie nan fen:
+  难解难分: 23
+
+nuo jie nuo fen:
+  难解难分: 23
+
+nuo jin:
+  难禁: 15
+
+nuo jing:
+  难经: 19
+
+nuo jiu:
+  那就: 4612
+
+nuo jiu hao:
+  那就好: 151
+
+nuo jiu sheng:
+  那救生: 0
+
+nuo jiu shi:
+  那就是: 1864
+
+nuo jiu shi shui:
+  那就是说: 89
+
+nuo jiu shi shuo:
+  那就是说: 89
+
+nuo jiu shi tuo:
+  那就是说: 89
+
+nuo jiu shi yue:
+  那就是说: 89
+
+nuo jiu suan le:
+  那就算了: 35
+
+nuo jiu suan liao:
+  那就算了: 35
+
+nuo ju:
+  那句: 715
+
+nuo kai:
+  挪开: 87
+
+nuo kan:
+  难看: 801
+  难堪: 432
+
+nuo kong zhi:
+  难控制: 6
+
+nuo kou:
+  那口: 194
+
+nuo kuai:
+  那会: 483
+
+nuo kuai er:
+  那会儿: 280
+
+nuo kuan:
+  那款: 4
+
+nuo la:
+  娜拉: 43
+
+nuo lai:
+  那来: 67
+
+nuo lai de:
+  那来的: 17
+
+nuo lai di:
+  那来的: 17
+
+nuo li:
+  那里: 13035
+
+nuo li de:
+  那里的: 1221
+
+nuo li di:
+  那里的: 1221
+
+nuo liao:
+  难料: 32
+
+nuo ma:
+  那么: 25055
+  那麽: 1443
+
+nuo ma dian:
+  那么点: 75
+
+nuo ma dian er:
+  那么点儿: 25
+
+nuo ma duo:
+  那么多: 2407
+
+nuo ma hui shi:
+  那么回事: 148
+
+nuo ma sa:
+  那么些: 44
+
+nuo ma suo:
+  那么些: 44
+
+nuo ma wo:
+  那么我: 646
+
+nuo ma xiang:
+  那么样: 16
+
+nuo ma xie:
+  那么些: 44
+
+nuo ma yang:
+  那么样: 16
+
+nuo ma zhao:
+  那么着: 21
+
+nuo ma zhe:
+  那么着: 21
+
+nuo ma zhuo:
+  那么着: 21
+
+nuo mai:
+  难买: 43
+
+nuo man:
+  诺曼: 69
+
+nuo man de:
+  诺曼底: 32
+
+nuo man di:
+  诺曼底: 32
+
+nuo me:
+  那么: 25055
+  那麽: 1443
+
+nuo me dian:
+  那么点: 75
+
+nuo me dian er:
+  那么点儿: 25
+
+nuo me duo:
+  那么多: 2407
+
+nuo me hui shi:
+  那么回事: 148
+
+nuo me sa:
+  那么些: 44
+
+nuo me suo:
+  那么些: 44
+
+nuo me wo:
+  那么我: 646
+
+nuo me xiang:
+  那么样: 16
+
+nuo me xie:
+  那么些: 44
+
+nuo me yang:
+  那么样: 16
+
+nuo me zhao:
+  那么着: 21
+
+nuo me zhe:
+  那么着: 21
+
+nuo me zhuo:
+  那么着: 21
+
+nuo mi:
+  糯米: 52
+  难觅: 14
+
+nuo mi e:
+  糯米哦: 0
+
+nuo mi o:
+  糯米哦: 0
+
+nuo mian:
+  难免: 691
+  难眠: 53
+
+nuo min:
+  难民: 1361
+  难眠: 53
+
+nuo min ying:
+  难民营: 81
+
+nuo mo:
+  那么: 25055
+  那麽: 1443
+  那末: 150
+
+nuo mo dian:
+  那么点: 75
+
+nuo mo dian er:
+  那么点儿: 25
+
+nuo mo duo:
+  那么多: 2407
+
+nuo mo hui shi:
+  那么回事: 148
+
+nuo mo sa:
+  那么些: 44
+
+nuo mo suo:
+  那么些: 44
+
+nuo mo wo:
+  那么我: 646
+
+nuo mo xiang:
+  那么样: 16
+
+nuo mo xie:
+  那么些: 44
+
+nuo mo yang:
+  那么样: 16
+
+nuo mo zhao:
+  那么着: 21
+
+nuo mo zhe:
+  那么着: 21
+
+nuo mo zhuo:
+  那么着: 21
+
+nuo na:
+  娜娜: 58
+
+nuo nai:
+  难耐: 85
+
+nuo nai ke gui:
+  难能可贵: 76
+
+nuo neng:
+  难耐: 85
+
+nuo neng ke gui:
+  难能可贵: 76
+
+nuo ni:
+  那你: 2295
+
+nuo ni men:
+  那你门: 0
+
+nuo nian:
+  那年: 1181
+
+nuo nuo:
+  娜娜: 58
+
+nuo nuo lian sheng:
+  诺诺连声: 4
+
+nuo pa:
+  那怕: 169
+
+nuo pan:
+  那片: 547
+  那般: 248
+
+nuo pang:
+  难逢: 84
+  需方: 2
+
+nuo pang mian:
+  那方面: 72
+
+nuo peng:
+  难逢: 84
+
+nuo pi:
+  难被: 46
+
+nuo pi di:
+  难匹敌: 0
+
+nuo pian:
+  那片: 547
+  那篇: 356
+
+nuo ping:
+  难平: 47
+
+nuo po li:
+  那坡里: 0
+
+nuo pou:
+  那部: 256
+
+nuo qi:
+  濡湿: 63
+  那枝: 50
+
+nuo qiang:
+  那将: 166
+
+nuo qiang zhi:
+  难控制: 6
+
+nuo qiu:
+  需求: 977
+
+nuo qiu fang:
+  需求方: 5
+
+nuo qiu feng:
+  需求方: 5
+
+nuo qiu liang:
+  需求量: 25
+
+nuo qiu pang:
+  需求方: 5
+
+nuo qiu wang:
+  需求方: 5
+
+nuo qu:
+  那曲: 36
+
+nuo qu xian:
+  那曲县: 0
+
+nuo qu xuan:
+  那曲县: 0
+
+nuo ran:
+  濡染: 3
+
+nuo re:
+  难惹: 3
+
+nuo ren:
+  那人: 1813
+  难忍: 141
+  难人: 78
+
+nuo rong:
+  难熔: 0
+
+nuo ruo:
+  懦弱: 257
+
+nuo sa:
+  那些: 16376
+
+nuo sa gong zuo:
+  那些工作: 8
+
+nuo sa qing kuang:
+  那些情况: 2
+
+nuo sa shi qing:
+  那些事情: 26
+
+nuo sa wen di:
+  那些问题: 30
+
+nuo sa wen ti:
+  那些问题: 30
+
+nuo sai:
+  诺思: 8
+
+nuo se:
+  难色: 54
+
+nuo shai:
+  难色: 54
+
+nuo shang jia nan:
+  难上加难: 16
+
+nuo shang jia nuo:
+  难上加难: 16
+
+nuo shang nan:
+  难上难: 2
+
+nuo shang nuo:
+  难上难: 2
+
+nuo she nan fen:
+  难舍难分: 15
+
+nuo she nuo fen:
+  难舍难分: 15
+
+nuo shen:
+  傩神: 3
+
+nuo shi:
+  那是: 9303
+  那时: 8371
+  难事: 210
+  濡湿: 63
+
+nuo shi hou:
+  那时候: 2172
+
+nuo shi nan fen:
+  难舍难分: 15
+
+nuo shi nuo fen:
+  难舍难分: 15
+
+nuo shou:
+  难受: 1156
+  那首: 383
+
+nuo shuang:
+  那双: 978
+
+nuo shui:
+  难说: 453
+
+nuo shuo:
+  难说: 453
+
+nuo si:
+  诺思: 8
+
+nuo suo:
+  那些: 16376
+  需索: 8
+
+nuo suo gong zuo:
+  那些工作: 8
+
+nuo suo qing kuang:
+  那些情况: 2
+
+nuo suo shi qing:
+  那些事情: 26
+
+nuo suo wen di:
+  那些问题: 30
+
+nuo suo wen ti:
+  那些问题: 30
+
+nuo ta sha:
+  娜塔莎: 17
+
+nuo ta sui:
+  娜塔莎: 17
+
+nuo ta suo:
+  娜塔莎: 17
+
+nuo tai:
+  那台: 138
+
+nuo tai ke gui:
+  难能可贵: 76
+
+nuo tao:
+  难逃: 240
+
+nuo ti:
+  难题: 665
+
+nuo tian:
+  那天: 5592
+
+nuo tie:
+  需帖: 0
+
+nuo ting:
+  难听: 295
+
+nuo tong chi:
+  难统治: 0
+
+nuo tong yi:
+  难统治: 0
+
+nuo tong zhi:
+  难统治: 0
+
+nuo tou:
+  那头: 511
+
+nuo tui zong:
+  难追踪: 11
+
+nuo tuo:
+  难说: 453
+
+nuo wan:
+  难关: 81
+
+nuo wang:
+  难忘: 403
+  需方: 2
+
+nuo wang mian:
+  那方面: 72
+
+nuo wei:
+  那位: 3102
+  难为: 594
+  挪威: 428
+  难违: 11
+
+nuo wei ke lang:
+  挪威克朗: 0
+
+nuo wei qing:
+  难为情: 228
+
+nuo wei ren:
+  难为人: 12
+
+nuo wei yu:
+  挪威语: 2
+
+nuo wen:
+  难闻: 72
+
+nuo wo:
+  挪窝: 8
+
+nuo wo er:
+  挪窝儿: 0
+
+nuo xiang:
+  那样: 11346
+  那项: 32
+
+nuo xiang de:
+  那样的: 2208
+
+nuo xiang di:
+  那样的: 2208
+
+nuo xie:
+  那些: 16376
+  难解: 201
+  难写: 30
+
+nuo xie gong zuo:
+  那些工作: 8
+
+nuo xie nan fen:
+  难解难分: 23
+
+nuo xie nuo fen:
+  难解难分: 23
+
+nuo xie qing kuang:
+  那些情况: 2
+
+nuo xie shi qing:
+  那些事情: 26
+
+nuo xie wen di:
+  那些问题: 30
+
+nuo xie wen ti:
+  那些问题: 30
+
+nuo xin:
+  难寻: 30
+  那款: 4
+
+nuo xiong ke gui:
+  难能可贵: 76
+
+nuo xiong nan di:
+  难兄难弟: 19
+
+nuo xiong nan ti:
+  难兄难弟: 19
+
+nuo xiong nuo di:
+  难兄难弟: 19
+
+nuo xiong nuo ti:
+  难兄难弟: 19
+
+nuo xiu:
+  难休: 0
+
+nuo xu:
+  难于: 277
+
+nuo xu qi chi:
+  难于启齿: 7
+
+nuo xuan:
+  那还: 553
+
+nuo xuan yong shui:
+  那还用说: 39
+
+nuo xuan yong shuo:
+  那还用说: 39
+
+nuo xuan yong tuo:
+  那还用说: 39
+
+nuo xuan yong yue:
+  那还用说: 39
+
+nuo xue:
+  难学: 30
+
+nuo xun:
+  难寻: 30
+
+nuo xun bi:
+  难驯服: 0
+
+nuo xun fu:
+  难驯服: 0
+
+nuo yan:
+  诺言: 367
+  难言: 176
+  难颜: 0
+
+nuo yan zhi yin:
+  难言之隐: 26
+
+nuo yang:
+  那样: 11346
+  那英: 29
+
+nuo yang de:
+  那样的: 2208
+
+nuo yang di:
+  那样的: 2208
+
+nuo yao:
+  那么: 25055
+  需要: 15812
+  那要: 158
+
+nuo yao de hua:
+  需要的话: 45
+
+nuo yao di hua:
+  需要的话: 45
+
+nuo yao dian:
+  那么点: 75
+
+nuo yao dian er:
+  那么点儿: 25
+
+nuo yao duo:
+  那么多: 2407
+
+nuo yao hui shi:
+  那么回事: 148
+
+nuo yao liang:
+  需要量: 6
+
+nuo yao sa:
+  那么些: 44
+
+nuo yao suo:
+  那么些: 44
+
+nuo yao wo:
+  那么我: 646
+
+nuo yao xiang:
+  那么样: 16
+
+nuo yao xie:
+  那么些: 44
+
+nuo yao yang:
+  那么样: 16
+
+nuo yao zhao:
+  那么着: 21
+
+nuo yao zhe:
+  需要者: 47
+  那么着: 21
+
+nuo yao zhu:
+  需要者: 47
+
+nuo yao zhuo:
+  那么着: 21
+
+nuo ye:
+  那也: 960
+
+nuo yi:
+  那一: 8991
+  难以: 3882
+  那台: 138
+  难易: 35
+  挪移: 24
+  难抑: 10
+
+nuo yi ban ren:
+  难以辨认: 19
+
+nuo yi bi mian:
+  难以避免: 20
+
+nuo yi bian ren:
+  难以辨认: 19
+
+nuo yi bu:
+  那一步: 47
+
+nuo yi cheng shou:
+  难以承受: 43
+
+nuo yi da dao:
+  难以达到: 14
+
+nuo yi dian:
+  那一点: 165
+
+nuo yi dou huo:
+  难以逾越: 10
+
+nuo yi dou yue:
+  难以逾越: 10
+
+nuo yi ge:
+  那一个: 504
+
+nuo yi gen chu:
+  难以根除: 2
+
+nuo yi gen shu:
+  难以根除: 2
+
+nuo yi gen zhu:
+  难以根除: 2
+
+nuo yi gu ji:
+  难以估计: 3
+
+nuo yi huo de:
+  难以获得: 4
+
+nuo yi huo dei:
+  难以获得: 4
+
+nuo yi jiao cha:
+  难以觉察: 12
+
+nuo yi jie ji:
+  难以接近: 13
+
+nuo yi jie jin:
+  难以接近: 13
+
+nuo yi jie jue:
+  难以解决: 25
+
+nuo yi jue cha:
+  难以觉察: 12
+
+nuo yi ke bi:
+  难以克服: 16
+
+nuo yi ke fu:
+  难以克服: 16
+
+nuo yi lei:
+  那一类: 52
+
+nuo yi li:
+  那一类: 52
+
+nuo yi li jie:
+  难以理解: 146
+
+nuo yi li xie:
+  难以理解: 146
+
+nuo yi ling gui:
+  难以领会: 1
+
+nuo yi ling hui:
+  难以领会: 1
+
+nuo yi ling kuai:
+  难以领会: 1
+
+nuo yi miao shu:
+  难以描述: 17
+
+nuo yi nian:
+  那一年: 385
+
+nuo yi ou bie:
+  难以区别: 7
+
+nuo yi pian ren:
+  难以辨认: 19
+
+nuo yi qi chi:
+  难以启齿: 34
+
+nuo yi qin shu:
+  难以渗透: 0
+
+nuo yi qin tou:
+  难以渗透: 0
+
+nuo yi qu bie:
+  难以区别: 7
+
+nuo yi que ding:
+  难以确定: 12
+
+nuo yi ren shou:
+  难以忍受: 150
+
+nuo yi shen shu:
+  难以渗透: 0
+
+nuo yi shen tou:
+  难以渗透: 0
+
+nuo yi shi xian:
+  难以实现: 28
+
+nuo yi shi yong:
+  难以使用: 4
+
+nuo yi ta dao:
+  难以达到: 14
+
+nuo yi ti dao:
+  难以达到: 14
+
+nuo yi tian:
+  那一天: 987
+
+nuo yi wan cheng:
+  难以完成: 4
+
+nuo yi wang huai:
+  难以忘怀: 57
+
+nuo yi wei er:
+  诺伊维尔: 2
+
+nuo yi wei ji:
+  难以为继: 27
+
+nuo yi xiang shen:
+  难以相信: 77
+
+nuo yi xiang xiang:
+  难以想象: 148
+  难以想像: 39
+
+nuo yi xiang xin:
+  难以相信: 77
+
+nuo yi xie jue:
+  难以解决: 25
+
+nuo yi xing rong:
+  难以形容: 67
+
+nuo yi yan zhuang:
+  难以言状: 6
+
+nuo yi yin zhuang:
+  难以言状: 6
+
+nuo yi yu ce:
+  难以预测: 9
+
+nuo yi yu huo:
+  难以逾越: 10
+
+nuo yi yu liao:
+  难以预料: 34
+
+nuo yi yu yue:
+  难以逾越: 10
+
+nuo yi zheng shou:
+  难以承受: 43
+
+nuo yi zhi shen:
+  难以置信: 246
+
+nuo yi zhi xin:
+  难以置信: 246
+
+nuo yi zhuo mo:
+  难以捉摸: 58
+
+nuo yin:
+  诺言: 367
+  难听: 295
+  难言: 176
+
+nuo yin zhi yin:
+  难言之隐: 26
+
+nuo ying:
+  那英: 29
+
+nuo yong:
+  需用: 87
+  挪用: 84
+
+nuo yong gong kuan:
+  挪用公款: 25
+
+nuo yong gong xin:
+  挪用公款: 25
+
+nuo yong zi jin:
+  挪用资金: 2
+
+nuo you:
+  那有: 417
+  那又: 368
+  难友: 56
+
+nuo yu:
+  难于: 277
+  难遇: 56
+
+nuo yu qi chi:
+  难于启齿: 7
+
+nuo yue:
+  难说: 453
+
+nuo za:
+  那咱: 74
+
+nuo zan:
+  那咱: 74
+
+nuo zhang:
+  那张: 1916
+
+nuo zhao:
+  难找: 188
+
+nuo zhen zi:
+  那阵子: 91
+
+nuo zhi:
+  那只: 2297
+  那枝: 50
+  需知: 42
+  难支: 9
+  挪支: 0
+
+nuo zhi shi:
+  那只是: 234
+
+nuo zhong:
+  那种: 8148
+
+nuo zhu:
+  难住: 39
+
+nuo zhuan:
+  难赚: 5
+
+nuo zhui zong:
+  难追踪: 11
+
+nuo zou:
+  挪走: 1
+
+nuo zuo ta yong:
+  挪作他用: 1
+
+nv:
+  女: 1120000000
+
+nv a yi:
+  女阿姨: 0
+
+nv ban:
+  女伴: 125
+
+nv ban nan zhuang:
+  女扮男装: 25
+
+nv bao hu ren:
+  女保护人: 0
+
+nv bao hu zhe:
+  女保护者: 0
+
+nv bao hu zhu:
+  女保护者: 0
+
+nv bei:
+  女排: 13
+
+nv bi:
+  女服: 156
+  女秘: 63
+
+nv bi wu yuan:
+  女服务员: 124
+
+nv bi wu yun:
+  女服务员: 124
+
+nv bie:
+  女秘: 63
+
+nv bing:
+  女兵: 107
+
+nv ce:
+  女厕: 43
+
+nv ce suo:
+  女厕所: 31
+
+nv chan:
+  女单: 7
+
+nv cheng wu yuan:
+  女乘务员: 8
+
+nv cheng wu yun:
+  女乘务员: 8
+
+nv chu:
+  絮絮: 149
+
+nv chu dao dao:
+  絮絮叨叨: 97
+
+nv chu dao tao:
+  絮絮叨叨: 97
+
+nv chu tao dao:
+  絮絮叨叨: 97
+
+nv chu tao tao:
+  絮絮叨叨: 97
+
+nv da dang jia:
+  女大当嫁: 9
+
+nv da nan liu:
+  女大难留: 0
+
+nv da nuo liu:
+  女大难留: 0
+
+nv da yi:
+  女大衣: 1
+
+nv dai dang jia:
+  女大当嫁: 9
+
+nv dai nan liu:
+  女大难留: 0
+
+nv dai nuo liu:
+  女大难留: 0
+
+nv dai yi:
+  女大衣: 1
+
+nv dan:
+  女单: 7
+
+nv dao:
+  絮叨: 165
+
+nv de:
+  女的: 2374
+
+nv di:
+  女的: 2374
+  女弟: 20
+
+nv di yin:
+  女低音: 11
+
+nv di zi:
+  女弟子: 19
+
+nv dian yuan:
+  女店员: 33
+
+nv dian yun:
+  女店员: 33
+
+nv diao jie ren:
+  女调解人: 0
+
+nv diao xie ren:
+  女调解人: 0
+
+nv duan nei ku:
+  女短内裤: 0
+
+nv dui:
+  女队: 26
+
+nv e yi:
+  女阿姨: 0
+
+nv er:
+  女儿: 4942
+
+nv er guo:
+  女儿国: 5
+
+nv er xi su:
+  狃儿习俗: 0
+
+nv fan:
+  絮烦: 30
+
+nv fang:
+  女方: 97
+
+nv fei hang gu:
+  女飞行家: 0
+
+nv fei hang jia:
+  女飞行家: 0
+
+nv fei hang jie:
+  女飞行家: 0
+
+nv fei hang yuan:
+  女飞行员: 0
+
+nv fei hang yun:
+  女飞行员: 0
+
+nv fei heng gu:
+  女飞行家: 0
+
+nv fei heng jia:
+  女飞行家: 0
+
+nv fei heng jie:
+  女飞行家: 0
+
+nv fei heng yuan:
+  女飞行员: 0
+
+nv fei heng yun:
+  女飞行员: 0
+
+nv fei xing gu:
+  女飞行家: 0
+
+nv fei xing jia:
+  女飞行家: 0
+
+nv fei xing jie:
+  女飞行家: 0
+
+nv fei xing yuan:
+  女飞行员: 0
+
+nv fei xing yun:
+  女飞行员: 0
+
+nv feng:
+  女方: 97
+
+nv fu:
+  女仆: 190
+  女服: 156
+
+nv fu wu yuan:
+  女服务员: 124
+
+nv fu wu yun:
+  女服务员: 124
+
+nv gan bu:
+  女干部: 35
+
+nv gan pou:
+  女干部: 35
+
+nv gao yin:
+  女高音: 50
+
+nv ge chang gu:
+  女歌唱家: 8
+
+nv ge chang jia:
+  女歌唱家: 8
+
+nv ge chang jie:
+  女歌唱家: 8
+
+nv gong:
+  女工: 255
+  女红: 38
+
+nv gu:
+  女家: 32
+
+nv gu chang:
+  女家长: 0
+
+nv gu zhang:
+  女家长: 0
+
+nv gua:
+  絮聒: 7
+
+nv guan gu:
+  女管家: 13
+
+nv guan jia:
+  女管家: 13
+
+nv guan jie:
+  女管家: 13
+
+nv gui:
+  女鬼: 111
+
+nv guo:
+  絮聒: 7
+
+nv hai:
+  女孩: 13011
+
+nv hai er:
+  女孩儿: 834
+
+nv hai zi:
+  女孩子: 3628
+
+nv han bu:
+  女干部: 35
+
+nv han pou:
+  女干部: 35
+
+nv he ren:
+  女黑人: 0
+
+nv hei ren:
+  女黑人: 0
+
+nv hong:
+  女红: 38
+
+nv huang:
+  女皇: 67
+
+nv ji cheng ren:
+  女继承人: 2
+
+nv ji zheng ren:
+  女继承人: 2
+
+nv jia:
+  女家: 32
+
+nv jia chang:
+  女家长: 0
+
+nv jia zhang:
+  女家长: 0
+
+nv jian gong:
+  女监工: 0
+
+nv jiang:
+  女将: 34
+
+nv jiang ren:
+  女强人: 51
+
+nv jiao:
+  女校: 62
+
+nv jiao chang:
+  女校长: 6
+
+nv jiao zhang:
+  女校长: 6
+
+nv jie:
+  女家: 32
+
+nv jie chang:
+  女家长: 0
+
+nv jie xian:
+  女祖先: 1
+
+nv jie zhang:
+  女家长: 0
+
+nv jing cha:
+  女警察: 5
+
+nv jing guan:
+  女警官: 8
+
+nv jing li:
+  女经理: 18
+
+nv jing nian:
+  女青年: 82
+
+nv jing nian gui:
+  女青年会: 0
+
+nv jing nian hui:
+  女青年会: 0
+
+nv jing nian kuai:
+  女青年会: 0
+
+nv ju:
+  女足: 13
+
+nv juan:
+  女眷: 52
+
+nv lan:
+  女篮: 2
+
+nv lang:
+  女郎: 489
+
+nv lei:
+  女垒: 0
+
+nv lie ren:
+  女猎人: 7
+
+nv liu:
+  女流: 41
+
+nv liu mang:
+  女流氓: 20
+
+nv liu meng:
+  女流氓: 20
+
+nv lv:
+  女垒: 0
+
+nv mao xian gu:
+  女冒险家: 0
+
+nv mao xian jia:
+  女冒险家: 0
+
+nv mao xian jie:
+  女冒险家: 0
+
+nv mao yan gu:
+  女冒险家: 0
+
+nv mao yan jia:
+  女冒险家: 0
+
+nv mao yan jie:
+  女冒险家: 0
+
+nv mi:
+  女秘: 63
+
+nv min bing:
+  女民兵: 2
+
+nv mo xian gu:
+  女冒险家: 0
+
+nv mo xian jia:
+  女冒险家: 0
+
+nv mo xian jie:
+  女冒险家: 0
+
+nv mo yan gu:
+  女冒险家: 0
+
+nv mo yan jia:
+  女冒险家: 0
+
+nv mo yan jie:
+  女冒险家: 0
+
+nv mou xian gu:
+  女冒险家: 0
+
+nv mou xian jia:
+  女冒险家: 0
+
+nv mou xian jie:
+  女冒险家: 0
+
+nv mou yan gu:
+  女冒险家: 0
+
+nv mou yan jia:
+  女冒险家: 0
+
+nv mou yan jie:
+  女冒险家: 0
+
+nv na:
+  絮絮: 149
+
+nv na dao dao:
+  絮絮叨叨: 97
+
+nv na dao tao:
+  絮絮叨叨: 97
+
+nv na tao dao:
+  絮絮叨叨: 97
+
+nv na tao tao:
+  絮絮叨叨: 97
+
+nv ni:
+  忸怩: 64
+
+nv ni bu an:
+  忸怩不安: 6
+
+nv ni fou an:
+  忸怩不安: 6
+
+nv ni hao:
+  忸怩好: 0
+
+nv ni zuo tai:
+  忸怩作态: 5
+
+nv ning:
+  絮凝: 0
+
+nv nu:
+  女奴: 36
+
+nv nv:
+  絮絮: 149
+
+nv nv dao dao:
+  絮絮叨叨: 97
+
+nv nv dao tao:
+  絮絮叨叨: 97
+
+nv nv tao dao:
+  絮絮叨叨: 97
+
+nv nv tao tao:
+  絮絮叨叨: 97
+
+nv pai:
+  女排: 13
+
+nv pan:
+  女伴: 125
+
+nv pan tu:
+  女叛徒: 0
+
+nv pang:
+  女方: 97
+
+nv peng you:
+  女朋友: 1645
+
+nv pu:
+  女仆: 190
+
+nv qiang:
+  女将: 34
+
+nv qiang ren:
+  女强人: 51
+
+nv qin shu:
+  女亲属: 2
+
+nv qin zhu:
+  女亲属: 2
+
+nv qing ji gong:
+  女清洁工: 3
+
+nv qing jie gong:
+  女清洁工: 3
+
+nv qing nian:
+  女青年: 82
+
+nv qing nian gui:
+  女青年会: 0
+
+nv qing nian hui:
+  女青年会: 0
+
+nv qing nian kuai:
+  女青年会: 0
+
+nv qing shu:
+  女亲属: 2
+
+nv qing zhu:
+  女亲属: 2
+
+nv qu:
+  絮絮: 149
+
+nv qu dao dao:
+  絮絮叨叨: 97
+
+nv qu dao tao:
+  絮絮叨叨: 97
+
+nv qu tao dao:
+  絮絮叨叨: 97
+
+nv qu tao tao:
+  絮絮叨叨: 97
+
+nv quan:
+  女权: 112
+
+nv quan yun dong:
+  女权运动: 13
+
+nv quan zhu yi:
+  女权主义: 62
+
+nv que ren:
+  女猎人: 7
+
+nv ren:
+  女人: 19204
+
+nv ren gu:
+  女人家: 73
+
+nv ren jia:
+  女人家: 73
+
+nv ren jie:
+  女人家: 73
+
+nv ren qi:
+  女人气: 15
+
+nv sa shou:
+  女杀手: 4
+
+nv se:
+  女色: 98
+
+nv sha huang:
+  女沙皇: 1
+
+nv sha shou:
+  女杀手: 4
+
+nv sha wang:
+  女沙皇: 1
+
+nv shai:
+  女色: 98
+
+nv shai shou:
+  女杀手: 4
+
+nv shan:
+  女单: 7
+
+nv shang yi:
+  女上衣: 2
+
+nv she shou:
+  女杀手: 4
+
+nv shen:
+  女神: 377
+
+nv sheng:
+  女生: 2922
+  女声: 97
+
+nv sheng du chang:
+  女声独唱: 1
+
+nv sheng wai xiang:
+  女生外向: 4
+
+nv sheng wu yuan:
+  女乘务员: 8
+
+nv sheng wu yun:
+  女乘务员: 8
+
+nv shi:
+  女士: 1093
+  女史: 14
+
+nv shi chang:
+  女市长: 4
+
+nv shi men:
+  女士们: 91
+
+nv shi ren:
+  女诗人: 49
+
+nv shi xi bi:
+  女式西服: 0
+
+nv shi xi fu:
+  女式西服: 0
+
+nv shi you xian:
+  女士优先: 8
+
+nv shi zhang:
+  女市长: 4
+
+nv shi zhu:
+  女事主: 0
+
+nv shuang:
+  女双: 20
+
+nv shui yi:
+  女睡衣: 0
+
+nv si ji:
+  女司机: 23
+
+nv sui:
+  女队: 26
+
+nv suo huang:
+  女沙皇: 1
+
+nv suo wang:
+  女沙皇: 1
+
+nv tai dang jia:
+  女大当嫁: 9
+
+nv tai nan liu:
+  女大难留: 0
+
+nv tai nuo liu:
+  女大难留: 0
+
+nv tai yi:
+  女大衣: 1
+
+nv tao:
+  絮叨: 165
+
+nv ti:
+  女弟: 20
+
+nv ti zi:
+  女弟子: 19
+
+nv tiao jie ren:
+  女调解人: 0
+
+nv tiao xie ren:
+  女调解人: 0
+
+nv tong:
+  女童: 25
+
+nv tong bao:
+  女同胞: 16
+
+nv tong pao:
+  女同胞: 16
+
+nv tong shi:
+  女同事: 71
+
+nv tong xing lian:
+  女同性恋: 13
+
+nv tong zhi:
+  女同志: 107
+
+nv tong zi jun:
+  女童子军: 1
+
+nv tuan:
+  女团: 10
+
+nv wa:
+  女娲: 70
+  女娃: 36
+
+nv wa bu tian:
+  女娲补天: 10
+
+nv wa zi:
+  女娃子: 1
+
+nv wang:
+  女王: 250
+  女方: 97
+  女皇: 67
+
+nv wang you:
+  女网友: 7
+
+nv wu:
+  女巫: 161
+
+nv xi ren:
+  女猎人: 7
+
+nv xiang zhu:
+  女像柱: 0
+
+nv xiao:
+  女校: 62
+
+nv xiao chang:
+  女校长: 6
+
+nv xiao zhang:
+  女校长: 6
+
+nv xin shu:
+  女亲属: 2
+
+nv xin zhu:
+  女亲属: 2
+
+nv xing:
+  女性: 1639
+  女星: 37
+
+nv xing hua:
+  女性化: 28
+
+nv xing jing:
+  女刑警: 4
+
+nv xing wei:
+  女性为: 10
+
+nv xiong shou:
+  女凶手: 2
+
+nv xiu dao yuan:
+  女修道院: 16
+
+nv xu:
+  女婿: 464
+  絮絮: 149
+
+nv xu dao dao:
+  絮絮叨叨: 97
+
+nv xu dao tao:
+  絮絮叨叨: 97
+
+nv xu tao dao:
+  絮絮叨叨: 97
+
+nv xu tao tao:
+  絮絮叨叨: 97
+
+nv yan shui zhe:
+  女演说者: 0
+
+nv yan shui zhu:
+  女演说者: 0
+
+nv yan shuo zhe:
+  女演说者: 0
+
+nv yan shuo zhu:
+  女演说者: 0
+
+nv yan tuo zhe:
+  女演说者: 0
+
+nv yan tuo zhu:
+  女演说者: 0
+
+nv yan yuan:
+  女演员: 114
+
+nv yan yue zhe:
+  女演说者: 0
+
+nv yan yue zhu:
+  女演说者: 0
+
+nv yan yun:
+  女演员: 114
+
+nv yang xiong:
+  女英雄: 70
+
+nv yao:
+  女妖: 56
+
+nv yao mo:
+  女妖魔: 0
+
+nv ye zhu:
+  女业主: 0
+
+nv ying:
+  女婴: 29
+
+nv ying xiong:
+  女英雄: 70
+
+nv yong:
+  女佣: 274
+  女用: 76
+
+nv yong gong:
+  女用功: 0
+
+nv yong pi feng:
+  女用披风: 0
+
+nv yong ren:
+  女佣人: 47
+
+nv you:
+  女友: 1066
+  女优: 2
+
+nv yu:
+  女王: 250
+  絮语: 40
+
+nv yu yan gu:
+  女预言家: 4
+
+nv yu yan jia:
+  女预言家: 4
+
+nv yu yan jie:
+  女预言家: 4
+
+nv yu yin gu:
+  女预言家: 4
+
+nv yu yin jia:
+  女预言家: 4
+
+nv yu yin jie:
+  女预言家: 4
+
+nv zhan shi:
+  女战士: 29
+
+nv zhen:
+  女真: 67
+  女贞: 14
+
+nv zhen zi:
+  女贞子: 0
+
+nv zhong:
+  女中: 183
+  女童: 25
+
+nv zhong hao jie:
+  女中豪杰: 6
+
+nv zhong yin:
+  女中音: 11
+
+nv zhong zhang fu:
+  女中丈夫: 0
+
+nv zhong zi jun:
+  女童子军: 1
+
+nv zhou jie ren:
+  女调解人: 0
+
+nv zhou xie ren:
+  女调解人: 0
+
+nv zhu gu:
+  女主角: 303
+
+nv zhu jiao:
+  女主角: 303
+
+nv zhu jue:
+  女主角: 303
+
+nv zhu lu:
+  女主角: 303
+
+nv zhu ren:
+  女主人: 343
+
+nv zhu xi:
+  女主席: 0
+
+nv zhuang:
+  女装: 51
+
+nv zhui:
+  女队: 26
+
+nv zi:
+  女子: 4530
+
+nv zi chan da:
+  女子单打: 0
+
+nv zi dan da:
+  女子单打: 0
+
+nv zi shan da:
+  女子单打: 0
+
+nv zi shuang da:
+  女子双打: 0
+
+nv zong du:
+  女总督: 1
+
+nv zu:
+  女足: 13
+
+nv zu xian:
+  女祖先: 1
+
+nve:
+  虐: 16000000
+
+nve ai:
+  虐爱: 0
+
+nve dai:
+  虐待: 275
+
+nve dai lao ren:
+  虐待老人: 0
+
+nve er bu nve:
+  谑而不虐: 0
+
+nve er fou nve:
+  谑而不虐: 0
+
+nve ji:
+  疟疾: 54
+  虐疾: 5
+
+nve ji yi miao:
+  疟疾疫苗: 0
+
+nve lang xiao ao:
+  谑浪笑傲: 1
+
+nve lian:
+  虐恋: 3
+
+nve neng bu nve:
+  谑而不虐: 0
+
+nve neng fou nve:
+  谑而不虐: 0
+
+nve sa:
+  虐杀: 34
+
+nve sha:
+  虐杀: 34
+
+nve shai:
+  虐杀: 34
+
+nve she:
+  虐杀: 34
+
+nve wen:
+  疟蚊: 1
+
+nve yuan chong:
+  虐原虫: 0
+
+nve yuan chong shu:
+  疟原虫属: 0
+
+nve yuan chong zhu:
+  疟原虫属: 0
+
+nve yuan hui:
+  虐原虫: 0
+
+nve yuan hui shu:
+  疟原虫属: 0
+
+nve yuan hui zhu:
+  疟原虫属: 0
+
+nve zheng:
+  虐政: 7

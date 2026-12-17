@@ -1,0 +1,18676 @@
+# cnime 中文词库 - 拼音首字母 k
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+
+ka:
+  咖: 12400000
+
+ka an:
+  卡盒: 0
+
+ka ba:
+  喀吧: 7
+  咔吧: 2
+
+ka bei guan:
+  卡波管: 0
+
+ka bi er:
+  卡比尔: 0
+
+ka bi guan:
+  卡波管: 0
+
+ka bin ben:
+  卡宾体: 0
+
+ka bin cheng:
+  卡宾枪: 12
+
+ka bin qiang:
+  卡宾枪: 12
+
+ka bin ti:
+  卡宾体: 0
+
+ka bo guan:
+  卡波管: 0
+
+ka bo zi:
+  卡脖子: 1
+
+ka bu er:
+  喀布尔: 235
+
+ka ca:
+  咔嚓: 103
+  喀嚓: 70
+
+ka che:
+  卡车: 497
+  卡尺: 10
+
+ka chi:
+  卡尺: 10
+
+ka da:
+  咔哒: 13
+  喀哒: 6
+
+ka dai:
+  卡带: 6
+
+ka di la ke:
+  卡迪拉克: 31
+
+ka di lin na:
+  卡迪琳娜: 0
+
+ka di lin nuo:
+  卡迪琳娜: 0
+
+ka ding che:
+  卡丁车: 2
+
+ka ding ju:
+  卡丁车: 2
+
+ka en:
+  卡恩: 13
+
+ka er:
+  卡尔: 708
+
+ka er sen:
+  卡尔森: 1
+
+ka fei:
+  咖啡: 3484
+
+ka fei dian:
+  咖啡店: 156
+
+ka fei dou:
+  咖啡豆: 32
+
+ka fei guan:
+  咖啡馆: 378
+
+ka fei hu:
+  咖啡壶: 31
+
+ka fei ji:
+  咖啡机: 9
+
+ka fei jian:
+  咖啡碱: 0
+
+ka fei ju:
+  咖啡具: 4
+
+ka fei se:
+  咖啡色: 97
+
+ka fei shai:
+  咖啡色: 97
+
+ka fei ting:
+  咖啡厅: 104
+
+ka fei xian:
+  咖啡碱: 0
+
+ka fei yin:
+  咖啡因: 12
+
+ka fen ya ke:
+  卡芬雅克: 0
+
+ka fu:
+  卡福: 10
+
+ka ge:
+  咯咯: 466
+
+ka gu:
+  髂骨: 0
+
+ka gui:
+  卡规: 0
+
+ka hao:
+  卡号: 11
+
+ka he:
+  卡盒: 0
+
+ka ji:
+  卡其: 30
+  咔叽: 6
+  卡机: 5
+
+ka ji ran:
+  咯既然: 0
+
+ka ji se:
+  卡其色: 3
+
+ka ji shai:
+  卡其色: 3
+
+ka jie miao:
+  卡介苗: 0
+
+ka ju:
+  卡车: 497
+  卡具: 1
+
+ka ka:
+  咯咯: 466
+
+ka ke:
+  卡壳: 12
+
+ka la:
+  卡拉: 342
+
+ka la ji:
+  卡拉奇: 16
+
+ka la qi:
+  卡拉奇: 16
+
+ka la qin qi:
+  喀喇沁旗: 0
+
+ka la si:
+  卡拉斯: 2
+
+ka lan:
+  咔啉: 0
+
+ka lei la si:
+  卡雷拉斯: 1
+
+ka li:
+  卡里: 61
+  咖喱: 45
+
+ka li ni:
+  卡里尼: 2
+
+ka lin:
+  咔啉: 0
+
+ka lo:
+  咯咯: 466
+
+ka long zai ben:
+  卡隆载体: 0
+
+ka long zai ti:
+  卡隆载体: 0
+
+ka lu li:
+  卡路里: 9
+
+ka lu suo:
+  卡鲁索: 3
+
+ka lun jin:
+  卡伦津: 0
+
+ka luo li:
+  卡路里: 9
+
+ka luo si:
+  卡洛斯: 32
+
+ka ma la:
+  卡马拉: 1
+
+ka mai long:
+  喀麦隆: 60
+
+ka men:
+  卡门: 66
+
+ka na da yu:
+  卡纳达语: 0
+
+ka na mei su:
+  卡那霉素: 1
+
+ka na ta yu:
+  卡纳达语: 0
+
+ka na ti yu:
+  卡纳达语: 0
+
+ka nai ji:
+  卡耐基: 9
+
+ka ne mei su:
+  卡那霉素: 1
+
+ka nei mei su:
+  卡那霉素: 1
+
+ka neng ji:
+  卡耐基: 9
+
+ka nong:
+  卡农: 3
+
+ka nu li:
+  卡努里: 0
+
+ka nuo:
+  卡诺: 86
+
+ka nuo mei su:
+  卡那霉素: 1
+
+ka pan:
+  卡片: 324
+  卡盘: 2
+
+ka pan mu lu:
+  卡片目录: 1
+
+ka pan mu lv:
+  卡片目录: 1
+
+ka pei:
+  咖啡: 3484
+
+ka pei dian:
+  咖啡店: 156
+
+ka pei dou:
+  咖啡豆: 32
+
+ka pei guan:
+  咖啡馆: 378
+
+ka pei hu:
+  咖啡壶: 31
+
+ka pei ji:
+  咖啡机: 9
+
+ka pei jian:
+  咖啡碱: 0
+
+ka pei ju:
+  咖啡具: 4
+
+ka pei se:
+  咖啡色: 97
+
+ka pei shai:
+  咖啡色: 97
+
+ka pei ting:
+  咖啡厅: 104
+
+ka pei xian:
+  咖啡碱: 0
+
+ka pei yin:
+  咖啡因: 12
+
+ka pi er:
+  卡比尔: 0
+
+ka pian:
+  卡片: 324
+
+ka pian mu lu:
+  卡片目录: 1
+
+ka pian mu lv:
+  卡片目录: 1
+
+ka qi:
+  卡其: 30
+
+ka qi se:
+  卡其色: 3
+
+ka qi shai:
+  卡其色: 3
+
+ka qian:
+  卡钳: 3
+
+ka qiao:
+  卡壳: 12
+
+ka qiu sha:
+  喀秋莎: 5
+
+ka qiu sui:
+  喀秋莎: 5
+
+ka qiu suo:
+  喀秋莎: 5
+
+ka shen:
+  喀什: 26
+
+ka shen mi er:
+  喀什米尔: 5
+
+ka shen shi:
+  喀什市: 0
+
+ka shi:
+  喀什: 26
+  卡式: 13
+
+ka shi mi er:
+  喀什米尔: 5
+
+ka shi shi:
+  喀什市: 0
+
+ka si te:
+  喀斯特: 2
+
+ka si te luo:
+  卡斯特罗: 32
+
+ka ta:
+  咔嗒: 28
+  卡他: 4
+
+ka ta er:
+  卡塔尔: 144
+
+ka ta er ren:
+  卡塔尔人: 1
+
+ka ta ni ya:
+  卡塔尼亚: 0
+
+ka ta sheng:
+  卡嗒声: 1
+
+ka te:
+  卡特: 216
+
+ka te er:
+  卡特尔: 10
+
+ka tong:
+  卡通: 77
+
+ka tong hua:
+  卡通画: 4
+
+ka tong man hua:
+  卡通漫画: 3
+
+ka tong pan:
+  卡通片: 13
+
+ka tong pian:
+  卡通片: 13
+
+ka tu mu:
+  喀土穆: 3
+
+ka tuo pu li:
+  卡托普利: 0
+
+ka wa cou:
+  佧佤族: 0
+
+ka wa zou:
+  佧佤族: 0
+
+ka wa zu:
+  佧佤族: 0
+
+ka weng da:
+  卡翁达: 2
+
+ka weng ta:
+  卡翁达: 2
+
+ka weng ti:
+  卡翁达: 2
+
+ka xi er:
+  卡西尔: 2
+
+ka xi ran:
+  咯既然: 0
+
+ka xie:
+  咯血: 10
+
+ka xiu:
+  卡秀: 0
+
+ka xue:
+  咯血: 10
+
+ka zheng che:
+  卡丁车: 2
+
+ka zheng ju:
+  卡丁车: 2
+
+ka zhi:
+  咯吱: 114
+
+ka zhu:
+  卡住: 91
+
+ka zi:
+  咯吱: 114
+  卡子: 40
+
+ka zuo:
+  卡座: 4
+  咔唑: 0
+
+kai:
+  开: 486000000
+  開: 97500000
+  凯: 78000000
+  凱: 19200000
+
+kai ba:
+  开拔: 41
+
+kai bai tiao:
+  开白条: 1
+
+kai ban:
+  开办: 183
+  开班: 21
+
+kai ban bi:
+  开办费: 2
+
+kai ban bi yong:
+  开办费用: 0
+
+kai ban fei:
+  开办费: 2
+
+kai ban fei yong:
+  开办费用: 0
+
+kai ban zhe:
+  开办者: 1
+
+kai ban zhu:
+  开办者: 1
+
+kai bao:
+  开包: 66
+  开炮: 64
+  开苞: 2
+
+kai bei:
+  开拔: 41
+
+kai ben:
+  开本: 26
+  楷体: 13
+
+kai ben zi:
+  楷体字: 0
+
+kai bi:
+  开辟: 356
+  开笔: 22
+
+kai bian:
+  开遍: 27
+
+kai biao:
+  开标: 12
+  开苞: 2
+
+kai bo:
+  开发: 3865
+  开拍: 34
+  开播: 18
+
+kai bo bi:
+  开发费: 5
+
+kai bo bu:
+  开发部: 6
+
+kai bo chan pin:
+  开发产品: 2
+
+kai bo fei:
+  开发费: 5
+
+kai bo gong si:
+  开发公司: 23
+
+kai bo li yong:
+  开发利用: 17
+
+kai bo ou:
+  开发区: 65
+
+kai bo piao:
+  开发票: 7
+
+kai bo pou:
+  开发部: 6
+
+kai bo qu:
+  开发区: 65
+
+kai bo ren yuan:
+  开发人员: 111
+
+kai bo ren yun:
+  开发人员: 111
+
+kai bo ruan jian:
+  开发软件: 19
+
+kai bo shang:
+  开发商: 79
+
+kai bo tiao:
+  开白条: 1
+
+kai bo xie gui:
+  开发协会: 0
+
+kai bo xie hui:
+  开发协会: 0
+
+kai bo xie kuai:
+  开发协会: 0
+
+kai bo xing:
+  开发性: 12
+
+kai bo zhe:
+  开发者: 199
+
+kai bo zhi li:
+  开发智力: 2
+
+kai bo zhong xin:
+  开发中心: 8
+
+kai bo zhu:
+  开发者: 199
+
+kai bo zi yuan:
+  开发资源: 13
+
+kai bu:
+  岂不: 1051
+
+kai bu shi:
+  岂不是: 400
+
+kai cai:
+  开采: 104
+
+kai cai quan:
+  开采权: 1
+
+kai cao:
+  开槽: 1
+
+kai cha:
+  开衩: 3
+
+kai chang:
+  开场: 310
+
+kai chang bai:
+  开场白: 85
+
+kai chang bo:
+  开场白: 85
+
+kai chang luo gu:
+  开场锣鼓: 3
+
+kai che:
+  开车: 1216
+
+kai chen:
+  开秤: 0
+
+kai chen mo hu:
+  渴尘万斛: 0
+
+kai chen wan hu:
+  渴尘万斛: 0
+
+kai cheng:
+  开枪: 500
+  开城: 56
+  开秤: 0
+
+kai cheng bu gong:
+  开诚布公: 28
+
+kai cheng xiang jian:
+  开诚相见: 3
+
+kai cheng xiang xian:
+  开诚相见: 3
+
+kai chu:
+  开出: 502
+  开除: 400
+  开初: 38
+  开锄: 1
+
+kai chu dang ji:
+  开除党籍: 55
+
+kai chu dang jie:
+  开除党籍: 55
+
+kai chu gong zhi:
+  开除公职: 13
+
+kai chuan:
+  开船: 55
+  咳喘: 6
+
+kai chuang:
+  开创: 348
+
+kai chuang ju mian:
+  开创局面: 1
+
+kai chuang xing:
+  开创性: 45
+
+kai chuang zhe:
+  开创者: 26
+
+kai chuang zhu:
+  开创者: 26
+
+kai chun:
+  开春: 74
+
+kai da:
+  开打: 52
+
+kai dan:
+  岂但: 21
+
+kai dang:
+  开裆: 21
+
+kai dang ku:
+  开裆裤: 20
+
+kai dao:
+  开导: 121
+  开刀: 120
+  开道: 87
+
+kai dao che:
+  开倒车: 7
+
+kai dao ju:
+  开倒车: 7
+
+kai de:
+  开得: 352
+
+kai dei:
+  开得: 352
+
+kai di:
+  开题: 7
+
+kai dian:
+  开店: 67
+
+kai diao:
+  开吊: 3
+
+kai die:
+  雉堞: 9
+
+kai die wen:
+  开堞眼: 0
+
+kai die yan:
+  开堞眼: 0
+
+kai dong:
+  开动: 255
+  开冻: 9
+
+kai dong ji qi:
+  开动机器: 2
+
+kai dong nao jin:
+  开动脑筋: 15
+
+kai dong nao qian:
+  开动脑筋: 15
+
+kai du:
+  开赌: 13
+
+kai duan:
+  开端: 196
+
+kai en:
+  开恩: 75
+
+kai en si:
+  凯恩斯: 24
+
+kai er jue jing:
+  渴而掘井: 0
+
+kai fa:
+  开发: 3865
+
+kai fa bi:
+  开发费: 5
+
+kai fa bu:
+  开发部: 6
+
+kai fa chan pin:
+  开发产品: 2
+
+kai fa fei:
+  开发费: 5
+
+kai fa gong si:
+  开发公司: 23
+
+kai fa li yong:
+  开发利用: 17
+
+kai fa ou:
+  开发区: 65
+
+kai fa piao:
+  开发票: 7
+
+kai fa pou:
+  开发部: 6
+
+kai fa qu:
+  开发区: 65
+
+kai fa ren yuan:
+  开发人员: 111
+
+kai fa ren yun:
+  开发人员: 111
+
+kai fa ruan jian:
+  开发软件: 19
+
+kai fa shang:
+  开发商: 79
+
+kai fa xie gui:
+  开发协会: 0
+
+kai fa xie hui:
+  开发协会: 0
+
+kai fa xie kuai:
+  开发协会: 0
+
+kai fa xing:
+  开发性: 12
+
+kai fa zhe:
+  开发者: 199
+
+kai fa zhi li:
+  开发智力: 2
+
+kai fa zhong xin:
+  开发中心: 8
+
+kai fa zhu:
+  开发者: 199
+
+kai fa zi yuan:
+  开发资源: 13
+
+kai fan:
+  开饭: 129
+
+kai fang:
+  开放: 3485
+  开房: 213
+  开方: 53
+
+kai fang cheng shi:
+  开放城市: 11
+
+kai fang de dai:
+  开放地带: 0
+
+kai fang de ou:
+  开放地区: 1
+
+kai fang de qu:
+  开放地区: 1
+
+kai fang di dai:
+  开放地带: 0
+
+kai fang di ou:
+  开放地区: 1
+
+kai fang di qu:
+  开放地区: 1
+
+kai fang dian lu:
+  开放电路: 0
+
+kai fang dian luo:
+  开放电路: 0
+
+kai fang gao guo:
+  开放搞活: 2
+
+kai fang gao huo:
+  开放搞活: 2
+
+kai fang ji:
+  开放剂: 0
+
+kai fang ji tong:
+  开放系统: 33
+
+kai fang jian:
+  开房间: 51
+
+kai fang ou:
+  开放区: 10
+
+kai fang qu:
+  开放区: 10
+
+kai fang shi:
+  开放式: 51
+
+kai fang shi chang:
+  开放市场: 48
+
+kai fang shi jian:
+  开放时间: 5
+
+kai fang xi tong:
+  开放系统: 33
+
+kai fang xing:
+  开放性: 43
+  开放型: 13
+
+kai fang zheng ce:
+  开放政策: 48
+
+kai fei:
+  岂非: 92
+
+kai fen:
+  渴盼: 21
+
+kai feng:
+  开封: 217
+  开方: 53
+
+kai feng fu:
+  开封府: 82
+
+kai feng shi:
+  开封市: 3
+
+kai feng xian:
+  开封县: 0
+
+kai feng xuan:
+  开封县: 0
+
+kai fou:
+  岂不: 1051
+
+kai fou shi:
+  岂不是: 400
+
+kai fu:
+  开赴: 53
+
+kai gan:
+  岂敢: 90
+  揩干: 22
+  揩汗: 15
+
+kai gao:
+  开搞: 8
+
+kai ge:
+  开个: 307
+  凯歌: 44
+  开革: 7
+
+kai ge qiao:
+  开合桥: 0
+
+kai ge zi ru:
+  开合自如: 1
+
+kai gong:
+  开工: 224
+
+kai gong dian li:
+  开工典礼: 3
+
+kai gong lv:
+  开工率: 0
+
+kai gong lve:
+  开工率: 0
+
+kai gong shuai:
+  开工率: 0
+
+kai gou:
+  开沟: 1
+
+kai guan:
+  开关: 397
+  开馆: 24
+
+kai guan dian yuan:
+  开关电源: 0
+
+kai guang:
+  开光: 20
+
+kai gui:
+  开会: 925
+
+kai gui tao lun:
+  开会讨论: 24
+
+kai gui xing jiu:
+  开会研究: 6
+
+kai gui xing tao:
+  开会研讨: 0
+
+kai gui yan jiu:
+  开会研究: 6
+
+kai gui yan tao:
+  开会研讨: 0
+
+kai guo:
+  开国: 196
+  开锅: 61
+
+kai guo da dian:
+  开国大典: 12
+
+kai guo dai dian:
+  开国大典: 12
+
+kai guo tai dian:
+  开国大典: 12
+
+kai guo yuan xun:
+  开国元勋: 17
+
+kai han:
+  揩干: 22
+  揩汗: 15
+
+kai hang:
+  开行: 43
+  开航: 7
+
+kai he:
+  开河: 81
+
+kai he qiao:
+  开合桥: 0
+
+kai he zi ru:
+  开合自如: 1
+
+kai heng:
+  开行: 43
+
+kai hou men:
+  开后门: 21
+
+kai hu:
+  开户: 14
+
+kai hu hang:
+  开户行: 0
+
+kai hu heng:
+  开户行: 0
+
+kai hu xing:
+  开户行: 0
+
+kai hu yin hang:
+  开户银行: 2
+
+kai hu yin heng:
+  开户银行: 2
+
+kai hu yin xing:
+  开户银行: 2
+
+kai hua:
+  开花: 419
+  开化: 92
+  开豁: 2
+
+kai hua ji:
+  开花期: 1
+
+kai hua ji guo:
+  开花结果: 14
+
+kai hua ji ke:
+  开花结果: 14
+
+kai hua ji luo:
+  开花结果: 14
+
+kai hua ji wo:
+  开花结果: 14
+
+kai hua jie guo:
+  开花结果: 14
+
+kai hua jie ke:
+  开花结果: 14
+
+kai hua jie luo:
+  开花结果: 14
+
+kai hua jie wo:
+  开花结果: 14
+
+kai hua qi:
+  开花期: 1
+
+kai hua xian:
+  开化县: 0
+
+kai hua xuan:
+  开化县: 0
+
+kai huai:
+  开怀: 207
+
+kai huai chang yin:
+  开怀畅饮: 20
+
+kai huai da xiao:
+  开怀大笑: 56
+
+kai huai dai xiao:
+  开怀大笑: 56
+
+kai huai tai xiao:
+  开怀大笑: 56
+
+kai huang:
+  开荒: 34
+  开皇: 13
+
+kai hui:
+  开会: 925
+
+kai hui tao lun:
+  开会讨论: 24
+
+kai hui xing jiu:
+  开会研究: 6
+
+kai hui xing tao:
+  开会研讨: 0
+
+kai hui yan jiu:
+  开会研究: 6
+
+kai hui yan tao:
+  开会研讨: 0
+
+kai hun:
+  开荤: 5
+
+kai huo:
+  开火: 216
+  开伙: 11
+  开豁: 2
+
+kai ji:
+  开机: 585
+  开革: 7
+
+kai ji ben quan:
+  渴骥奔泉: 0
+
+kai jia:
+  铠甲: 63
+  开价: 32
+  开架: 23
+
+kai jia shi:
+  开架式: 6
+
+kai jian:
+  开间: 15
+
+kai jiang:
+  开讲: 117
+  开江: 18
+  开奖: 11
+
+kai jiang xian:
+  开江县: 0
+
+kai jiang xuan:
+  开江县: 0
+
+kai jiao:
+  开交: 138
+  开脚: 25
+  开胶: 1
+
+kai jie:
+  开价: 32
+  开解: 22
+  开戒: 5
+
+kai jin:
+  开进: 246
+  开金: 33
+  开禁: 19
+
+kai jin kou:
+  开金口: 2
+
+kai jin mao yi:
+  开襟毛衣: 4
+
+kai jing:
+  开镜: 6
+  揩净: 4
+  凯氏: 0
+
+kai jing dai:
+  凯氏带: 0
+
+kai jing ding dan:
+  凯氏定氮: 0
+
+kai ju:
+  开车: 1216
+  开局: 59
+  开具: 23
+
+kai ju ma li:
+  开足马力: 5
+
+kai juan:
+  开卷: 31
+
+kai juan kao shi:
+  开卷考试: 1
+
+kai juan you yi:
+  开卷有益: 3
+
+kai jue:
+  开脚: 25
+  开掘: 14
+
+kai kai:
+  开开: 286
+
+kai kai wen:
+  开开眼: 31
+
+kai kai xin:
+  开开心: 85
+
+kai kai xin xin:
+  开开心心: 68
+
+kai kai yan:
+  开开眼: 31
+
+kai kang:
+  开荒: 34
+
+kai ke:
+  岂可: 81
+  开课: 55
+  开壳: 0
+
+kai ken:
+  开垦: 41
+  岂肯: 31
+
+kai kong:
+  开腔: 31
+
+kai kou:
+  开口: 2344
+
+kai kou diao:
+  开口跳: 0
+
+kai kou hu:
+  开口呼: 0
+
+kai kou tao:
+  开口跳: 0
+
+kai kou tiao:
+  开口跳: 0
+
+kai kou xiao:
+  开口销: 0
+
+kai kou xu:
+  开口呼: 0
+
+kai kou zi:
+  开口子: 8
+
+kai kuai:
+  开会: 925
+
+kai kuai che:
+  开快车: 16
+
+kai kuai ju:
+  开快车: 16
+
+kai kuai tao lun:
+  开会讨论: 24
+
+kai kuai xing jiu:
+  开会研究: 6
+
+kai kuai xing tao:
+  开会研讨: 0
+
+kai kuai yan jiu:
+  开会研究: 6
+
+kai kuai yan tao:
+  开会研讨: 0
+
+kai kuang:
+  开矿: 20
+  开旷: 0
+
+kai kuo:
+  开阔: 315
+
+kai kuo shi ye:
+  开阔视野: 5
+
+kai kuo wen jie:
+  开阔眼界: 11
+
+kai kuo yan jie:
+  开阔眼界: 11
+
+kai lai:
+  开来: 1227
+
+kai lang:
+  开朗: 380
+
+kai le:
+  开了: 8925
+
+kai li:
+  凯里: 31
+  开例: 3
+  开犁: 0
+
+kai li shi:
+  凯里市: 2
+
+kai lian:
+  开脸: 31
+  开镰: 6
+
+kai liao:
+  开了: 8925
+  开聊: 15
+
+kai lie:
+  开裂: 42
+  开列: 41
+
+kai liu:
+  开溜: 24
+  开聊: 15
+
+kai lou:
+  开耧: 0
+
+kai lu:
+  开路: 109
+  开颅: 9
+  开鲁: 4
+
+kai lu deng:
+  开绿灯: 19
+
+kai lu ren:
+  开路人: 0
+
+kai lu xian:
+  开鲁县: 0
+
+kai lu xian feng:
+  开路先锋: 13
+
+kai lu xuan:
+  开鲁县: 0
+
+kai luo:
+  开罗: 121
+  开路: 109
+  开锣: 10
+
+kai luo hu:
+  开锣戏: 1
+
+kai luo hui:
+  开锣戏: 1
+
+kai luo ren:
+  开路人: 0
+
+kai luo xi:
+  开锣戏: 1
+
+kai luo xian feng:
+  开路先锋: 13
+
+kai lv deng:
+  开绿灯: 19
+
+kai man:
+  开满: 449
+
+kai man qun dao:
+  开曼群岛: 0
+
+kai mang:
+  开蒙: 14
+
+kai men:
+  开门: 1813
+  开满: 449
+
+kai men ban xue:
+  开门办学: 2
+
+kai men e:
+  凯门鳄: 1
+
+kai men gong:
+  开门红: 2
+
+kai men hong:
+  开门红: 2
+
+kai men ji dao:
+  开门揖盗: 1
+
+kai men jian shan:
+  开门见山: 85
+
+kai men juan dao:
+  开门捐盗: 0
+
+kai men xian shan:
+  开门见山: 85
+
+kai men yi dao:
+  开门揖盗: 1
+
+kai men ying dao:
+  开门迎盗: 0
+
+kai men yuan dao:
+  开门捐盗: 0
+
+kai meng:
+  开蒙: 14
+
+kai mi:
+  开辟: 356
+
+kai mian ji:
+  开棉机: 0
+
+kai ming:
+  开明: 176
+
+kai ming shen shi:
+  开明绅士: 12
+
+kai mo:
+  楷模: 92
+
+kai mu:
+  开幕: 324
+  楷模: 92
+  渴慕: 27
+
+kai mu ci:
+  开幕词: 45
+
+kai mu dian li:
+  开幕典礼: 4
+
+kai mu shi:
+  开幕式: 82
+
+kai nai:
+  岂能: 197
+
+kai neng:
+  岂能: 197
+
+kai neng jue jing:
+  渴而掘井: 0
+
+kai nian:
+  渴念: 12
+
+kai pai:
+  开拍: 34
+
+kai pan:
+  开盘: 27
+  渴盼: 21
+
+kai pan hui lv:
+  开盘汇率: 0
+
+kai pan hui lve:
+  开盘汇率: 0
+
+kai pan hui shuai:
+  开盘汇率: 0
+
+kai pan jia:
+  开盘价: 1
+
+kai pan jia ge:
+  开盘价格: 0
+
+kai pan jie:
+  开盘价: 1
+
+kai pan jie ge:
+  开盘价格: 0
+
+kai pang:
+  开房: 213
+  开方: 53
+
+kai pang jian:
+  开房间: 51
+
+kai pao:
+  开炮: 64
+  开苞: 2
+
+kai pi:
+  开辟: 356
+
+kai pian:
+  开篇: 65
+
+kai piao:
+  开票: 26
+
+kai ping:
+  开平: 32
+  开秤: 0
+
+kai ping xian:
+  开平县: 1
+
+kai ping xuan:
+  开平县: 1
+
+kai po:
+  开拍: 34
+
+kai pu diao:
+  开普敦: 5
+
+kai pu dui:
+  开普敦: 5
+
+kai pu dun:
+  开普敦: 5
+
+kai pu tuan:
+  开普敦: 5
+
+kai pu tun:
+  开普敦: 5
+
+kai qi:
+  开启: 377
+  剀切: 2
+  开契: 0
+
+kai qi jiao dao:
+  剀切教导: 0
+
+kai qi xiang ming:
+  剀切详明: 0
+
+kai qi yang ming:
+  剀切详明: 0
+
+kai qiang:
+  开枪: 500
+  开腔: 31
+
+kai qiao:
+  开窍: 46
+  开壳: 0
+
+kai qie:
+  剀切: 2
+  开契: 0
+
+kai qie jiao dao:
+  剀切教导: 0
+
+kai qie xiang ming:
+  剀切详明: 0
+
+kai qie yang ming:
+  剀切详明: 0
+
+kai qiu:
+  渴求: 186
+  开球: 20
+
+kai quan:
+  开卷: 31
+
+kai quan kao shi:
+  开卷考试: 1
+
+kai quan you yi:
+  开卷有益: 3
+
+kai que:
+  开缺: 10
+
+kai ran:
+  慨然: 43
+  溘然: 15
+
+kai ran chang shi:
+  溘然长逝: 7
+
+kai ran ying nuo:
+  慨然应诺: 0
+
+kai ran zhang shi:
+  溘然长逝: 7
+
+kai ren:
+  锎壬: 0
+
+kai sa:
+  凯撒: 24
+
+kai sa gong si:
+  凯撒公司: 0
+
+kai sai:
+  开赛: 19
+
+kai shan:
+  开山: 75
+  开衫: 4
+
+kai shan bi jie:
+  开山鼻祖: 2
+
+kai shan bi zu:
+  开山鼻祖: 2
+
+kai shan jie:
+  开山祖: 6
+
+kai shan jie shi:
+  开山祖师: 3
+
+kai shan zu:
+  开山祖: 6
+
+kai shan zu shi:
+  开山祖师: 3
+
+kai shang:
+  开墒: 0
+
+kai she:
+  开设: 216
+
+kai sheng:
+  咳声: 10
+
+kai shi:
+  开始: 25759
+  岂是: 94
+  揩拭: 29
+  开市: 18
+  开释: 13
+  凯氏: 0
+
+kai shi cha zhao:
+  开始查找: 1
+
+kai shi dai:
+  凯氏带: 0
+
+kai shi ding dan:
+  凯氏定氮: 0
+
+kai shi hu:
+  开似乎: 0
+
+kai shi mi:
+  开士米: 1
+
+kai shi shi hang:
+  开始实行: 21
+
+kai shi shi heng:
+  开始实行: 21
+
+kai shi shi xing:
+  开始实行: 21
+
+kai shi shi yong:
+  开始使用: 48
+
+kai shi zha zhao:
+  开始查找: 1
+
+kai shou:
+  开首: 37
+
+kai shu:
+  开除: 400
+  楷书: 19
+
+kai shu dang ji:
+  开除党籍: 55
+
+kai shu dang jie:
+  开除党籍: 55
+
+kai shu gong zhi:
+  开除公职: 13
+
+kai shua:
+  开涮: 24
+
+kai shuan:
+  开涮: 24
+
+kai shui:
+  开水: 562
+  开说: 51
+
+kai shuo:
+  开说: 51
+
+kai si:
+  渴死: 27
+
+kai si hu:
+  开似乎: 0
+
+kai si mi:
+  开司米: 2
+
+kai sou:
+  咳嗽: 732
+
+kai ta:
+  开拓: 448
+
+kai ta chuang xin:
+  开拓创新: 10
+
+kai ta jin qu:
+  开拓进取: 16
+
+kai ta jing shen:
+  开拓精神: 8
+
+kai ta qian jin:
+  开拓前进: 6
+
+kai ta qing shen:
+  开拓精神: 8
+
+kai ta shi chang:
+  开拓市场: 18
+
+kai ta xing:
+  开拓型: 3
+
+kai ta zhe:
+  开拓者: 35
+
+kai ta zhu:
+  开拓者: 35
+
+kai tai:
+  岂能: 197
+  开台: 79
+
+kai tan:
+  慨叹: 88
+  咳痰: 5
+
+kai tang:
+  开膛: 18
+
+kai tang shou:
+  开膛手: 1
+
+kai te:
+  开特: 116
+
+kai ti:
+  楷体: 13
+  开题: 7
+
+kai ti zi:
+  楷体字: 0
+
+kai tian bi de:
+  开天辟地: 33
+
+kai tian bi di:
+  开天辟地: 33
+
+kai tian chuang:
+  开天窗: 14
+
+kai tian cong:
+  开天窗: 14
+
+kai tian mi de:
+  开天辟地: 33
+
+kai tian mi di:
+  开天辟地: 33
+
+kai tian pi de:
+  开天辟地: 33
+
+kai tian pi di:
+  开天辟地: 33
+
+kai ting:
+  开庭: 277
+  开停: 3
+
+kai ting shen li:
+  开庭审理: 68
+
+kai ting shen pan:
+  开庭审判: 10
+
+kai tong:
+  开通: 172
+
+kai tong feng qi:
+  开通风气: 0
+
+kai tou:
+  开头: 1242
+
+kai tuo:
+  开拓: 448
+  开脱: 114
+  开说: 51
+
+kai tuo cheng zhu:
+  咳唾成珠: 0
+
+kai tuo chuang xin:
+  开拓创新: 10
+
+kai tuo jin qu:
+  开拓进取: 16
+
+kai tuo jing shen:
+  开拓精神: 8
+
+kai tuo ning zhu:
+  咳唾凝珠: 0
+
+kai tuo qian jin:
+  开拓前进: 6
+
+kai tuo qing shen:
+  开拓精神: 8
+
+kai tuo shi chang:
+  开拓市场: 18
+
+kai tuo xing:
+  开拓型: 3
+
+kai tuo ze ren:
+  开脱责任: 6
+
+kai tuo zhai ren:
+  开脱责任: 6
+
+kai tuo zhe:
+  开拓者: 35
+
+kai tuo zhu:
+  开拓者: 35
+
+kai tuo zui ze:
+  开脱罪责: 9
+
+kai tuo zui zhai:
+  开脱罪责: 9
+
+kai wa:
+  开挖: 27
+
+kai wai:
+  开外: 148
+
+kai wan:
+  开关: 397
+
+kai wan dian yuan:
+  开关电源: 0
+
+kai wan xiao:
+  开玩笑: 1274
+
+kai wang:
+  渴望: 1821
+  开往: 237
+  开方: 53
+  开网: 32
+  开皇: 13
+
+kai wang de:
+  渴望的: 117
+
+kai wang di:
+  渴望的: 117
+
+kai wang gong cheng:
+  渴望工程: 0
+
+kai wei:
+  开胃: 32
+
+kai wei cai:
+  开胃菜: 2
+
+kai wei can:
+  开胃餐: 0
+
+kai wei jiu:
+  开胃酒: 6
+
+kai wei sun:
+  开胃餐: 0
+
+kai wen:
+  开眼: 1131
+
+kai wen jie:
+  开眼界: 67
+
+kai xian chang gui:
+  开现场会: 8
+
+kai xian chang hui:
+  开现场会: 8
+
+kai xian chang kuai:
+  开现场会: 8
+
+kai xiang:
+  开箱: 69
+  开洋: 4
+
+kai xiao:
+  开销: 209
+  开胶: 1
+
+kai xiao cha:
+  开小差: 35
+
+kai xiao chai:
+  开小差: 35
+
+kai xiao zao:
+  开小灶: 4
+
+kai xie:
+  开解: 22
+  咳血: 7
+  开契: 0
+
+kai xie ye:
+  开歇业: 0
+
+kai xin:
+  开心: 1768
+
+kai xin guo:
+  开心果: 16
+
+kai xin hen nan:
+  开心很难: 0
+
+kai xin hen nuo:
+  开心很难: 0
+
+kai xin jian cheng:
+  开心见诚: 7
+
+kai xin ke:
+  开心果: 16
+
+kai xin luo:
+  开心果: 16
+
+kai xin nian:
+  开心年: 0
+
+kai xin wan:
+  开心丸: 0
+
+kai xin wo:
+  开心果: 16
+
+kai xin wu bi:
+  开心务必: 0
+
+kai xin xian cheng:
+  开心见诚: 7
+
+kai xing:
+  开行: 43
+
+kai xiong:
+  岂能: 197
+
+kai xuan:
+  凯旋: 111
+
+kai xuan gui lai:
+  凯旋归来: 14
+
+kai xuan kui lai:
+  凯旋归来: 14
+
+kai xue:
+  开学: 492
+  咳血: 7
+
+kai xue dian li:
+  开学典礼: 24
+
+kai xun:
+  开荤: 5
+
+kai ya ye:
+  开歇业: 0
+
+kai yan:
+  开眼: 1131
+  开言: 61
+  开演: 57
+  开颜: 18
+
+kai yan jie:
+  开眼界: 67
+
+kai yang:
+  开阳: 11
+  开洋: 4
+
+kai yang xian:
+  开阳县: 2
+
+kai yang xuan:
+  开阳县: 2
+
+kai yao fang:
+  开药方: 6
+
+kai yao feng:
+  开药方: 6
+
+kai yao pang:
+  开药方: 6
+
+kai yao wang:
+  开药方: 6
+
+kai ye:
+  开业: 90
+
+kai ye che:
+  开夜车: 10
+
+kai ye dian li:
+  开业典礼: 1
+
+kai ye ju:
+  开夜车: 10
+
+kai ye zhe:
+  开业者: 0
+
+kai ye zhu:
+  开业者: 0
+
+kai yi:
+  开台: 79
+  开释: 13
+
+kai yin:
+  开言: 61
+  开印: 17
+
+kai yin hang:
+  开银行: 3
+
+kai yin heng:
+  开银行: 3
+
+kai yin xing:
+  开银行: 3
+
+kai you:
+  岂有: 219
+  揩油: 14
+
+kai you ci li:
+  岂有此理: 109
+
+kai yuan:
+  开源: 217
+  开元: 54
+  开原: 44
+  开远: 10
+
+kai yuan cheng shi:
+  开元盛世: 3
+
+kai yuan jie liu:
+  开源节流: 3
+
+kai yuan ruan jian:
+  开源软件: 28
+
+kai yuan sheng shi:
+  开元盛世: 3
+
+kai yuan shi:
+  开远市: 0
+
+kai yuan xian:
+  开原县: 2
+
+kai yuan xuan:
+  开原县: 2
+
+kai yue:
+  开说: 51
+
+kai yue fang:
+  开药方: 6
+
+kai yue feng:
+  开药方: 6
+
+kai yue pang:
+  开药方: 6
+
+kai yue wang:
+  开药方: 6
+
+kai yun:
+  慨允: 0
+
+kai yun jian mi:
+  开云见日: 0
+
+kai yun jian ri:
+  开云见日: 0
+
+kai yun xian mi:
+  开云见日: 0
+
+kai yun xian ri:
+  开云见日: 0
+
+kai zao:
+  开凿: 17
+  开槽: 1
+
+kai zha:
+  开闸: 14
+
+kai zha fang shui:
+  开闸放水: 4
+
+kai zhai:
+  开斋: 18
+
+kai zhai jie:
+  开斋节: 4
+
+kai zhan:
+  开展: 1067
+  开战: 287
+  开绽: 5
+
+kai zhan diao cha:
+  开展调查: 1
+
+kai zhan diao xing:
+  开展调研: 0
+
+kai zhan diao yan:
+  开展调研: 0
+
+kai zhan diao zha:
+  开展调查: 1
+
+kai zhan gong zuo:
+  开展工作: 38
+
+kai zhan guo dong:
+  开展活动: 12
+
+kai zhan huo dong:
+  开展活动: 12
+
+kai zhan pi ping:
+  开展批评: 9
+
+kai zhan tiao cha:
+  开展调查: 1
+
+kai zhan tiao xing:
+  开展调研: 0
+
+kai zhan tiao yan:
+  开展调研: 0
+
+kai zhan tiao zha:
+  开展调查: 1
+
+kai zhan ye wu:
+  开展业务: 7
+
+kai zhan zhou cha:
+  开展调查: 1
+
+kai zhan zhou xing:
+  开展调研: 0
+
+kai zhan zhou yan:
+  开展调研: 0
+
+kai zhan zhou zha:
+  开展调查: 1
+
+kai zhang:
+  开张: 191
+  开仗: 23
+  开帐: 11
+  开账: 1
+
+kai zhao:
+  开着: 1219
+
+kai zhe:
+  开着: 1219
+
+kai zheng:
+  开征: 7
+
+kai zhi:
+  开拓: 448
+  开支: 323
+  岂止: 141
+  岂知: 48
+  凯氏: 0
+
+kai zhi chuang xin:
+  开拓创新: 10
+
+kai zhi dai:
+  凯氏带: 0
+
+kai zhi ding dan:
+  凯氏定氮: 0
+
+kai zhi jin qu:
+  开拓进取: 16
+
+kai zhi jing shen:
+  开拓精神: 8
+
+kai zhi qian jin:
+  开拓前进: 6
+
+kai zhi qing shen:
+  开拓精神: 8
+
+kai zhi shi chang:
+  开拓市场: 18
+
+kai zhi xing:
+  开拓型: 3
+
+kai zhi zhe:
+  开拓者: 35
+
+kai zhi zhu:
+  开拓者: 35
+
+kai zhu:
+  开除: 400
+
+kai zhu dang ji:
+  开除党籍: 55
+
+kai zhu dang jie:
+  开除党籍: 55
+
+kai zhu gong zhi:
+  开除公职: 13
+
+kai zhuo:
+  开着: 1219
+
+kai zong ming yi:
+  开宗明义: 14
+
+kai zu ma li:
+  开足马力: 5
+
+kai zuan:
+  开钻: 0
+
+kai zui:
+  开嘴: 206
+  开罪: 40
+
+kai zuo:
+  开凿: 17
+
+kan:
+  看: 2210000000
+  刊: 70900000
+  砍: 35300000
+  堪: 28600000
+  侃: 20300000
+  坎: 13600000
+  勘: 11100000
+
+kan ba:
+  坎巴: 0
+
+kan ban:
+  看板: 508
+
+kan bao:
+  看报: 230
+
+kan bei er:
+  坎贝尔: 54
+
+kan bian:
+  看扁: 15
+
+kan bing:
+  看病: 247
+
+kan bo:
+  刊发: 55
+
+kan bu:
+  刊布: 3
+  堪布: 0
+
+kan bu chu:
+  看不出: 985
+
+kan bu chu lai:
+  看不出来: 231
+
+kan bu dao:
+  看不到: 1030
+
+kan bu dong:
+  看不懂: 268
+
+kan bu guan:
+  看不惯: 155
+
+kan bu jian:
+  看不见: 1808
+
+kan bu kan:
+  看不看: 38
+
+kan bu qi:
+  看不起: 352
+
+kan bu qi ren:
+  看不起人: 14
+
+kan bu qing:
+  看不清: 569
+
+kan bu qing chu:
+  看不清楚: 133
+
+kan bu shang:
+  看不上: 134
+
+kan bu shang wen:
+  看不上眼: 27
+
+kan bu shang yan:
+  看不上眼: 27
+
+kan bu shun wen:
+  看不顺眼: 29
+
+kan bu shun yan:
+  看不顺眼: 29
+
+kan bu xian:
+  看不见: 1808
+
+kan cai chi fan:
+  看菜吃饭: 0
+
+kan cai ji fan:
+  看菜吃饭: 0
+
+kan cai nu:
+  看财奴: 0
+
+kan ce:
+  勘测: 17
+
+kan cha:
+  勘察: 60
+  看茶: 32
+  勘查: 21
+
+kan chai:
+  砍柴: 59
+
+kan chen:
+  堪称: 235
+
+kan chen di yi:
+  堪称第一: 1
+
+kan chen yi jue:
+  堪称一绝: 6
+
+kan cheng:
+  看成: 699
+  堪称: 235
+  看承: 3
+
+kan cheng di yi:
+  堪称第一: 1
+
+kan cheng yi jue:
+  堪称一绝: 6
+
+kan chong:
+  看重: 311
+
+kan chu:
+  看出: 2647
+  刊出: 81
+
+kan chu lai:
+  看出来: 503
+
+kan chuan:
+  看穿: 170
+
+kan cu:
+  看错: 152
+
+kan cuo:
+  看错: 152
+
+kan da ha:
+  坎大哈: 67
+
+kan da han:
+  堪达罕: 0
+
+kan da shan:
+  侃大山: 15
+
+kan dai:
+  看待: 658
+
+kan dai ha:
+  坎大哈: 67
+
+kan dai shan:
+  侃大山: 15
+
+kan dang chong ren:
+  堪当重任: 0
+
+kan dang da ren:
+  堪当大任: 0
+
+kan dang dai ren:
+  堪当大任: 0
+
+kan dang tai ren:
+  堪当大任: 0
+
+kan dang tong ren:
+  堪当重任: 0
+
+kan dang zhong ren:
+  堪当重任: 0
+
+kan dao:
+  看到: 19077
+  砍倒: 77
+  砍刀: 39
+
+kan de:
+  看得: 3057
+  看的: 2124
+  刊登: 440
+
+kan de chu:
+  看得出: 639
+
+kan de chu lai:
+  看得出来: 269
+
+kan de dao:
+  看得到: 120
+
+kan de jian:
+  看得见: 365
+
+kan de qi:
+  看得起: 87
+
+kan de qing:
+  看得清: 152
+
+kan de shang:
+  看的上: 3
+
+kan de xian:
+  看得见: 365
+
+kan dei:
+  看得: 3057
+
+kan dei chu:
+  看得出: 639
+
+kan dei chu lai:
+  看得出来: 269
+
+kan dei dao:
+  看得到: 120
+
+kan dei jian:
+  看得见: 365
+
+kan dei qi:
+  看得起: 87
+
+kan dei qing:
+  看得清: 152
+
+kan dei xian:
+  看得见: 365
+
+kan deng:
+  刊登: 440
+
+kan di:
+  看的: 2124
+
+kan di shang:
+  看的上: 3
+
+kan dian:
+  看店: 18
+
+kan dian shi:
+  看电视: 439
+
+kan dian ying:
+  看电影: 543
+
+kan diao:
+  砍掉: 173
+
+kan die:
+  看碟: 3
+  看跌: 3
+
+kan ding:
+  勘订: 0
+
+kan dong:
+  看懂: 234
+
+kan duan:
+  砍断: 51
+
+kan er:
+  坎儿: 44
+
+kan er jing:
+  坎儿井: 2
+
+kan fa:
+  看法: 2214
+  刊发: 55
+  砍伐: 32
+
+kan fa de:
+  看法的: 64
+
+kan fa di:
+  看法的: 64
+
+kan fa sen lin:
+  砍伐森林: 1
+
+kan feng shi duo:
+  看风使舵: 1
+
+kan feng shi tuo:
+  看风使舵: 1
+
+kan fou chu:
+  看不出: 985
+
+kan fou chu lai:
+  看不出来: 231
+
+kan fou dao:
+  看不到: 1030
+
+kan fou dong:
+  看不懂: 268
+
+kan fou guan:
+  看不惯: 155
+
+kan fou jian:
+  看不见: 1808
+
+kan fou kan:
+  看不看: 38
+
+kan fou qi:
+  看不起: 352
+
+kan fou qi ren:
+  看不起人: 14
+
+kan fou qing:
+  看不清: 569
+
+kan fou qing chu:
+  看不清楚: 133
+
+kan fou shang:
+  看不上: 134
+
+kan fou shang wen:
+  看不上眼: 27
+
+kan fou shang yan:
+  看不上眼: 27
+
+kan fou shun wen:
+  看不顺眼: 29
+
+kan fou shun yan:
+  看不顺眼: 29
+
+kan fou xian:
+  看不见: 1808
+
+kan gu:
+  看家: 148
+  看顾: 35
+
+kan gu ben ling:
+  看家本领: 10
+
+kan gu gou:
+  看家狗: 11
+
+kan gu hu:
+  看家戏: 0
+
+kan gu hui:
+  看家戏: 0
+
+kan gu xi:
+  看家戏: 0
+
+kan gua qi cai:
+  砍瓜切菜: 2
+
+kan gua qie cai:
+  砍瓜切菜: 2
+
+kan guan:
+  看管: 140
+  看官: 90
+  看惯: 66
+
+kan guo:
+  看过: 2406
+
+kan hang:
+  刊行: 25
+
+kan hao:
+  看好: 389
+  刊号: 56
+
+kan heng:
+  刊行: 25
+
+kan hou yu:
+  刊后语: 0
+
+kan hu:
+  看戏: 247
+  看护: 243
+
+kan hu ren:
+  看护人: 3
+
+kan hua:
+  看花: 132
+
+kan hui:
+  看戏: 247
+
+kan ji:
+  看齐: 28
+
+kan jia:
+  看家: 148
+
+kan jia ben ling:
+  看家本领: 10
+
+kan jia gou:
+  看家狗: 11
+
+kan jia hu:
+  看家戏: 0
+
+kan jia hui:
+  看家戏: 0
+
+kan jia xi:
+  看家戏: 0
+
+kan jian:
+  看见: 15064
+  坎肩: 61
+  看齐: 28
+
+kan jiao:
+  勘校: 0
+
+kan jie:
+  看家: 148
+
+kan jie ben ling:
+  看家本领: 10
+
+kan jie gou:
+  看家狗: 11
+
+kan jie hu:
+  看家戏: 0
+
+kan jie hui:
+  看家戏: 0
+
+kan jie xi:
+  看家戏: 0
+
+kan jing:
+  看青: 31
+
+kan jing zhi jue:
+  坎井之蛙: 0
+
+kan jing zhi wa:
+  坎井之蛙: 0
+
+kan kai:
+  看开: 56
+
+kan kan:
+  看看: 10080
+  侃侃: 146
+
+kan kan er tan:
+  侃侃而谈: 88
+
+kan kan neng tan:
+  侃侃而谈: 88
+
+kan ke:
+  坎坷: 145
+  看客: 128
+  刊刻: 4
+
+kan ke bu ping:
+  坎坷不平: 7
+
+kan ke dao lu:
+  坎坷道路: 0
+
+kan ke dao luo:
+  坎坷道路: 0
+
+kan ke fou ping:
+  坎坷不平: 7
+
+kan ke ren sheng:
+  坎坷人生: 3
+
+kan kuai:
+  侃快: 1
+
+kan la:
+  刊落: 0
+
+kan la chen yan:
+  刊落陈言: 0
+
+kan la chen yin:
+  刊落陈言: 0
+
+kan la wen zi:
+  刊落文字: 0
+
+kan la zhen yan:
+  刊落陈言: 0
+
+kan la zhen yin:
+  刊落陈言: 0
+
+kan lai:
+  看来: 6024
+
+kan lao:
+  刊落: 0
+
+kan lao chen yan:
+  刊落陈言: 0
+
+kan lao chen yin:
+  刊落陈言: 0
+
+kan lao wen zi:
+  刊落文字: 0
+
+kan lao zhen yan:
+  刊落陈言: 0
+
+kan lao zhen yin:
+  刊落陈言: 0
+
+kan le:
+  看了: 8345
+
+kan liao:
+  看了: 8345
+
+kan luan:
+  戡乱: 9
+  勘乱: 3
+
+kan luo:
+  刊落: 0
+
+kan luo chen yan:
+  刊落陈言: 0
+
+kan luo chen yin:
+  刊落陈言: 0
+
+kan luo wen zi:
+  刊落文字: 0
+
+kan luo zhen yan:
+  刊落陈言: 0
+
+kan luo zhen yin:
+  刊落陈言: 0
+
+kan men:
+  看门: 241
+
+kan men gou:
+  看门狗: 14
+
+kan men ren:
+  看门人: 63
+
+kan miu bu que:
+  刊谬补缺: 0
+
+kan mo la:
+  坎帕拉: 1
+
+kan na la:
+  坎纳拉: 0
+
+kan ni:
+  看你: 2780
+
+kan pa la:
+  坎帕拉: 1
+
+kan pan:
+  看盘: 5
+
+kan pei la:
+  堪培拉: 1
+
+kan pian:
+  看扁: 15
+
+kan ping zhan luan:
+  戡平战乱: 0
+
+kan po:
+  看破: 127
+  砍破: 1
+
+kan po gong chen:
+  看破红尘: 25
+
+kan po hong chen:
+  看破红尘: 25
+
+kan pou la:
+  堪培拉: 1
+
+kan qi:
+  看齐: 28
+
+kan qi lai:
+  看起来: 1995
+
+kan qing:
+  看清: 1126
+  看轻: 37
+  看青: 31
+
+kan qing chu:
+  看清楚: 348
+
+kan qiu:
+  看球: 105
+
+kan qu:
+  看去: 710
+  砍去: 55
+
+kan re nao:
+  看热闹: 270
+
+kan ren hang shi:
+  看人行事: 0
+
+kan ren heng shi:
+  看人行事: 0
+
+kan ren mei jie:
+  看人眉睫: 0
+
+kan ren mei she:
+  看人眉睫: 0
+
+kan ren wen se:
+  看人眼色: 0
+
+kan ren wen shai:
+  看人眼色: 0
+
+kan ren xing shi:
+  看人行事: 0
+
+kan ren yan se:
+  看人眼色: 0
+
+kan ren yan shai:
+  看人眼色: 0
+
+kan sa:
+  看些: 38
+  砍杀: 36
+
+kan sa si:
+  堪萨斯: 4
+
+kan sa si zhou:
+  堪萨斯州: 3
+
+kan sha:
+  砍杀: 36
+
+kan shai:
+  砍杀: 36
+
+kan shang:
+  看上: 2364
+  砍伤: 23
+
+kan shang qu:
+  看上去: 1859
+
+kan shang qu shi:
+  看上去是: 87
+
+kan she:
+  砍杀: 36
+  看碟: 3
+
+kan shei:
+  看谁: 228
+
+kan shen ma:
+  看什么: 317
+
+kan shen me:
+  看什么: 317
+
+kan shen mo:
+  看什么: 317
+
+kan shen yao:
+  看什么: 317
+
+kan shi:
+  看似: 404
+  坎市: 0
+
+kan shi ma:
+  看什么: 317
+
+kan shi me:
+  看什么: 317
+
+kan shi mo:
+  看什么: 317
+
+kan shi yao:
+  看什么: 317
+
+kan shou:
+  看守: 617
+
+kan shou nei ge:
+  看守内阁: 5
+
+kan shou suo:
+  看守所: 154
+
+kan shou xiang zhe:
+  看手相者: 0
+
+kan shou xiang zhu:
+  看手相者: 0
+
+kan shou zheng fu:
+  看守政府: 1
+
+kan shu:
+  看书: 991
+  看透: 239
+  砍树: 55
+
+kan shu cheng bi:
+  看朱成碧: 0
+
+kan shui:
+  看谁: 228
+
+kan si:
+  看似: 404
+  砍死: 66
+
+kan suo:
+  看些: 38
+
+kan ta:
+  看他: 2967
+
+kan ta han:
+  堪达罕: 0
+
+kan tai:
+  看台: 162
+
+kan tai ha:
+  坎大哈: 67
+
+kan tai shan:
+  侃大山: 15
+
+kan tan:
+  勘探: 84
+
+kan tan gong cheng:
+  勘探工程: 0
+
+kan tan zhe:
+  勘探者: 18
+
+kan tan zhu:
+  勘探者: 18
+
+kan ti han:
+  堪达罕: 0
+
+kan tie:
+  看帖: 6
+
+kan tie ru ni:
+  砍铁如泥: 0
+
+kan tie ru nie:
+  砍铁如泥: 0
+
+kan tie ru ning:
+  砍铁如泥: 0
+
+kan tong:
+  看重: 311
+
+kan tou:
+  看透: 239
+  砍头: 81
+  看头: 75
+  刊头: 7
+
+kan tou chuang:
+  砍头疮: 0
+
+kan tou yong:
+  砍头痈: 0
+
+kan tu:
+  看图: 61
+  看跌: 3
+
+kan tu man:
+  坎土曼: 0
+
+kan wan:
+  看完: 759
+
+kan wang:
+  看望: 457
+
+kan wo:
+  看我: 3724
+
+kan wu:
+  刊物: 574
+  勘误: 16
+
+kan wu biao:
+  勘误表: 7
+  刊误表: 0
+
+kan xi:
+  看戏: 247
+
+kan xia:
+  砍下: 123
+  看押: 20
+
+kan xian:
+  看见: 15064
+  坎肩: 61
+
+kan xiang:
+  看样: 534
+  看相: 48
+
+kan xiang zi:
+  看样子: 509
+
+kan xiao:
+  勘校: 0
+
+kan xiao hua:
+  看笑话: 22
+
+kan xie:
+  看些: 38
+
+kan xing:
+  刊行: 25
+
+kan ya:
+  看押: 20
+
+kan yan:
+  勘验: 5
+
+kan yang:
+  看样: 534
+
+kan yang zi:
+  看样子: 509
+
+kan yi:
+  看台: 162
+
+kan yi sheng:
+  看医生: 96
+
+kan yi xia:
+  看一下: 396
+
+kan yin:
+  刊印: 21
+
+kan ying:
+  龛影: 0
+
+kan yong:
+  刊用: 8
+
+kan yu:
+  堪舆: 11
+
+kan zai:
+  看在: 459
+  刊载: 128
+
+kan zai wen li:
+  看在眼里: 127
+
+kan zai yan li:
+  看在眼里: 127
+
+kan zao:
+  砍凿: 0
+
+kan zha:
+  勘查: 21
+
+kan zhai:
+  砍柴: 59
+  看齐: 28
+
+kan zhang:
+  看涨: 11
+
+kan zhao:
+  看着: 13687
+
+kan zhao ban:
+  看着办: 77
+
+kan zhe:
+  看着: 13687
+
+kan zhe ban:
+  看着办: 77
+
+kan zheng:
+  看承: 3
+  勘正: 1
+
+kan zhong:
+  看中: 565
+  看重: 311
+
+kan zhu:
+  看住: 65
+
+kan zhu cheng bi:
+  看朱成碧: 0
+
+kan zhun:
+  看准: 87
+
+kan zhuo:
+  看着: 13687
+
+kan zhuo ban:
+  看着办: 77
+
+kan zi:
+  砍柴: 59
+  看齐: 28
+
+kan zuo:
+  看作: 804
+  看做: 201
+  看座: 6
+  砍凿: 0
+
+kang:
+  康: 155000000
+  抗: 76200000
+  扛: 13000000
+  亢: 11200000
+
+kang ai:
+  抗癌: 16
+
+kang ai ji:
+  抗癌剂: 0
+
+kang ai ji yin:
+  抗癌基因: 0
+
+kang ai yao:
+  抗癌药: 2
+
+kang ai yue:
+  抗癌药: 2
+
+kang bai:
+  康柏: 11
+
+kang bai yin:
+  康拜因: 3
+
+kang bang:
+  杭纺: 0
+
+kang bao:
+  抗暴: 20
+  康保: 12
+
+kang bao xian:
+  康保县: 0
+
+kang bao xuan:
+  康保县: 0
+
+kang ben:
+  抗体: 22
+
+kang ben gong cheng:
+  抗体工程: 0
+
+kang ben guo liang:
+  抗体过量: 0
+
+kang ben mei:
+  抗体酶: 0
+
+kang ben pu:
+  抗体谱: 0
+
+kang ben wen ku:
+  抗体文库: 0
+
+kang bi:
+  糠秕: 8
+
+kang bian:
+  抗辩: 24
+
+kang bian ren:
+  抗辩人: 0
+
+kang bing:
+  抗病: 11
+
+kang bing dai:
+  抗病毒: 3
+
+kang bing du:
+  抗病毒: 3
+
+kang bing pin chong:
+  抗病品种: 0
+
+kang bing pin zhong:
+  抗病品种: 0
+
+kang bing xing:
+  抗病性: 0
+
+kang bo:
+  抗暴: 20
+  康柏: 11
+
+kang bu zhu:
+  抗不住: 12
+
+kang cai en:
+  康采恩: 1
+
+kang cao:
+  荒草: 114
+
+kang cha:
+  杭茶: 0
+
+kang chang gong:
+  扛长工: 2
+
+kang chang guo:
+  扛长活: 0
+
+kang chang huo:
+  扛长活: 0
+
+kang chen zou su:
+  抗尘走俗: 0
+
+kang cheng:
+  扛枪: 19
+
+kang chou:
+  杭绸: 2
+
+kang chuang:
+  炕床: 3
+
+kang chuo:
+  糠醛: 0
+
+kang chuo shu zhi:
+  糠醛树脂: 0
+
+kang ci xing:
+  抗磁性: 6
+
+kang cun:
+  荒村: 38
+
+kang da:
+  抗大: 24
+
+kang da ge er:
+  扛大个儿: 0
+
+kang dai:
+  抗大: 24
+  抗毒: 5
+
+kang dai ge er:
+  扛大个儿: 0
+
+kang dai su:
+  抗毒素: 4
+
+kang dai xie qing:
+  抗毒血清: 1
+
+kang dai xue qing:
+  抗毒血清: 1
+
+kang dan:
+  荒诞: 215
+
+kang dan bai:
+  荒诞派: 11
+
+kang dan bai mei:
+  抗蛋白酶: 0
+
+kang dan bo mei:
+  抗蛋白酶: 0
+
+kang dan bu jing:
+  荒诞不经: 33
+
+kang dan fou jing:
+  荒诞不经: 33
+
+kang dan mai:
+  荒诞派: 11
+
+kang dan mo ji:
+  荒诞无稽: 5
+
+kang dan mo qi:
+  荒诞无稽: 5
+
+kang dan pa:
+  荒诞派: 11
+
+kang dan pai:
+  荒诞派: 11
+
+kang dan wu ji:
+  荒诞无稽: 5
+
+kang dan wu qi:
+  荒诞无稽: 5
+
+kang dan zhu yi:
+  荒诞主义: 0
+
+kang dao:
+  荒岛: 52
+
+kang dao fu:
+  抗倒伏: 0
+
+kang de:
+  康德: 206
+  荒地: 128
+
+kang de zhu:
+  抗得住: 5
+
+kang dei zhu:
+  抗得住: 5
+
+kang di:
+  荒地: 128
+  抗敌: 25
+  康迪: 0
+
+kang di su:
+  抗敌素: 0
+
+kang ding:
+  康定: 50
+  抗丁: 1
+
+kang ding si ji:
+  康定斯基: 18
+
+kang ding xian:
+  康定县: 0
+
+kang ding xuan:
+  康定县: 0
+
+kang dong:
+  炕洞: 5
+
+kang dong dan bai:
+  抗冻蛋白: 0
+
+kang dong dan bo:
+  抗冻蛋白: 0
+
+kang dong tai:
+  抗冻肽: 0
+
+kang dong tang tai:
+  抗冻糖肽: 0
+
+kang du:
+  抗毒: 5
+
+kang du su:
+  抗毒素: 4
+
+kang du xie qing:
+  抗毒血清: 1
+
+kang du xue qing:
+  抗毒血清: 1
+
+kang fa:
+  抗法: 14
+
+kang fan she:
+  抗反射: 0
+
+kang fan ye:
+  抗反射: 0
+
+kang fan yi:
+  抗反射: 0
+
+kang fang:
+  杭纺: 0
+
+kang fei:
+  荒废: 115
+
+kang fei ye wu:
+  荒废业务: 0
+
+kang fen:
+  亢奋: 175
+  荒坟: 20
+
+kang fou zhu:
+  抗不住: 12
+
+kang fu:
+  康复: 143
+
+kang gan rao:
+  抗干扰: 13
+
+kang gan rou:
+  抗干扰: 13
+
+kang guo:
+  扛活: 2
+
+kang ha:
+  糠虾: 3
+
+kang han:
+  抗旱: 14
+  抗寒: 4
+  亢旱: 0
+
+kang han rao:
+  抗干扰: 13
+
+kang han rou:
+  抗干扰: 13
+
+kang heng:
+  抗衡: 169
+
+kang hong:
+  抗洪: 59
+
+kang hong cheng xian:
+  抗洪抢险: 23
+
+kang hong cheng yan:
+  抗洪抢险: 23
+
+kang hong jiu zai:
+  抗洪救灾: 12
+
+kang hong qiang xian:
+  抗洪抢险: 23
+
+kang hong qiang yan:
+  抗洪抢险: 23
+
+kang hua:
+  康华: 1
+
+kang huai xie suan:
+  抗坏血酸: 2
+
+kang huai xue suan:
+  抗坏血酸: 2
+
+kang huo:
+  扛活: 2
+
+kang ji:
+  抗击: 149
+  荒寂: 10
+  炕几: 0
+
+kang jia:
+  康佳: 4
+
+kang jian:
+  康健: 27
+  抗纤: 0
+
+kang jian rong mei:
+  抗纤溶酶: 0
+
+kang jiao:
+  荒郊: 34
+
+kang jiao lv:
+  抗焦虑: 0
+
+kang jin:
+  亢进: 19
+  杭锦: 0
+
+kang jin hou qi:
+  杭锦后旗: 0
+
+kang jin qi:
+  杭锦旗: 0
+
+kang jing dian:
+  抗静电: 1
+
+kang ju:
+  抗拒: 555
+
+kang ju cong yan:
+  抗拒从严: 7
+
+kang ju huo huan:
+  抗拒火环: 0
+
+kang ju zong yan:
+  抗拒从严: 7
+
+kang juan:
+  抗捐: 1
+
+kang jun:
+  抗菌: 27
+
+kang jun ji:
+  抗菌剂: 3
+
+kang jun su:
+  抗菌素: 22
+
+kang jun tai:
+  抗菌肽: 0
+
+kang jun xie qing:
+  抗菌血清: 0
+
+kang jun xue qing:
+  抗菌血清: 0
+
+kang kai:
+  慷慨: 527
+
+kang kai bei ge:
+  慷慨悲歌: 4
+
+kang kai chen ci:
+  慷慨陈词: 30
+
+kang kai da fang:
+  慷慨大方: 14
+
+kang kai da feng:
+  慷慨大方: 14
+
+kang kai da pang:
+  慷慨大方: 14
+
+kang kai da wang:
+  慷慨大方: 14
+
+kang kai dai fang:
+  慷慨大方: 14
+
+kang kai dai feng:
+  慷慨大方: 14
+
+kang kai dai pang:
+  慷慨大方: 14
+
+kang kai dai wang:
+  慷慨大方: 14
+
+kang kai de:
+  慷慨的: 61
+
+kang kai di:
+  慷慨的: 61
+
+kang kai gei yu:
+  慷慨给与: 0
+
+kang kai ji ang:
+  慷慨激昂: 95
+
+kang kai ji yu:
+  慷慨给与: 0
+
+kang kai jiao ang:
+  慷慨激昂: 95
+
+kang kai jie nang:
+  慷慨解囊: 14
+
+kang kai jiu yi:
+  慷慨就义: 5
+
+kang kai lin li:
+  慷慨淋漓: 0
+
+kang kai mo si:
+  慷慨无私: 0
+
+kang kai shu jiang:
+  慷慨输将: 0
+
+kang kai shu qiang:
+  慷慨输将: 0
+
+kang kai tai fang:
+  慷慨大方: 14
+
+kang kai tai feng:
+  慷慨大方: 14
+
+kang kai tai pang:
+  慷慨大方: 14
+
+kang kai tai wang:
+  慷慨大方: 14
+
+kang kai wu si:
+  慷慨无私: 0
+
+kang kai xie nang:
+  慷慨解囊: 14
+
+kang kai zhen ci:
+  慷慨陈词: 30
+
+kang kang yi:
+  抗抗议: 0
+
+kang kuang:
+  荒旷: 0
+
+kang la jiang du:
+  抗拉强度: 2
+
+kang la jiang duo:
+  抗拉强度: 2
+
+kang la qiang du:
+  抗拉强度: 2
+
+kang la qiang duo:
+  抗拉强度: 2
+
+kang lang:
+  闶阆: 0
+
+kang lang zi:
+  闶阆子: 0
+
+kang lao:
+  抗涝: 0
+
+kang le:
+  康乐: 16
+
+kang le qiu:
+  康乐球: 0
+
+kang li:
+  抗力: 67
+  伉俪: 20
+  康丽: 0
+
+kang li an:
+  康丽厂: 0
+
+kang li chang:
+  康丽厂: 0
+
+kang li han:
+  康丽厂: 0
+
+kang li niao su:
+  抗利尿素: 0
+
+kang li sui su:
+  抗利尿素: 0
+
+kang li zhi qing:
+  伉俪之情: 0
+
+kang liang:
+  荒凉: 438
+  抗粮: 2
+  闶阆: 0
+
+kang liang de:
+  荒凉的: 177
+
+kang liang di:
+  荒凉的: 177
+
+kang liang wu hui:
+  荒凉芜秽: 0
+
+kang liang zi:
+  闶阆子: 0
+
+kang liao:
+  康乐: 16
+
+kang liao qiu:
+  康乐球: 0
+
+kang luan:
+  荒乱: 0
+
+kang luo:
+  康乐: 16
+
+kang luo qiu:
+  康乐球: 0
+
+kang ma:
+  康马: 0
+
+kang ma xian:
+  康马县: 0
+
+kang ma xuan:
+  康马县: 0
+
+kang mei:
+  抗美: 304
+
+kang mei su:
+  抗霉素: 0
+
+kang mei yuan chao:
+  抗美援朝: 203
+
+kang mei yuan huo:
+  抗美援越: 9
+
+kang mei yuan yue:
+  抗美援越: 9
+
+kang mei yuan zhao:
+  抗美援朝: 203
+
+kang mei yuan zhu:
+  抗美援朝: 203
+
+kang mi:
+  抗日: 1026
+
+kang mi jiu guo:
+  抗日救国: 36
+
+kang mi zhan zheng:
+  抗日战争: 216
+
+kang ming:
+  抗命: 41
+
+kang miu:
+  荒谬: 547
+
+kang miu jue lun:
+  荒谬绝伦: 9
+
+kang mo:
+  荒漠: 120
+
+kang mo nei la:
+  康帕内拉: 1
+
+kang mo ren yan:
+  荒无人烟: 20
+
+kang mo ren yin:
+  荒无人烟: 20
+
+kang mo xing:
+  抗磨性: 1
+
+kang nai xin:
+  康乃馨: 36
+
+kang nai xing:
+  康乃馨: 36
+
+kang ni xing:
+  抗逆性: 0
+
+kang nian:
+  荒年: 22
+
+kang nie di ge:
+  康涅狄格: 10
+
+kang nie ti ge:
+  康涅狄格: 10
+
+kang ning:
+  康宁: 9
+
+kang ning dan bai:
+  抗凝蛋白: 0
+
+kang ning dan bo:
+  抗凝蛋白: 0
+
+kang ning ji:
+  抗凝剂: 1
+
+kang ning xie mei:
+  抗凝血酶: 0
+
+kang ning xue mei:
+  抗凝血酶: 0
+
+kang pa nei la:
+  康帕内拉: 1
+
+kang pei xie suan:
+  抗坏血酸: 2
+
+kang pei xue suan:
+  抗坏血酸: 2
+
+kang pi:
+  荒僻: 42
+
+kang pi xie suan:
+  抗坏血酸: 2
+
+kang pi xue suan:
+  抗坏血酸: 2
+
+kang pian:
+  抗辩: 24
+
+kang pian ren:
+  抗辩人: 0
+
+kang ping:
+  康平: 9
+
+kang ping xian:
+  康平县: 0
+
+kang ping xuan:
+  康平县: 0
+
+kang po:
+  荒坡: 4
+
+kang pu:
+  抗暴: 20
+
+kang qi:
+  扛起: 52
+  荒弃: 6
+
+kang qian:
+  抗纤: 0
+
+kang qian rong mei:
+  抗纤溶酶: 0
+
+kang qiang:
+  扛枪: 19
+
+kang qiao:
+  康桥: 9
+
+kang qiao lv:
+  抗焦虑: 0
+
+kang qing hu xi:
+  抗氰呼吸: 0
+
+kang qing xu xi:
+  抗氰呼吸: 0
+
+kang qiu:
+  荒丘: 5
+
+kang quan:
+  糠醛: 0
+
+kang quan shu zhi:
+  糠醛树脂: 0
+
+kang re:
+  抗热: 0
+
+kang re ge jin:
+  抗热合金: 0
+
+kang re he jin:
+  抗热合金: 0
+
+kang ren zhi kai:
+  慷人之慨: 1
+
+kang ri:
+  抗日: 1026
+
+kang ri jiu guo:
+  抗日救国: 36
+
+kang ri zhan zheng:
+  抗日战争: 216
+
+kang rong ji:
+  抗溶剂: 0
+
+kang ru mei su:
+  抗蠕霉素: 0
+
+kang ruan mei su:
+  抗蠕霉素: 0
+
+kang sha:
+  荒沙: 2
+
+kang shan:
+  荒山: 108
+
+kang shan pi rang:
+  荒山僻壤: 0
+
+kang shan ye ling:
+  荒山野岭: 13
+
+kang shang:
+  炕上: 427
+
+kang shen:
+  抗震: 14
+
+kang shen cuo shi:
+  抗震措施: 0
+
+kang shen cuo yi:
+  抗震措施: 0
+
+kang shen jiang du:
+  抗震强度: 0
+
+kang shen jiang duo:
+  抗震强度: 0
+
+kang shen qiang du:
+  抗震强度: 0
+
+kang shen qiang duo:
+  抗震强度: 0
+
+kang shen ze shi:
+  抗震措施: 0
+
+kang shen ze yi:
+  抗震措施: 0
+
+kang sheng pu:
+  抗生谱: 0
+
+kang sheng su:
+  抗生素: 79
+
+kang sheng wu tai:
+  抗生物肽: 0
+
+kang shi bao yue:
+  荒时暴月: 0
+
+kang shi bo yue:
+  荒时暴月: 0
+
+kang shi pu yue:
+  荒时暴月: 0
+
+kang shu:
+  荒疏: 17
+  抗属: 1
+
+kang shu shui ji:
+  抗疏水剂: 0
+
+kang shui:
+  抗税: 7
+
+kang su:
+  抗诉: 8
+
+kang suan:
+  抗酸: 0
+
+kang suo:
+  荒沙: 2
+
+kang ta ta:
+  康塔塔: 2
+
+kang tai:
+  抗大: 24
+  康泰: 5
+
+kang tai ge er:
+  扛大个儿: 0
+
+kang tan:
+  荒滩: 14
+
+kang tan yao:
+  抗炎药: 0
+
+kang tan yue:
+  抗炎药: 0
+
+kang tang:
+  荒唐: 684
+
+kang tao:
+  杭绸: 2
+
+kang ti:
+  抗体: 22
+
+kang ti gong cheng:
+  抗体工程: 0
+
+kang ti guo liang:
+  抗体过量: 0
+
+kang ti mei:
+  抗体酶: 0
+
+kang ti pu:
+  抗体谱: 0
+
+kang ti wen ku:
+  抗体文库: 0
+
+kang tian qi:
+  杭天琪: 1
+
+kang tian shen:
+  康天申: 0
+
+kang tong:
+  炕洞: 5
+  康铜: 0
+
+kang tou:
+  炕头: 73
+
+kang tou er:
+  炕头儿: 2
+
+kang tu bian ji:
+  抗突变剂: 0
+
+kang tuan:
+  抗税: 7
+
+kang tui:
+  抗税: 7
+
+kang tuo:
+  抗税: 7
+
+kang wei:
+  康威: 4
+
+kang wei gong si:
+  康威公司: 0
+
+kang wu:
+  荒芜: 200
+
+kang wu ren yan:
+  荒无人烟: 20
+
+kang wu ren yin:
+  荒无人烟: 20
+
+kang xi:
+  康熙: 3535
+
+kang xi huang di:
+  康熙皇帝: 73
+
+kang xi wang di:
+  康熙皇帝: 73
+
+kang xia:
+  糠虾: 3
+
+kang xian:
+  抗纤: 0
+
+kang xian rong mei:
+  抗纤溶酶: 0
+
+kang xiang:
+  炕箱: 0
+
+kang xie:
+  沆瀣: 21
+
+kang xie qing:
+  抗血清: 0
+
+kang xie yi qi:
+  沆瀣一气: 19
+
+kang xin xi gu:
+  抗心希古: 0
+
+kang xing:
+  抗性: 27
+
+kang xue qing:
+  抗血清: 0
+
+kang ya:
+  抗御: 14
+
+kang ya jiang du:
+  抗压强度: 2
+
+kang ya jiang duo:
+  抗压强度: 2
+
+kang ya qiang du:
+  抗压强度: 2
+
+kang ya qiang duo:
+  抗压强度: 2
+
+kang yan:
+  炕沿: 65
+  荒淫: 43
+  抗癌: 16
+
+kang yan ji:
+  抗癌剂: 0
+
+kang yan ji yin:
+  抗癌基因: 0
+
+kang yan mo chi:
+  荒淫无耻: 9
+
+kang yan mo du:
+  荒淫无度: 3
+
+kang yan mo duo:
+  荒淫无度: 3
+
+kang yan wei shi:
+  抗颜为师: 0
+
+kang yan wu chi:
+  荒淫无耻: 9
+
+kang yan wu du:
+  荒淫无度: 3
+
+kang yan wu duo:
+  荒淫无度: 3
+
+kang yan yao:
+  抗癌药: 2
+  抗炎药: 0
+
+kang yan yue:
+  抗癌药: 2
+  抗炎药: 0
+
+kang yang ji:
+  抗氧剂: 0
+
+kang yao:
+  荒淫: 43
+  康乐: 16
+
+kang yao dan bai:
+  抗药蛋白: 0
+
+kang yao dan bo:
+  抗药蛋白: 0
+
+kang yao mo chi:
+  荒淫无耻: 9
+
+kang yao mo du:
+  荒淫无度: 3
+
+kang yao mo duo:
+  荒淫无度: 3
+
+kang yao qiu:
+  康乐球: 0
+
+kang yao wu chi:
+  荒淫无耻: 9
+
+kang yao wu du:
+  荒淫无度: 3
+
+kang yao wu duo:
+  荒淫无度: 3
+
+kang yao xing:
+  抗药性: 15
+
+kang ye:
+  荒野: 203
+
+kang yi:
+  康熙: 3535
+  抗议: 1210
+
+kang yi de:
+  抗议地: 0
+
+kang yi di:
+  抗议地: 0
+
+kang yi huang di:
+  康熙皇帝: 73
+
+kang yi wang di:
+  康熙皇帝: 73
+
+kang yi yu ji:
+  抗抑郁剂: 0
+
+kang yi zhe:
+  抗议者: 24
+
+kang yi zhu:
+  抗议者: 24
+
+kang yin:
+  荒淫: 43
+
+kang yin mo chi:
+  荒淫无耻: 9
+
+kang yin mo du:
+  荒淫无度: 3
+
+kang yin mo duo:
+  荒淫无度: 3
+
+kang yin wu chi:
+  荒淫无耻: 9
+
+kang yin wu du:
+  荒淫无度: 3
+
+kang yin wu duo:
+  荒淫无度: 3
+
+kang yo:
+  杭育: 4
+  抗育: 0
+
+kang you:
+  糠油: 0
+
+kang you wei:
+  康有为: 266
+
+kang yu:
+  抗御: 14
+  杭育: 4
+  抗育: 0
+
+kang yuan:
+  荒原: 333
+  抗原: 7
+  抗捐: 1
+
+kang yuan cheng dai:
+  抗原呈递: 0
+
+kang yuan cheng di:
+  抗原呈递: 0
+
+kang yuan ci ji:
+  抗原刺激: 0
+
+kang yuan ci jiao:
+  抗原刺激: 0
+
+kang yuan jia gong:
+  抗原加工: 0
+
+kang yuan jiao lian:
+  抗原交联: 0
+
+kang yuan qi ji:
+  抗原刺激: 0
+
+kang yuan qi jiao:
+  抗原刺激: 0
+
+kang yuan shi bie:
+  抗原识别: 0
+
+kang yuan shou ben:
+  抗原受体: 0
+
+kang yuan shou ti:
+  抗原受体: 0
+
+kang yuan suan ze:
+  抗原选择: 0
+
+kang yuan suan zhai:
+  抗原选择: 0
+
+kang yuan xing:
+  抗原性: 0
+
+kang yuan xuan ze:
+  抗原选择: 0
+
+kang yuan xuan zhai:
+  抗原选择: 0
+
+kang yuan zhi bie:
+  抗原识别: 0
+
+kang yue:
+  康乐: 16
+  荒月: 0
+
+kang yue dan bai:
+  抗药蛋白: 0
+
+kang yue dan bo:
+  抗药蛋白: 0
+
+kang yue qiu:
+  康乐球: 0
+
+kang yue xing:
+  抗药性: 15
+
+kang zai:
+  抗灾: 13
+
+kang zai jiu zai:
+  抗灾救灾: 0
+
+kang zai zhi ge:
+  康哉之歌: 0
+
+kang zang:
+  肮脏: 697
+
+kang zang de:
+  肮脏的: 370
+
+kang zang di:
+  肮脏的: 370
+
+kang zao:
+  荒草: 114
+
+kang zeng shi:
+  抗增殖: 0
+
+kang zeng zhi:
+  抗增殖: 0
+
+kang zhan:
+  抗战: 636
+  炕毡: 1
+
+kang zhang gong:
+  扛长工: 2
+
+kang zhang guo:
+  扛长活: 0
+
+kang zhang huo:
+  扛长活: 0
+
+kang zhang jiang du:
+  抗张强度: 0
+
+kang zhang jiang duo:
+  抗张强度: 0
+
+kang zhang qiang du:
+  抗张强度: 0
+
+kang zhang qiang duo:
+  抗张强度: 0
+
+kang zhao:
+  扛着: 253
+
+kang zhe:
+  扛着: 253
+
+kang zhen:
+  抗震: 14
+
+kang zhen cuo shi:
+  抗震措施: 0
+
+kang zhen cuo yi:
+  抗震措施: 0
+
+kang zhen jiang du:
+  抗震强度: 0
+
+kang zhen jiang duo:
+  抗震强度: 0
+
+kang zhen jun ji:
+  抗真菌剂: 0
+
+kang zhen qiang du:
+  抗震强度: 0
+
+kang zhen qiang duo:
+  抗震强度: 0
+
+kang zhen ze shi:
+  抗震措施: 0
+
+kang zhen ze yi:
+  抗震措施: 0
+
+kang zheng:
+  抗争: 198
+  抗丁: 1
+  荒政: 0
+
+kang zheng teng ji:
+  抗蒸腾剂: 0
+
+kang zhi:
+  荒置: 1
+
+kang zhong:
+  荒冢: 14
+
+kang zhong zhi zi:
+  抗终止子: 0
+
+kang zhou:
+  杭州: 746
+
+kang zhou shi:
+  杭州市: 10
+
+kang zhu:
+  抗住: 14
+  康宁: 9
+  抗属: 1
+
+kang zhuang da dao:
+  康庄大道: 14
+
+kang zhuang dai dao:
+  康庄大道: 14
+
+kang zhuang tai dao:
+  康庄大道: 14
+
+kang zhuo:
+  扛着: 253
+  炕桌: 57
+
+kang zi ni:
+  康子妮: 0
+
+kao:
+  考: 223000000
+  靠: 140000000
+  烤: 30800000
+  尻: 24400000
+
+kao an:
+  靠岸: 70
+
+kao bei:
+  拷贝: 600
+  靠背: 122
+
+kao bei cu:
+  拷贝数: 0
+
+kao bei shu:
+  拷贝数: 0
+
+kao bei shuo:
+  拷贝数: 0
+
+kao bi:
+  考妣: 25
+
+kao bian:
+  靠边: 38
+
+kao bian zhan:
+  靠边站: 12
+
+kao bing:
+  烤饼: 7
+
+kao bo:
+  考博: 7
+  烤钵: 0
+
+kao bo shi:
+  考博士: 3
+
+kao bu qu:
+  考不取: 5
+
+kao bu shang:
+  考不上: 72
+
+kao bu zhu:
+  靠不住: 115
+
+kao cha:
+  考察: 891
+  考查: 86
+
+kao cha dui:
+  考察队: 38
+
+kao cha gan bu:
+  考察干部: 1
+
+kao cha gan pou:
+  考察干部: 1
+
+kao cha han bu:
+  考察干部: 1
+
+kao cha han pou:
+  考察干部: 1
+
+kao cha sui:
+  考察队: 38
+
+kao cha tuan:
+  考察团: 25
+
+kao cha zhui:
+  考察队: 38
+
+kao chang:
+  考场: 214
+
+kao cheng:
+  烤成: 8
+
+kao chong:
+  考种: 0
+
+kao chou:
+  拷绸: 0
+
+kao chu:
+  考出: 24
+
+kao ci ji:
+  考茨基: 0
+
+kao da:
+  拷打: 104
+
+kao da shen wen:
+  拷打审问: 0
+
+kao da xue:
+  考大学: 93
+
+kao dai xue:
+  考大学: 93
+
+kao de zhu:
+  靠得住: 63
+
+kao dei zhu:
+  靠得住: 63
+
+kao di:
+  考题: 108
+
+kao dian:
+  靠垫: 22
+  考点: 11
+  烤电: 0
+
+kao ding:
+  考订: 12
+
+kao fen:
+  考分: 16
+
+kao fou qu:
+  考不取: 5
+
+kao fou shang:
+  考不上: 72
+
+kao fou zhu:
+  靠不住: 115
+
+kao fu ka:
+  考夫卡: 1
+
+kao fu qia:
+  考夫卡: 1
+
+kao gan:
+  烤干: 14
+
+kao gu:
+  考古: 333
+
+kao gu xue:
+  考古学: 162
+
+kao gu xue gu:
+  考古学家: 114
+
+kao gu xue jia:
+  考古学家: 114
+
+kao gu xue jie:
+  考古学家: 114
+
+kao guan:
+  考官: 108
+
+kao han:
+  烤干: 14
+
+kao he:
+  考核: 101
+
+kao he ban fa:
+  考核办法: 2
+
+kao he cheng ji:
+  考核成绩: 2
+
+kao he nei rong:
+  考核内容: 0
+
+kao he zhi du:
+  考核制度: 2
+
+kao he zhi duo:
+  考核制度: 2
+
+kao hu:
+  考核: 101
+
+kao hu ban fa:
+  考核办法: 2
+
+kao hu cheng ji:
+  考核成绩: 2
+
+kao hu nei rong:
+  考核内容: 0
+
+kao hu zhi du:
+  考核制度: 2
+
+kao hu zhi duo:
+  考核制度: 2
+
+kao huo:
+  烤火: 51
+
+kao ji:
+  靠近: 989
+  拷机: 29
+  考期: 24
+  烤鸡: 21
+  考级: 9
+  考绩: 7
+
+kao ji hai an:
+  靠近海岸: 2
+
+kao ji you ming:
+  考绩幽明: 0
+
+kao jiao:
+  烤焦: 18
+  考校: 4
+  栲胶: 1
+
+kao jin:
+  靠近: 989
+
+kao jin hai an:
+  靠近海岸: 2
+
+kao jiu:
+  考究: 148
+
+kao ju:
+  考据: 71
+
+kao juan:
+  考卷: 82
+
+kao kao:
+  靠靠: 11
+
+kao la:
+  考拉: 28
+
+kao lang:
+  烤朗: 0
+
+kao lao:
+  犒劳: 25
+  栲栳: 6
+
+kao lian:
+  考练: 1
+
+kao liang:
+  考量: 145
+
+kao long:
+  靠拢: 155
+
+kao lu:
+  烤炉: 15
+
+kao lv:
+  考虑: 5834
+
+kao lv bu zhou:
+  考虑不周: 12
+
+kao lv dao:
+  考虑到: 655
+
+kao lv fou zhou:
+  考虑不周: 12
+
+kao lv wen di:
+  考虑问题: 62
+
+kao lv wen ti:
+  考虑问题: 62
+
+kao lv zhou dao:
+  考虑周到: 7
+
+kao mian bao:
+  烤面包: 31
+
+kao ming ze shi:
+  考名责实: 0
+
+kao ming zhai shi:
+  考名责实: 0
+
+kao mu:
+  槁木: 13
+
+kao mu si hui:
+  槁木死灰: 4
+
+kao ou:
+  考区: 1
+
+kao pan:
+  拷盘: 0
+
+kao ping:
+  考评: 9
+
+kao qi:
+  考期: 24
+
+kao qiao:
+  烤焦: 18
+
+kao qin:
+  考勤: 20
+
+kao qin zhi du:
+  考勤制度: 1
+
+kao qin zhi duo:
+  考勤制度: 1
+
+kao qu:
+  考取: 88
+  考区: 1
+
+kao quan:
+  考卷: 82
+
+kao rou:
+  烤肉: 129
+
+kao ru:
+  考入: 132
+  烤肉: 129
+
+kao sha:
+  拷纱: 0
+
+kao shan:
+  靠山: 94
+
+kao shan chi shan:
+  靠山吃山: 4
+
+kao shan ji shan:
+  靠山吃山: 4
+
+kao shang:
+  考上: 553
+  犒赏: 21
+  铐上: 7
+
+kao sheng:
+  考生: 143
+
+kao shi:
+  考试: 1826
+
+kao shi cheng ji:
+  考试成绩: 36
+
+kao shi e:
+  考试哦: 0
+
+kao shi fen cu:
+  考试分数: 4
+
+kao shi fen shu:
+  考试分数: 4
+
+kao shi fen shuo:
+  考试分数: 4
+
+kao shi ge ge:
+  考试合格: 5
+
+kao shi he ge:
+  考试合格: 5
+
+kao shi juan:
+  考试卷: 9
+
+kao shi kao he:
+  考试考核: 0
+
+kao shi kao hu:
+  考试考核: 0
+
+kao shi o:
+  考试哦: 0
+
+kao shi quan:
+  考试卷: 9
+
+kao shi shi:
+  考硕士: 0
+
+kao shi tong zhi:
+  考试通知: 0
+
+kao shi tuan:
+  考试团: 0
+
+kao shi zhe:
+  考试者: 2
+
+kao shi zhi na:
+  考试指南: 0
+
+kao shi zhi nan:
+  考试指南: 0
+
+kao shi zhu:
+  考试者: 2
+
+kao shou:
+  烤熟: 18
+
+kao shu:
+  烤熟: 18
+
+kao shui chi shui:
+  靠水吃水: 4
+
+kao shui ji shui:
+  靠水吃水: 4
+
+kao shuo shi:
+  考硕士: 0
+
+kao tai xue:
+  考大学: 93
+
+kao tao:
+  拷绸: 0
+
+kao ti:
+  考题: 108
+
+kao wen:
+  拷问: 72
+  考问: 72
+
+kao xiang:
+  烤箱: 31
+
+kao xiao:
+  考校: 4
+  栲胶: 1
+
+kao xing:
+  考研: 238
+
+kao xing jiu sheng:
+  考研究生: 21
+
+kao xue:
+  考学: 10
+
+kao ya:
+  烤鸭: 54
+
+kao yan:
+  考验: 644
+  考研: 238
+  烤烟: 6
+
+kao yan jiu sheng:
+  考研究生: 21
+
+kao yin:
+  烤烟: 6
+
+kao you:
+  靠右: 22
+
+kao yu:
+  烤鱼: 13
+
+kao zha:
+  考查: 86
+
+kao zhao:
+  靠着: 746
+
+kao zhe:
+  靠着: 746
+
+kao zheng:
+  考证: 217
+
+kao zhong:
+  考中: 77
+  考种: 0
+
+kao zhuo:
+  靠着: 746
+
+kao zuo:
+  靠左: 29
+
+ke:
+  可: 1360000000
+  客: 921000000
+  科: 513000000
+  克: 225000000
+  课: 186000000
+  刻: 70400000
+  颗: 60500000
+  壳: 43600000
+  柯: 43600000
+  課: 34100000
+  棵: 25400000
+  顆: 19500000
+  咳: 18500000
+  渴: 15400000
+  殼: 11800000
+
+ke ai:
+  可爱: 2818
+
+ke ai de:
+  可爱的: 1356
+
+ke ai di:
+  可爱的: 1356
+
+ke an:
+  可按: 41
+
+ke ba:
+  可把: 221
+  磕巴: 12
+  喀吧: 7
+
+ke bai fang:
+  可拜访: 0
+
+ke ban:
+  刻板: 102
+  科班: 89
+
+ke ban bie:
+  可辨别: 2
+
+ke ban chu juan:
+  科班出身: 18
+
+ke ban chu shen:
+  科班出身: 18
+
+ke ban chu yuan:
+  科班出身: 18
+
+ke ban ren:
+  可辨认: 8
+
+ke bang:
+  客帮: 3
+
+ke bao:
+  刻薄: 241
+  荷包: 109
+
+ke bao cun:
+  可保存: 1
+
+ke bao dan:
+  荷包蛋: 36
+
+ke bao gua en:
+  刻薄寡恩: 5
+
+ke bao he:
+  可饱和: 1
+
+ke bao hua:
+  刻薄话: 10
+
+ke bao huo:
+  可饱和: 1
+
+ke bei:
+  可悲: 370
+  可卑: 7
+
+ke bei fen sui:
+  可被粉碎: 0
+
+ke bei ke tan:
+  可悲可叹: 5
+
+ke ben:
+  课本: 392
+  客体: 107
+  刻本: 39
+
+ke bi:
+  克服: 738
+  可比: 282
+  可鄙: 37
+  客服: 11
+
+ke bi fen sui:
+  可被粉碎: 0
+
+ke bi jia ge:
+  可比价格: 6
+
+ke bi jiao:
+  可比较: 9
+
+ke bi jie ge:
+  可比价格: 6
+
+ke bi jue:
+  可比较: 9
+
+ke bi kun nan:
+  克服困难: 29
+
+ke bi kun nuo:
+  克服困难: 29
+
+ke bi que dian:
+  克服缺点: 1
+
+ke bi xing:
+  可比性: 33
+
+ke bian:
+  可变: 108
+
+ke bian bie:
+  可辨别: 2
+  可辩别: 0
+
+ke bian cheng:
+  可编程: 11
+
+ke bian de:
+  可变的: 14
+
+ke bian di:
+  可变的: 14
+
+ke bian dian zhu:
+  可变电阻: 0
+
+ke bian dian zu:
+  可变电阻: 0
+
+ke bian geng:
+  可变硬: 0
+
+ke bian hu:
+  可辩护: 1
+
+ke bian lun:
+  可辩论: 0
+
+ke bian ren:
+  可辨认: 8
+
+ke bian xing:
+  可变性: 4
+
+ke bian ying:
+  可变硬: 0
+
+ke bian zhuan lu:
+  可变转录: 0
+
+ke bian zhuan lv:
+  可变转录: 0
+
+ke bian zi ben:
+  可变资本: 2
+
+ke biao:
+  课表: 12
+
+ke biao ming:
+  可表明: 1
+
+ke biao qi:
+  可表示: 15
+
+ke biao shi:
+  可表示: 15
+
+ke biao zhi:
+  可表示: 15
+
+ke bie:
+  科别: 0
+
+ke bing:
+  果柄: 0
+
+ke bo:
+  刻薄: 241
+
+ke bo biao:
+  可发表: 1
+
+ke bo chi:
+  可驳斥: 2
+
+ke bo gua en:
+  刻薄寡恩: 5
+
+ke bo hua:
+  刻薄话: 10
+
+ke bo yi jue:
+  可发一噱: 0
+
+ke bo yi xue:
+  可发一噱: 0
+
+ke bu:
+  可不: 4124
+  刻薄: 241
+  可怖: 137
+
+ke bu er:
+  喀布尔: 235
+
+ke bu gua en:
+  刻薄寡恩: 5
+
+ke bu hua:
+  刻薄话: 10
+
+ke bu ji ran:
+  果不其然: 62
+
+ke bu ke nai:
+  可不可能: 85
+
+ke bu ke neng:
+  可不可能: 85
+
+ke bu ke tai:
+  可不可能: 85
+
+ke bu ke xiong:
+  可不可能: 85
+
+ke bu ke yi:
+  可不可以: 254
+
+ke bu qi ran:
+  果不其然: 62
+
+ke bu rong huan:
+  刻不容缓: 44
+
+ke bu shi:
+  可不是: 1111
+
+ke ca:
+  喀嚓: 70
+
+ke ca diao:
+  可擦掉: 0
+
+ke ca xie:
+  可拆卸: 5
+
+ke cai:
+  果菜: 16
+  壳菜: 1
+
+ke cai yong:
+  可采用: 9
+
+ke cang:
+  客舱: 24
+
+ke cao song:
+  可操纵: 1
+
+ke cao zong:
+  可操纵: 1
+
+ke cao zuo:
+  可操作: 40
+
+ke cao zuo quan:
+  可操左券: 0
+
+ke cao zuo xing:
+  可操作性: 32
+
+ke ce liang:
+  可测量: 13
+
+ke ceng:
+  可曾: 160
+
+ke cha jiao:
+  可察觉: 3
+
+ke cha jue:
+  可察觉: 3
+
+ke chai xie:
+  可拆卸: 5
+
+ke chang:
+  科长: 652
+  科场: 46
+  客场: 28
+
+ke chang hai:
+  可偿还: 0
+
+ke chang huan:
+  可偿还: 0
+
+ke chang xuan:
+  可偿还: 0
+
+ke che:
+  客车: 179
+
+ke che hui:
+  可撤回: 2
+
+ke che xie:
+  可拆卸: 5
+
+ke chen mo hu:
+  渴尘万斛: 0
+
+ke chen wan hu:
+  渴尘万斛: 0
+
+ke cheng:
+  课程: 643
+  刻成: 55
+
+ke cheng biao:
+  课程表: 24
+
+ke cheng jiu:
+  可抢救: 0
+
+ke cheng shi dan:
+  荷枪实弹: 32
+
+ke cheng shi tan:
+  荷枪实弹: 32
+
+ke cheng xing:
+  可成形: 0
+
+ke cheng zhi ji:
+  可乘之机: 26
+
+ke cheng zhi xi:
+  可乘之隙: 1
+
+ke chi:
+  可耻: 301
+
+ke chi liao:
+  可治疗: 2
+
+ke chi xia chang:
+  可耻下场: 1
+
+ke chi xu:
+  可持续: 84
+
+ke chi xu xing:
+  可持续性: 4
+
+ke chi yu:
+  可治愈: 5
+
+ke chi zhi xing:
+  可移植性: 46
+
+ke chong:
+  荷重: 1
+
+ke chong huo:
+  可重获: 0
+
+ke chong zhi:
+  可种植: 0
+
+ke chou xi:
+  可抽吸: 0
+
+ke chu:
+  刻出: 98
+  荷锄: 2
+
+ke chu cun:
+  可储存: 0
+
+ke chu ju:
+  可出租: 1
+
+ke chu zu:
+  可出租: 1
+
+ke chuan:
+  客串: 39
+  客船: 29
+  咳喘: 6
+
+ke chuan bo:
+  可传播: 2
+
+ke chuan chu:
+  可穿著: 0
+
+ke chuan dai de:
+  可传递的: 0
+
+ke chuan dai di:
+  可传递的: 0
+
+ke chuan di de:
+  可传递的: 0
+
+ke chuan di di:
+  可传递的: 0
+
+ke chuan shu:
+  可穿透: 1
+
+ke chuan tou:
+  可穿透: 1
+
+ke chuan zhao:
+  可穿著: 0
+
+ke chuan zhe:
+  可穿著: 0
+
+ke chuan zhu:
+  可穿著: 0
+
+ke chuan zhuo:
+  可穿著: 0
+
+ke cong:
+  可从: 303
+
+ke cu:
+  可数: 155
+
+ke cu ming ci:
+  可数名词: 0
+
+ke da:
+  科大: 493
+  可达: 203
+  柯达: 50
+  喀哒: 6
+  磕打: 6
+
+ke da ke xiao:
+  可大可小: 12
+
+ke da yi:
+  柯达伊: 0
+
+ke dai:
+  科大: 493
+  刻毒: 50
+  苛待: 3
+
+ke dai jiang:
+  可递降: 0
+
+ke dai ke xiao:
+  可大可小: 12
+
+ke dai xiang:
+  可递降: 0
+
+ke de:
+  可得: 515
+
+ke de dao:
+  可得到: 85
+
+ke de ji:
+  可登记: 1
+
+ke de song:
+  可的松: 1
+
+ke dei:
+  可得: 515
+
+ke dei dao:
+  可得到: 85
+
+ke deng ji:
+  可登记: 1
+
+ke di:
+  课题: 550
+  克敌: 28
+
+ke di gong:
+  可提供: 32
+
+ke di jiang:
+  可递降: 0
+
+ke di song:
+  可的松: 1
+
+ke di xiang:
+  可递降: 0
+
+ke di zhi sheng:
+  克敌制胜: 11
+
+ke di zu:
+  课题组: 39
+
+ke dian:
+  客店: 124
+
+ke diao:
+  可调: 80
+
+ke diao zheng:
+  可调整: 3
+
+ke ding bing:
+  克汀病: 2
+
+ke ding ke mao:
+  克丁克卯: 0
+  可丁可卯: 0
+
+ke ding yi:
+  可定义: 19
+
+ke dong:
+  果冻: 24
+  可懂: 12
+  克东: 2
+
+ke dong du:
+  可懂度: 0
+
+ke dong duo:
+  可懂度: 0
+
+ke dong xian:
+  克东县: 0
+
+ke dong xing:
+  可动性: 0
+
+ke dong xuan:
+  克东县: 0
+
+ke dong yao:
+  可动摇: 84
+
+ke dou:
+  可读: 189
+  蝌蚪: 151
+  客都: 125
+
+ke dou wen:
+  蝌蚪文: 3
+
+ke dou xing:
+  可读性: 40
+
+ke du:
+  可读: 189
+  客都: 125
+  刻度: 61
+  刻毒: 50
+
+ke du che:
+  刻度尺: 0
+
+ke du chi:
+  刻度尺: 0
+
+ke du xing:
+  可读性: 40
+
+ke duan:
+  果断: 310
+
+ke duan zhu tie:
+  可锻铸铁: 0
+
+ke dui:
+  客队: 10
+
+ke dui huan xing:
+  可兑换性: 0
+
+ke dui qiu:
+  可追求: 2
+
+ke dui zong:
+  可追踪: 4
+
+ke duo:
+  刻度: 61
+  荷泽: 1
+
+ke duo ba:
+  科多巴: 0
+
+ke duo che:
+  刻度尺: 0
+
+ke duo chi:
+  刻度尺: 0
+
+ke duo shi:
+  荷泽市: 0
+
+ke duo tang:
+  壳多糖: 0
+
+ke duo tang mei:
+  壳多糖酶: 0
+
+ke e:
+  可恶: 352
+
+ke e jiu:
+  可哦就: 0
+
+ke er:
+  克尔: 406
+  科尔: 238
+  果尔: 41
+  果饵: 1
+
+ke er jin si:
+  柯尔金斯: 0
+
+ke er jue jing:
+  渴而掘井: 0
+
+ke er ke zi:
+  柯尔克孜: 1
+
+ke er mang:
+  荷尔蒙: 40
+
+ke er meng:
+  荷尔蒙: 40
+
+ke er qin:
+  科尔沁: 63
+
+ke fa:
+  科罚: 0
+
+ke fa biao:
+  可发表: 1
+
+ke fa yi jue:
+  可发一噱: 0
+
+ke fa yi xue:
+  可发一噱: 0
+
+ke fan:
+  客饭: 4
+
+ke fan dui:
+  可反对: 2
+
+ke fang:
+  客房: 185
+
+ke fang shou:
+  可防守: 0
+
+ke fang ya:
+  可防御: 3
+
+ke fang yu:
+  可防御: 3
+
+ke fang zhi:
+  可防止: 6
+
+ke fen:
+  可分: 495
+  渴盼: 21
+
+ke fen chi:
+  可分离: 33
+
+ke fen chi xing:
+  可分离性: 0
+
+ke fen jie:
+  可分解: 28
+
+ke fen lei:
+  可分类: 0
+
+ke fen li:
+  可分离: 33
+  可分类: 0
+
+ke fen li xing:
+  可分离性: 0
+
+ke fen xi:
+  可分析: 6
+
+ke fen xie:
+  可分解: 28
+
+ke fen zi:
+  克分子: 2
+
+ke feng:
+  可风: 14
+
+ke fou:
+  可不: 4124
+  可否: 518
+
+ke fou ji ran:
+  果不其然: 62
+
+ke fou ke nai:
+  可不可能: 85
+
+ke fou ke neng:
+  可不可能: 85
+
+ke fou ke tai:
+  可不可能: 85
+
+ke fou ke xiong:
+  可不可能: 85
+
+ke fou ke yi:
+  可不可以: 254
+
+ke fou qi ran:
+  果不其然: 62
+
+ke fou rong huan:
+  刻不容缓: 44
+
+ke fou shi:
+  可不是: 1111
+
+ke fu:
+  克服: 738
+  果腹: 30
+  客服: 11
+  果脯: 10
+  克复: 5
+
+ke fu kun nan:
+  克服困难: 29
+
+ke fu kun nuo:
+  克服困难: 29
+
+ke fu que dian:
+  克服缺点: 1
+
+ke gai hua:
+  可汽化: 0
+
+ke gai zheng:
+  可改正: 0
+
+ke gan:
+  果敢: 63
+  可汗: 58
+
+ke ge bo:
+  克格勃: 21
+
+ke ge ke li:
+  可歌可泣: 26
+
+ke ge ke qi:
+  可歌可泣: 26
+
+ke ge ke se:
+  可歌可泣: 26
+
+ke gen:
+  刻痕: 17
+
+ke geng:
+  可耕: 4
+  荷梗: 0
+
+ke geng de:
+  可耕地: 1
+
+ke geng di:
+  可耕地: 1
+
+ke geng gai:
+  可更改: 24
+
+ke geng xin:
+  可更新: 0
+
+ke gong:
+  可供: 282
+
+ke gong ke:
+  可攻克: 0
+
+ke gong ke shun:
+  克恭克顺: 0
+
+ke gong shi yong:
+  可供使用: 14
+
+ke gong zhi hang:
+  可供执行: 0
+
+ke gong zhi heng:
+  可供执行: 0
+
+ke gong zhi xing:
+  可供执行: 0
+
+ke gu:
+  刻骨: 233
+  刻苦: 171
+  客家: 60
+
+ke gu chou hen:
+  刻骨仇恨: 8
+
+ke gu fang yan:
+  客家方言: 0
+
+ke gu fang yin:
+  客家方言: 0
+
+ke gu feng yan:
+  客家方言: 0
+
+ke gu feng yin:
+  客家方言: 0
+
+ke gu hua:
+  客家话: 7
+
+ke gu jia:
+  可估价: 0
+
+ke gu jie:
+  可估价: 0
+
+ke gu lei mu:
+  刻鹄类鹜: 0
+
+ke gu li mu:
+  刻鹄类鹜: 0
+
+ke gu ming xin:
+  刻骨铭心: 163
+
+ke gu nai lao:
+  刻苦耐劳: 4
+
+ke gu neng lao:
+  刻苦耐劳: 4
+
+ke gu pang yan:
+  客家方言: 0
+
+ke gu pang yin:
+  客家方言: 0
+
+ke gu qiu hen:
+  刻骨仇恨: 8
+
+ke gu wang yan:
+  客家方言: 0
+
+ke gu wang yin:
+  客家方言: 0
+
+ke gu zuan xing:
+  刻苦钻研: 9
+
+ke gu zuan yan:
+  刻苦钻研: 9
+
+ke gua yong:
+  可适用: 4
+
+ke guan:
+  客观: 1349
+  可观: 251
+  客官: 125
+  客串: 39
+
+ke guan cun zai:
+  客观存在: 124
+
+ke guan gui lv:
+  客观规律: 40
+  可观规律: 0
+
+ke guan hua:
+  客观化: 6
+
+ke guan qing kuang:
+  客观情况: 9
+
+ke guan shang:
+  客观上: 106
+  可观上: 0
+
+ke guan shi shi:
+  客观事实: 51
+
+ke guan shi wu:
+  客观事物: 21
+
+ke guan shi zai:
+  客观实在: 28
+
+ke guan tiao jian:
+  客观条件: 28
+
+ke guan xian shi:
+  客观现实: 20
+
+ke guan xing:
+  客观性: 58
+
+ke guan yin su:
+  客观因素: 11
+
+ke guan yuan yin:
+  客观原因: 17
+
+ke guan zhen li:
+  客观真理: 21
+
+ke guan zhu yi:
+  客观主义: 1
+
+ke gui:
+  可贵: 330
+  可会: 35
+
+ke gui de:
+  可贵地: 1
+
+ke gui di:
+  可贵地: 1
+
+ke gui hai:
+  可归还: 2
+
+ke gui huan:
+  可归还: 2
+
+ke gui jing shen:
+  可贵精神: 4
+
+ke gui qing shen:
+  可贵精神: 4
+
+ke gui xuan:
+  可归还: 2
+
+ke gui yin:
+  可归因: 0
+
+ke gui zui:
+  可归罪: 0
+
+ke han:
+  可汗: 58
+
+ke hang:
+  可行: 540
+
+ke hang xing:
+  可行性: 112
+
+ke hao:
+  可好: 321
+
+ke he:
+  果核: 30
+
+ke he jie:
+  可和解: 0
+
+ke he jie xing:
+  可和解性: 0
+
+ke he xie:
+  可和解: 0
+
+ke he xie xing:
+  可和解性: 0
+
+ke hen:
+  可恨: 185
+  刻痕: 17
+
+ke heng:
+  可行: 540
+  柯亨: 0
+
+ke heng xing:
+  可行性: 112
+
+ke hou:
+  课后: 112
+
+ke hu:
+  客户: 1532
+  果核: 30
+
+ke hu bu:
+  客户部: 3
+
+ke hu duan:
+  客户端: 344
+
+ke hu huan:
+  可互换: 1
+
+ke hu ji:
+  客户机: 160
+
+ke hu lei mu:
+  刻鹄类鹜: 0
+
+ke hu li mu:
+  刻鹄类鹜: 0
+
+ke hu pou:
+  客户部: 3
+
+ke hua:
+  荷花: 189
+  刻画: 100
+  刻划: 55
+
+ke hua dian:
+  荷花淀: 1
+
+ke hua lian pu:
+  刻画脸谱: 0
+
+ke huan:
+  科幻: 181
+
+ke huan chang shi:
+  科眩倡识: 0
+
+ke huan chang zhi:
+  科眩倡识: 0
+
+ke huan he:
+  可缓和: 0
+
+ke huan huo:
+  可缓和: 0
+
+ke huan pan:
+  科幻片: 8
+
+ke huan pian:
+  科幻片: 8
+
+ke huan xiao shui:
+  科幻小说: 74
+
+ke huan xiao shuo:
+  科幻小说: 74
+
+ke huan xiao tuo:
+  科幻小说: 74
+
+ke huan xiao yue:
+  科幻小说: 74
+
+ke hui:
+  可会: 35
+
+ke hui bo:
+  可挥发: 0
+
+ke hui fa:
+  可挥发: 0
+
+ke hui fu:
+  可恢复: 18
+  可回复: 6
+
+ke hui shou:
+  可回收: 3
+
+ke hui yi:
+  可回忆: 4
+
+ke huo:
+  可获: 81
+  客货: 29
+
+ke huo de:
+  可获得: 53
+
+ke huo dei:
+  可获得: 53
+
+ke huo jie:
+  可和解: 0
+
+ke huo jie xing:
+  可和解性: 0
+
+ke huo xie:
+  可和解: 0
+
+ke huo xie xing:
+  可和解性: 0
+
+ke ji:
+  科技: 3213
+  客机: 1083
+  克己: 50
+  客居: 23
+  科级: 19
+  可骑: 1
+
+ke ji ben quan:
+  渴骥奔泉: 0
+
+ke ji ben zhi:
+  科技体制: 23
+
+ke ji bi wu:
+  科技服务: 2
+
+ke ji bu:
+  科技部: 44
+
+ke ji cheng:
+  可继承: 2
+
+ke ji cheng guo:
+  科技成果: 107
+
+ke ji cheng ke:
+  科技成果: 107
+
+ke ji cheng luo:
+  科技成果: 107
+
+ke ji cheng wo:
+  科技成果: 107
+
+ke ji cu:
+  可计数: 3
+
+ke ji da xue:
+  科技大学: 90
+
+ke ji dai xue:
+  科技大学: 90
+
+ke ji de:
+  可记得: 29
+
+ke ji dei:
+  可记得: 29
+
+ke ji dui wu:
+  科技队伍: 8
+
+ke ji feng gong:
+  克己奉公: 5
+
+ke ji fu li:
+  克己复礼: 5
+
+ke ji fu wu:
+  科技服务: 2
+
+ke ji gai ge:
+  科技改革: 3
+
+ke ji gai ji:
+  科技改革: 3
+
+ke ji ge zuo:
+  科技合作: 12
+
+ke ji gong guan:
+  科技攻关: 10
+
+ke ji gong wan:
+  科技攻关: 10
+
+ke ji gong zuo:
+  科技工作: 46
+
+ke ji guan:
+  科技馆: 20
+
+ke ji guan li:
+  科技管理: 7
+
+ke ji guo dong:
+  科技活动: 1
+
+ke ji han liang:
+  科技含量: 12
+
+ke ji he zuo:
+  科技合作: 12
+
+ke ji huo dong:
+  科技活动: 1
+
+ke ji jiang:
+  科技奖: 1
+
+ke ji jiang jian:
+  科技强检: 0
+
+ke ji jiao liu:
+  科技交流: 8
+
+ke ji jie:
+  科技界: 58
+
+ke ji jin bu:
+  科技进步: 81
+
+ke ji jing duan:
+  可结晶段: 0
+
+ke ji ju:
+  科技局: 8
+
+ke ji kai bo:
+  科技开发: 8
+
+ke ji kai fa:
+  科技开发: 8
+
+ke ji ke gu:
+  刻肌刻骨: 0
+
+ke ji ling yu:
+  科技领域: 35
+
+ke ji mi bao:
+  科技日报: 56
+
+ke ji pou:
+  科技部: 44
+
+ke ji qiang jian:
+  科技强检: 0
+
+ke ji qing bao:
+  科技情报: 5
+
+ke ji re:
+  科技热: 1
+
+ke ji ren cai:
+  科技人才: 28
+
+ke ji ren yuan:
+  科技人员: 92
+
+ke ji ren yun:
+  科技人员: 92
+
+ke ji ri bao:
+  科技日报: 56
+
+ke ji shen xi:
+  科技信息: 7
+
+ke ji shi chang:
+  科技市场: 1
+
+ke ji shi ye:
+  科技事业: 20
+
+ke ji shu:
+  可计数: 3
+
+ke ji shuo:
+  可计数: 3
+
+ke ji si:
+  科技司: 1
+
+ke ji suan:
+  可计算: 37
+
+ke ji sui wu:
+  科技队伍: 8
+
+ke ji tai xue:
+  科技大学: 90
+
+ke ji ti zhi:
+  科技体制: 23
+
+ke ji ting:
+  科技厅: 3
+
+ke ji tu shu:
+  科技图书: 4
+
+ke ji tui an:
+  科技推广: 0
+
+ke ji tui guang:
+  科技推广: 0
+
+ke ji tui yan:
+  科技推广: 0
+
+ke ji xin wen:
+  科技新闻: 36
+
+ke ji xin xi:
+  科技信息: 7
+
+ke ji xing:
+  科技型: 9
+
+ke ji xing bang:
+  科技兴邦: 0
+
+ke ji xing nong:
+  科技兴农: 2
+
+ke ji yuan:
+  科技园: 96
+
+ke ji zhan xian:
+  科技战线: 2
+
+ke ji zheng:
+  可继承: 2
+
+ke ji zhi nong:
+  科技支农: 0
+
+ke ji zhi shi:
+  科技知识: 13
+
+ke ji zhi zhi:
+  科技知识: 13
+
+ke ji zhu:
+  可居住: 0
+
+ke ji zhu xing:
+  可居住性: 0
+
+ke ji zhui wu:
+  科技队伍: 8
+
+ke ji zi xun:
+  科技咨询: 0
+
+ke jia:
+  客家: 60
+  可嘉: 43
+
+ke jia ding:
+  可假定: 0
+
+ke jia fang yan:
+  客家方言: 0
+
+ke jia fang yin:
+  客家方言: 0
+
+ke jia feng yan:
+  客家方言: 0
+
+ke jia feng yin:
+  客家方言: 0
+
+ke jia gong:
+  可加工: 1
+
+ke jia hua:
+  客家话: 7
+
+ke jia pang yan:
+  客家方言: 0
+
+ke jia pang yin:
+  客家方言: 0
+
+ke jia wang yan:
+  客家方言: 0
+
+ke jia wang yin:
+  客家方言: 0
+
+ke jian:
+  可见: 1788
+  课间: 95
+  课件: 2
+
+ke jian cao:
+  课间操: 8
+
+ke jian du:
+  可见度: 0
+
+ke jian duo:
+  可见度: 0
+
+ke jian guang:
+  可见光: 80
+
+ke jian hua:
+  可简化: 9
+
+ke jian qing:
+  可减轻: 2
+
+ke jian rong:
+  可兼容: 0
+
+ke jian yi ban:
+  可见一斑: 57
+
+ke jiang:
+  可将: 235
+  果酱: 63
+
+ke jiao:
+  科教: 150
+  果胶: 0
+
+ke jiao huan:
+  可交换: 9
+
+ke jiao mei:
+  果胶酶: 0
+
+ke jiao pan:
+  科教片: 0
+
+ke jiao pian:
+  科教片: 0
+
+ke jiao tan:
+  可交谈: 3
+
+ke jiao wen wei:
+  科教文卫: 3
+
+ke jiao xing guo:
+  科教兴国: 65
+
+ke jiao xing shi:
+  科教兴市: 0
+
+ke jiao zheng:
+  可纠正: 2
+
+ke jie:
+  客家: 60
+
+ke jie fang yan:
+  客家方言: 0
+
+ke jie fang yin:
+  客家方言: 0
+
+ke jie feng yan:
+  客家方言: 0
+
+ke jie feng yin:
+  客家方言: 0
+
+ke jie hua:
+  客家话: 7
+
+ke jie ji:
+  可接近: 7
+
+ke jie jin:
+  可接近: 7
+
+ke jie jing duan:
+  可结晶段: 0
+
+ke jie jue:
+  可解决: 22
+
+ke jie pang yan:
+  客家方言: 0
+
+ke jie pang yin:
+  客家方言: 0
+
+ke jie shi:
+  可解释: 26
+
+ke jie shou:
+  可接受: 40
+
+ke jie shou xing:
+  可接受性: 1
+
+ke jie wang yan:
+  客家方言: 0
+
+ke jie wang yin:
+  客家方言: 0
+
+ke jie yi:
+  可解释: 26
+
+ke jin jue zhi:
+  克尽厥职: 1
+
+ke jin kou:
+  可进口: 0
+
+ke jin zhi shou:
+  恪尽职守: 5
+
+ke jin zhi ze:
+  恪尽职责: 0
+
+ke jin zhi zhai:
+  恪尽职责: 0
+
+ke jing:
+  可敬: 159
+  可惊: 40
+
+ke jing lin:
+  果静林: 0
+
+ke jiu:
+  可就: 955
+  果酒: 35
+  窠臼: 8
+
+ke jiu zheng:
+  可纠正: 2
+
+ke ju:
+  科举: 186
+  客车: 179
+  客居: 23
+
+ke ju jue:
+  可拒绝: 3
+
+ke ju tang:
+  果聚糖: 0
+
+ke ju zhu:
+  可居住: 0
+
+ke ju zhu xing:
+  可居住性: 0
+
+ke juan:
+  可身: 23
+  课卷: 1
+
+ke juan chang shi:
+  科眩倡识: 0
+
+ke juan chang zhi:
+  科眩倡识: 0
+
+ke juan ke dian:
+  可圈可点: 12
+
+ke juan za shui:
+  苛捐杂税: 7
+
+ke juan za tuan:
+  苛捐杂税: 7
+
+ke juan za tui:
+  苛捐杂税: 7
+
+ke juan za tuo:
+  苛捐杂税: 7
+
+ke jue:
+  果决: 58
+
+ke jue ding:
+  可决定: 17
+
+ke jun xiong:
+  柯俊雄: 0
+
+ke ka yin:
+  可卡因: 29
+
+ke kao:
+  可靠: 1054
+
+ke kao bao zheng:
+  可靠保证: 2
+
+ke kao de:
+  可靠的: 360
+  可靠地: 14
+
+ke kao de ren:
+  可靠的人: 17
+
+ke kao di:
+  可靠的: 360
+  可靠地: 14
+
+ke kao di ren:
+  可靠的人: 17
+
+ke kao ren shi:
+  可靠人士: 0
+
+ke kao xiao xi:
+  可靠消息: 21
+
+ke kao xing:
+  可靠性: 134
+
+ke ke:
+  可可: 258
+  苛刻: 178
+  科克: 113
+  可刻: 0
+
+ke ke ban ban:
+  磕磕绊绊: 20
+
+ke ke chuang chuang:
+  磕磕撞撞: 0
+
+ke ke chuang zhuang:
+  磕磕撞撞: 0
+
+ke ke fen:
+  可可粉: 6
+
+ke ke peng peng:
+  磕磕碰碰: 19
+
+ke ke qi qi:
+  客客气气: 73
+
+ke ke qun dao:
+  科克群岛: 0
+
+ke ke shu:
+  可可树: 4
+
+ke ke si dao:
+  科科斯岛: 0
+
+ke ke xi li:
+  可可西里: 1
+
+ke ke zhuang chuang:
+  磕磕撞撞: 0
+
+ke ke zhuang zhuang:
+  磕磕撞撞: 0
+
+ke kong:
+  可控: 52
+
+ke kong biao mian:
+  可控表面: 0
+
+ke kong gui:
+  可控硅: 0
+
+ke kong he:
+  可控硅: 0
+
+ke kong huo:
+  可控硅: 0
+
+ke kong kong du:
+  可控孔度: 0
+
+ke kong kong duo:
+  可控孔度: 0
+
+ke kong xing:
+  可控性: 1
+
+ke kong yin su:
+  可控因素: 1
+
+ke kou:
+  可口: 252
+  克扣: 28
+
+ke kou ke le:
+  可口可乐: 75
+
+ke kou ke liao:
+  可口可乐: 75
+
+ke kou ke luo:
+  可口可乐: 75
+
+ke kou ke yao:
+  可口可乐: 75
+
+ke kou ke yue:
+  可口可乐: 75
+
+ke ku:
+  刻苦: 171
+
+ke ku nai lao:
+  刻苦耐劳: 4
+
+ke ku neng lao:
+  刻苦耐劳: 4
+
+ke ku zuan xing:
+  刻苦钻研: 9
+
+ke ku zuan yan:
+  刻苦钻研: 9
+
+ke kuai:
+  可会: 35
+
+ke kuan shu:
+  可宽恕: 4
+
+ke kuan shu xing:
+  可宽恕性: 0
+
+ke kui hai:
+  可归还: 2
+
+ke kui huan:
+  可归还: 2
+
+ke kui xuan:
+  可归还: 2
+
+ke kui yin:
+  可归因: 0
+
+ke kui zui:
+  可归罪: 0
+
+ke kuo yong:
+  可适用: 4
+
+ke la:
+  克拉: 392
+  坷拉: 1
+  柯蓝: 0
+
+ke la ma yi:
+  克拉玛依: 0
+  克拉马依: 0
+
+ke la ming:
+  可拉明: 0
+
+ke la qin qi:
+  喀喇沁旗: 0
+
+ke lai:
+  克莱: 383
+
+ke lai de man:
+  克莱德曼: 9
+  克来德曼: 0
+
+ke lai si le:
+  克莱斯勒: 7
+
+ke lai si lei:
+  克莱斯勒: 7
+
+ke lan:
+  荷兰: 429
+  颗烂: 1
+  柯蓝: 0
+  苛岚: 0
+
+ke lan dun:
+  荷兰盾: 2
+
+ke lan ren:
+  荷兰人: 48
+
+ke lan shu de:
+  荷兰属地: 0
+
+ke lan shu di:
+  荷兰属地: 0
+
+ke lan shun:
+  荷兰盾: 2
+
+ke lan yu:
+  荷兰语: 3
+
+ke lan yun:
+  荷兰盾: 2
+
+ke lan zhu de:
+  荷兰属地: 0
+
+ke lan zhu di:
+  荷兰属地: 0
+
+ke lang:
+  克朗: 42
+  克郎: 6
+  科郎: 1
+
+ke lang qiu:
+  克郎球: 0
+
+ke lao si:
+  克劳斯: 21
+
+ke le:
+  可乐: 487
+
+ke le ba:
+  可乐吧: 6
+
+ke le lv chi:
+  柯勒律治: 1
+
+ke le lv yi:
+  柯勒律治: 1
+
+ke le lv zhi:
+  柯勒律治: 1
+
+ke lei ba:
+  克雷伯: 4
+
+ke lei bai:
+  克雷伯: 4
+
+ke lei bo:
+  克雷伯: 4
+
+ke lei lv chi:
+  柯勒律治: 1
+
+ke lei lv yi:
+  柯勒律治: 1
+
+ke lei lv zhi:
+  柯勒律治: 1
+
+ke li:
+  克利: 1089
+  克里: 875
+  颗粒: 236
+
+ke li gui cang:
+  颗粒归仓: 2
+
+ke li jie:
+  可理解: 119
+
+ke li ke:
+  克里克: 306
+
+ke li kui cang:
+  颗粒归仓: 2
+
+ke li mi ya:
+  克里米亚: 12
+
+ke li mo shou:
+  颗粒无收: 8
+
+ke li na:
+  克里纳: 0
+
+ke li si dan:
+  克里斯丹: 0
+
+ke li si liao:
+  颗粒饲料: 0
+
+ke li te:
+  克里特: 24
+
+ke li wu shou:
+  颗粒无收: 8
+
+ke li xi bao:
+  颗粒细胞: 0
+
+ke li xi pao:
+  颗粒细胞: 0
+
+ke li xie:
+  可理解: 119
+
+ke li yong:
+  可利用: 96
+
+ke li zhuang:
+  颗粒状: 5
+
+ke lian:
+  可怜: 3396
+
+ke lian ba ba:
+  可怜巴巴: 109
+
+ke lian chong:
+  可怜虫: 52
+
+ke lian de:
+  可怜的: 1493
+
+ke lian di:
+  可怜的: 1493
+
+ke lian hui:
+  可怜虫: 52
+
+ke liang:
+  可惊: 40
+
+ke liao:
+  可乐: 487
+  果料: 2
+
+ke liao ba:
+  可乐吧: 6
+
+ke liao er:
+  果料儿: 0
+
+ke lie ju:
+  可列举: 1
+
+ke lin du:
+  克林顿: 2289
+
+ke lin dun:
+  克林顿: 2289
+
+ke lin si shi:
+  科林斯式: 0
+
+ke lin wu de:
+  柯林伍德: 0
+  科林伍德: 0
+
+ke lin zhun:
+  克林顿: 2289
+
+ke liu:
+  客流: 25
+  荷瘤: 0
+
+ke liu liang:
+  客流量: 8
+
+ke long:
+  克隆: 582
+  科隆: 32
+
+ke long bian yi:
+  克隆变异: 0
+
+ke long bing:
+  克隆病: 0
+
+ke long fan shi:
+  克隆繁殖: 0
+
+ke long fan zhi:
+  克隆繁殖: 0
+
+ke long kuo chong:
+  克隆扩充: 0
+
+ke long lv:
+  克隆率: 0
+
+ke long lve:
+  克隆率: 0
+
+ke long pan shi:
+  克隆繁殖: 0
+
+ke long pan zhi:
+  克隆繁殖: 0
+
+ke long po shi:
+  克隆繁殖: 0
+
+ke long po zhi:
+  克隆繁殖: 0
+
+ke long que shi:
+  克隆缺失: 0
+
+ke long shuai:
+  克隆率: 0
+
+ke long suan ze:
+  克隆选择: 0
+
+ke long suan zhai:
+  克隆选择: 0
+
+ke long wei dian:
+  克隆位点: 0
+
+ke long xuan ze:
+  克隆选择: 0
+
+ke long xuan zhai:
+  克隆选择: 0
+
+ke lu:
+  克鲁: 106
+  刻录: 66
+
+ke lu ji:
+  刻录机: 34
+
+ke lu ke si:
+  克鲁克斯: 15
+
+ke lu yin:
+  可录音: 0
+
+ke lun:
+  客轮: 48
+  克伦: 37
+
+ke lun po:
+  科伦坡: 3
+
+ke lun wei er:
+  克伦威尔: 19
+
+ke luo:
+  可乐: 487
+  果洛: 4
+
+ke luo ba:
+  可乐吧: 6
+
+ke luo ban:
+  珂罗版: 1
+
+ke luo de ya:
+  克罗地亚: 103
+
+ke luo di ya:
+  克罗地亚: 103
+  克罗蒂亚: 0
+
+ke luo ji:
+  克罗齐: 2
+
+ke luo jian:
+  克罗齐: 2
+
+ke luo la duo:
+  科罗拉多: 62
+
+ke luo qi:
+  克罗齐: 2
+
+ke luo si:
+  克洛斯: 5
+
+ke luo za duo:
+  克罗扎多: 0
+
+ke luo zha duo:
+  克罗扎多: 0
+
+ke luo zhai:
+  克罗齐: 2
+
+ke luo zi:
+  克罗齐: 2
+
+ke lv:
+  刻录: 66
+  可虑: 21
+
+ke lv ji:
+  刻录机: 34
+
+ke lv yin:
+  可录音: 0
+
+ke ma:
+  荷马: 109
+  骒马: 5
+
+ke ma diao:
+  可抹掉: 0
+
+ke ma luo:
+  科摩罗: 1
+
+ke mai:
+  稞麦: 6
+
+ke mai long:
+  喀麦隆: 60
+
+ke man:
+  客满: 45
+  果蔓: 0
+
+ke mang:
+  科盲: 3
+
+ke me shou:
+  可没收: 0
+
+ke mei shou:
+  可没收: 0
+
+ke men:
+  客满: 45
+
+ke mo diao:
+  可抹掉: 0
+
+ke mo fang:
+  可模仿: 3
+
+ke mo luo:
+  科摩罗: 1
+
+ke mo pang:
+  可模仿: 3
+
+ke mo shou:
+  可没收: 0
+
+ke mu:
+  科目: 127
+  渴慕: 27
+  课目: 14
+  果木: 11
+
+ke mu fang:
+  可模仿: 3
+
+ke mu pang:
+  可模仿: 3
+
+ke mu wei li:
+  刻木为吏: 0
+
+ke na ke li:
+  科纳克里: 0
+
+ke nai:
+  可能: 29635
+
+ke nai bo sheng:
+  可能发生: 261
+
+ke nai de hua:
+  可能的话: 95
+
+ke nai di hua:
+  可能的话: 95
+
+ke nai fa sheng:
+  可能发生: 261
+
+ke nai shi:
+  可能是: 3292
+
+ke nai xing:
+  可能性: 1372
+
+ke nan:
+  克难: 15
+
+ke nang xiu se:
+  客囊羞涩: 0
+
+ke nao:
+  可恼: 7
+
+ke nei:
+  课内: 13
+
+ke nen:
+  克嫩: 0
+
+ke neng:
+  可能: 29635
+
+ke neng bo sheng:
+  可能发生: 261
+
+ke neng de hua:
+  可能的话: 95
+
+ke neng di hua:
+  可能的话: 95
+
+ke neng fa sheng:
+  可能发生: 261
+
+ke neng jue jing:
+  渴而掘井: 0
+
+ke neng shi:
+  可能是: 3292
+
+ke neng xing:
+  可能性: 1372
+
+ke ni:
+  可疑: 545
+  可逆: 156
+
+ke ni de:
+  可逆的: 28
+  可疑地: 5
+
+ke ni di:
+  可逆的: 28
+  可疑地: 5
+
+ke ni fan ying:
+  可逆反应: 0
+
+ke ni fen zi:
+  可疑分子: 5
+
+ke ni xing:
+  可逆性: 12
+
+ke nian:
+  渴念: 12
+
+ke ning:
+  可疑: 545
+
+ke ning de:
+  可疑地: 5
+
+ke ning di:
+  可疑地: 5
+
+ke ning fen zi:
+  可疑分子: 5
+
+ke nong:
+  果农: 5
+
+ke nun:
+  克嫩: 0
+
+ke nuo:
+  克难: 15
+
+ke o jiu:
+  可哦就: 0
+
+ke pa:
+  可怕: 2683
+
+ke pa de:
+  可怕的: 1404
+  可怕地: 24
+
+ke pa di:
+  可怕的: 1404
+  可怕地: 24
+
+ke pan:
+  刻盘: 58
+  渴盼: 21
+
+ke pan de:
+  可攀登: 1
+
+ke pan deng:
+  可攀登: 1
+
+ke pang:
+  客房: 185
+
+ke pei:
+  可佩: 19
+
+ke peng:
+  磕碰: 49
+  柯亨: 0
+
+ke pi:
+  可否: 518
+  可比: 282
+  果皮: 46
+
+ke pi fen sui:
+  可被粉碎: 0
+
+ke pi jia ge:
+  可比价格: 6
+
+ke pi jiao:
+  可比较: 9
+
+ke pi jie ge:
+  可比价格: 6
+
+ke pi jue:
+  可比较: 9
+
+ke pi xing:
+  可比性: 33
+
+ke pian bie:
+  可辨别: 2
+  可辩别: 0
+
+ke pian hu:
+  可辩护: 1
+
+ke pian lun:
+  可辩论: 0
+
+ke pian ren:
+  可辨认: 8
+
+ke piao:
+  客票: 2
+
+ke pin:
+  果品: 59
+
+ke pin chang:
+  可品尝: 1
+
+ke pin shi chang:
+  果品市场: 0
+
+ke ping:
+  柯坪: 0
+
+ke ping xian:
+  柯坪县: 0
+
+ke ping xuan:
+  柯坪县: 0
+
+ke po:
+  磕破: 18
+
+ke pu:
+  科普: 539
+  果脯: 10
+
+ke pu dou wu:
+  科普读物: 32
+
+ke pu du wu:
+  科普读物: 32
+
+ke pu guo dong:
+  科普活动: 2
+
+ke pu huo dong:
+  科普活动: 2
+
+ke pu zhi shi:
+  科普知识: 16
+
+ke pu zhi zhi:
+  科普知识: 16
+
+ke qi:
+  客气: 1534
+  可气: 81
+  可欺: 40
+  可骑: 1
+  可湿: 0
+  果枝: 0
+
+ke qi chu:
+  可切除: 0
+
+ke qi hua:
+  可气化: 0
+  可汽化: 0
+
+ke qi shu:
+  可切除: 0
+
+ke qi xing:
+  可湿性: 0
+
+ke qi zhu:
+  可切除: 0
+
+ke qia yin:
+  可卡因: 29
+
+ke qian:
+  课前: 41
+
+ke qiang:
+  可将: 235
+  可控: 52
+
+ke qiang biao mian:
+  可控表面: 0
+
+ke qiang gui:
+  可控硅: 0
+
+ke qiang he:
+  可控硅: 0
+
+ke qiang huo:
+  可控硅: 0
+
+ke qiang jiu:
+  可抢救: 0
+
+ke qiang kong du:
+  可控孔度: 0
+
+ke qiang kong duo:
+  可控孔度: 0
+
+ke qiang shi dan:
+  荷枪实弹: 32
+
+ke qiang shi tan:
+  荷枪实弹: 32
+
+ke qiang xing:
+  可控性: 1
+
+ke qiang yin su:
+  可控因素: 1
+
+ke qiao:
+  可巧: 24
+
+ke qie chu:
+  可切除: 0
+
+ke qie shu:
+  可切除: 0
+
+ke qie zhu:
+  可切除: 0
+
+ke qin:
+  可亲: 221
+
+ke qin ke jian:
+  克勤克俭: 3
+
+ke qin ke jing:
+  可亲可敬: 6
+
+ke qin shu:
+  可渗透: 1
+
+ke qin tou:
+  可渗透: 1
+
+ke qing:
+  可亲: 221
+  可卿: 50
+
+ke qing ke jing:
+  可亲可敬: 6
+
+ke qiu:
+  渴求: 186
+  苛求: 100
+  可求: 69
+
+ke qiu sha:
+  喀秋莎: 5
+
+ke qiu sui:
+  喀秋莎: 5
+
+ke qiu suo:
+  喀秋莎: 5
+
+ke qiu ya:
+  克丘亚: 0
+
+ke qu:
+  可取: 214
+
+ke qu xiao:
+  可取消: 5
+
+ke qu zhi chu:
+  可取之处: 26
+
+ke quan:
+  课卷: 1
+  苛全: 0
+
+ke quan ke dian:
+  可圈可点: 12
+
+ke ran:
+  果然: 2617
+  可燃: 15
+  溘然: 15
+
+ke ran chang shi:
+  溘然长逝: 7
+
+ke ran lv:
+  可然律: 0
+
+ke ran ru ci:
+  果然如此: 35
+
+ke ran wu zhi:
+  可燃物质: 0
+
+ke ran xing:
+  可燃性: 2
+  可然性: 0
+
+ke ran zhang shi:
+  溘然长逝: 7
+
+ke ren:
+  客人: 2562
+  可人: 276
+  果仁: 20
+
+ke ren er:
+  果仁儿: 2
+
+ke ren shou:
+  可忍受: 44
+
+ke rong:
+  可溶: 8
+
+ke rong jie:
+  可溶解: 1
+
+ke rong ren:
+  可容忍: 17
+
+ke rong xie:
+  可溶解: 1
+
+ke rong xing:
+  可溶性: 0
+
+ke rou:
+  果肉: 12
+
+ke ru:
+  果肉: 12
+
+ke ru ji yan:
+  果如其言: 0
+
+ke ru ji yin:
+  果如其言: 0
+
+ke ru qi yan:
+  果如其言: 0
+
+ke ru qi yin:
+  果如其言: 0
+
+ke ru suo liao:
+  果如所料: 2
+
+ke rui:
+  科睿: 0
+
+ke rui huan xing:
+  可兑换性: 0
+
+ke sa:
+  科萨: 23
+
+ke sa ke fu:
+  柯萨科夫: 1
+  科萨科夫: 0
+
+ke sa yu:
+  科萨语: 0
+
+ke se:
+  荷色: 15
+
+ke shai:
+  荷色: 15
+
+ke shan:
+  克山: 17
+
+ke shan bing:
+  克山病: 5
+
+ke shang:
+  课上: 231
+  刻上: 88
+  客商: 59
+
+ke shang yan:
+  可上演: 0
+
+ke shao ji qiu:
+  克绍箕裘: 2
+
+ke she:
+  荷叶: 112
+  客舍: 6
+
+ke she die:
+  可折叠: 3
+
+ke shen:
+  可信: 418
+  喀什: 26
+  可身: 23
+
+ke shen du:
+  可信度: 37
+
+ke shen duo:
+  可信度: 37
+
+ke shen lai:
+  可信赖: 30
+
+ke shen mi er:
+  克什米尔: 545
+  喀什米尔: 5
+
+ke shen ren:
+  可信任: 15
+
+ke shen shi:
+  喀什市: 0
+
+ke shen shu:
+  可渗透: 1
+
+ke shen tou:
+  可渗透: 1
+
+ke shen xing:
+  可信性: 16
+
+ke sheng:
+  咳声: 10
+
+ke sheng chan:
+  可生产: 1
+
+ke sheng zhi ji:
+  可乘之机: 26
+
+ke sheng zhi xi:
+  可乘之隙: 1
+
+ke shi:
+  可是: 22846
+  果实: 370
+  课时: 322
+  果汁: 125
+  可视: 94
+  课室: 62
+  科室: 36
+  可食: 26
+  喀什: 26
+  客舍: 6
+  克食: 3
+  荷泽: 1
+  可湿: 0
+
+ke shi dian hua:
+  可视电话: 9
+
+ke shi gong:
+  可提供: 32
+
+ke shi hua:
+  可液化: 0
+
+ke shi lei lei:
+  果实累累: 10
+
+ke shi lei lie:
+  果实累累: 10
+
+ke shi lei lv:
+  果实累累: 10
+
+ke shi lie lei:
+  果实累累: 10
+
+ke shi lie lie:
+  果实累累: 10
+
+ke shi lie lv:
+  果实累累: 10
+
+ke shi lv lei:
+  果实累累: 10
+
+ke shi lv lie:
+  果实累累: 10
+
+ke shi lv lv:
+  果实累累: 10
+
+ke shi mi er:
+  克什米尔: 545
+  喀什米尔: 5
+
+ke shi shi:
+  喀什市: 0
+  荷泽市: 0
+
+ke shi xing:
+  可视性: 1
+  可湿性: 0
+
+ke shi yong:
+  可食用: 6
+  可适用: 4
+
+ke shi yong xing:
+  可食用性: 0
+
+ke shi zhi gan:
+  果实直感: 0
+
+ke shou:
+  恪守: 92
+
+ke shou bu yu:
+  恪守不渝: 0
+
+ke shou fou yu:
+  恪守不渝: 0
+
+ke shou hui:
+  可收回: 2
+
+ke shou liang:
+  柯受良: 1
+
+ke shu:
+  棵树: 834
+  可数: 155
+  果树: 155
+  客属: 0
+
+ke shu ming ci:
+  可数名词: 0
+
+ke shui:
+  可说: 1059
+  瞌睡: 293
+  磕睡: 36
+  课税: 3
+
+ke shui bi:
+  可说服: 1
+
+ke shui fu:
+  可说服: 1
+
+ke shuo:
+  可说: 1059
+  可数: 155
+
+ke shuo bi:
+  可说服: 1
+
+ke shuo fu:
+  可说服: 1
+
+ke shuo ming ci:
+  可数名词: 0
+
+ke si:
+  渴死: 27
+  可食: 26
+  客死: 16
+  缂丝: 6
+  克食: 3
+
+ke si te:
+  喀斯特: 2
+
+ke si yong:
+  可食用: 6
+
+ke si yong xing:
+  可食用性: 0
+
+ke song:
+  果松: 0
+
+ke sou:
+  咳嗽: 732
+
+ke su:
+  可塑: 15
+  可诉: 5
+
+ke su cheng:
+  可苏醒: 0
+
+ke su jing:
+  可苏醒: 0
+
+ke su rong:
+  可诉讼: 0
+
+ke su song:
+  可诉讼: 0
+
+ke su xing:
+  可塑性: 8
+  可苏醒: 0
+
+ke suan:
+  可选: 182
+  果酸: 7
+
+ke suan ze:
+  可选择: 82
+
+ke suan zhai:
+  可选择: 82
+
+ke sui:
+  客队: 10
+  果穗: 0
+
+ke suo sheng:
+  可牺牲: 5
+
+ke suo wo:
+  科索沃: 1950
+
+ke ta:
+  可达: 203
+  柯达: 50
+
+ke ta yi:
+  柯达伊: 0
+
+ke tai:
+  可能: 29635
+  科大: 493
+
+ke tai bo sheng:
+  可能发生: 261
+
+ke tai de hua:
+  可能的话: 95
+
+ke tai di hua:
+  可能的话: 95
+
+ke tai fa sheng:
+  可能发生: 261
+
+ke tai ke xiao:
+  可大可小: 12
+
+ke tai shi:
+  可能是: 3292
+
+ke tai xing:
+  可能性: 1372
+
+ke tan:
+  可叹: 71
+  咳痰: 5
+
+ke tang:
+  课堂: 362
+  荷塘: 101
+  客堂: 28
+  果糖: 23
+  壳糖: 0
+
+ke tang an:
+  壳糖胺: 0
+
+ke tang e:
+  壳糖胺: 0
+
+ke tang gan:
+  果糖苷: 0
+
+ke tang gan mei:
+  果糖苷酶: 0
+
+ke tang jiao xue:
+  课堂教学: 8
+
+ke tang lian xi:
+  课堂练习: 0
+
+ke tang qi fen:
+  课堂气氛: 2
+
+ke tang yue se:
+  荷塘月色: 14
+
+ke tang yue shai:
+  荷塘月色: 14
+
+ke tang zuo ye:
+  课堂作业: 3
+
+ke tao:
+  客套: 135
+
+ke tao hua:
+  客套话: 32
+
+ke te di wa:
+  科特迪瓦: 2
+
+ke ti:
+  课题: 550
+  可达: 203
+  客体: 107
+  柯达: 50
+
+ke ti gong:
+  可提供: 32
+
+ke ti yi:
+  柯达伊: 0
+
+ke ti zu:
+  课题组: 39
+
+ke tian zhi:
+  课田制: 0
+
+ke tiao:
+  可调: 80
+
+ke tiao zheng:
+  可调整: 3
+
+ke ting:
+  客厅: 1468
+  可听: 116
+
+ke ting bing:
+  克汀病: 2
+
+ke tong:
+  荷重: 1
+
+ke tong guo:
+  可通过: 63
+
+ke tong huo:
+  可重获: 0
+
+ke tong yi:
+  可统一: 0
+
+ke tou:
+  磕头: 396
+
+ke tou peng nao:
+  磕头碰脑: 1
+
+ke tou ru dao:
+  磕头如捣: 7
+
+ke tou sun ju:
+  科头跣足: 0
+
+ke tou sun zu:
+  科头跣足: 0
+
+ke tou xian ju:
+  科头跣足: 0
+
+ke tou xian zu:
+  科头跣足: 0
+
+ke tu:
+  客土: 0
+
+ke tu mu:
+  喀土穆: 3
+
+ke tuan:
+  课税: 3
+
+ke tui:
+  课税: 3
+
+ke tui duan:
+  可推断: 2
+
+ke tui hui:
+  可退回: 0
+
+ke tui qiu:
+  可追求: 2
+
+ke tui zong:
+  可追踪: 4
+
+ke tuo:
+  可说: 1059
+  课税: 3
+
+ke tuo bi:
+  可说服: 1
+
+ke tuo cheng zhu:
+  咳唾成珠: 0
+
+ke tuo fu:
+  可说服: 1
+
+ke tuo ning zhu:
+  咳唾凝珠: 0
+
+ke wa cha:
+  克瓦查: 0
+
+ke wa gu:
+  可挖苦: 2
+
+ke wa ku:
+  可挖苦: 2
+
+ke wa zha:
+  克瓦查: 0
+
+ke wai:
+  课外: 64
+
+ke wai dou qu:
+  课外读去: 0
+
+ke wai dou wu:
+  课外读物: 1
+
+ke wai du qu:
+  课外读去: 0
+
+ke wai du wu:
+  课外读物: 1
+
+ke wai fu dao:
+  课外辅导: 4
+
+ke wai guo dong:
+  课外活动: 25
+
+ke wai huo dong:
+  课外活动: 25
+
+ke wai lian xi:
+  课外练习: 0
+
+ke wai yue dou:
+  课外阅读: 1
+
+ke wai yue du:
+  课外阅读: 1
+
+ke wai zuo ye:
+  课外作业: 0
+
+ke wan:
+  果蔓: 0
+
+ke wan hui:
+  可挽回: 163
+
+ke wang:
+  渴望: 1821
+  可望: 225
+  科盲: 3
+
+ke wang de:
+  渴望的: 117
+
+ke wang di:
+  渴望的: 117
+
+ke wang gong cheng:
+  渴望工程: 0
+
+ke wei:
+  可谓: 484
+  可为: 271
+  科委: 80
+  可畏: 52
+
+ke wei chi:
+  可维持: 13
+
+ke wei hu xing:
+  可维护性: 4
+
+ke wei te:
+  科威特: 195
+
+ke wei te cheng:
+  科威特城: 0
+
+ke wei te ren:
+  科威特人: 8
+
+ke wen:
+  课文: 52
+
+ke wen zhi:
+  可限制: 8
+
+ke wu:
+  可恶: 352
+
+ke xi:
+  可惜: 2989
+  可喜: 188
+  客席: 13
+
+ke xi cheng guo:
+  可喜成果: 0
+
+ke xi cheng ji:
+  可喜成绩: 0
+
+ke xi cheng ke:
+  可喜成果: 0
+
+ke xi cheng luo:
+  可喜成果: 0
+
+ke xi cheng wo:
+  可喜成果: 0
+
+ke xi jia yu:
+  科西嘉语: 0
+
+ke xi jin bu:
+  可喜进步: 0
+
+ke xi ju mian:
+  可喜局面: 1
+
+ke xi ke he:
+  可喜可贺: 22
+
+ke xi mie:
+  可熄灭: 1
+
+ke xi sheng:
+  可牺牲: 5
+
+ke xi shou:
+  可吸收: 3
+
+ke xia:
+  刻下: 103
+  课下: 16
+
+ke xia ding:
+  可假定: 0
+
+ke xian:
+  可见: 1788
+
+ke xian du:
+  可见度: 0
+
+ke xian duo:
+  可见度: 0
+
+ke xian guang:
+  可见光: 80
+
+ke xian yi ban:
+  可见一斑: 57
+
+ke xian zhi:
+  可限制: 8
+
+ke xiang:
+  荷香: 19
+  柯亨: 0
+
+ke xiang dao:
+  可想到: 5
+
+ke xiang er zhi:
+  可想而知: 165
+
+ke xiang neng zhi:
+  可想而知: 165
+
+ke xiao:
+  可笑: 1401
+  果胶: 0
+
+ke xiao hua:
+  可消化: 0
+
+ke xiao mei:
+  果胶酶: 0
+
+ke xiao shou xing:
+  可销售性: 0
+
+ke xie:
+  可写: 141
+  果汁: 125
+  荷叶: 112
+  科协: 49
+  刻写: 17
+  咳血: 7
+
+ke xie jue:
+  可解决: 22
+
+ke xie ke li:
+  可歇可泣: 0
+
+ke xie ke qi:
+  可歇可泣: 0
+
+ke xie ke se:
+  可歇可泣: 0
+
+ke xie shi:
+  可解释: 26
+
+ke xie yi:
+  可解释: 26
+
+ke xin:
+  可信: 418
+  可亲: 221
+  可心: 75
+  果心: 15
+
+ke xin du:
+  可信度: 37
+
+ke xin duo:
+  可信度: 37
+
+ke xin ke jing:
+  可亲可敬: 6
+
+ke xin lai:
+  可信赖: 30
+
+ke xin ren:
+  可信任: 15
+
+ke xin ru yi:
+  可心如意: 0
+
+ke xin xing:
+  可信性: 16
+
+ke xing:
+  科研: 986
+  可行: 540
+  克星: 64
+
+ke xing bu:
+  科研部: 16
+
+ke xing bu men:
+  科研部门: 10
+
+ke xing chan wei:
+  科研单位: 28
+
+ke xing cheng guo:
+  科研成果: 65
+
+ke xing cheng ke:
+  科研成果: 65
+
+ke xing cheng luo:
+  科研成果: 65
+
+ke xing cheng wo:
+  科研成果: 65
+
+ke xing dan wei:
+  科研单位: 28
+
+ke xing guo dong:
+  科研活动: 5
+
+ke xing he:
+  苛性钾: 0
+
+ke xing huo dong:
+  科研活动: 5
+
+ke xing ji gou:
+  科研机构: 71
+
+ke xing jia:
+  苛性钾: 0
+
+ke xing jian:
+  苛性碱: 2
+
+ke xing jing bi:
+  科研经费: 48
+
+ke xing jing fei:
+  科研经费: 48
+
+ke xing ke di:
+  科研课题: 3
+
+ke xing ke ti:
+  科研课题: 3
+
+ke xing mo xing:
+  可研磨性: 0
+
+ke xing na:
+  苛性钠: 0
+
+ke xing pou:
+  科研部: 16
+
+ke xing pou men:
+  科研部门: 10
+
+ke xing ren wu:
+  科研任务: 6
+
+ke xing ren yuan:
+  科研人员: 93
+
+ke xing ren yun:
+  科研人员: 93
+
+ke xing shan wei:
+  科研单位: 28
+
+ke xing shi:
+  科研室: 0
+
+ke xing suo:
+  科研所: 6
+
+ke xing xian:
+  苛性碱: 2
+
+ke xing xiang mu:
+  科研项目: 27
+
+ke xing xing:
+  可行性: 112
+
+ke xing yuan suo:
+  科研院所: 22
+
+ke xing zhuan gu:
+  科研专家: 0
+
+ke xing zhuan jia:
+  科研专家: 0
+
+ke xing zhuan jie:
+  科研专家: 0
+
+ke xiong:
+  可能: 29635
+
+ke xiong bo sheng:
+  可能发生: 261
+
+ke xiong de hua:
+  可能的话: 95
+
+ke xiong di hua:
+  可能的话: 95
+
+ke xiong fa sheng:
+  可能发生: 261
+
+ke xiong shi:
+  可能是: 3292
+
+ke xiong xing:
+  可能性: 1372
+
+ke xiu fu:
+  可修复: 2
+
+ke xiu li:
+  可修理: 0
+
+ke xu:
+  课余: 31
+
+ke xu shi jian:
+  课余时间: 9
+
+ke xu zi shen:
+  果于自信: 0
+
+ke xu zi xin:
+  果于自信: 0
+
+ke xuan:
+  可选: 182
+
+ke xuan chang shi:
+  科眩倡识: 0
+
+ke xuan chang zhi:
+  科眩倡识: 0
+
+ke xuan ze:
+  可选择: 82
+
+ke xuan zhai:
+  可选择: 82
+
+ke xue:
+  科学: 18955
+  咳血: 7
+
+ke xue an bei:
+  科学安排: 0
+
+ke xue an pai:
+  科学安排: 0
+
+ke xue bo ming:
+  科学发明: 11
+
+ke xue bo zhan:
+  科学发展: 131
+
+ke xue chong tian:
+  科学种田: 5
+
+ke xue chu zuo:
+  科学著作: 10
+
+ke xue fa ming:
+  科学发明: 11
+
+ke xue fa zhan:
+  科学发展: 131
+
+ke xue fang fa:
+  科学方法: 99
+
+ke xue fen xi:
+  科学分析: 13
+
+ke xue feng fa:
+  科学方法: 99
+
+ke xue gen ju:
+  科学根据: 17
+
+ke xue gu:
+  科学家: 2830
+
+ke xue guan li:
+  科学管理: 21
+
+ke xue gui fan:
+  科学规范: 2
+
+ke xue hua:
+  科学化: 34
+
+ke xue huan xiang:
+  科学幻想: 10
+
+ke xue ji shu:
+  科学技术: 405
+
+ke xue ji zhu:
+  科学技术: 405
+
+ke xue jia:
+  科学家: 2830
+
+ke xue jie:
+  科学家: 2830
+  科学界: 299
+
+ke xue jue ce:
+  科学决策: 5
+
+ke xue kao cha:
+  科学考察: 26
+
+ke xue li lun:
+  科学理论: 207
+
+ke xue lun duan:
+  科学论断: 8
+
+ke xue lun wen:
+  科学论文: 40
+
+ke xue lun zheng:
+  科学论证: 3
+
+ke xue pang fa:
+  科学方法: 99
+
+ke xue pu ji:
+  科学普及: 8
+
+ke xue ren shi:
+  科学认识: 9
+
+ke xue ren zhi:
+  科学认识: 9
+
+ke xue sai xiang:
+  科学思想: 83
+
+ke xue shi jian:
+  科学实践: 8
+
+ke xue shi yan:
+  科学实验: 92
+  科学试验: 28
+
+ke xue shi ye:
+  科学事业: 44
+
+ke xue si xiang:
+  科学思想: 83
+
+ke xue tai du:
+  科学态度: 85
+
+ke xue tai duo:
+  科学态度: 85
+
+ke xue wang fa:
+  科学方法: 99
+
+ke xue wen hua:
+  科学文化: 48
+
+ke xue xing:
+  科学性: 106
+
+ke xue xing jiu:
+  科学研究: 504
+
+ke xue xue:
+  科学学: 58
+
+ke xue yan jiu:
+  科学研究: 504
+
+ke xue yi ju:
+  科学依据: 13
+
+ke xue yi qi:
+  科学仪器: 8
+
+ke xue yuan:
+  科学院: 711
+
+ke xue yuan de:
+  科学园地: 6
+
+ke xue yuan di:
+  科学园地: 6
+
+ke xue yun zuo:
+  科学运作: 0
+
+ke xue zhao zuo:
+  科学著作: 10
+
+ke xue zhe zuo:
+  科学著作: 10
+
+ke xue zhi shi:
+  科学知识: 104
+
+ke xue zhi zhi:
+  科学知识: 104
+
+ke xue zhong tian:
+  科学种田: 5
+
+ke xue zhu yi:
+  科学主义: 36
+
+ke xue zhu zuo:
+  科学著作: 10
+
+ke xue zhuo zuo:
+  科学著作: 10
+
+ke xue zi xi:
+  科学子析: 0
+
+ke xun:
+  可循: 30
+
+ke xun yang:
+  可驯养: 0
+
+ke ya:
+  可厌: 35
+  克雅: 1
+
+ke ya ke li:
+  可歇可泣: 0
+
+ke ya ke qi:
+  可歇可泣: 0
+
+ke ya ke se:
+  可歇可泣: 0
+
+ke ya liao zui:
+  磕牙料嘴: 0
+
+ke ya su:
+  可压缩: 38
+
+ke ya suo:
+  可压缩: 38
+
+ke ya zha:
+  可压榨: 0
+
+ke yan:
+  科研: 986
+  可言: 507
+  可厌: 35
+
+ke yan bu:
+  科研部: 16
+
+ke yan bu men:
+  科研部门: 10
+
+ke yan chan wei:
+  科研单位: 28
+
+ke yan chang:
+  可延长: 5
+
+ke yan cheng guo:
+  科研成果: 65
+
+ke yan cheng ke:
+  科研成果: 65
+
+ke yan cheng luo:
+  科研成果: 65
+
+ke yan cheng wo:
+  科研成果: 65
+
+ke yan dan wei:
+  科研单位: 28
+
+ke yan gao dian:
+  果焰糕点: 0
+
+ke yan guo dong:
+  科研活动: 5
+
+ke yan huo dong:
+  科研活动: 5
+
+ke yan ji gou:
+  科研机构: 71
+
+ke yan jing bi:
+  科研经费: 48
+
+ke yan jing fei:
+  科研经费: 48
+
+ke yan ke di:
+  科研课题: 3
+
+ke yan ke ti:
+  科研课题: 3
+
+ke yan mo xing:
+  可研磨性: 0
+
+ke yan pou:
+  科研部: 16
+
+ke yan pou men:
+  科研部门: 10
+
+ke yan ren wu:
+  科研任务: 6
+
+ke yan ren yuan:
+  科研人员: 93
+
+ke yan ren yun:
+  科研人员: 93
+
+ke yan shan wei:
+  科研单位: 28
+
+ke yan shi:
+  科研室: 0
+
+ke yan suo:
+  科研所: 6
+
+ke yan xiang mu:
+  科研项目: 27
+
+ke yan yuan suo:
+  科研院所: 22
+
+ke yan zhang:
+  可延长: 5
+
+ke yan zheng:
+  可验证: 13
+
+ke yan zhuan gu:
+  科研专家: 0
+
+ke yan zhuan jia:
+  科研专家: 0
+
+ke yan zhuan jie:
+  科研专家: 0
+
+ke yang hua:
+  可氧化: 0
+
+ke yao:
+  可要: 493
+  可乐: 487
+
+ke yao ba:
+  可乐吧: 6
+
+ke ye:
+  荷叶: 112
+  课业: 44
+
+ke ye hua:
+  可液化: 0
+
+ke yi:
+  可以: 64338
+  可疑: 545
+  刻意: 537
+  可意: 32
+  可食: 26
+  克食: 3
+  果毅: 2
+  荷泽: 1
+
+ke yi bao xian:
+  可以保险: 2
+
+ke yi bao yan:
+  可以保险: 2
+
+ke yi bi mian:
+  可以避免: 117
+
+ke yi bian huan:
+  可以变换: 1
+
+ke yi de:
+  可疑地: 5
+
+ke yi di:
+  可疑地: 5
+
+ke yi dui qiu:
+  刻意追求: 16
+
+ke yi fen zi:
+  可疑分子: 5
+
+ke yi feng gong:
+  克已奉公: 1
+
+ke yi fu li:
+  克已复礼: 0
+
+ke yi gu ji:
+  可以估计: 13
+
+ke yi hao:
+  可医好: 0
+
+ke yi hu lve:
+  可以忽略: 88
+
+ke yi hu shi:
+  可以忽视: 5
+
+ke yi hu xi:
+  可以呼吸: 6
+
+ke yi hua:
+  可汽化: 0
+  可液化: 0
+
+ke yi huo de:
+  可以获得: 96
+
+ke yi huo dei:
+  可以获得: 96
+
+ke yi ji wang:
+  可以期望: 7
+
+ke yi jian dao:
+  可以见到: 79
+
+ke yi jing ying:
+  刻意经营: 2
+
+ke yi le:
+  可以了: 786
+
+ke yi li jie:
+  可以理解: 341
+
+ke yi li xie:
+  可以理解: 341
+
+ke yi liao:
+  可以了: 786
+  可治疗: 2
+
+ke yi ma:
+  可以吗: 210
+
+ke yi man ju:
+  可以满足: 59
+
+ke yi man zu:
+  可以满足: 59
+
+ke yi men ju:
+  可以满足: 59
+
+ke yi men zu:
+  可以满足: 59
+
+ke yi min:
+  柯以敏: 0
+
+ke yi mo fang:
+  刻意模仿: 3
+
+ke yi mo pang:
+  刻意模仿: 3
+
+ke yi mu fang:
+  刻意模仿: 3
+
+ke yi mu pang:
+  刻意模仿: 3
+
+ke yi qi wang:
+  可以期望: 7
+
+ke yi qiu gong:
+  刻意求工: 1
+
+ke yi que ding:
+  可以确定: 73
+
+ke yi ren shi:
+  可以认识: 19
+
+ke yi ren zhi:
+  可以认识: 19
+  可以认知: 0
+
+ke yi shen lai:
+  可以信赖: 44
+
+ke yi sheng qu:
+  可以省去: 12
+
+ke yi shi:
+  荷泽市: 0
+
+ke yi shi hang:
+  可以实行: 16
+
+ke yi shi heng:
+  可以实行: 16
+
+ke yi shi xing:
+  可以实行: 16
+
+ke yi shui:
+  可以说: 2318
+
+ke yi shuo:
+  可以说: 2318
+
+ke yi tui qiu:
+  刻意追求: 16
+
+ke yi tuo:
+  可以说: 2318
+
+ke yi xian dao:
+  可以见到: 79
+
+ke yi xian qu:
+  可以省去: 12
+
+ke yi xiang xiang:
+  可以想象: 246
+
+ke yi xin lai:
+  可以信赖: 44
+
+ke yi xing qu:
+  可以省去: 12
+
+ke yi xiu xian:
+  可以休矣: 4
+
+ke yi xiu yi:
+  可以休矣: 4
+
+ke yi xu xi:
+  可以呼吸: 6
+
+ke yi yan huan:
+  可以延缓: 1
+
+ke yi yin yong:
+  可以引用: 16
+
+ke yi yong:
+  可食用: 6
+
+ke yi yong xing:
+  可食用性: 0
+
+ke yi yu:
+  可治愈: 5
+
+ke yi yue:
+  可以说: 2318
+
+ke yi yun hu:
+  可以允许: 24
+
+ke yi yun xu:
+  可以允许: 24
+
+ke yi zhi:
+  可抑制: 30
+
+ke yi zhi xing:
+  可移植性: 46
+
+ke yi zhui qiu:
+  刻意追求: 16
+
+ke yin:
+  可言: 507
+  可听: 116
+  刻印: 78
+
+ke yin shua:
+  可印刷: 0
+
+ke yin yong:
+  可饮用: 2
+  可引用: 0
+
+ke yin yong xing:
+  可引用性: 0
+
+ke ying:
+  果蝇: 48
+
+ke ying shu:
+  果蝇属: 0
+
+ke ying yong:
+  可应用: 34
+
+ke ying zhu:
+  果蝇属: 0
+
+ke yong:
+  可用: 1086
+
+ke yong nei cun:
+  可用内存: 1
+
+ke yong zi chan:
+  可用资产: 0
+
+ke you:
+  可有: 645
+  刻有: 146
+
+ke you ke mo:
+  可有可无: 55
+
+ke you ke wu:
+  可有可无: 55
+
+ke yu:
+  课余: 31
+  客寓: 11
+  苛遇: 0
+
+ke yu fu:
+  可预付: 0
+
+ke yu hua mian:
+  可予豁免: 0
+
+ke yu huo mian:
+  可予豁免: 0
+
+ke yu jian dao:
+  可预见到: 0
+
+ke yu shi jian:
+  课余时间: 9
+
+ke yu xian dao:
+  可预见到: 0
+
+ke yu yan:
+  可预言: 26
+
+ke yu yin:
+  可预言: 26
+
+ke yu zhi huan:
+  可予置换: 0
+
+ke yu zi shen:
+  果于自信: 0
+
+ke yu zi xin:
+  果于自信: 0
+
+ke yuan:
+  果园: 118
+  科员: 25
+  可身: 23
+  客源: 7
+
+ke yuan za shui:
+  苛捐杂税: 7
+
+ke yuan za tuan:
+  苛捐杂税: 7
+
+ke yuan za tui:
+  苛捐杂税: 7
+
+ke yuan za tuo:
+  苛捐杂税: 7
+
+ke yuan zi:
+  克原子: 0
+
+ke yue:
+  可说: 1059
+  可乐: 487
+
+ke yue ba:
+  可乐吧: 6
+
+ke yue bi:
+  可说服: 1
+
+ke yue fu:
+  可说服: 1
+
+ke yue huan xing:
+  可兑换性: 0
+
+ke yun:
+  客运: 54
+  科员: 25
+
+ke yun liang:
+  客运量: 1
+
+ke yun zhan:
+  客运站: 3
+
+ke za:
+  苛杂: 0
+
+ke zai:
+  可在: 779
+  荷载: 18
+
+ke ze:
+  苛责: 42
+  荷泽: 1
+
+ke ze bei:
+  可责备: 0
+
+ke ze shi:
+  荷泽市: 0
+
+ke zeng:
+  可曾: 160
+  可憎: 105
+
+ke zeng jia:
+  可增加: 15
+
+ke zhai:
+  苛责: 42
+
+ke zhai bei:
+  可责备: 0
+
+ke zhan:
+  客栈: 312
+  客站: 22
+
+ke zhan xing:
+  可展性: 0
+
+ke zhang:
+  科长: 652
+
+ke zhe die:
+  可折叠: 3
+
+ke zhen:
+  果真: 1337
+
+ke zhen ru ci:
+  果真如此: 75
+
+ke zheng:
+  苛政: 10
+  课征: 0
+
+ke zheng bi:
+  可征服: 12
+
+ke zheng bian:
+  可争辩: 22
+
+ke zheng fu:
+  可征服: 12
+
+ke zheng ke mao:
+  克丁克卯: 0
+  可丁可卯: 0
+
+ke zheng pian:
+  可争辩: 22
+
+ke zheng shi:
+  可证实: 17
+
+ke zheng shui:
+  可征税: 0
+
+ke zheng tuan:
+  可征税: 0
+
+ke zheng tui:
+  可征税: 0
+
+ke zheng tuo:
+  可征税: 0
+
+ke zheng yi:
+  可争议: 26
+
+ke zhi:
+  可知: 874
+  克制: 533
+  果汁: 125
+  果枝: 0
+
+ke zhi bu zhu:
+  克制不住: 25
+
+ke zhi fou zhu:
+  克制不住: 25
+
+ke zhi hang:
+  可执行: 337
+
+ke zhi heng:
+  可执行: 337
+
+ke zhi liao:
+  可治疗: 2
+
+ke zhi xing:
+  可执行: 337
+  可知性: 7
+
+ke zhi yu:
+  可治愈: 5
+
+ke zhong:
+  刻钟: 147
+  荷重: 1
+
+ke zhong huo:
+  可重获: 0
+
+ke zhong zhi:
+  可种植: 0
+
+ke zhou:
+  可调: 80
+
+ke zhou qiu jian:
+  刻舟求剑: 1
+
+ke zhou zheng:
+  可调整: 3
+
+ke zhu:
+  客属: 0
+
+ke zhuan bo:
+  可传播: 2
+
+ke zhuan dai de:
+  可传递的: 0
+
+ke zhuan dai di:
+  可传递的: 0
+
+ke zhuan di de:
+  可传递的: 0
+
+ke zhuan di di:
+  可传递的: 0
+
+ke zhui:
+  客队: 10
+
+ke zhui qiu:
+  可追求: 2
+
+ke zhui zong:
+  可追踪: 4
+
+ke zhuo:
+  课桌: 137
+
+ke zi:
+  果子: 354
+  壳子: 37
+  刻字: 21
+
+ke zi dong:
+  果子冻: 2
+
+ke zi jiang:
+  果子酱: 3
+
+ke zi li yong:
+  可资利用: 6
+
+ke zi lou:
+  果子露: 6
+
+ke zi lu:
+  果子露: 6
+
+ke zong:
+  可从: 303
+
+ke zu ge:
+  可组合: 1
+
+ke zu he:
+  可组合: 1
+
+ke zu zhi:
+  可组织: 1
+
+ke zun jing:
+  可尊敬: 5
+
+ke zuo:
+  可作: 166
+  客座: 30
+
+ken:
+  肯: 95100000
+  啃: 10300000
+
+ken cha:
+  狠刹: 3
+
+ken chang:
+  颀长: 64
+
+ken ci:
+  恳辞: 2
+
+ken cou:
+  狠揍: 20
+
+ken dai:
+  狠毒: 90
+
+ken de:
+  垦地: 0
+
+ken de ji:
+  肯德基: 58
+  肯得基: 2
+
+ken dei ji:
+  肯得基: 2
+
+ken di:
+  垦地: 0
+
+ken ding:
+  肯定: 6490
+
+ken ding de:
+  肯定地: 146
+
+ken ding di:
+  肯定地: 146
+
+ken ding xing:
+  肯定性: 9
+
+ken dou:
+  狠斗: 17
+
+ken du:
+  狠毒: 90
+
+ken fu:
+  垦复: 0
+
+ken gan:
+  肯干: 35
+
+ken geng gu tou:
+  啃硬骨头: 0
+
+ken gu tou:
+  啃骨头: 15
+
+ken han:
+  肯干: 35
+
+ken hang:
+  狠狠: 1383
+
+ken hang duo ban:
+  狠狠多半: 0
+
+ken hao:
+  狠毫: 0
+
+ken hen:
+  狠狠: 1383
+
+ken hen duo ban:
+  狠狠多半: 0
+
+ken huang:
+  垦荒: 35
+
+ken jiao:
+  啃咬: 16
+  龈交: 0
+
+ken jin:
+  狠劲: 28
+
+ken jing:
+  狠劲: 28
+  啃青: 0
+
+ken kang:
+  垦荒: 35
+
+ken ken:
+  狠狠: 1383
+
+ken ken duo ban:
+  狠狠多半: 0
+
+ken la:
+  狠辣: 9
+
+ken lai:
+  肯来: 62
+
+ken li:
+  垦利: 0
+
+ken li xian:
+  垦利县: 0
+
+ken li xuan:
+  垦利县: 0
+
+ken ming:
+  狠命: 90
+
+ken ni di:
+  肯尼迪: 196
+
+ken ni si:
+  肯尼斯: 16
+
+ken ni ya:
+  肯尼亚: 53
+
+ken ni ya bang:
+  肯尼亚镑: 0
+
+ken ni ya ren:
+  肯尼亚人: 1
+
+ken ou:
+  垦区: 3
+
+ken pu tai:
+  肯普肽: 0
+
+ken qi:
+  恳切: 168
+
+ken qi de:
+  恳切地: 47
+
+ken qi di:
+  恳切地: 47
+
+ken qian ca hou:
+  裉前擦后: 0
+
+ken qie:
+  恳切: 168
+
+ken qie de:
+  恳切地: 47
+
+ken qie di:
+  恳切地: 47
+
+ken qing:
+  恳请: 131
+  啃青: 0
+
+ken qiu:
+  恳求: 386
+
+ken qu:
+  垦区: 3
+
+ken sha:
+  狠刹: 3
+
+ken shi:
+  垦殖: 10
+  啃噬: 6
+  啃蚀: 2
+
+ken shu:
+  啃书: 10
+
+ken ta ji:
+  肯塔基: 21
+
+ken tan:
+  恳谈: 17
+  龈炎: 0
+
+ken tang ken gou:
+  肯堂肯构: 0
+
+ken te:
+  肯特: 29
+
+ken te ji:
+  肯特基: 1
+
+ken wang:
+  恳望: 1
+
+ken wei:
+  肯为: 78
+  颀伟: 0
+
+ken xia gong fu:
+  狠下功夫: 4
+
+ken xin:
+  狠心: 226
+
+ken xin chang:
+  狠心肠: 0
+
+ken yan:
+  狠狠: 1383
+  龈炎: 0
+
+ken yan duo ban:
+  狠狠多半: 0
+
+ken yao:
+  啃咬: 16
+
+ken yin:
+  狠狠: 1383
+
+ken yin duo ban:
+  狠狠多半: 0
+
+ken ying gu tou:
+  啃硬骨头: 0
+
+ken za:
+  狠砸: 11
+
+ken zhang:
+  颀长: 64
+
+ken zhao:
+  狠抓: 33
+
+ken zhao ban an:
+  狠抓办案: 0
+
+ken zhao la shi:
+  狠抓落实: 7
+
+ken zhao lao shi:
+  狠抓落实: 7
+
+ken zhao luo shi:
+  狠抓落实: 7
+
+ken zhi:
+  垦殖: 10
+  恳挚: 3
+
+ken zhua:
+  狠抓: 33
+
+ken zhua ban an:
+  狠抓办案: 0
+
+ken zhua la shi:
+  狠抓落实: 7
+
+ken zhua lao shi:
+  狠抓落实: 7
+
+ken zhua luo shi:
+  狠抓落实: 7
+
+ken zou:
+  狠揍: 20
+
+keng:
+  坑: 29500000
+
+keng chi:
+  吭哧: 87
+
+keng dao:
+  坑道: 70
+
+keng gui:
+  坑洼: 64
+
+keng hai:
+  坑害: 26
+
+keng hai bai xing:
+  坑害百姓: 0
+
+keng hai bo xing:
+  坑害百姓: 0
+
+keng hai mo xing:
+  坑害百姓: 0
+
+keng he:
+  坑害: 26
+
+keng he bai xing:
+  坑害百姓: 0
+
+keng he bo xing:
+  坑害百姓: 0
+
+keng he mo xing:
+  坑害百姓: 0
+
+keng jing:
+  坑井: 0
+
+keng keng gui gui:
+  坑坑洼洼: 44
+
+keng keng gui wa:
+  坑坑洼洼: 44
+
+keng keng wa gui:
+  坑坑洼洼: 44
+
+keng keng wa wa:
+  坑坑洼洼: 44
+
+keng kou:
+  坑口: 7
+
+keng mang:
+  坑蒙: 16
+
+keng mang guai pian:
+  坑蒙拐骗: 15
+
+keng meng:
+  坑蒙: 16
+
+keng meng guai pian:
+  坑蒙拐骗: 15
+
+keng mu:
+  坑木: 1
+
+keng pian:
+  坑骗: 0
+
+keng qi:
+  吭气: 56
+
+keng qiang:
+  铿锵: 108
+
+keng qiang ji:
+  铿锵集: 0
+
+keng qiang you li:
+  铿锵有力: 25
+
+keng ran:
+  铿然: 16
+
+keng ren:
+  坑人: 8
+
+keng ru fen dian:
+  坑儒焚典: 0
+
+keng sa:
+  坑杀: 6
+
+keng sha:
+  坑杀: 6
+
+keng shai:
+  坑杀: 6
+
+keng she:
+  坑杀: 6
+
+keng sheng:
+  吭声: 293
+
+keng wa:
+  坑洼: 64
+
+kong:
+  空: 488000000
+  控: 104000000
+  孔: 63300000
+  恐: 57900000
+
+kong an su:
+  恐暗素: 0
+
+kong bai:
+  空白: 1147
+
+kong bai dian:
+  空白点: 3
+
+kong bai dui zhao:
+  空白对照: 0
+
+kong bai ye:
+  空白页: 2
+
+kong bai zhi piao:
+  空白支票: 4
+
+kong bao dan:
+  空包弹: 2
+
+kong bao tan:
+  空包弹: 2
+
+kong ben te qi:
+  孔贲特旗: 0
+
+kong bi ci shui:
+  空费词说: 0
+
+kong bi ci shuo:
+  空费词说: 0
+
+kong bi ci tuo:
+  空费词说: 0
+
+kong bi ci yue:
+  空费词说: 0
+
+kong bi te qi:
+  孔贲特旗: 0
+
+kong bian:
+  控辩: 38
+
+kong bie:
+  空瘪: 3
+
+kong bo:
+  空白: 1147
+
+kong bo dian:
+  空白点: 3
+
+kong bo dui zhao:
+  空白对照: 0
+
+kong bo ye:
+  空白页: 2
+
+kong bo zhi piao:
+  空白支票: 4
+
+kong bu:
+  恐怖: 3965
+
+kong bu fen zi:
+  恐怖分子: 512
+
+kong bu guo dong:
+  恐怖活动: 227
+
+kong bu hang dong:
+  恐怖行动: 65
+
+kong bu heng dong:
+  恐怖行动: 65
+
+kong bu huo dong:
+  恐怖活动: 227
+
+kong bu pan:
+  恐怖片: 17
+
+kong bu pian:
+  恐怖片: 17
+
+kong bu shi jian:
+  恐怖事件: 120
+
+kong bu xi ji:
+  恐怖袭击: 273
+
+kong bu xing dong:
+  恐怖行动: 65
+
+kong bu zhu yi:
+  恐怖主义: 930
+
+kong bu zu zhi:
+  恐怖组织: 145
+
+kong ca:
+  控拆: 5
+
+kong cang:
+  穹苍: 17
+
+kong chai:
+  控拆: 5
+
+kong chang:
+  腔肠: 17
+  空肠: 0
+
+kong chang dong wu:
+  腔肠动物: 13
+
+kong che:
+  空车: 33
+  控拆: 5
+
+kong cheng:
+  空城: 128
+
+kong cheng ji:
+  空城计: 18
+
+kong chu:
+  空出: 144
+
+kong cu:
+  孔数: 3
+
+kong dang:
+  空档: 71
+  空挡: 7
+
+kong dang dang:
+  空荡荡: 544
+
+kong dang er:
+  空当儿: 2
+
+kong dang jie long:
+  空当接龙: 1
+
+kong dang jie mang:
+  空当接龙: 1
+
+kong dao:
+  孔道: 15
+
+kong de:
+  空的: 1867
+  空地: 452
+  孔德: 14
+
+kong de dao dan:
+  空地导弹: 3
+
+kong de dao tan:
+  空地导弹: 3
+
+kong di:
+  空的: 1867
+  空地: 452
+
+kong di dao dan:
+  空地导弹: 3
+
+kong di dao tan:
+  空地导弹: 3
+
+kong diao:
+  空调: 311
+  腔调: 192
+
+kong diao ji:
+  空调机: 22
+
+kong diao qi:
+  空调器: 16
+
+kong diao she bei:
+  空调设备: 3
+
+kong ding:
+  穹顶: 22
+
+kong dong:
+  空洞: 652
+  孔洞: 10
+
+kong dong de:
+  空洞地: 16
+
+kong dong di:
+  空洞地: 16
+
+kong dong dong:
+  空洞洞: 52
+
+kong dong mo liao:
+  空洞无聊: 2
+
+kong dong mo liu:
+  空洞无聊: 2
+
+kong dong mo wu:
+  空洞无物: 16
+
+kong dong shui jiao:
+  空洞说教: 0
+
+kong dong shuo jiao:
+  空洞说教: 0
+
+kong dong tong:
+  空洞洞: 52
+
+kong dong tuo jiao:
+  空洞说教: 0
+
+kong dong wu liao:
+  空洞无聊: 2
+
+kong dong wu liu:
+  空洞无聊: 2
+
+kong dong wu wu:
+  空洞无物: 16
+
+kong dong yue jiao:
+  空洞说教: 0
+
+kong dui de:
+  空对地: 22
+
+kong dui di:
+  空对地: 22
+
+kong dui kong:
+  空对空: 77
+
+kong e:
+  空额: 13
+
+kong er:
+  空儿: 82
+
+kong fa:
+  空泛: 51
+  空乏: 5
+
+kong fan:
+  空泛: 51
+  空翻: 31
+
+kong fan duo:
+  空翻多: 0
+
+kong fang:
+  空房: 195
+  空防: 72
+
+kong fang xiong:
+  孔方兄: 6
+
+kong fang you shi:
+  恐防有失: 0
+
+kong fei:
+  孔斐: 0
+  空肺: 0
+
+kong fei ci shui:
+  空费词说: 0
+
+kong fei ci shuo:
+  空费词说: 0
+
+kong fei ci tuo:
+  空费词说: 0
+
+kong fei ci yue:
+  空费词说: 0
+
+kong fei te qi:
+  孔贲特旗: 0
+
+kong fen:
+  空盼: 2
+
+kong fen te qi:
+  孔贲特旗: 0
+
+kong feng:
+  空泛: 51
+
+kong feng xiong:
+  孔方兄: 6
+
+kong fu:
+  空腹: 32
+  孔府: 26
+
+kong fu zi:
+  孔夫子: 119
+
+kong gao:
+  控告: 179
+
+kong gao shen su:
+  控告申诉: 1
+
+kong ge:
+  空格: 168
+
+kong gou:
+  控购: 0
+
+kong gu:
+  控股: 84
+
+kong gu chuan sheng:
+  空谷传声: 0
+
+kong gu fang:
+  控股方: 0
+
+kong gu feng:
+  控股方: 0
+
+kong gu gong si:
+  控股公司: 5
+
+kong gu ju yin:
+  空谷足音: 3
+
+kong gu jue jin:
+  空古绝今: 0
+
+kong gu pang:
+  控股方: 0
+
+kong gu wang:
+  控股方: 0
+
+kong gu you lan:
+  空谷幽兰: 11
+
+kong gu zhuan sheng:
+  空谷传声: 0
+
+kong gu zu yin:
+  空谷足音: 3
+
+kong guo:
+  控活: 0
+
+kong han:
+  空喊: 12
+  空函: 0
+
+kong han zheng:
+  恐韩症: 2
+
+kong hang:
+  空行: 54
+
+kong hao:
+  空耗: 7
+
+kong he:
+  恐吓: 226
+  恐嚇: 7
+
+kong he wei xie:
+  恐吓威胁: 0
+
+kong heng:
+  空行: 54
+
+kong hou:
+  箜篌: 13
+  空候: 0
+
+kong hou zheng xian:
+  恐后争先: 0
+
+kong hua:
+  空话: 101
+
+kong hua lian pian:
+  空话连篇: 0
+
+kong huai xiong di:
+  孔怀兄弟: 0
+
+kong huai xiong ti:
+  孔怀兄弟: 0
+
+kong huan:
+  空幻: 17
+
+kong huan xi:
+  空欢喜: 9
+
+kong huang:
+  恐慌: 391
+
+kong huang mo zhuang:
+  恐慌万状: 0
+
+kong huang wan zhuang:
+  恐慌万状: 0
+
+kong huo:
+  控活: 0
+
+kong ji:
+  空寂: 106
+  空际: 8
+
+kong jia zi:
+  空架子: 15
+
+kong jian:
+  空间: 5616
+  控件: 100
+  控监: 2
+
+kong jian chang cu:
+  空间常数: 0
+
+kong jian chang shu:
+  空间常数: 0
+
+kong jian chang shuo:
+  空间常数: 0
+
+kong jian dian he:
+  空间电荷: 2
+
+kong jian dian ke:
+  空间电荷: 2
+
+kong jian ji gou:
+  空间结构: 11
+
+kong jian ji shu:
+  空间技术: 26
+
+kong jian ji zhu:
+  空间技术: 26
+
+kong jian jie gou:
+  空间结构: 11
+
+kong jian ke xue:
+  空间科学: 452
+
+kong jian xing:
+  空间性: 1
+
+kong jian zhan:
+  空间站: 91
+
+kong jiang:
+  空降: 166
+
+kong jiang bing:
+  空降兵: 53
+
+kong jiao:
+  孔教: 17
+
+kong jie:
+  空姐: 66
+
+kong jing:
+  孔径: 10
+
+kong ju:
+  恐惧: 1913
+  空车: 33
+
+kong ju gan:
+  恐惧感: 60
+
+kong ju xin li:
+  恐惧心理: 21
+
+kong juan:
+  空身: 14
+
+kong jue:
+  空穴: 40
+  孔穴: 6
+
+kong jue lai feng:
+  空穴来风: 21
+
+kong jun:
+  空军: 1868
+
+kong jun bu dui:
+  空军部队: 32
+
+kong jun bu sui:
+  空军部队: 32
+
+kong jun bu zhui:
+  空军部队: 32
+
+kong jun ji de:
+  空军基地: 151
+
+kong jun ji di:
+  空军基地: 151
+
+kong jun pou dui:
+  空军部队: 32
+
+kong jun pou sui:
+  空军部队: 32
+
+kong jun pou zhui:
+  空军部队: 32
+
+kong jun si ling:
+  空军司令: 57
+
+kong kong:
+  空空: 901
+  空腔: 32
+
+kong kong dang dang:
+  空空荡荡: 187
+
+kong kong dong dong:
+  空空洞洞: 38
+
+kong kong dong tong:
+  空空洞洞: 38
+
+kong kong hua:
+  空腔化: 0
+
+kong kong ru ye:
+  空空如也: 124
+
+kong kong tong dong:
+  空空洞洞: 38
+
+kong kong tong tong:
+  空空洞洞: 38
+
+kong kou:
+  空口: 46
+  孔口: 0
+
+kong kou mo ping:
+  空口无凭: 6
+
+kong kou wu ping:
+  空口无凭: 6
+
+kong kuang:
+  空旷: 406
+
+kong kuang de:
+  空旷地: 10
+
+kong kuang di:
+  空旷地: 10
+
+kong kuo:
+  空阔: 25
+  空廓: 4
+
+kong la:
+  空落: 89
+
+kong lao:
+  空落: 89
+
+kong lin:
+  孔琳: 0
+
+kong ling:
+  空灵: 115
+
+kong ling ji:
+  孔令奇: 0
+
+kong ling qi:
+  孔令奇: 0
+
+kong long:
+  恐龙: 667
+  穹隆: 8
+  穹窿: 7
+
+kong long wei ji:
+  恐龙危机: 0
+
+kong lu:
+  穹庐: 5
+
+kong lu chuan sheng:
+  空谷传声: 0
+
+kong lu ju yin:
+  空谷足音: 3
+
+kong lu you lan:
+  空谷幽兰: 11
+
+kong lu zhuan sheng:
+  空谷传声: 0
+
+kong lu zu yin:
+  空谷足音: 3
+
+kong lun:
+  空论: 43
+
+kong luo:
+  空落: 89
+
+kong lv:
+  空滤: 0
+  空虑: 0
+
+kong man:
+  空满: 2
+
+kong mang:
+  恐龙: 667
+
+kong mang wei ji:
+  恐龙危机: 0
+
+kong mao:
+  空耗: 7
+
+kong men:
+  空门: 89
+  空满: 2
+
+kong meng:
+  孔孟: 85
+
+kong meng zhi dao:
+  孔孟之道: 13
+
+kong miao:
+  孔庙: 21
+
+kong ming ze shi:
+  控名责实: 0
+
+kong ming zhai shi:
+  控名责实: 0
+
+kong mo:
+  孔墨: 1
+
+kong mo yi ren:
+  空无一人: 196
+
+kong mo yi wu:
+  空无一物: 73
+
+kong nan:
+  空难: 1032
+  恐难: 14
+
+kong nie de tu:
+  空摄地图: 0
+
+kong nie di tu:
+  空摄地图: 0
+
+kong nuo:
+  空难: 1032
+  恐难: 14
+
+kong pa:
+  恐怕: 3103
+
+kong pan:
+  空盼: 2
+
+kong pang:
+  空房: 195
+
+kong pang xiong:
+  孔方兄: 6
+
+kong pao:
+  空泡: 17
+
+kong pei:
+  空肺: 0
+
+kong pian:
+  控辩: 38
+
+kong pie:
+  空瘪: 3
+
+kong ping:
+  空瓶: 67
+
+kong qi:
+  空气: 3548
+
+kong qi chu jun:
+  空气除菌: 0
+
+kong qi feng:
+  空气峰: 1
+
+kong qi jian ce:
+  空气监测: 0
+
+kong qi lv qi:
+  空气滤器: 0
+
+kong qi mi du:
+  空气密度: 16
+
+kong qi mi duo:
+  空气密度: 16
+
+kong qi shu jun:
+  空气除菌: 0
+
+kong qi wa ran:
+  空气污染: 19
+
+kong qi wu ran:
+  空气污染: 19
+
+kong qi xi bao:
+  空气稀薄: 10
+
+kong qi xi bo:
+  空气稀薄: 10
+
+kong qi xi bu:
+  空气稀薄: 10
+
+kong qi yang hua:
+  空气氧化: 0
+
+kong qi yu ran:
+  空气污染: 19
+
+kong qi zhi liang:
+  空气质量: 8
+
+kong qi zhu jun:
+  空气除菌: 0
+
+kong qi zhu li:
+  空气阻力: 24
+
+kong qi zu li:
+  空气阻力: 24
+
+kong qian:
+  空前: 418
+
+kong qian jue hou:
+  空前绝后: 25
+
+kong qian tuan ji:
+  空前团结: 2
+
+kong qian tuan jie:
+  空前团结: 2
+
+kong qian wei you:
+  空前未有: 11
+
+kong qiang:
+  空腔: 32
+
+kong qiang hua:
+  空腔化: 0
+
+kong qiao:
+  孔雀: 185
+
+kong qiao dan:
+  孔雀石: 1
+
+kong qiao kai bing:
+  孔雀开屏: 10
+
+kong qiao kai ping:
+  孔雀开屏: 10
+
+kong qiao shi:
+  孔雀石: 1
+
+kong qin ren yuan:
+  空勤人员: 7
+
+kong qin ren yun:
+  空勤人员: 7
+
+kong qiu:
+  孔丘: 46
+  控球: 4
+
+kong qu:
+  空虚: 948
+
+kong que:
+  孔雀: 185
+  空缺: 88
+
+kong que dan:
+  孔雀石: 1
+
+kong que kai bing:
+  孔雀开屏: 10
+
+kong que kai ping:
+  孔雀开屏: 10
+
+kong que shi:
+  孔雀石: 1
+
+kong qun zhi suan:
+  空群之选: 0
+
+kong qun zhi xuan:
+  空群之选: 0
+
+kong shan:
+  空山: 70
+
+kong she de tu:
+  空摄地图: 0
+
+kong she di tu:
+  空摄地图: 0
+
+kong shen:
+  空信: 16
+  空身: 14
+  控申: 0
+
+kong shi:
+  控释: 1
+  空驶: 1
+
+kong shi peng hu:
+  空室蓬户: 0
+
+kong shi qing ye:
+  空室清野: 0
+
+kong shou:
+  空手: 170
+
+kong shou dao:
+  空手道: 17
+
+kong shou er gui:
+  空手而归: 14
+
+kong shou er kui:
+  空手而归: 14
+
+kong shou neng gui:
+  空手而归: 14
+
+kong shou neng kui:
+  空手而归: 14
+
+kong shu:
+  空疏: 7
+  孔数: 3
+
+kong shuo:
+  孔数: 3
+
+kong su:
+  控诉: 130
+  空速: 5
+
+kong tan:
+  空谈: 65
+
+kong tan kuai yi:
+  空谈快意: 0
+
+kong tan zhe:
+  空谈者: 0
+
+kong tan zhu:
+  空谈者: 0
+
+kong tang:
+  空挡: 7
+
+kong tiao:
+  空调: 311
+  腔调: 192
+
+kong tiao ji:
+  空调机: 22
+
+kong tiao qi:
+  空调器: 16
+
+kong tiao she bei:
+  空调设备: 3
+
+kong tong:
+  空洞: 652
+  孔洞: 10
+
+kong tong de:
+  空洞地: 16
+
+kong tong di:
+  空洞地: 16
+
+kong tong dong:
+  空洞洞: 52
+
+kong tong mo liao:
+  空洞无聊: 2
+
+kong tong mo liu:
+  空洞无聊: 2
+
+kong tong mo wu:
+  空洞无物: 16
+
+kong tong shui jiao:
+  空洞说教: 0
+
+kong tong shuo jiao:
+  空洞说教: 0
+
+kong tong tong:
+  空洞洞: 52
+
+kong tong tuo jiao:
+  空洞说教: 0
+
+kong tong wu liao:
+  空洞无聊: 2
+
+kong tong wu liu:
+  空洞无聊: 2
+
+kong tong wu wu:
+  空洞无物: 16
+
+kong tong yue jiao:
+  空洞说教: 0
+
+kong tou:
+  空投: 84
+  空头: 60
+
+kong tou ren qing:
+  空头人情: 0
+
+kong tou zheng chi:
+  空头政治: 8
+
+kong tou zheng yi:
+  空头政治: 8
+
+kong tou zheng zhi:
+  空头政治: 8
+
+kong tou zhi piao:
+  空头支票: 11
+
+kong wang xiong:
+  孔方兄: 6
+
+kong wei:
+  空位: 88
+
+kong wen:
+  空文: 31
+
+kong wu yi ren:
+  空无一人: 196
+
+kong wu yi wu:
+  空无一物: 73
+
+kong wu you li:
+  孔武有力: 17
+
+kong xi:
+  空袭: 1172
+  空隙: 192
+  空喜: 7
+  孔隙: 5
+
+kong xi lv:
+  孔隙率: 0
+
+kong xi lve:
+  孔隙率: 0
+
+kong xi mo tu:
+  孔席墨突: 0
+
+kong xi shuai:
+  孔隙率: 0
+
+kong xia:
+  恐吓: 226
+  恐嚇: 7
+  空暇: 5
+
+kong xia wei xie:
+  恐吓威胁: 0
+
+kong xian:
+  空闲: 372
+
+kong xiang:
+  空想: 197
+  空降: 166
+
+kong xiang bing:
+  空降兵: 53
+
+kong xiang de:
+  空想的: 22
+
+kong xiang di:
+  空想的: 22
+
+kong xiang gu:
+  空想家: 3
+
+kong xiang jia:
+  空想家: 3
+
+kong xiang jie:
+  空想家: 3
+
+kong xiang yu:
+  孔祥玉: 0
+
+kong xin:
+  空心: 218
+  空信: 16
+
+kong xin cai:
+  空心菜: 24
+
+kong xin shang yuan:
+  空心汤圆: 0
+
+kong xin tang yuan:
+  空心汤圆: 0
+
+kong xin tuan:
+  空心砖: 5
+
+kong xin tuo:
+  空心砖: 5
+
+kong xin yang yuan:
+  空心汤圆: 0
+
+kong xin zhuan:
+  空心砖: 5
+
+kong xing:
+  空行: 54
+  穹形: 5
+  孔型: 0
+
+kong xu:
+  空虚: 948
+  空余: 38
+
+kong xue:
+  空穴: 40
+  孔穴: 6
+
+kong xue lai feng:
+  空穴来风: 21
+
+kong yi:
+  控释: 1
+
+kong you:
+  空有: 92
+  空邮: 6
+
+kong yu:
+  空域: 105
+  空余: 38
+
+kong yu chuan sheng:
+  空谷传声: 0
+
+kong yu ju yin:
+  空谷足音: 3
+
+kong yu you lan:
+  空谷幽兰: 11
+
+kong yu zhuan sheng:
+  空谷传声: 0
+
+kong yu zu yin:
+  空谷足音: 3
+
+kong yuan:
+  空身: 14
+
+kong yun:
+  空运: 97
+
+kong zai:
+  空载: 1
+
+kong zai fan ying:
+  空载反应: 0
+
+kong zeng:
+  空增: 2
+
+kong zhan:
+  空战: 200
+
+kong zhao:
+  空着: 263
+
+kong zhe:
+  空着: 263
+
+kong zhen:
+  空枕: 2
+
+kong zhi:
+  控制: 6021
+  空置: 8
+
+kong zhi bang:
+  控制棒: 25
+
+kong zhi bu jian:
+  控制部件: 1
+
+kong zhi bu le:
+  控制不了: 44
+
+kong zhi bu liao:
+  控制不了: 44
+
+kong zhi bu zhu:
+  控制不住: 142
+
+kong zhi cuo shi:
+  控制措施: 0
+
+kong zhi cuo yi:
+  控制措施: 0
+
+kong zhi fou le:
+  控制不了: 44
+
+kong zhi fou liao:
+  控制不了: 44
+
+kong zhi fou zhu:
+  控制不住: 142
+
+kong zhi gan:
+  控制杆: 1
+
+kong zhi gan qing:
+  控制感情: 4
+
+kong zhi gui mo:
+  控制规模: 2
+
+kong zhi gui mu:
+  控制规模: 2
+
+kong zhi ji tong:
+  控制系统: 59
+
+kong zhi jian:
+  控制键: 28
+
+kong zhi lun:
+  控制论: 36
+
+kong zhi mian ban:
+  控制面板: 27
+
+kong zhi nai li:
+  控制能力: 27
+
+kong zhi neng li:
+  控制能力: 27
+
+kong zhi ou:
+  控制区: 41
+
+kong zhi pou jian:
+  控制部件: 1
+
+kong zhi qi:
+  控制器: 202
+
+kong zhi qing xu:
+  控制情绪: 3
+
+kong zhi qu:
+  控制区: 41
+
+kong zhi ren kou:
+  控制人口: 16
+
+kong zhi shi:
+  控制室: 13
+
+kong zhi tai:
+  控制台: 248
+
+kong zhi tai li:
+  控制能力: 27
+
+kong zhi xi tong:
+  控制系统: 59
+
+kong zhi xiong li:
+  控制能力: 27
+
+kong zhi yi:
+  控制台: 248
+
+kong zhi yuan jian:
+  控制元件: 0
+
+kong zhi ze shi:
+  控制措施: 0
+
+kong zhi ze yi:
+  控制措施: 0
+
+kong zhi zhe:
+  控制者: 4
+
+kong zhi zhong xin:
+  控制中心: 50
+
+kong zhi zhu:
+  控制者: 4
+
+kong zhi zi ji:
+  控制自己: 153
+
+kong zhong:
+  空中: 3346
+
+kong zhong an gao:
+  空中广告: 0
+
+kong zhong ba shi:
+  空中巴士: 14
+
+kong zhong bao zha:
+  空中爆炸: 16
+
+kong zhong bo zha:
+  空中爆炸: 16
+
+kong zhong fei ren:
+  空中飞人: 8
+
+kong zhong guang gao:
+  空中广告: 0
+
+kong zhong jia you:
+  空中加油: 66
+
+kong zhong ke che:
+  空中客车: 28
+
+kong zhong ke ju:
+  空中客车: 28
+
+kong zhong lou ge:
+  空中楼阁: 43
+
+kong zhong nie ying:
+  空中摄影: 2
+
+kong zhong she ying:
+  空中摄影: 2
+
+kong zhong xiao jie:
+  空中小姐: 81
+
+kong zhong xun luo:
+  空中巡逻: 5
+
+kong zhong yan gao:
+  空中广告: 0
+
+kong zhou:
+  空调: 311
+  腔调: 192
+
+kong zhou ji:
+  空调机: 22
+
+kong zhou qi:
+  空调器: 16
+
+kong zhou she bei:
+  空调设备: 3
+
+kong zhu:
+  空竹: 0
+
+kong zhuan:
+  空转: 30
+
+kong zhuo:
+  空着: 263
+
+kong zi:
+  孔子: 370
+  空子: 94
+
+kong zong:
+  倥偬: 13
+
+kong zui:
+  孔最: 2
+
+kong zuo:
+  空座: 28
+
+kou:
+  口: 279000000
+  扣: 72300000
+  蔻: 12100000
+
+kou an:
+  口岸: 67
+
+kou bai:
+  叩拜: 29
+
+kou bao:
+  挎包: 106
+
+kou bei:
+  口碑: 62
+
+kou bei zai dao:
+  口碑载道: 3
+
+kou bi:
+  口服: 76
+
+kou bi chang:
+  口鼻长: 1
+
+kou bi shi:
+  口服液: 6
+
+kou bi xin bi:
+  口服心服: 5
+
+kou bi xin fu:
+  口服心服: 5
+
+kou bi ye:
+  口服液: 6
+
+kou bi yi:
+  口服液: 6
+
+kou bi zhang:
+  口鼻长: 1
+
+kou bian:
+  寇边: 0
+
+kou bo:
+  扣发: 10
+
+kou bu ying xin:
+  口不应心: 0
+
+kou bu ze yan:
+  口不择言: 7
+
+kou bu ze yin:
+  口不择言: 7
+
+kou bu zhai yan:
+  口不择言: 7
+
+kou bu zhai yin:
+  口不择言: 7
+
+kou cai:
+  口才: 156
+
+kou chang ru chou:
+  口尚乳臭: 0
+
+kou chang ru xiu:
+  口尚乳臭: 0
+
+kou chen:
+  口称: 64
+
+kou cheng:
+  口称: 64
+  挎枪: 1
+
+kou chi:
+  口吃: 142
+  口齿: 113
+
+kou chi bu qing:
+  口齿不清: 32
+
+kou chi fou qing:
+  口齿不清: 32
+
+kou chi ling li:
+  口齿伶俐: 15
+
+kou chi qing chu:
+  口齿清楚: 4
+
+kou chi zhe:
+  口吃者: 1
+
+kou chi zhu:
+  口吃者: 1
+
+kou chong:
+  口重: 10
+
+kou chou:
+  口臭: 23
+  寇仇: 3
+
+kou chu:
+  扣除: 75
+
+kou chu bu xun:
+  口出不逊: 3
+
+kou chu fou xun:
+  口出不逊: 3
+
+kou chu jue yan:
+  口出狂言: 21
+
+kou chu jue yin:
+  口出狂言: 21
+
+kou chu kuang yan:
+  口出狂言: 21
+
+kou chu kuang yin:
+  口出狂言: 21
+
+kou chuan:
+  口传: 39
+
+kou chuan xin shou:
+  口传心授: 1
+
+kou chuang:
+  口疮: 4
+
+kou chun:
+  口唇: 16
+
+kou ci:
+  口词: 14
+
+kou cu:
+  口粗: 38
+
+kou dai:
+  口袋: 1566
+
+kou de:
+  口德: 5
+
+kou diao:
+  扣掉: 23
+
+kou duo shi gua:
+  口多食寡: 0
+
+kou duo si gua:
+  口多食寡: 0
+
+kou duo yi gua:
+  口多食寡: 0
+
+kou er bing chong:
+  口耳并重: 2
+
+kou er bing tong:
+  口耳并重: 2
+
+kou er bing zhong:
+  口耳并重: 2
+
+kou er zhi xue:
+  口耳之学: 0
+
+kou fa:
+  扣发: 10
+
+kou fei mu chi:
+  口沸目赤: 0
+
+kou fen:
+  扣分: 18
+
+kou feng:
+  口风: 78
+
+kou fou ying xin:
+  口不应心: 0
+
+kou fou ze yan:
+  口不择言: 7
+
+kou fou ze yin:
+  口不择言: 7
+
+kou fou zhai yan:
+  口不择言: 7
+
+kou fou zhai yin:
+  口不择言: 7
+
+kou fu:
+  口服: 76
+  口福: 41
+  口腹: 12
+
+kou fu bu qian:
+  口福不浅: 0
+
+kou fu fou qian:
+  口福不浅: 0
+
+kou fu mu chi:
+  口沸目赤: 0
+
+kou fu shi:
+  口服液: 6
+
+kou fu xin bi:
+  口服心服: 5
+
+kou fu xin fu:
+  口服心服: 5
+
+kou fu ye:
+  口服液: 6
+
+kou fu yi:
+  口服液: 6
+
+kou gai:
+  口盖: 3
+
+kou gan:
+  口干: 82
+  口感: 25
+
+kou gan gua sao:
+  口干舌燥: 35
+
+kou gan gua zao:
+  口干舌燥: 35
+
+kou gan she sao:
+  口干舌燥: 35
+
+kou gan she zao:
+  口干舌燥: 35
+
+kou ge:
+  口盖: 3
+
+kou gong:
+  口红: 390
+  口供: 83
+
+kou gu:
+  口角: 109
+
+kou gu chun feng:
+  口角春风: 0
+
+kou gu feng huang:
+  口角锋芒: 0
+
+kou gu feng mang:
+  口角锋芒: 0
+
+kou gu feng wang:
+  口角锋芒: 0
+
+kou gu liu dian:
+  口角流涎: 3
+
+kou gu liu xian:
+  口角流涎: 3
+
+kou gu liu yan:
+  口角流涎: 3
+
+kou gu sheng feng:
+  口角生风: 0
+
+kou gua:
+  口舌: 129
+
+kou han:
+  口干: 82
+
+kou han gua sao:
+  口干舌燥: 35
+
+kou han gua zao:
+  口干舌燥: 35
+
+kou han she sao:
+  口干舌燥: 35
+
+kou han she zao:
+  口干舌燥: 35
+
+kou han tian xian:
+  口含天宪: 3
+
+kou hao:
+  口号: 843
+  扣好: 39
+
+kou he:
+  口渴: 126
+  口盖: 3
+
+kou he liao:
+  口禾髎: 0
+
+kou hong:
+  口红: 390
+
+kou huan:
+  扣环: 7
+
+kou hui:
+  口惠: 0
+
+kou ji:
+  口吃: 142
+  叩击: 20
+  口技: 12
+
+kou ji zhe:
+  口吃者: 1
+  叩击者: 0
+
+kou ji zhu:
+  口吃者: 1
+  叩击者: 0
+
+kou jian:
+  叩见: 49
+  扣钱: 8
+  扣减: 1
+  口碱: 0
+
+kou jiang zhi hua:
+  口讲指画: 1
+
+kou jiao:
+  口角: 109
+  口交: 32
+  扣缴: 1
+
+kou jiao chun feng:
+  口角春风: 0
+
+kou jiao feng huang:
+  口角锋芒: 0
+
+kou jiao feng mang:
+  口角锋芒: 0
+
+kou jiao feng wang:
+  口角锋芒: 0
+
+kou jiao liu dian:
+  口角流涎: 3
+
+kou jiao liu xian:
+  口角流涎: 3
+
+kou jiao liu yan:
+  口角流涎: 3
+
+kou jiao sheng feng:
+  口角生风: 0
+
+kou jie:
+  口渴: 126
+
+kou jin:
+  扣紧: 13
+  口紧: 9
+
+kou jing:
+  口径: 147
+
+kou jue:
+  口角: 109
+  口诀: 36
+
+kou jue chun feng:
+  口角春风: 0
+
+kou jue feng huang:
+  口角锋芒: 0
+
+kou jue feng mang:
+  口角锋芒: 0
+
+kou jue feng wang:
+  口角锋芒: 0
+
+kou jue hang yu:
+  口绝行语: 0
+
+kou jue heng yu:
+  口绝行语: 0
+
+kou jue liu dian:
+  口角流涎: 3
+
+kou jue liu xian:
+  口角流涎: 3
+
+kou jue liu yan:
+  口角流涎: 3
+
+kou jue sheng feng:
+  口角生风: 0
+
+kou jue xing yu:
+  口绝行语: 0
+
+kou kai:
+  口渴: 126
+
+kou ke:
+  口渴: 126
+
+kou kong:
+  口腔: 89
+
+kou kong ke:
+  口腔科: 2
+
+kou kong kui yang:
+  口腔溃疡: 1
+
+kou kong yi yuan:
+  口腔医院: 1
+
+kou kou:
+  扣扣: 14
+
+kou kou sheng sheng:
+  口口声声: 141
+
+kou kou suo suo:
+  抠抠索索: 2
+
+kou kou xiang chuan:
+  口口相传: 6
+
+kou kou xiang zhuan:
+  口口相传: 6
+
+kou kuai:
+  口快: 70
+
+kou kuai xin zhi:
+  口快心直: 0
+
+kou kuan:
+  扣款: 2
+
+kou lan:
+  扣篮: 2
+
+kou li:
+  口里: 656
+
+kou liang:
+  口粮: 125
+
+kou ling:
+  口令: 746
+
+kou liu:
+  扣留: 143
+
+kou lou:
+  佝偻: 49
+
+kou lou bing:
+  佝偻病: 4
+
+kou lu:
+  口角: 109
+
+kou lu chun feng:
+  口角春风: 0
+
+kou lu feng huang:
+  口角锋芒: 0
+
+kou lu feng mang:
+  口角锋芒: 0
+
+kou lu feng wang:
+  口角锋芒: 0
+
+kou lu liu dian:
+  口角流涎: 3
+
+kou lu liu xian:
+  口角流涎: 3
+
+kou lu liu yan:
+  口角流涎: 3
+
+kou lu sheng feng:
+  口角生风: 0
+
+kou lv:
+  佝偻: 49
+
+kou lv bing:
+  佝偻病: 4
+
+kou mao zi:
+  扣帽子: 18
+
+kou men:
+  抠门: 19
+
+kou men er:
+  抠门儿: 8
+
+kou men qiu jian:
+  叩门求见: 0
+
+kou men qiu xian:
+  叩门求见: 0
+
+kou mi fu jian:
+  口蜜腹剑: 4
+  口密腹剑: 0
+  口密腹箭: 0
+
+kou mo:
+  口蘑: 8
+
+kou mo zhe lan:
+  口无遮拦: 17
+
+kou nei:
+  口内: 44
+
+kou pan men zhu:
+  扣盘扪烛: 0
+
+kou qi:
+  口气: 5505
+  口器: 2
+
+kou qian:
+  扣钱: 8
+
+kou qiang:
+  口腔: 89
+  挎枪: 1
+
+kou qiang ke:
+  口腔科: 2
+
+kou qiang kui yang:
+  口腔溃疡: 1
+
+kou qiang yi yuan:
+  口腔医院: 1
+
+kou qin:
+  口琴: 60
+
+kou qing:
+  口轻: 21
+  口请: 9
+
+kou qiu:
+  寇仇: 3
+  扣球: 2
+
+kou qu:
+  扣去: 10
+
+kou re xuan he:
+  口若悬河: 53
+
+kou ren xin xian:
+  扣人心弦: 11
+
+kou ren xin xuan:
+  扣人心悬: 0
+
+kou reng bing chong:
+  口耳并重: 2
+
+kou reng bing tong:
+  口耳并重: 2
+
+kou reng bing zhong:
+  口耳并重: 2
+
+kou reng zhi xue:
+  口耳之学: 0
+
+kou ruo xuan he:
+  口若悬河: 53
+
+kou sa:
+  扣杀: 3
+
+kou sao chun gan:
+  口燥唇干: 3
+
+kou sao chun han:
+  口燥唇干: 3
+
+kou sha:
+  扣杀: 3
+
+kou shai:
+  扣杀: 3
+
+kou shang:
+  口上: 450
+  扣上: 112
+
+kou shang ru chou:
+  口尚乳臭: 0
+
+kou shang ru xiu:
+  口尚乳臭: 0
+
+kou shao:
+  口哨: 363
+
+kou she:
+  口舌: 129
+  扣杀: 3
+
+kou shen:
+  口信: 66
+
+kou shi:
+  口试: 65
+  口实: 55
+
+kou shi xin fei:
+  口是心非: 38
+
+kou shi xun:
+  寇世勋: 0
+
+kou shou:
+  叩首: 54
+  口授: 29
+
+kou shu:
+  扣除: 75
+  口述: 67
+
+kou shu de:
+  口述的: 5
+
+kou shu di:
+  口述的: 5
+
+kou shui:
+  口水: 526
+
+kou shui mo ping:
+  口说无凭: 8
+
+kou shui wu ping:
+  口说无凭: 8
+
+kou shuo mo ping:
+  口说无凭: 8
+
+kou shuo wu ping:
+  口说无凭: 8
+
+kou sou:
+  抠搜: 2
+
+kou suan:
+  口算: 2
+
+kou tan:
+  口炎: 0
+
+kou tiao:
+  口条: 7
+
+kou tong:
+  口重: 10
+
+kou tou:
+  叩头: 464
+  口头: 329
+  扣头: 3
+
+kou tou chan:
+  口头禅: 93
+
+kou tou chong:
+  叩头虫: 1
+
+kou tou de:
+  口头地: 0
+
+kou tou di:
+  口头地: 0
+
+kou tou hui:
+  叩头虫: 1
+
+kou tou shan:
+  口头禅: 93
+
+kou tou shang:
+  口头上: 71
+
+kou tou yu:
+  口头语: 14
+
+kou tuo mo ping:
+  口说无凭: 8
+
+kou tuo wu ping:
+  口说无凭: 8
+
+kou wai:
+  口外: 74
+
+kou wan:
+  口腕: 0
+
+kou wei:
+  口味: 250
+
+kou wen:
+  口吻: 466
+  扣眼: 22
+  叩问: 10
+
+kou wen sheng hua:
+  口吻生花: 0
+
+kou wu:
+  口误: 18
+
+kou wu zhe lan:
+  口无遮拦: 17
+
+kou xia:
+  扣押: 101
+
+kou xia liu qing:
+  口下留情: 0
+
+kou xian:
+  叩见: 49
+  口碱: 0
+
+kou xiang tang:
+  口香糖: 93
+
+kou xie:
+  叩谢: 33
+
+kou xie wei gan:
+  口血未干: 0
+
+kou xie wei han:
+  口血未干: 0
+
+kou xin:
+  口信: 66
+  扣款: 2
+
+kou xin li xie:
+  扣心泣血: 0
+
+kou xin li xue:
+  扣心泣血: 0
+
+kou xin qi xie:
+  扣心泣血: 0
+
+kou xin qi xue:
+  扣心泣血: 0
+
+kou xin se xie:
+  扣心泣血: 0
+
+kou xin se xue:
+  扣心泣血: 0
+
+kou xin wa da:
+  抠心挖胆: 0
+
+kou xin wa dan:
+  抠心挖胆: 0
+
+kou xin wa du:
+  抠心挖肚: 0
+
+kou xin wa tan:
+  抠心挖胆: 0
+
+kou xing:
+  口型: 24
+  口形: 17
+
+kou xiu:
+  口臭: 23
+
+kou xue wei gan:
+  口血未干: 0
+
+kou xue wei han:
+  口血未干: 0
+
+kou ya:
+  扣押: 101
+  扣压: 13
+
+kou yan:
+  扣眼: 22
+  口炎: 0
+
+kou yi:
+  口译: 8
+
+kou yin:
+  口音: 356
+
+kou yu:
+  口语: 106
+  口谕: 5
+
+kou yu cheng du:
+  口语程度: 0
+
+kou yu cheng duo:
+  口语程度: 0
+
+kou yue mo ping:
+  口说无凭: 8
+
+kou yue wu ping:
+  口说无凭: 8
+
+kou zao chun gan:
+  口燥唇干: 3
+
+kou zao chun han:
+  口燥唇干: 3
+
+kou zhao:
+  口罩: 126
+  挎着: 96
+
+kou zhe:
+  挎着: 96
+
+kou zhen:
+  叩诊: 1
+
+kou zhen hai:
+  寇振海: 0
+
+kou zhong:
+  口中: 1071
+  口重: 10
+
+kou zhong ci huang:
+  口中雌黄: 0
+
+kou zhong zao shi:
+  口中蚤虱: 0
+
+kou zhong zhao shi:
+  口中蚤虱: 0
+
+kou zhu:
+  扣除: 75
+  扣住: 49
+
+kou zhu bi fa:
+  口诛笔伐: 26
+
+kou zhuan:
+  口传: 39
+
+kou zhuan xin shou:
+  口传心授: 1
+
+kou zhuo:
+  挎着: 96
+  口拙: 3
+  扣缴: 1
+
+kou zi:
+  口子: 422
+  扣子: 230
+
+kou zi wen er:
+  抠字眼儿: 1
+
+kou zi xiang:
+  扣字样: 0
+
+kou zi yan er:
+  抠字眼儿: 1
+
+kou zi yang:
+  扣字样: 0
+
+ku:
+  库: 622000000
+  酷: 195000000
+  哭: 158000000
+  苦: 119000000
+  裤: 67400000
+  庫: 61900000
+  骷: 12500000
+  褲: 11600000
+
+ku ai:
+  酷爱: 86
+
+ku ao:
+  苦熬: 40
+
+ku ba fu:
+  圣伯夫: 8
+
+ku bai fu:
+  圣伯夫: 8
+
+ku bao:
+  挎包: 106
+
+ku bao luo:
+  圣保罗: 23
+
+ku bi:
+  酷毙: 15
+
+ku bi le:
+  酷毙了: 11
+
+ku bi liao:
+  酷毙了: 11
+
+ku bi zi:
+  哭鼻子: 30
+
+ku bo fu:
+  圣伯夫: 8
+
+ku bu:
+  跨步: 33
+
+ku bu kan yan:
+  苦不堪言: 44
+
+ku bu kan yin:
+  苦不堪言: 44
+
+ku bu men:
+  跨部门: 4
+
+ku can:
+  苦参: 1
+
+ku cang:
+  库藏: 7
+  库仓: 1
+
+ku cao:
+  枯草: 89
+
+ku cao gan jun:
+  枯草杆菌: 0
+
+ku cen:
+  苦参: 1
+
+ku cha:
+  裤衩: 117
+  苦差: 44
+
+ku cha shi:
+  苦差事: 22
+
+ku chai:
+  苦差: 44
+
+ku chai shi:
+  苦差事: 22
+
+ku chang:
+  枯肠: 26
+
+ku che:
+  库车: 1
+
+ku che xian:
+  库车县: 0
+
+ku che xuan:
+  库车县: 0
+
+ku cheng:
+  挎枪: 1
+
+ku chu:
+  哭出: 288
+  跨出: 159
+  苦楚: 80
+  苦处: 44
+
+ku cun:
+  库存: 87
+
+ku cun liang:
+  库存量: 4
+
+ku cun shang pin:
+  库存商品: 0
+
+ku cun xian jin:
+  库存现金: 0
+
+ku da:
+  苦胆: 11
+
+ku da chou shen:
+  苦大仇深: 23
+
+ku da liang yao:
+  苦大良药: 0
+
+ku da liang yue:
+  苦大良药: 0
+
+ku da qiu shen:
+  苦大仇深: 23
+
+ku dai:
+  裤带: 67
+
+ku dai chou shen:
+  苦大仇深: 23
+
+ku dai liang yao:
+  苦大良药: 0
+
+ku dai liang yue:
+  苦大良药: 0
+
+ku dai qiu shen:
+  苦大仇深: 23
+
+ku dan:
+  圣诞: 776
+  苦胆: 11
+
+ku dan dao:
+  圣诞岛: 0
+
+ku dan ge:
+  圣诞歌: 2
+
+ku dan jie:
+  圣诞节: 305
+
+ku dan ka:
+  圣诞卡: 11
+
+ku dan kuai le:
+  圣诞快乐: 76
+
+ku dan kuai liao:
+  圣诞快乐: 76
+
+ku dan kuai luo:
+  圣诞快乐: 76
+
+ku dan kuai yao:
+  圣诞快乐: 76
+
+ku dan kuai yue:
+  圣诞快乐: 76
+
+ku dan lao ren:
+  圣诞老人: 37
+
+ku dan lian:
+  苦石莲: 0
+
+ku dan qia:
+  圣诞卡: 11
+
+ku dan shu:
+  圣诞树: 50
+
+ku dan ye:
+  圣诞夜: 46
+
+ku dang:
+  裤裆: 119
+
+ku de:
+  哭得: 400
+  圣地: 156
+
+ku de ding:
+  苦地丁: 0
+
+ku de ou:
+  跨地区: 4
+
+ku de qu:
+  跨地区: 4
+
+ku de ya ge:
+  圣地亚哥: 32
+
+ku de zheng:
+  苦地丁: 0
+
+ku dei:
+  哭得: 400
+
+ku den:
+  苦参: 1
+
+ku di:
+  圣地: 156
+
+ku di ding:
+  苦地丁: 0
+
+ku di ou:
+  跨地区: 4
+
+ku di qu:
+  跨地区: 4
+
+ku di ya ge:
+  圣地亚哥: 32
+
+ku di zheng:
+  苦地丁: 0
+
+ku dian:
+  圣殿: 67
+  圣典: 4
+
+ku ding cha:
+  苦丁茶: 3
+
+ku dong:
+  裤筒: 8
+
+ku dou:
+  裤兜: 104
+  苦读: 63
+  苦斗: 36
+  跨斗: 0
+
+ku dou cao:
+  苦豆草: 0
+
+ku dou shi:
+  圣斗士: 4
+
+ku dou zao:
+  苦豆草: 0
+
+ku du:
+  苦读: 63
+  跨度: 36
+  苦度: 5
+
+ku duan:
+  苦短: 172
+  库锻: 0
+
+ku duo:
+  跨度: 36
+  苦度: 5
+
+ku duo mei:
+  圣多美: 0
+
+ku duo ming ge:
+  圣多明各: 3
+
+ku en:
+  库恩: 7
+
+ku er de:
+  库尔德: 36
+
+ku er de yu:
+  库尔德语: 3
+
+ku er le:
+  库尔勒: 1
+
+ku er lei:
+  库尔勒: 1
+
+ku er man:
+  库尔曼: 1
+
+ku er si ke:
+  库尔斯克: 9
+
+ku fang:
+  库房: 79
+
+ku fen:
+  哭坟: 1
+
+ku feng cheng luan:
+  跨凤乘鸾: 0
+
+ku feng sheng luan:
+  跨凤乘鸾: 0
+
+ku fou kan yan:
+  苦不堪言: 44
+
+ku fou kan yin:
+  苦不堪言: 44
+
+ku gan:
+  苦干: 90
+  枯干: 42
+
+ku gan xiu zhu:
+  枯干朽株: 0
+
+ku gao:
+  枯槁: 43
+
+ku ge:
+  圣歌: 26
+  酷哥: 15
+
+ku gong:
+  苦工: 54
+  苦功: 39
+
+ku gu:
+  苦苦: 631
+  枯骨: 61
+
+ku gu ai qiu:
+  苦苦哀求: 55
+
+ku gu she bian:
+  裤角折边: 0
+
+ku gu zhe bian:
+  裤角折边: 0
+
+ku gua:
+  苦瓜: 44
+
+ku guo:
+  跨过: 241
+  跨国: 194
+  苦果: 39
+  苦活: 10
+
+ku guo er:
+  苦活儿: 0
+
+ku guo gong si:
+  跨国公司: 99
+
+ku guo qi ye:
+  跨国企业: 12
+
+ku hai:
+  苦海: 111
+  跨海: 17
+  苦害: 4
+
+ku hai mo bian:
+  苦海无边: 49
+
+ku hai wu bian:
+  苦海无边: 49
+
+ku han:
+  哭喊: 144
+  苦干: 90
+  枯干: 42
+  苦寒: 27
+  酷寒: 10
+
+ku han xiu zhu:
+  枯干朽株: 0
+
+ku hang:
+  苦行: 92
+
+ku hang seng:
+  苦行僧: 25
+
+ku hang ye:
+  跨行业: 2
+
+ku hao:
+  哭号: 21
+
+ku he:
+  苦害: 4
+
+ku heng:
+  苦行: 92
+
+ku heng seng:
+  苦行僧: 25
+
+ku heng ye:
+  跨行业: 2
+
+ku huang:
+  枯黄: 113
+
+ku huo:
+  跨越: 216
+  圣火: 14
+  苦活: 10
+
+ku huo er:
+  苦活儿: 0
+
+ku huo guo jie:
+  跨越国界: 1
+
+ku ji:
+  圣洁: 178
+  枯寂: 20
+  跨骑: 1
+
+ku ji zong lu:
+  圣济总录: 0
+
+ku ji zong lv:
+  圣济总录: 0
+
+ku jia:
+  圣驾: 66
+  酷夏: 8
+  苦夏: 1
+
+ku jiao:
+  哭叫: 105
+  裤脚: 76
+  枯焦: 8
+
+ku jiao she bian:
+  裤角折边: 0
+
+ku jiao zhe bian:
+  裤角折边: 0
+
+ku jie:
+  圣洁: 178
+  枯竭: 95
+
+ku jin:
+  跨进: 239
+
+ku jin gan lai:
+  苦尽甘来: 9
+
+ku jin tian lai:
+  苦尽甜来: 6
+
+ku jing:
+  圣经: 490
+  枯井: 34
+  苦境: 9
+
+ku jing tui chao:
+  枯井颓巢: 0
+
+ku jing xi bao:
+  枯氏细胞: 0
+
+ku jing xi pao:
+  枯氏细胞: 0
+
+ku jing xian chuan:
+  圣经贤传: 6
+
+ku jing xian zhuan:
+  圣经贤传: 6
+
+ku jing xiu gu:
+  枯茎朽骨: 0
+
+ku jiong:
+  枯窘: 2
+
+ku jiu:
+  苦酒: 24
+
+ku ju:
+  库车: 1
+
+ku ju xian:
+  库车县: 0
+
+ku ju xuan:
+  库车县: 0
+
+ku jue:
+  裤脚: 76
+
+ku jue she bian:
+  裤角折边: 0
+
+ku jue zhe bian:
+  裤角折边: 0
+
+ku kao:
+  枯槁: 43
+
+ku ke:
+  库克: 54
+  苦果: 39
+  酷刻: 0
+
+ku ke lu si:
+  圣克鲁斯: 9
+
+ku ke qun dao:
+  库克群岛: 0
+
+ku kong:
+  哭腔: 76
+
+ku kou:
+  苦口: 96
+
+ku kou liang yao:
+  苦口良药: 1
+
+ku kou liang yue:
+  苦口良药: 1
+
+ku kou po xin:
+  苦口婆心: 53
+
+ku ku:
+  苦苦: 631
+
+ku ku ai qiu:
+  苦苦哀求: 55
+
+ku ku ti ti:
+  哭哭啼啼: 103
+
+ku lan:
+  跨栏: 3
+
+ku lao:
+  苦劳: 39
+
+ku le:
+  跨了: 64
+  苦乐: 44
+
+ku le bu jun:
+  苦乐不均: 2
+
+ku le bu yun:
+  苦乐不均: 2
+
+ku le fou jun:
+  苦乐不均: 2
+
+ku le fou yun:
+  苦乐不均: 2
+
+ku lei:
+  哭泪: 1
+
+ku li:
+  哭泣: 1203
+  苦力: 89
+  酷吏: 25
+  圣礼: 11
+
+ku lian:
+  苦练: 70
+  苦恋: 24
+  跨栏: 3
+
+ku lian nei gong:
+  苦练内功: 4
+
+ku lian pi:
+  苦楝皮: 0
+
+ku liao:
+  跨了: 64
+  苦乐: 44
+
+ku liao bu jun:
+  苦乐不均: 2
+
+ku liao bu yun:
+  苦乐不均: 2
+
+ku liao fou jun:
+  苦乐不均: 2
+
+ku liao fou yun:
+  苦乐不均: 2
+
+ku lie:
+  酷烈: 18
+
+ku ling:
+  圣灵: 60
+  哭灵: 13
+
+ku long:
+  窟窿: 192
+  酷龙: 0
+
+ku long mo bao:
+  圣龙魔袍: 0
+
+ku long mo pao:
+  圣龙魔袍: 0
+
+ku long wen er:
+  窟窿眼儿: 0
+
+ku long yan er:
+  窟窿眼儿: 0
+
+ku lou:
+  骷髅: 165
+
+ku lu:
+  轱辘: 94
+  轱轳: 10
+  苦卤: 0
+
+ku lu she bian:
+  裤角折边: 0
+
+ku lu xi ya:
+  圣卢西亚: 0
+
+ku lu zhe bian:
+  裤角折边: 0
+
+ku lun:
+  库仑: 44
+  库伦: 14
+
+ku lun ding lv:
+  库仑定律: 10
+
+ku lun qi:
+  库伦旗: 0
+
+ku luo:
+  苦乐: 44
+  苦果: 39
+
+ku luo bu jun:
+  苦乐不均: 2
+
+ku luo bu yun:
+  苦乐不均: 2
+
+ku luo fou jun:
+  苦乐不均: 2
+
+ku luo fou yun:
+  苦乐不均: 2
+
+ku ma:
+  跨马: 6
+
+ku ma li nuo:
+  圣马力诺: 1
+  圣马利诺: 0
+
+ku mang:
+  酷龙: 0
+
+ku mang mo bao:
+  圣龙魔袍: 0
+
+ku mang mo pao:
+  圣龙魔袍: 0
+
+ku men:
+  苦闷: 251
+
+ku miao:
+  圣庙: 8
+
+ku miao wang yu:
+  枯苗望雨: 0
+
+ku ming:
+  圣明: 108
+  苦命: 74
+  枯茗: 0
+
+ku mo de:
+  跨膜的: 0
+
+ku mo di:
+  跨膜的: 0
+
+ku mu:
+  圣母: 327
+  枯木: 40
+  苦木: 1
+
+ku mu feng chun:
+  枯木逢春: 4
+
+ku mu pang chun:
+  枯木逢春: 4
+
+ku mu peng chun:
+  枯木逢春: 4
+
+ku mu rong:
+  圣母颂: 6
+
+ku mu si hui:
+  枯木死灰: 2
+
+ku mu song:
+  圣母颂: 6
+
+ku mu su:
+  苦木素: 0
+
+ku mu xiu zhu:
+  枯木朽株: 0
+
+ku nan:
+  苦难: 843
+  酷男: 6
+
+ku nao:
+  苦恼: 496
+  哭闹: 62
+
+ku nian du:
+  跨年度: 1
+
+ku nian duo:
+  跨年度: 1
+
+ku nuo:
+  苦难: 843
+
+ku nv:
+  圣女: 107
+
+ku nve:
+  酷虐: 7
+
+ku ou:
+  库区: 125
+  跨区: 2
+
+ku pang:
+  库房: 79
+
+ku pou men:
+  跨部门: 4
+
+ku qi:
+  哭泣: 1203
+  跨骑: 1
+  堀起: 0
+
+ku qi bai she:
+  枯枝败叶: 11
+
+ku qi bai xie:
+  枯枝败叶: 11
+
+ku qi bai ye:
+  枯枝败叶: 11
+
+ku qiang:
+  哭腔: 76
+  挎枪: 1
+
+ku qiao:
+  枯焦: 8
+
+ku qiao chi:
+  圣乔治: 8
+
+ku qiao yi:
+  圣乔治: 8
+
+ku qiao zhi:
+  圣乔治: 8
+
+ku qiong:
+  哭穷: 9
+
+ku qiu:
+  酷求: 0
+
+ku qu:
+  库区: 125
+  跨区: 2
+
+ku quan:
+  库券: 8
+
+ku re:
+  酷热: 60
+
+ku ren:
+  圣人: 507
+  苦人: 66
+
+ku rong:
+  库容: 59
+  枯荣: 7
+
+ku rou ji:
+  苦肉计: 18
+
+ku ru:
+  圣女: 107
+  跨入: 85
+
+ku ru ji:
+  苦肉计: 18
+
+ku sai:
+  苦思: 164
+
+ku sai gu xiang:
+  苦思苦想: 0
+
+ku sai ku xiang:
+  苦思苦想: 0
+
+ku sai ming xiang:
+  苦思冥想: 42
+
+ku san:
+  苦参: 1
+
+ku sang:
+  哭丧: 117
+  圣桑: 4
+
+ku sang bang:
+  哭丧棒: 7
+
+ku sang zhao lian:
+  哭丧着脸: 68
+
+ku sang zhe lian:
+  哭丧着脸: 68
+
+ku sang zhuo lian:
+  哭丧着脸: 68
+
+ku sao:
+  枯燥: 327
+
+ku sao fa wei:
+  枯燥乏味: 41
+
+ku sao mo wei:
+  枯燥无味: 32
+
+ku sao wu wei:
+  枯燥无味: 32
+
+ku se:
+  哭泣: 1203
+  苦涩: 328
+  枯涩: 19
+
+ku shang:
+  圣上: 414
+  跨上: 140
+
+ku she:
+  枯叶: 116
+
+ku she e:
+  枯叶蛾: 0
+
+ku she qun dao:
+  库叶群岛: 0
+
+ku she yi:
+  枯叶蛾: 0
+
+ku shen:
+  苦参: 1
+
+ku sheng:
+  哭声: 577
+  跨省: 10
+
+ku shi:
+  酷似: 145
+  苦汁: 4
+
+ku shi ji:
+  跨世纪: 100
+
+ku shi lian:
+  苦石莲: 0
+
+ku shi xi bao:
+  枯氏细胞: 0
+
+ku shi xi pao:
+  枯氏细胞: 0
+
+ku shou:
+  枯瘦: 36
+  圣手: 30
+
+ku shu:
+  枯树: 62
+  酷暑: 40
+  苦树: 3
+
+ku shu kai hua:
+  枯树开花: 0
+
+ku shu sheng guo:
+  枯树生活: 0
+
+ku shu sheng hua:
+  枯树生华: 0
+
+ku shu sheng huo:
+  枯树生活: 0
+
+ku shui:
+  苦水: 54
+  圣水: 43
+  枯水: 27
+
+ku shui ji:
+  枯水期: 6
+
+ku shui qi:
+  枯水期: 6
+
+ku si:
+  苦思: 164
+  酷似: 145
+  枯死: 58
+
+ku si gu xiang:
+  苦思苦想: 0
+
+ku si ku xiang:
+  苦思苦想: 0
+
+ku si ming xiang:
+  苦思冥想: 42
+
+ku su:
+  哭诉: 117
+
+ku suo:
+  圣所: 7
+
+ku tai:
+  跨台: 2
+
+ku tai chou shen:
+  苦大仇深: 23
+
+ku tai liang yao:
+  苦大良药: 0
+
+ku tai liang yue:
+  苦大良药: 0
+
+ku tai qiu shen:
+  苦大仇深: 23
+
+ku tan:
+  圣坛: 38
+  苦胆: 11
+
+ku tang:
+  圣堂: 12
+
+ku teng:
+  枯藤: 14
+
+ku ti:
+  哭啼: 115
+
+ku tian han de:
+  哭天喊地: 4
+
+ku tian han di:
+  哭天喊地: 4
+
+ku tian hao de:
+  哭天嚎地: 0
+
+ku tian hao di:
+  哭天嚎地: 0
+
+ku tian ma lei:
+  哭天抹泪: 4
+
+ku tian mo lei:
+  哭天抹泪: 4
+
+ku tong:
+  苦痛: 248
+  裤筒: 8
+
+ku tou:
+  苦头: 152
+
+ku tu:
+  圣徒: 115
+
+ku tu juan fen:
+  圣徒身分: 0
+
+ku tu shen fen:
+  圣徒身分: 0
+
+ku tu yuan fen:
+  圣徒身分: 0
+
+ku tui:
+  裤腿: 77
+
+ku wa si:
+  库瓦斯: 0
+
+ku wang:
+  酷网: 0
+
+ku wei:
+  枯萎: 239
+  苦味: 79
+  苦维: 2
+
+ku wei su:
+  苦味素: 0
+
+ku wei suan:
+  苦味酸: 0
+
+ku wo:
+  苦果: 39
+
+ku wu:
+  圣母: 327
+
+ku wu rong:
+  圣母颂: 6
+
+ku wu song:
+  圣母颂: 6
+
+ku xi men:
+  圣西门: 9
+
+ku xia:
+  酷夏: 8
+  苦夏: 1
+
+ku xian:
+  圣贤: 166
+  跨省: 10
+  裤线: 6
+
+ku xian qiao:
+  跨线桥: 3
+
+ku xiang:
+  圣像: 52
+  跨洋: 1
+
+ku xiang diao su:
+  圣像雕塑: 0
+
+ku xiao:
+  苦笑: 830
+  酷肖: 10
+
+ku xiao bu de:
+  哭笑不得: 149
+
+ku xiao bu dei:
+  哭笑不得: 149
+
+ku xiao fou de:
+  哭笑不得: 149
+
+ku xiao fou dei:
+  哭笑不得: 149
+
+ku xie:
+  枯叶: 116
+  苦汁: 4
+
+ku xie e:
+  枯叶蛾: 0
+
+ku xie qun dao:
+  库叶群岛: 0
+
+ku xie yi:
+  枯叶蛾: 0
+
+ku xin:
+  苦心: 302
+
+ku xin gu yi:
+  苦心孤诣: 23
+
+ku xin jiao sai:
+  苦心焦思: 2
+
+ku xin jiao si:
+  苦心焦思: 2
+
+ku xin jing ying:
+  苦心经营: 41
+
+ku xin qiao sai:
+  苦心焦思: 2
+
+ku xin qiao si:
+  苦心焦思: 2
+
+ku xing:
+  酷刑: 127
+  苦行: 92
+  苦刑: 19
+  跨省: 10
+
+ku xing ren:
+  苦杏仁: 4
+
+ku xing seng:
+  苦行僧: 25
+
+ku xing ye:
+  跨行业: 2
+
+ku xiong:
+  圣雄: 11
+
+ku xiu:
+  苦修: 94
+  枯朽: 9
+
+ku xu:
+  苦于: 78
+
+ku xue:
+  苦学: 47
+
+ku xue ke:
+  跨学科: 9
+
+ku yan:
+  圣言: 16
+
+ku yang:
+  跨洋: 1
+
+ku yao:
+  裤腰: 64
+  苦乐: 44
+  苦药: 7
+
+ku yao bu jun:
+  苦乐不均: 2
+
+ku yao bu yun:
+  苦乐不均: 2
+
+ku yao fou jun:
+  苦乐不均: 2
+
+ku yao fou yun:
+  苦乐不均: 2
+
+ku ye:
+  枯叶: 116
+
+ku ye e:
+  枯叶蛾: 0
+
+ku ye qun dao:
+  库叶群岛: 0
+
+ku ye yi:
+  枯叶蛾: 0
+
+ku yi:
+  苦役: 101
+  跨台: 2
+
+ku yin:
+  圣言: 16
+
+ku yin su:
+  跨音速: 2
+
+ku ying:
+  圣婴: 31
+
+ku yu:
+  苦于: 78
+
+ku yu hao che:
+  枯鱼涸辙: 0
+
+ku yu hao zhe:
+  枯鱼涸辙: 0
+
+ku yu he che:
+  枯鱼涸辙: 0
+
+ku yu he zhe:
+  枯鱼涸辙: 0
+
+ku yu qi feng:
+  苦雨凄风: 0
+
+ku yu xian suo:
+  枯鱼衔索: 0
+
+ku yu zhi si:
+  枯鱼之肆: 2
+
+ku yu zhi ti:
+  枯鱼之肆: 2
+
+ku yue:
+  跨越: 216
+  苦乐: 44
+  苦药: 7
+
+ku yue bu jun:
+  苦乐不均: 2
+
+ku yue bu yun:
+  苦乐不均: 2
+
+ku yue fou jun:
+  苦乐不均: 2
+
+ku yue fou yun:
+  苦乐不均: 2
+
+ku yue guo jie:
+  跨越国界: 1
+
+ku yue han:
+  圣约翰: 61
+
+ku yue se:
+  圣约瑟: 14
+
+ku zai:
+  酷仔: 0
+
+ku zang:
+  库藏: 7
+
+ku zao:
+  枯燥: 327
+  枯草: 89
+
+ku zao fa wei:
+  枯燥乏味: 41
+
+ku zao gan jun:
+  枯草杆菌: 0
+
+ku zao mo wei:
+  枯燥无味: 32
+
+ku zao wu wei:
+  枯燥无味: 32
+
+ku zhai:
+  窟宅: 0
+
+ku zhan:
+  圣战: 114
+  苦战: 60
+  酷站: 0
+
+ku zhan shou zhuo:
+  圣战手镯: 0
+
+ku zhao:
+  挎着: 96
+
+ku zhe:
+  圣者: 109
+  挎着: 96
+  圣哲: 25
+
+ku zheng:
+  酷政: 0
+
+ku zheng cha:
+  苦丁茶: 3
+
+ku zhi:
+  圣旨: 220
+  苦汁: 4
+
+ku zhi bai she:
+  枯枝败叶: 11
+
+ku zhi bai xie:
+  枯枝败叶: 11
+
+ku zhi bai ye:
+  枯枝败叶: 11
+
+ku zhi xi bao:
+  枯氏细胞: 0
+
+ku zhi xi pao:
+  枯氏细胞: 0
+
+ku zhong:
+  苦衷: 106
+
+ku zhong tai hou:
+  苦衷太后: 0
+
+ku zhong zuo le:
+  苦中作乐: 47
+
+ku zhong zuo liao:
+  苦中作乐: 47
+
+ku zhong zuo luo:
+  苦中作乐: 47
+
+ku zhong zuo yao:
+  苦中作乐: 47
+
+ku zhong zuo yue:
+  苦中作乐: 47
+
+ku zhou lian jun:
+  跨州连郡: 0
+
+ku zhu:
+  圣者: 109
+  苦主: 20
+  苦竹: 20
+  枯株: 0
+
+ku zhu she:
+  苦竹叶: 0
+
+ku zhu xie:
+  苦竹叶: 0
+
+ku zhu ye:
+  苦竹叶: 0
+
+ku zhuo:
+  挎着: 96
+
+ku zi:
+  裤子: 1057
+  酷仔: 0
+
+ku zi bei dai:
+  裤子背带: 0
+
+ku zuo:
+  枯坐: 76
+
+kua:
+  跨: 63800000
+  夸: 11800000
+  垮: 11500000
+
+kua bao:
+  挎包: 106
+
+kua ben:
+  夸本: 1
+
+kua bian zhi tu:
+  夸辩之徒: 0
+
+kua bu:
+  跨步: 33
+
+kua bu men:
+  跨部门: 4
+
+kua cheng:
+  挎枪: 1
+
+kua chu:
+  跨出: 159
+
+kua da:
+  夸大: 261
+
+kua da ji ci:
+  夸大其词: 14
+
+kua da qi ci:
+  夸大其词: 14
+
+kua dai:
+  夸大: 261
+
+kua dai ji ci:
+  夸大其词: 14
+
+kua dai qi ci:
+  夸大其词: 14
+
+kua dan:
+  夸诞: 0
+
+kua de ou:
+  跨地区: 4
+
+kua de qu:
+  跨地区: 4
+
+kua di ou:
+  跨地区: 4
+
+kua di qu:
+  跨地区: 4
+
+kua diao:
+  垮掉: 81
+
+kua dou:
+  跨斗: 0
+
+kua du:
+  跨度: 36
+
+kua duo:
+  跨度: 36
+
+kua duo dou ma:
+  夸多斗靡: 0
+
+kua duo dou mei:
+  夸多斗靡: 0
+
+kua duo dou mi:
+  夸多斗靡: 0
+
+kua duo dou mo:
+  夸多斗靡: 0
+
+kua feng cheng luan:
+  跨凤乘鸾: 0
+
+kua feng sheng luan:
+  跨凤乘鸾: 0
+
+kua fu di mi:
+  夸父逐日: 2
+
+kua fu di ri:
+  夸父逐日: 2
+
+kua fu tun mi:
+  夸父逐日: 2
+
+kua fu tun ri:
+  夸父逐日: 2
+
+kua fu zhou mi:
+  夸父逐日: 2
+
+kua fu zhou ri:
+  夸父逐日: 2
+
+kua fu zhu mi:
+  夸父逐日: 2
+
+kua fu zhu ri:
+  夸父逐日: 2
+
+kua gu:
+  胯骨: 12
+
+kua guo:
+  跨过: 241
+  跨国: 194
+
+kua guo gong si:
+  跨国公司: 99
+
+kua guo qi ye:
+  跨国企业: 12
+
+kua hai:
+  跨海: 17
+
+kua hai kou:
+  夸海口: 3
+
+kua hang ye:
+  跨行业: 2
+
+kua heng ye:
+  跨行业: 2
+
+kua huo:
+  跨越: 216
+
+kua huo guo jie:
+  跨越国界: 1
+
+kua ji:
+  跨骑: 1
+
+kua jiang:
+  夸奖: 251
+
+kua jin:
+  跨进: 239
+
+kua ke:
+  夸克: 235
+
+kua kou:
+  夸口: 46
+
+kua kua er tan:
+  夸夸而谈: 0
+
+kua kua ji tan:
+  夸夸其谈: 36
+
+kua kua neng tan:
+  夸夸而谈: 0
+
+kua kua qi tan:
+  夸夸其谈: 36
+
+kua lan:
+  跨栏: 3
+
+kua le:
+  跨了: 64
+
+kua li:
+  胯里: 0
+
+kua lian:
+  跨栏: 3
+
+kua liao:
+  跨了: 64
+
+kua ma:
+  跨马: 6
+
+kua mo de:
+  跨膜的: 0
+
+kua mo di:
+  跨膜的: 0
+
+kua nian du:
+  跨年度: 1
+
+kua nian duo:
+  跨年度: 1
+
+kua ou:
+  跨区: 2
+
+kua pian zhi tu:
+  夸辩之徒: 0
+
+kua pou men:
+  跨部门: 4
+
+kua qi:
+  夸示: 3
+  跨骑: 1
+
+kua qiang:
+  挎枪: 1
+
+kua qu:
+  跨区: 2
+
+kua ru:
+  跨入: 85
+
+kua shang:
+  跨上: 140
+
+kua sheng:
+  跨省: 10
+
+kua shi:
+  夸饰: 5
+  夸示: 3
+
+kua shi ji:
+  跨世纪: 100
+
+kua tai:
+  夸大: 261
+  垮台: 117
+  跨台: 2
+
+kua tai ji ci:
+  夸大其词: 14
+
+kua tai qi ci:
+  夸大其词: 14
+
+kua te:
+  夸特: 2
+
+kua tuo:
+  夸脱: 9
+
+kua xia:
+  胯下: 50
+
+kua xian:
+  跨省: 10
+
+kua xian qiao:
+  跨线桥: 3
+
+kua xiang:
+  跨洋: 1
+
+kua xing:
+  跨省: 10
+
+kua xing ye:
+  跨行业: 2
+
+kua xue ke:
+  跨学科: 9
+
+kua yang:
+  跨洋: 1
+
+kua yao:
+  夸耀: 103
+
+kua yi:
+  垮台: 117
+  跨台: 2
+
+kua yin su:
+  跨音速: 2
+
+kua yue:
+  跨越: 216
+
+kua yue guo jie:
+  跨越国界: 1
+
+kua zan:
+  夸赞: 70
+
+kua zhang:
+  夸张: 747
+
+kua zhang la dao:
+  夸张拉倒: 0
+
+kua zhao:
+  挎着: 96
+
+kua zhe:
+  挎着: 96
+
+kua zhi:
+  夸示: 3
+
+kua zhou lian jun:
+  跨州连郡: 0
+
+kua zhuo:
+  挎着: 96
+
+kua zui:
+  夸嘴: 0
+
+kuai:
+  快: 432000000
+  块: 186000000
+  塊: 25100000
+
+kuai an:
+  会阴: 5
+  筷盒: 0
+  魁岸: 0
+
+kuai ba:
+  会把: 1880
+
+kuai ban:
+  会办: 92
+  快板: 16
+  快班: 5
+
+kuai ban er:
+  快板儿: 0
+
+kuai bao:
+  快报: 90
+
+kuai bei:
+  会被: 2219
+
+kuai bei ke:
+  魁北克: 88
+
+kuai bi:
+  会被: 2219
+  会费: 38
+
+kuai biao:
+  会标: 16
+
+kuai bo:
+  快跑: 130
+
+kuai bu:
+  快步: 392
+
+kuai bu gui:
+  会不会: 1739
+
+kuai bu hui:
+  会不会: 1739
+
+kuai bu kuai:
+  会不会: 1739
+
+kuai bu liu xing:
+  快步流星: 0
+
+kuai can:
+  快餐: 155
+  会餐: 30
+
+kuai can dian:
+  快餐店: 54
+
+kuai can mian:
+  快餐面: 10
+
+kuai cao:
+  会操: 11
+
+kuai chang:
+  会长: 500
+  会场: 460
+  会昌: 8
+
+kuai chao:
+  会剿: 3
+
+kuai che:
+  快车: 95
+  快撤: 21
+
+kuai che dao:
+  快车道: 10
+
+kuai chuo:
+  快踱: 0
+
+kuai dai:
+  快递: 21
+
+kuai dang:
+  会当: 177
+  快当: 10
+
+kuai dao:
+  快到: 550
+  快刀: 44
+
+kuai dao men:
+  会道门: 12
+
+kuai de:
+  快的: 2162
+  快得: 164
+  会地: 144
+
+kuai de duo:
+  快得多: 45
+
+kuai dei:
+  快得: 164
+
+kuai dei duo:
+  快得多: 45
+
+kuai di:
+  快的: 2162
+  会地: 144
+  快递: 21
+
+kuai di bu:
+  会逐步: 21
+
+kuai dian:
+  快点: 641
+
+kuai dong:
+  会东: 16
+
+kuai dong xian:
+  会东县: 0
+
+kuai dong xuan:
+  会东县: 0
+
+kuai dui:
+  快追: 21
+
+kuai duo:
+  快多: 51
+  会泽: 1
+  快踱: 0
+
+kuai duo xian:
+  会泽县: 0
+
+kuai duo xuan:
+  会泽县: 0
+
+kuai er:
+  会儿: 7245
+  块儿: 825
+
+kuai fan chuan:
+  快帆船: 0
+
+kuai fan yi:
+  快翻译: 0
+
+kuai fei:
+  会费: 38
+
+kuai feng:
+  会风: 107
+
+kuai fou gui:
+  会不会: 1739
+
+kuai fou hui:
+  会不会: 1739
+
+kuai fou kuai:
+  会不会: 1739
+
+kuai gan:
+  快感: 552
+  快干: 25
+
+kuai gao:
+  快搞: 13
+
+kuai ge:
+  会合: 207
+  会歌: 7
+
+kuai gei:
+  会给: 1131
+
+kuai gen:
+  块根: 11
+
+kuai gong:
+  快攻: 7
+
+kuai guan:
+  会馆: 125
+
+kuai gui:
+  会会: 343
+  会规: 52
+  块规: 2
+
+kuai gun:
+  快滚: 53
+
+kuai guo:
+  快活: 898
+  快过: 138
+
+kuai guo de:
+  快活的: 159
+  快活地: 104
+
+kuai guo di:
+  快活的: 159
+  快活地: 104
+
+kuai hai:
+  会海: 8
+
+kuai han:
+  快干: 25
+
+kuai he:
+  会合: 207
+  筷盒: 0
+
+kuai hou:
+  会后: 447
+
+kuai hua:
+  会话: 76
+
+kuai hui:
+  会会: 343
+  会徽: 5
+
+kuai huo:
+  快活: 898
+  魁祸: 52
+
+kuai huo de:
+  快活的: 159
+  快活地: 104
+
+kuai huo di:
+  快活的: 159
+  快活地: 104
+
+kuai ji:
+  会给: 1131
+  会计: 639
+  会期: 90
+  会集: 36
+
+kuai ji bao biao:
+  会计报表: 1
+
+kuai ji bo ce:
+  会计簿册: 0
+
+kuai ji bu ce:
+  会计簿册: 0
+
+kuai ji fen lu:
+  会计分录: 0
+
+kuai ji fen lv:
+  会计分录: 0
+
+kuai ji gong zuo:
+  会计工作: 3
+
+kuai ji he suan:
+  会计核算: 0
+
+kuai ji hu suan:
+  会计核算: 0
+
+kuai ji ping zheng:
+  会计凭证: 1
+
+kuai ji ren yuan:
+  会计人员: 1
+
+kuai ji ren yun:
+  会计人员: 1
+
+kuai ji shi:
+  会计师: 165
+  会计室: 5
+
+kuai ji tong ji:
+  会计统计: 0
+
+kuai ji xue:
+  会计学: 3
+
+kuai ji ye wu:
+  会计业务: 3
+
+kuai ji yuan:
+  会计员: 1
+
+kuai ji yun:
+  会计员: 1
+
+kuai ji zhang:
+  会计账: 1
+
+kuai ji zheng:
+  会计证: 0
+
+kuai ji zhi du:
+  会计制度: 6
+
+kuai ji zhi duo:
+  会计制度: 6
+
+kuai ji zi ge:
+  会计资格: 0
+
+kuai jian:
+  块钱: 1476
+  会见: 901
+  快件: 26
+
+kuai jian zhe:
+  会见者: 0
+
+kuai jian zhu:
+  会见者: 0
+
+kuai jiao:
+  会剿: 3
+
+kuai jie:
+  快捷: 98
+
+kuai jie fang shi:
+  快捷方式: 8
+
+kuai jie feng shi:
+  快捷方式: 8
+
+kuai jie jian:
+  快捷键: 18
+
+kuai jie pang shi:
+  快捷方式: 8
+
+kuai jie wang shi:
+  快捷方式: 8
+
+kuai jing:
+  块茎: 3
+
+kuai jing bo nie:
+  快镜拍摄: 0
+
+kuai jing bo she:
+  快镜拍摄: 0
+
+kuai jing pai nie:
+  快镜拍摄: 0
+
+kuai jing pai she:
+  快镜拍摄: 0
+
+kuai jing po nie:
+  快镜拍摄: 0
+
+kuai jing po she:
+  快镜拍摄: 0
+
+kuai jing zuo wu:
+  块茎作物: 0
+
+kuai ju:
+  快车: 95
+  会聚: 53
+
+kuai ju dao:
+  快车道: 10
+
+kuai ju shu jing:
+  会聚透镜: 3
+
+kuai ju tou jing:
+  会聚透镜: 3
+
+kuai jun:
+  块菌: 55
+
+kuai kan:
+  会刊: 14
+
+kuai kao:
+  会考: 204
+
+kuai ke:
+  会客: 121
+
+kuai kuai:
+  快快: 598
+  会会: 343
+  块块: 156
+
+kuai kuai guo guo:
+  快快活活: 23
+
+kuai kuai guo huo:
+  快快活活: 23
+
+kuai kuai huo guo:
+  快快活活: 23
+
+kuai kuai huo huo:
+  快快活活: 23
+
+kuai kuai le le:
+  快快乐乐: 30
+
+kuai kuai le liao:
+  快快乐乐: 30
+
+kuai kuai le luo:
+  快快乐乐: 30
+
+kuai kuai le yao:
+  快快乐乐: 30
+
+kuai kuai le yue:
+  快快乐乐: 30
+
+kuai kuai liao le:
+  快快乐乐: 30
+
+kuai kuai liao liao:
+  快快乐乐: 30
+
+kuai kuai liao luo:
+  快快乐乐: 30
+
+kuai kuai liao yao:
+  快快乐乐: 30
+
+kuai kuai liao yue:
+  快快乐乐: 30
+
+kuai kuai luo le:
+  快快乐乐: 30
+
+kuai kuai luo liao:
+  快快乐乐: 30
+
+kuai kuai luo luo:
+  快快乐乐: 30
+
+kuai kuai luo yao:
+  快快乐乐: 30
+
+kuai kuai luo yue:
+  快快乐乐: 30
+
+kuai kuai yao le:
+  快快乐乐: 30
+
+kuai kuai yao liao:
+  快快乐乐: 30
+
+kuai kuai yao luo:
+  快快乐乐: 30
+
+kuai kuai yao yao:
+  快快乐乐: 30
+
+kuai kuai yao yue:
+  快快乐乐: 30
+
+kuai kuai yue le:
+  快快乐乐: 30
+
+kuai kuai yue liao:
+  快快乐乐: 30
+
+kuai kuai yue luo:
+  快快乐乐: 30
+
+kuai kuai yue yao:
+  快快乐乐: 30
+
+kuai kuai yue yue:
+  快快乐乐: 30
+
+kuai lai:
+  会来: 1089
+  快来: 356
+
+kuai le:
+  快乐: 5443
+  快了: 595
+
+kuai le de:
+  快乐地: 161
+
+kuai le di:
+  快乐地: 161
+
+kuai lei:
+  块垒: 16
+
+kuai li:
+  会理: 189
+  脍鲤: 0
+
+kuai li xian:
+  会理县: 0
+
+kuai li xuan:
+  会理县: 0
+
+kuai liao:
+  快乐: 5443
+  快了: 595
+
+kuai liao de:
+  快乐地: 161
+
+kuai liao di:
+  快乐地: 161
+
+kuai luo:
+  快乐: 5443
+
+kuai luo de:
+  快乐地: 161
+
+kuai luo di:
+  快乐地: 161
+
+kuai lv:
+  块垒: 16
+
+kuai ma:
+  快马: 114
+
+kuai ma jia bian:
+  快马加鞭: 15
+
+kuai ma yi bian:
+  快马一鞭: 3
+
+kuai man:
+  快慢: 23
+
+kuai mei:
+  块煤: 9
+
+kuai men:
+  快门: 61
+
+kuai men er:
+  快门儿: 0
+
+kuai mian:
+  会面: 427
+
+kuai pao:
+  快跑: 130
+
+kuai pi:
+  会被: 2219
+
+kuai qi:
+  会期: 90
+  会旗: 0
+
+kuai qian:
+  块钱: 1476
+  会前: 142
+  会签: 11
+
+kuai qie:
+  快捷: 98
+
+kuai qie fang shi:
+  快捷方式: 8
+
+kuai qie feng shi:
+  快捷方式: 8
+
+kuai qie jian:
+  快捷键: 18
+
+kuai qie pang shi:
+  快捷方式: 8
+
+kuai qie wang shi:
+  快捷方式: 8
+
+kuai qu:
+  快去: 441
+
+kuai ran yi juan:
+  块然一身: 0
+
+kuai ran yi shen:
+  块然一身: 0
+
+kuai ran yi yuan:
+  块然一身: 0
+
+kuai ren:
+  快人: 78
+
+kuai ren kuai shi:
+  快人快事: 2
+
+kuai ren kuai yu:
+  快人快语: 12
+
+kuai ren yi yan:
+  快人一言: 0
+
+kuai ren yi yin:
+  快人一言: 0
+
+kuai shang:
+  会上: 3059
+  会商: 74
+
+kuai shang gui xia:
+  会上会下: 2
+
+kuai shang hui xia:
+  会上会下: 2
+
+kuai shang kuai xia:
+  会上会下: 2
+
+kuai she:
+  会社: 29
+
+kuai shen:
+  会审: 126
+  快信: 31
+
+kuai shen kuai ji:
+  快审快结: 0
+
+kuai shen kuai jie:
+  快审快结: 0
+
+kuai shi:
+  会使: 1269
+  会试: 90
+  会师: 72
+  快事: 53
+  会泽: 1
+
+kuai shi xian:
+  会泽县: 0
+
+kuai shi xuan:
+  会泽县: 0
+
+kuai shou:
+  快手: 19
+  魁首: 7
+
+kuai shu:
+  快书: 4
+
+kuai shui:
+  会说: 1781
+
+kuai shuo:
+  会说: 1781
+
+kuai su:
+  快速: 1248
+
+kuai su fan ying:
+  快速反应: 52
+
+kuai su ji dong:
+  快速机动: 5
+
+kuai su xing:
+  快速性: 0
+
+kuai su zeng chang:
+  快速增长: 33
+
+kuai su zeng zhang:
+  快速增长: 33
+
+kuai su zhuan chi:
+  快速转移: 0
+
+kuai su zhuan yi:
+  快速转移: 0
+
+kuai sun:
+  快餐: 155
+  会餐: 30
+
+kuai sun dian:
+  快餐店: 54
+
+kuai sun mian:
+  快餐面: 10
+
+kuai suo:
+  会所: 158
+
+kuai tan:
+  会谈: 819
+
+kuai tan ji yao:
+  会谈纪要: 5
+  会谈记要: 0
+
+kuai tang:
+  会堂: 220
+
+kuai ting:
+  快艇: 65
+
+kuai tong:
+  会同: 469
+  会通: 407
+
+kuai tong xian:
+  会同县: 1
+
+kuai tong xuan:
+  会同县: 1
+
+kuai tou:
+  块头: 87
+
+kuai tui:
+  快追: 21
+
+kuai tun bu:
+  会逐步: 21
+
+kuai tuo:
+  会说: 1781
+
+kuai wan:
+  会玩: 91
+
+kuai wei:
+  快慰: 75
+  魁伟: 36
+
+kuai wu:
+  会晤: 530
+  魁梧: 142
+  会务: 8
+
+kuai wu ji wei:
+  魁梧奇伟: 2
+
+kuai wu qi wei:
+  魁梧奇伟: 2
+
+kuai xia:
+  会下: 271
+
+kuai xian:
+  会见: 901
+
+kuai xian zhe:
+  会见者: 0
+
+kuai xian zhu:
+  会见者: 0
+
+kuai xiang:
+  快像: 4
+
+kuai xin:
+  会心: 326
+  快信: 31
+
+kuai xing:
+  魁星: 43
+
+kuai xing die dou:
+  魁星踢斗: 0
+
+kuai xing ti dou:
+  魁星踢斗: 0
+
+kuai xu:
+  快于: 10
+
+kuai xun:
+  快讯: 160
+  快迅: 0
+
+kuai ya:
+  快呀: 47
+
+kuai yan:
+  会演: 76
+
+kuai yang:
+  会阳: 2
+
+kuai yao:
+  快乐: 5443
+  快要: 830
+
+kuai yao de:
+  快乐地: 161
+
+kuai yao di:
+  快乐地: 161
+
+kuai yi:
+  会议: 7510
+  会意: 213
+  快意: 170
+  快译: 3
+  会泽: 1
+
+kuai yi dang qian:
+  快意当前: 0
+
+kuai yi ji jian:
+  会议期间: 93
+
+kuai yi ji yao:
+  会议纪要: 28
+  会议记要: 0
+
+kuai yi jing shen:
+  会议精神: 22
+
+kuai yi ju:
+  会议局: 0
+
+kuai yi jue ding:
+  会议决定: 77
+
+kuai yi lu:
+  会议录: 3
+
+kuai yi lv:
+  会议录: 3
+
+kuai yi nei rong:
+  会议内容: 5
+
+kuai yi qi jian:
+  会议期间: 93
+
+kuai yi qing shen:
+  会议精神: 22
+
+kuai yi ren sheng:
+  快意人生: 3
+
+kuai yi ren wei:
+  会议认为: 32
+
+kuai yi shi:
+  会议室: 288
+
+kuai yi ting:
+  会议厅: 51
+
+kuai yi tong:
+  快译通: 2
+
+kuai yi xian:
+  会泽县: 0
+
+kuai yi xuan:
+  会泽县: 0
+
+kuai yi zhong xin:
+  会议中心: 33
+
+kuai yi zhu di:
+  会议主题: 8
+
+kuai yi zhu ti:
+  会议主题: 8
+
+kuai yi zi:
+  会意字: 0
+
+kuai yi zi liao:
+  会议资料: 0
+
+kuai yin:
+  会阴: 5
+
+kuai yong:
+  会用: 714
+
+kuai you:
+  会有: 7688
+  会友: 15
+
+kuai yu:
+  魁梧: 142
+  快语: 21
+  快于: 10
+  快鱼: 0
+
+kuai yu ji wei:
+  魁梧奇伟: 2
+
+kuai yu qi wei:
+  魁梧奇伟: 2
+
+kuai yuan:
+  会员: 487
+  会元: 71
+
+kuai yuan guo:
+  会员国: 27
+
+kuai yuan hao:
+  会员号: 0
+
+kuai yue:
+  快乐: 5443
+  会说: 1781
+
+kuai yue de:
+  快乐地: 161
+
+kuai yue di:
+  快乐地: 161
+
+kuai yun:
+  会员: 487
+
+kuai yun guo:
+  会员国: 27
+
+kuai yun hao:
+  会员号: 0
+
+kuai zai:
+  会在: 3451
+
+kuai ze:
+  会泽: 1
+
+kuai ze xian:
+  会泽县: 0
+
+kuai ze xuan:
+  会泽县: 0
+
+kuai zhan:
+  会战: 78
+  会展: 61
+
+kuai zhang:
+  会长: 500
+  会账: 2
+  会帐: 1
+
+kuai zhao:
+  快照: 22
+
+kuai zhen:
+  会诊: 34
+
+kuai zhi:
+  会址: 23
+
+kuai zhi ren kou:
+  脍炙人口: 31
+
+kuai zhong zi:
+  快中子: 5
+
+kuai zhou bu:
+  会逐步: 21
+
+kuai zhu bu:
+  会逐步: 21
+
+kuai zhuang:
+  块状: 13
+
+kuai zhui:
+  快追: 21
+
+kuai zi:
+  筷子: 639
+  会子: 327
+
+kuai zong:
+  会宗: 4
+
+kuai zou:
+  快走: 358
+
+kuai zu fen:
+  快组分: 0
+
+kuai zui:
+  快嘴: 16
+
+kuai zui kuai gua:
+  快嘴快舌: 6
+
+kuai zui kuai she:
+  快嘴快舌: 6
+
+kuai zui li gua:
+  快嘴利舌: 1
+
+kuai zui li she:
+  快嘴利舌: 1
+
+kuai zuo:
+  会做: 763
+
+kuan:
+  款: 412000000
+  宽: 192000000
+  寬: 23400000
+
+kuan an:
+  宽广: 172
+
+kuan bian:
+  宽边: 33
+
+kuan bian cao mao:
+  宽边草帽: 2
+
+kuan bian zao mao:
+  宽边草帽: 2
+
+kuan bin:
+  宽频: 5
+
+kuan bu:
+  款步: 18
+  髋部: 5
+
+kuan ce:
+  宽赦: 4
+
+kuan chang:
+  宽敞: 262
+  宽畅: 8
+
+kuan chao:
+  宽绰: 21
+
+kuan cheng:
+  宽城: 0
+
+kuan cheng xian:
+  宽城县: 0
+
+kuan cheng xuan:
+  宽城县: 0
+
+kuan chuo:
+  宽绰: 21
+
+kuan da:
+  宽大: 482
+
+kuan da chu li:
+  宽大处理: 22
+
+kuan da de:
+  宽大地: 1
+
+kuan da di:
+  宽大地: 1
+
+kuan da wei huai:
+  宽大为怀: 12
+
+kuan da ze yong:
+  宽打窄用: 0
+
+kuan da zhai yong:
+  宽打窄用: 0
+
+kuan da zheng ce:
+  宽大政策: 2
+
+kuan dai:
+  宽大: 482
+  款待: 148
+  宽带: 16
+  宽待: 5
+  宽贷: 4
+
+kuan dai chu li:
+  宽大处理: 22
+
+kuan dai cu ju:
+  宽带数据: 0
+
+kuan dai de:
+  宽大地: 1
+
+kuan dai di:
+  宽大地: 1
+
+kuan dai shu ju:
+  宽带数据: 0
+
+kuan dai shuo ju:
+  宽带数据: 0
+
+kuan dai wang:
+  宽带网: 1
+
+kuan dai wei huai:
+  宽大为怀: 12
+
+kuan dai zheng ce:
+  宽大政策: 2
+
+kuan dai zi yuan:
+  宽带资源: 0
+
+kuan dian:
+  宽甸: 3
+
+kuan dian xian:
+  宽甸县: 0
+
+kuan dian xuan:
+  宽甸县: 0
+
+kuan dong:
+  款冬: 0
+
+kuan dong hua:
+  款冬花: 0
+
+kuan du:
+  宽度: 184
+
+kuan duo:
+  宽度: 184
+
+kuan e:
+  款额: 24
+
+kuan fa:
+  宽泛: 17
+
+kuan fan:
+  宽泛: 17
+
+kuan feng:
+  宽泛: 17
+
+kuan fu:
+  宽幅: 10
+
+kuan gu:
+  髋骨: 4
+
+kuan guang:
+  宽广: 172
+
+kuan hang:
+  宽行: 0
+
+kuan he:
+  宽和: 20
+  款洽: 3
+
+kuan heng:
+  宽行: 0
+
+kuan hong:
+  宽宏: 75
+
+kuan hong da du:
+  宽宏大度: 9
+
+kuan hong da duo:
+  宽宏大度: 9
+
+kuan hong da liang:
+  宽宏大量: 43
+
+kuan hong dai du:
+  宽宏大度: 9
+
+kuan hong dai duo:
+  宽宏大度: 9
+
+kuan hong dai liang:
+  宽宏大量: 43
+
+kuan hong hai liang:
+  宽洪海量: 0
+
+kuan hong tai du:
+  宽宏大度: 9
+
+kuan hong tai duo:
+  宽宏大度: 9
+
+kuan hong tai liang:
+  宽宏大量: 43
+
+kuan hou:
+  宽厚: 171
+
+kuan hou de:
+  宽厚的: 60
+
+kuan hou di:
+  宽厚的: 60
+
+kuan huo:
+  宽和: 20
+
+kuan jia:
+  宽假: 1
+
+kuan jie:
+  宽解: 5
+  款姐: 0
+
+kuan ke:
+  款客: 2
+
+kuan kuan:
+  款款: 178
+  宽宽: 80
+
+kuan kuan dong ren:
+  款款动人: 0
+
+kuan kuan er hang:
+  款款而行: 7
+
+kuan kuan er heng:
+  款款而行: 7
+
+kuan kuan er xing:
+  款款而行: 7
+
+kuan kuan neng hang:
+  款款而行: 7
+
+kuan kuan neng heng:
+  款款而行: 7
+
+kuan kuan neng xing:
+  款款而行: 7
+
+kuan kuang:
+  宽旷: 5
+
+kuan kuo:
+  宽阔: 356
+
+kuan lan:
+  颗烂: 1
+
+kuan li:
+  颗粒: 236
+
+kuan li gui cang:
+  颗粒归仓: 2
+
+kuan li kui cang:
+  颗粒归仓: 2
+
+kuan li mo shou:
+  颗粒无收: 8
+
+kuan li si liao:
+  颗粒饲料: 0
+
+kuan li wu shou:
+  颗粒无收: 8
+
+kuan li xi bao:
+  颗粒细胞: 0
+
+kuan li xi pao:
+  颗粒细胞: 0
+
+kuan li zhuang:
+  颗粒状: 5
+
+kuan lian ping zheng:
+  宽廉平正: 0
+
+kuan ling dai:
+  宽领带: 4
+
+kuan liu:
+  款留: 14
+
+kuan meng xiang ji:
+  宽猛相济: 0
+
+kuan pin:
+  宽频: 5
+
+kuan pou:
+  髋部: 5
+
+kuan qi gua wen:
+  款启寡闻: 0
+
+kuan qia:
+  款洽: 3
+
+kuan qu:
+  款曲: 3
+
+kuan rang:
+  宽让: 1
+
+kuan rao:
+  宽饶: 2
+
+kuan ren da du:
+  宽仁大度: 0
+
+kuan ren da duo:
+  宽仁大度: 0
+
+kuan ren dai du:
+  宽仁大度: 0
+
+kuan ren dai duo:
+  宽仁大度: 0
+
+kuan ren tai du:
+  宽仁大度: 0
+
+kuan ren tai duo:
+  宽仁大度: 0
+
+kuan rong:
+  宽容: 700
+
+kuan rong fang song:
+  宽容放纵: 1
+
+kuan rong fang zong:
+  宽容放纵: 1
+
+kuan she:
+  宽赦: 4
+
+kuan sheng:
+  宽甸: 3
+
+kuan sheng xian:
+  宽甸县: 0
+
+kuan sheng xuan:
+  宽甸县: 0
+
+kuan shi:
+  款式: 142
+  款识: 2
+
+kuan shu:
+  棵树: 834
+  宽恕: 165
+  宽舒: 4
+
+kuan song:
+  宽松: 167
+  宽纵: 7
+
+kuan song huan jing:
+  宽松环境: 0
+
+kuan tai:
+  宽大: 482
+
+kuan tai chu li:
+  宽大处理: 22
+
+kuan tai de:
+  宽大地: 1
+
+kuan tai di:
+  宽大地: 1
+
+kuan tai wei huai:
+  宽大为怀: 12
+
+kuan tai zheng ce:
+  宽大政策: 2
+
+kuan te:
+  宽贷: 4
+
+kuan tian:
+  宽甸: 3
+
+kuan tian xian:
+  宽甸县: 0
+
+kuan tian xuan:
+  宽甸县: 0
+
+kuan wang:
+  宽网: 1
+
+kuan wei:
+  宽慰: 145
+
+kuan wen:
+  宽限: 24
+
+kuan wen ji:
+  宽限期: 4
+
+kuan wen qi:
+  宽限期: 4
+
+kuan wu:
+  款物: 10
+
+kuan xia:
+  款洽: 3
+  宽假: 1
+  宽狭: 1
+
+kuan xian:
+  宽限: 24
+
+kuan xian ji:
+  宽限期: 4
+
+kuan xian qi:
+  宽限期: 4
+
+kuan xiang:
+  款项: 76
+
+kuan xie:
+  宽解: 5
+
+kuan xin:
+  款款: 178
+  宽心: 63
+
+kuan xin dong ren:
+  款款动人: 0
+
+kuan xin er hang:
+  款款而行: 7
+
+kuan xin er heng:
+  款款而行: 7
+
+kuan xin er xing:
+  款款而行: 7
+
+kuan xin neng hang:
+  款款而行: 7
+
+kuan xin neng heng:
+  款款而行: 7
+
+kuan xin neng xing:
+  款款而行: 7
+
+kuan xin wan er:
+  宽心丸儿: 0
+
+kuan xing:
+  宽行: 0
+
+kuan xu:
+  宽余: 8
+
+kuan yan:
+  宽广: 172
+  宽延: 0
+
+kuan ye:
+  款爷: 35
+
+kuan yi:
+  宽衣: 37
+
+kuan yi dai ren:
+  宽以待人: 1
+
+kuan yi jie dai:
+  宽衣解带: 16
+
+kuan yi xie dai:
+  宽衣解带: 16
+
+kuan yin mu:
+  宽银幕: 7
+
+kuan ying:
+  宽甸: 3
+
+kuan ying xian:
+  宽甸县: 0
+
+kuan ying xuan:
+  宽甸县: 0
+
+kuan yu:
+  宽裕: 68
+  宽余: 8
+  宽舒: 4
+
+kuan yu wen yan:
+  款语温言: 0
+
+kuan yu wen yin:
+  款语温言: 0
+
+kuan yu yun yan:
+  款语温言: 0
+
+kuan yu yun yin:
+  款语温言: 0
+
+kuan za:
+  宽扎: 0
+
+kuan ze:
+  宽窄: 13
+
+kuan zha:
+  宽扎: 0
+
+kuan zhai:
+  宽窄: 13
+
+kuan zhan:
+  宽展: 10
+
+kuan zhi:
+  款识: 2
+
+kuan zi:
+  款子: 56
+
+kuan zong:
+  宽纵: 7
+
+kuang:
+  狂: 156000000
+  框: 115000000
+  矿: 48300000
+  况: 12500000
+
+kuang an:
+  磺胺: 9
+  矿厂: 0
+
+kuang an sai zuo:
+  磺胺噻唑: 0
+
+kuang ao:
+  狂傲: 43
+
+kuang bao:
+  狂暴: 87
+
+kuang bao de:
+  狂暴地: 12
+
+kuang bao di:
+  狂暴地: 12
+
+kuang ben:
+  狂奔: 230
+  矿体: 1
+
+kuang ben hou du:
+  矿体厚度: 0
+
+kuang ben hou duo:
+  矿体厚度: 0
+
+kuang bi:
+  旷费: 0
+
+kuang bi shi jian:
+  旷费时间: 0
+
+kuang biao:
+  狂飙: 48
+  狂飚: 5
+
+kuang biao lan du:
+  狂嫖滥赌: 2
+
+kuang bo:
+  狂暴: 87
+
+kuang bo de:
+  狂暴地: 12
+
+kuang bo di:
+  狂暴地: 12
+
+kuang cang:
+  矿藏: 30
+
+kuang cao:
+  狂草: 17
+
+kuang ceng:
+  矿层: 0
+
+kuang chan:
+  矿产: 63
+
+kuang chan pin:
+  矿产品: 6
+
+kuang chan zi yuan:
+  矿产资源: 29
+
+kuang chang:
+  矿长: 16
+  矿厂: 0
+
+kuang chao:
+  狂潮: 37
+
+kuang che:
+  矿车: 5
+
+kuang chen:
+  矿尘: 0
+
+kuang chong:
+  矿种: 0
+
+kuang chuang:
+  矿床: 4
+
+kuang chui:
+  狂吹: 7
+
+kuang da:
+  旷达: 13
+
+kuang da bu ji:
+  旷达不羁: 0
+
+kuang da fou ji:
+  旷达不羁: 0
+
+kuang da zhi du:
+  旷大之度: 0
+
+kuang da zhi duo:
+  旷大之度: 0
+
+kuang dai:
+  旷代: 0
+
+kuang dai zhi du:
+  旷大之度: 0
+
+kuang dai zhi duo:
+  旷大之度: 0
+
+kuang dan:
+  矿石: 45
+
+kuang dang:
+  逛荡: 15
+
+kuang deng:
+  矿灯: 32
+
+kuang die:
+  狂跌: 10
+
+kuang dong:
+  矿洞: 6
+
+kuang e:
+  磺胺: 9
+
+kuang e sai zuo:
+  磺胺噻唑: 0
+
+kuang fang:
+  狂放: 50
+  矿房: 0
+
+kuang fang bu ji:
+  狂放不羁: 8
+
+kuang fang fou ji:
+  狂放不羁: 8
+
+kuang fei:
+  狂吠: 52
+  旷废: 1
+  旷费: 0
+
+kuang fei shi jian:
+  旷费时间: 0
+
+kuang fei xue ye:
+  旷废学业: 0
+
+kuang fen an:
+  矿粉厂: 0
+
+kuang fen chang:
+  矿粉厂: 0
+
+kuang fen han:
+  矿粉厂: 0
+
+kuang feng:
+  狂风: 342
+
+kuang feng bao yu:
+  狂风暴雨: 54
+
+kuang feng bo yu:
+  狂风暴雨: 54
+
+kuang feng e lang:
+  狂风恶浪: 0
+
+kuang feng lang die:
+  狂蜂浪蝶: 1
+
+kuang feng lang tie:
+  狂蜂浪蝶: 1
+
+kuang feng nu hao:
+  狂风怒号: 2
+
+kuang feng pu yu:
+  狂风暴雨: 54
+
+kuang feng wu lang:
+  狂风恶浪: 0
+
+kuang feng zhou yu:
+  狂风骤雨: 5
+
+kuang feng zou yu:
+  狂风骤雨: 5
+
+kuang fu:
+  匡扶: 5
+  匡复: 4
+
+kuang fu yuan nv:
+  旷夫怨女: 0
+
+kuang fu yuan ru:
+  旷夫怨女: 0
+
+kuang ge:
+  狂歌: 27
+
+kuang ge zui wu:
+  狂歌醉舞: 0
+
+kuang gong:
+  矿工: 373
+  旷工: 10
+
+kuang gong yan:
+  匡红艳: 0
+
+kuang gong yuan:
+  逛公园: 14
+
+kuang gu:
+  旷古: 11
+
+kuang gu ji wen:
+  旷古奇闻: 1
+
+kuang gu jue lun:
+  旷古绝伦: 0
+
+kuang gu qi wen:
+  旷古奇闻: 1
+
+kuang gu wei wen:
+  旷古未闻: 2
+
+kuang guang:
+  逛逛: 164
+
+kuang han:
+  狂喊: 39
+  矿厂: 0
+
+kuang hong lan zha:
+  狂轰滥炸: 53
+
+kuang hong yan:
+  匡红艳: 0
+
+kuang hou:
+  况后: 45
+  狂吼: 30
+
+kuang hu:
+  狂呼: 48
+
+kuang hua:
+  狂花: 1
+  磺化: 0
+
+kuang huan:
+  狂欢: 271
+
+kuang huan jie:
+  狂欢节: 38
+
+kuang huan qing chu:
+  狂欢庆祝: 3
+
+kuang huan qing zhou:
+  狂欢庆祝: 3
+
+kuang huan qing zhu:
+  狂欢庆祝: 3
+
+kuang huan zuo le:
+  狂欢作乐: 4
+
+kuang huan zuo liao:
+  狂欢作乐: 4
+
+kuang huan zuo luo:
+  狂欢作乐: 4
+
+kuang huan zuo yao:
+  狂欢作乐: 4
+
+kuang huan zuo yue:
+  狂欢作乐: 4
+
+kuang ji:
+  匡计: 0
+
+kuang jia:
+  框架: 420
+
+kuang jiang:
+  矿浆: 0
+
+kuang jiao:
+  狂叫: 96
+
+kuang jie:
+  逛街: 182
+
+kuang jing:
+  矿井: 114
+
+kuang jing kou:
+  矿井口: 3
+
+kuang jiu:
+  匡救: 1
+
+kuang jiu mi feng:
+  匡救弥缝: 0
+
+kuang ju:
+  况且: 954
+  矿局: 9
+  矿车: 5
+
+kuang juan:
+  狂狷: 5
+
+kuang ke:
+  旷课: 47
+
+kuang keng:
+  矿坑: 23
+
+kuang kuang:
+  逛逛: 164
+  框框: 77
+
+kuang lan:
+  狂澜: 63
+
+kuang lang:
+  哐啷: 28
+
+kuang liu:
+  逛游: 4
+
+kuang luan:
+  狂乱: 99
+
+kuang mai:
+  矿脉: 11
+
+kuang meng:
+  狂猛: 0
+
+kuang mi:
+  旷日: 56
+
+kuang mi chi jiu:
+  旷日持久: 48
+
+kuang mian:
+  矿棉: 0
+
+kuang miao:
+  矿苗: 0
+
+kuang miu:
+  匡谬: 1
+
+kuang mo:
+  矿脉: 11
+
+kuang ni:
+  矿泥: 0
+
+kuang niao:
+  磺脲: 0
+
+kuang nie:
+  矿泥: 0
+
+kuang ning:
+  矿泥: 0
+
+kuang nu:
+  狂怒: 75
+
+kuang nu de:
+  狂怒的: 20
+
+kuang nu di:
+  狂怒的: 20
+
+kuang nu gu tai:
+  狂奴故态: 0
+
+kuang ou:
+  矿区: 124
+
+kuang pang:
+  矿房: 0
+
+kuang pian:
+  诓骗: 3
+
+kuang piao lan du:
+  狂嫖滥赌: 2
+
+kuang pin:
+  狂拼: 1
+
+kuang pu:
+  狂暴: 87
+  匡扶: 5
+
+kuang pu de:
+  狂暴地: 12
+
+kuang pu di:
+  狂暴地: 12
+
+kuang qi:
+  狂气: 5
+
+kuang qie:
+  况且: 954
+
+kuang qie zhong wu:
+  筐箧中物: 0
+
+kuang qu:
+  矿区: 124
+
+kuang quan:
+  矿泉: 153
+  狂犬: 31
+
+kuang quan bing:
+  狂犬病: 23
+
+kuang quan bing dai:
+  狂犬病毒: 0
+
+kuang quan bing du:
+  狂犬病毒: 0
+
+kuang quan fei mi:
+  狂犬吠日: 0
+
+kuang quan fei ri:
+  狂犬吠日: 0
+
+kuang quan shui:
+  矿泉水: 136
+
+kuang re:
+  狂热: 580
+
+kuang re bo meng:
+  旷若发矇: 0
+
+kuang re fa meng:
+  旷若发矇: 0
+
+kuang re hang wei:
+  狂热行为: 0
+
+kuang re heng wei:
+  狂热行为: 0
+
+kuang re xing wei:
+  狂热行为: 0
+
+kuang re zhe:
+  狂热者: 11
+
+kuang re zhu:
+  狂热者: 11
+
+kuang ren:
+  狂人: 98
+
+kuang ren mi ji:
+  狂人日记: 30
+
+kuang ren ri ji:
+  狂人日记: 30
+
+kuang ri:
+  旷日: 56
+
+kuang ri chi jiu:
+  旷日持久: 48
+
+kuang ruo bo meng:
+  旷若发矇: 0
+
+kuang ruo fa meng:
+  旷若发矇: 0
+
+kuang sha:
+  矿砂: 7
+
+kuang shan:
+  矿山: 87
+
+kuang shan ya li:
+  矿山压力: 0
+
+kuang shang chang:
+  逛商场: 30
+
+kuang shang dian:
+  逛商店: 42
+
+kuang shi:
+  矿石: 45
+  旷世: 37
+
+kuang shi gong xun:
+  旷世功勋: 0
+
+kuang suan:
+  匡算: 2
+  磺酸: 0
+
+kuang ta:
+  旷达: 13
+
+kuang ta bu ji:
+  旷达不羁: 0
+
+kuang ta fou ji:
+  旷达不羁: 0
+
+kuang tai:
+  狂态: 14
+
+kuang tai zhi du:
+  旷大之度: 0
+
+kuang tai zhi duo:
+  旷大之度: 0
+
+kuang tao:
+  狂涛: 18
+
+kuang tao ju lang:
+  狂涛巨浪: 4
+
+kuang ti:
+  旷达: 13
+  矿体: 1
+
+kuang ti bu ji:
+  旷达不羁: 0
+
+kuang ti fou ji:
+  旷达不羁: 0
+
+kuang ti hou du:
+  矿体厚度: 0
+
+kuang ti hou duo:
+  矿体厚度: 0
+
+kuang tong:
+  矿洞: 6
+
+kuang tou zi:
+  筐头子: 0
+
+kuang tu:
+  狂徒: 55
+  狂跌: 10
+  框图: 8
+
+kuang wang:
+  狂妄: 245
+
+kuang wang zi da:
+  狂妄自大: 30
+
+kuang wang zi dai:
+  狂妄自大: 30
+
+kuang wang zi tai:
+  狂妄自大: 30
+
+kuang wei:
+  况味: 17
+
+kuang wei luan dao:
+  狂为乱道: 0
+
+kuang wen:
+  狂吻: 39
+
+kuang wu:
+  矿物: 71
+  矿务: 63
+  狂舞: 54
+
+kuang wu ju:
+  矿务局: 59
+  矿物局: 0
+
+kuang wu xue:
+  矿物学: 6
+
+kuang wu xue gu:
+  矿物学家: 0
+
+kuang wu xue jia:
+  矿物学家: 0
+
+kuang wu xue jie:
+  矿物学家: 0
+
+kuang wu you:
+  矿物油: 1
+
+kuang wu zhi:
+  矿物质: 16
+
+kuang xi:
+  狂喜: 206
+
+kuang xiang:
+  狂想: 63
+
+kuang xiang qu:
+  狂想曲: 13
+
+kuang xiao:
+  狂笑: 161
+  狂啸: 12
+
+kuang xu:
+  狂呼: 48
+
+kuang yan:
+  狂言: 157
+  矿盐: 0
+
+kuang yao zi:
+  逛窑子: 10
+
+kuang ye:
+  旷野: 238
+  狂野: 71
+  矿业: 71
+
+kuang yi ji:
+  磺乙基: 0
+
+kuang yin:
+  狂言: 157
+  狂饮: 41
+
+kuang you:
+  逛游: 4
+
+kuang yu:
+  诳语: 8
+  狂欲: 5
+
+kuang yuan:
+  旷远: 8
+  湟源: 0
+
+kuang yuan xian:
+  湟源县: 0
+
+kuang yuan xuan:
+  湟源县: 0
+
+kuang zang:
+  矿藏: 30
+
+kuang zao:
+  狂躁: 36
+  狂草: 17
+
+kuang zha:
+  矿渣: 0
+
+kuang zhang:
+  矿长: 16
+
+kuang zheng:
+  匡正: 7
+
+kuang zheng shi bi:
+  匡正时弊: 0
+
+kuang zhi:
+  矿质: 1
+  旷职: 0
+  矿脂: 0
+
+kuang zhong:
+  湟中: 0
+  矿种: 0
+
+kuang zhong xian:
+  湟中县: 0
+
+kuang zhong xuan:
+  湟中县: 0
+
+kuang zhu:
+  匡助: 0
+  矿柱: 0
+
+kuang zhuan:
+  狂转: 3
+
+kuang zi:
+  筐子: 45
+  框子: 42
+
+kui:
+  葵: 19200000
+  窥: 18500000
+  奎: 18200000
+
+kui a yin:
+  喹吖因: 0
+
+kui an:
+  归案: 89
+  魁岸: 0
+
+kui bai:
+  溃败: 57
+
+kui bao yi ban:
+  窥豹一斑: 0
+
+kui bei ke:
+  魁北克: 88
+
+kui ben:
+  亏本: 18
+
+kui ben mai mai:
+  亏本买卖: 1
+
+kui ben sheng yi:
+  亏本生意: 1
+
+kui bian:
+  踩扁: 17
+
+kui bing:
+  归并: 13
+  溃兵: 9
+
+kui bu:
+  归附: 16
+
+kui bu cheng jun:
+  溃不成军: 21
+
+kui bu gan dang:
+  愧不敢当: 3
+
+kui bu qian li:
+  跬步千里: 0
+
+kui ce:
+  窥测: 23
+
+kui chen:
+  亏秤: 0
+
+kui cheng:
+  归程: 15
+  亏秤: 0
+
+kui chi:
+  蝰蛇: 6
+
+kui chi dai su:
+  蝰蛇毒素: 0
+
+kui chi du su:
+  蝰蛇毒素: 0
+
+kui chu:
+  归除: 0
+
+kui ci:
+  窥伺: 63
+
+kui dai:
+  亏待: 89
+
+kui dang:
+  归档: 42
+
+kui de:
+  亏得: 113
+
+kui dei:
+  亏得: 113
+
+kui di:
+  溃堤: 8
+
+kui dian:
+  踩点: 7
+
+kui du:
+  揆度: 0
+  窥度: 0
+
+kui duan:
+  亏短: 0
+
+kui dui:
+  愧对: 53
+  归队: 31
+
+kui duo:
+  揆度: 0
+  窥度: 0
+
+kui er fu fan:
+  归而复返: 0
+
+kui er ji wang:
+  归而结网: 0
+
+kui er jie wang:
+  归而结网: 0
+
+kui fa:
+  匮乏: 83
+
+kui fou cheng jun:
+  溃不成军: 21
+
+kui fou gan dang:
+  愧不敢当: 3
+
+kui fu:
+  归附: 16
+  亏负: 15
+
+kui gan:
+  愧汗: 3
+
+kui gan mo de:
+  愧汗无地: 0
+
+kui gan mo di:
+  愧汗无地: 0
+
+kui gan wu de:
+  愧汗无地: 0
+
+kui gan wu di:
+  愧汗无地: 0
+
+kui gao:
+  归咎: 106
+
+kui gao xu:
+  归咎于: 82
+
+kui gao yu:
+  归咎于: 82
+
+kui gen:
+  归根: 249
+
+kui gen dao de:
+  归根到底: 55
+
+kui gen dao di:
+  归根到底: 55
+
+kui gen ji de:
+  归根结底: 108
+
+kui gen ji di:
+  归根结底: 108
+  归根结蒂: 29
+  归根结帝: 0
+
+kui gen jie de:
+  归根结底: 108
+
+kui gen jie di:
+  归根结底: 108
+  归根结蒂: 29
+  归根结帝: 0
+
+kui gong:
+  归功: 136
+  归公: 40
+
+kui gong xu:
+  归功于: 128
+
+kui gong yu:
+  归功于: 128
+
+kui gui hai:
+  归归还: 0
+
+kui gui huan:
+  归归还: 0
+
+kui gui xuan:
+  归归还: 0
+
+kui guo:
+  归国: 109
+
+kui guo hua qiao:
+  归国华侨: 7
+
+kui hai:
+  归还: 267
+  归海: 10
+
+kui han:
+  愧汗: 3
+
+kui han mo de:
+  愧汗无地: 0
+
+kui han mo di:
+  愧汗无地: 0
+
+kui han wu de:
+  愧汗无地: 0
+
+kui han wu di:
+  愧汗无地: 0
+
+kui hao:
+  亏耗: 0
+
+kui hen:
+  愧恨: 5
+
+kui hua:
+  葵花: 194
+  归化: 31
+
+kui hua bao dian:
+  葵花宝典: 5
+
+kui hua zi:
+  葵花籽: 12
+
+kui huai:
+  踩坏: 8
+
+kui huan:
+  归还: 267
+
+kui hui:
+  愧悔: 6
+
+kui huo:
+  魁祸: 52
+
+kui ji:
+  归结: 228
+  睽睽: 99
+  归期: 30
+  归齐: 3
+  傀奇: 2
+
+kui ji wei:
+  归结为: 119
+
+kui jia:
+  盔甲: 80
+
+kui jian:
+  窥见: 99
+  归齐: 3
+
+kui jiang:
+  归降: 21
+
+kui jie:
+  归结: 228
+  匮竭: 1
+  归拾: 0
+
+kui jie wei:
+  归结为: 119
+
+kui jiu:
+  愧疚: 196
+  归咎: 106
+
+kui jiu xu:
+  归咎于: 82
+
+kui jiu yu:
+  归咎于: 82
+
+kui juan:
+  归卷: 0
+
+kui jue:
+  溃决: 9
+
+kui kan:
+  窥看: 20
+
+kui ke:
+  顷刻: 288
+
+kui ke jian:
+  顷刻间: 114
+
+kui ke zhi jian:
+  顷刻之间: 57
+
+kui kong:
+  亏空: 140
+
+kui kou:
+  归口: 8
+  溃口: 3
+
+kui kui:
+  睽睽: 99
+
+kui kui hai:
+  归归还: 0
+
+kui kui huan:
+  归归还: 0
+
+kui kui xuan:
+  归归还: 0
+
+kui lai:
+  归来: 570
+
+kui lan:
+  溃烂: 51
+  喹啉: 0
+
+kui le:
+  亏了: 247
+
+kui lei:
+  傀儡: 129
+  归类: 66
+  亏累: 0
+
+kui li:
+  归类: 66
+
+kui liao:
+  亏了: 247
+
+kui lie:
+  亏累: 0
+
+kui lin:
+  归林: 9
+  喹啉: 0
+
+kui ling:
+  愧领: 3
+
+kui long:
+  归拢: 20
+
+kui lu:
+  归路: 66
+
+kui luan:
+  溃乱: 2
+
+kui luo:
+  归路: 66
+
+kui lv:
+  亏累: 0
+
+kui ma fang niu:
+  归马放牛: 0
+
+kui mao:
+  亏耗: 0
+
+kui mi:
+  窥觅: 0
+
+kui mie:
+  溃灭: 3
+
+kui miu:
+  归谬: 0
+
+kui miu fa:
+  归谬法: 0
+
+kui mo yi bao:
+  愧无以报: 0
+
+kui na:
+  归纳: 400
+
+kui na fa:
+  归纳法: 47
+
+kui nan:
+  愧赧: 1
+
+kui neng fu fan:
+  归而复返: 0
+
+kui neng ji wang:
+  归而结网: 0
+
+kui neng jie wang:
+  归而结网: 0
+
+kui ni ding:
+  奎尼定: 0
+
+kui ning:
+  奎宁: 5
+
+kui ning huan ji:
+  奎宁环基: 0
+
+kui nv:
+  愧恧: 3
+
+kui pei:
+  踩坏: 8
+
+kui pi:
+  踩坏: 8
+
+kui pian:
+  踩扁: 17
+
+kui ping:
+  亏秤: 0
+
+kui po:
+  窥破: 6
+
+kui pou:
+  归附: 16
+
+kui qi:
+  归期: 30
+  归齐: 3
+  傀奇: 2
+
+kui qian:
+  亏欠: 59
+
+kui qiao:
+  归侨: 7
+
+kui qin:
+  喹嗪: 0
+
+kui qing du li:
+  揆情度理: 3
+
+kui qing duo li:
+  揆情度理: 3
+
+kui qu:
+  归去: 286
+
+kui qu lai xi:
+  归去来兮: 2
+
+kui quan:
+  归卷: 0
+
+kui que:
+  亏欠: 59
+
+kui ran:
+  喟然: 46
+  岿然: 33
+
+kui ran bu dong:
+  岿然不动: 26
+
+kui ran chang tan:
+  喟然长叹: 14
+
+kui ran fou dong:
+  岿然不动: 26
+
+kui ran zhang tan:
+  喟然长叹: 14
+
+kui ru:
+  归入: 70
+
+kui sa:
+  愧杀: 1
+
+kui san:
+  溃散: 20
+
+kui se:
+  愧色: 37
+
+kui sha:
+  愧杀: 1
+
+kui shai:
+  愧色: 37
+  愧杀: 1
+
+kui shan:
+  归山: 221
+  葵扇: 18
+
+kui she:
+  葵叶: 28
+  蝰蛇: 6
+  愧杀: 1
+  亏折: 0
+  归拾: 0
+
+kui she dai su:
+  蝰蛇毒素: 0
+
+kui she du su:
+  蝰蛇毒素: 0
+
+kui sheng:
+  归省: 7
+
+kui shi:
+  窥视: 208
+  亏蚀: 3
+  归拾: 0
+
+kui shou:
+  魁首: 7
+  愧受: 0
+
+kui shu:
+  归属: 149
+  归除: 0
+
+kui shu gan:
+  归属感: 20
+
+kui shui:
+  踩水: 16
+
+kui shun:
+  归顺: 90
+
+kui si:
+  窥伺: 63
+
+kui song:
+  馈送: 5
+
+kui su:
+  归宿: 459
+
+kui sui:
+  归队: 31
+
+kui sun:
+  亏损: 125
+
+kui sun e:
+  亏损额: 3
+
+kui sun lv:
+  亏损率: 0
+
+kui sun lve:
+  亏损率: 0
+
+kui sun mian:
+  亏损面: 6
+
+kui sun qi ye:
+  亏损企业: 14
+
+kui sun shuai:
+  亏损率: 0
+
+kui ta:
+  踩踏: 29
+
+kui tan:
+  窥探: 100
+  喟叹: 20
+
+kui tan zhe:
+  窥探者: 1
+
+kui tan zhu:
+  窥探者: 1
+
+kui tao:
+  溃逃: 12
+
+kui ti:
+  溃堤: 8
+
+kui tian:
+  归天: 38
+  归田: 21
+
+kui tian zuo ren:
+  愧天怍人: 0
+
+kui tong:
+  愧痛: 0
+
+kui tu:
+  归途: 84
+
+kui tui:
+  溃退: 21
+
+kui tun:
+  奎屯: 7
+
+kui tuo:
+  蝰蛇: 6
+
+kui tuo dai su:
+  蝰蛇毒素: 0
+
+kui tuo du su:
+  蝰蛇毒素: 0
+
+kui wang:
+  窥望: 31
+
+kui wei:
+  魁伟: 36
+  暌违: 2
+
+kui wu:
+  魁梧: 142
+
+kui wu ji wei:
+  魁梧奇伟: 2
+
+kui wu qi wei:
+  魁梧奇伟: 2
+
+kui wu yi bao:
+  愧无以报: 0
+
+kui xi:
+  归西: 23
+
+kui xian:
+  窥见: 99
+  归省: 7
+  馈线: 0
+
+kui xian ci xi:
+  窥闲伺隙: 0
+
+kui xian si xi:
+  窥闲伺隙: 0
+
+kui xiang:
+  归降: 21
+
+kui xie:
+  葵叶: 28
+
+kui xin:
+  亏心: 43
+  归心: 25
+
+kui xin duan hang:
+  亏心短行: 0
+
+kui xin duan heng:
+  亏心短行: 0
+
+kui xin duan xing:
+  亏心短行: 0
+
+kui xin ru jian:
+  归心如箭: 2
+
+kui xin shi:
+  亏心事: 27
+
+kui xin shi jian:
+  归心似箭: 10
+
+kui xin si jian:
+  归心似箭: 10
+
+kui xing:
+  魁星: 43
+  归省: 7
+
+kui xing die dou:
+  魁星踢斗: 0
+
+kui xing ti dou:
+  魁星踢斗: 0
+
+kui xiu:
+  归宿: 459
+
+kui xu:
+  归于: 405
+
+kui xu yi jue:
+  溃于蚁穴: 1
+
+kui xu yi xue:
+  溃于蚁穴: 1
+
+kui xuan:
+  归还: 267
+
+kui ya lei:
+  归亚蕾: 0
+
+kui yan:
+  愧颜: 0
+
+kui yan pi:
+  窥淫癖: 2
+
+kui yang:
+  溃疡: 45
+
+kui yang xing:
+  溃疡性: 0
+
+kui yao pi:
+  窥淫癖: 2
+
+kui ye:
+  葵叶: 28
+
+kui yi:
+  归依: 32
+  蝰蛇: 6
+  傀异: 0
+
+kui yi dai su:
+  蝰蛇毒素: 0
+
+kui yi du su:
+  蝰蛇毒素: 0
+
+kui yin:
+  归因: 53
+  归隐: 51
+
+kui yin pi:
+  窥淫癖: 2
+
+kui yin xu:
+  归因于: 44
+
+kui yin yu:
+  归因于: 44
+
+kui yu:
+  归于: 405
+  魁梧: 142
+
+kui yu ji wei:
+  魁梧奇伟: 2
+
+kui yu qi wei:
+  魁梧奇伟: 2
+
+kui yu yi jue:
+  溃于蚁穴: 1
+
+kui yu yi xue:
+  溃于蚁穴: 1
+
+kui yuan:
+  归原: 22
+
+kui yuan si:
+  归元寺: 1
+
+kui zang:
+  归葬: 5
+
+kui ze:
+  归责: 1
+
+kui zeng:
+  馈赠: 70
+
+kui zeng li pin:
+  馈赠礼品: 0
+
+kui zhai:
+  归齐: 3
+  归责: 1
+
+kui zhao:
+  踩着: 377
+  归着: 60
+
+kui zhe:
+  踩着: 377
+  归着: 60
+  亏折: 0
+
+kui zhen fan pu:
+  归真返璞: 1
+  归真反璞: 0
+
+kui zheng:
+  归整: 3
+
+kui zheng shou qiu:
+  归正首丘: 0
+
+kui zhi:
+  归置: 11
+
+kui zhong:
+  归中: 46
+  归终: 29
+
+kui zhou:
+  归舟: 8
+  盔胄: 0
+
+kui zhu:
+  归属: 149
+  奎宁: 5
+  归除: 0
+
+kui zhu gan:
+  归属感: 20
+
+kui zhu huan ji:
+  奎宁环基: 0
+
+kui zhui:
+  归队: 31
+
+kui zhun:
+  奎屯: 7
+
+kui zhuo:
+  踩着: 377
+  归着: 60
+
+kui zi:
+  葵子: 5
+  归齐: 3
+  盔子: 0
+
+kui zong:
+  归总: 7
+
+kui zui:
+  归罪: 41
+
+kui zui xu:
+  归罪于: 37
+
+kui zui yu:
+  归罪于: 37
+
+kui zuo:
+  愧怍: 7
+
+kun:
+  困: 36100000
+  坤: 33100000
+  昆: 17300000
+  梱: 10900000
+
+kun bang:
+  捆绑: 182
+  混纺: 15
+
+kun bao:
+  坤包: 10
+
+kun bei:
+  困惫: 1
+
+kun bei ben:
+  混倍体: 0
+
+kun bei ti:
+  混倍体: 0
+
+kun bei xing:
+  混倍性: 0
+
+kun biao:
+  坤表: 2
+
+kun bin qi:
+  混频器: 0
+
+kun bu:
+  昆布: 0
+
+kun bu duo tang:
+  昆布多糖: 0
+
+kun bu er tang:
+  昆布二糖: 0
+
+kun bu tang:
+  昆布糖: 0
+
+kun cao:
+  坤造: 0
+
+kun che:
+  坤车: 1
+
+kun cheng:
+  混成: 76
+
+kun chong:
+  昆虫: 170
+  混充: 7
+
+kun chong xue:
+  昆虫学: 15
+
+kun chong xue gu:
+  昆虫学家: 6
+
+kun chong xue jia:
+  昆虫学家: 6
+
+kun chong xue jie:
+  昆虫学家: 6
+
+kun chu:
+  困处: 1
+
+kun chun:
+  混沌: 547
+
+kun dan:
+  混蛋: 571
+
+kun dao:
+  混到: 72
+
+kun di zhi hao:
+  昆弟之好: 0
+
+kun du:
+  困顿: 52
+
+kun du bu kan:
+  困顿不堪: 3
+
+kun du fou kan:
+  困顿不堪: 3
+
+kun dun:
+  混沌: 547
+  困顿: 52
+
+kun dun bu kan:
+  困顿不堪: 3
+
+kun dun fou kan:
+  困顿不堪: 3
+
+kun e:
+  困厄: 11
+
+kun fa:
+  困乏: 33
+
+kun fan:
+  混饭: 40
+
+kun fang:
+  混纺: 15
+
+kun fu:
+  捆缚: 5
+
+kun ge:
+  混合: 655
+
+kun ge fen:
+  混合粉: 1
+
+kun ge ji gou:
+  混合结构: 2
+
+kun ge jian wei:
+  混合纤维: 0
+
+kun ge jie gou:
+  混合结构: 2
+
+kun ge jing ji:
+  混合经济: 6
+
+kun ge qi:
+  混合器: 0
+
+kun ge qian wei:
+  混合纤维: 0
+
+kun ge shi:
+  混合式: 0
+
+kun ge shuang da:
+  混合双打: 1
+
+kun ge suan ze:
+  混合选择: 0
+
+kun ge suan zhai:
+  混合选择: 0
+
+kun ge wei chuan:
+  混合遗传: 0
+
+kun ge wei zhuan:
+  混合遗传: 0
+
+kun ge wu:
+  混合物: 73
+
+kun ge xian wei:
+  混合纤维: 0
+
+kun ge xie qing:
+  混合血清: 0
+
+kun ge xuan ze:
+  混合选择: 0
+
+kun ge xuan zhai:
+  混合选择: 0
+
+kun ge xue qing:
+  混合血清: 0
+
+kun ge yi chuan:
+  混合遗传: 0
+
+kun ge yi zhuan:
+  混合遗传: 0
+
+kun gu:
+  困苦: 116
+  坤角: 1
+
+kun gu er:
+  坤角儿: 0
+
+kun gun:
+  混混: 121
+
+kun he:
+  混合: 655
+  混和: 46
+
+kun he fen:
+  混合粉: 1
+
+kun he ji gou:
+  混合结构: 2
+
+kun he jian wei:
+  混合纤维: 0
+
+kun he jie gou:
+  混合结构: 2
+
+kun he jing ji:
+  混合经济: 6
+
+kun he qi:
+  混合器: 0
+
+kun he qian wei:
+  混合纤维: 0
+
+kun he shi:
+  混合式: 0
+
+kun he shuang da:
+  混合双打: 1
+
+kun he suan ze:
+  混合选择: 0
+
+kun he suan zhai:
+  混合选择: 0
+
+kun he wei chuan:
+  混合遗传: 0
+
+kun he wei zhuan:
+  混合遗传: 0
+
+kun he wu:
+  混合物: 73
+
+kun he xian wei:
+  混合纤维: 0
+
+kun he xie qing:
+  混合血清: 0
+
+kun he xuan ze:
+  混合选择: 0
+
+kun he xuan zhai:
+  混合选择: 0
+
+kun he xue qing:
+  混合血清: 0
+
+kun he yi chuan:
+  混合遗传: 0
+
+kun he yi zhuan:
+  混合遗传: 0
+
+kun hui:
+  昆虫: 170
+
+kun hui xue:
+  昆虫学: 15
+
+kun hui xue gu:
+  昆虫学家: 6
+
+kun hui xue jia:
+  昆虫学家: 6
+
+kun hui xue jie:
+  昆虫学家: 6
+
+kun hun:
+  混混: 121
+
+kun huo:
+  困惑: 722
+  混和: 46
+
+kun huo bu jie:
+  困惑不解: 35
+
+kun huo bu xie:
+  困惑不解: 35
+
+kun huo fou jie:
+  困惑不解: 35
+
+kun huo fou xie:
+  困惑不解: 35
+
+kun huo gun luan:
+  困惑混乱: 0
+
+kun huo hun luan:
+  困惑混乱: 0
+
+kun huo kun luan:
+  困惑混乱: 0
+
+kun ji:
+  混迹: 80
+  麇集: 17
+  昆季: 3
+
+kun ji jiang hu:
+  混迹江湖: 6
+
+kun jiao:
+  困觉: 27
+  坤角: 1
+
+kun jiao er:
+  坤角儿: 0
+
+kun jiao lin:
+  混交林: 2
+
+kun jin:
+  混进: 92
+
+kun jing:
+  困境: 406
+
+kun jiong:
+  困窘: 51
+
+kun ju:
+  困局: 14
+  昆剧: 2
+  坤车: 1
+
+kun juan:
+  困倦: 119
+
+kun jue:
+  困觉: 27
+  坤角: 1
+
+kun jue er:
+  坤角儿: 0
+
+kun kong:
+  昆腔: 8
+
+kun ku:
+  困苦: 116
+
+kun kun:
+  混混: 121
+
+kun lao:
+  捆牢: 1
+
+kun lian:
+  混炼: 0
+
+kun lou:
+  捆牢: 1
+
+kun lu:
+  坤角: 1
+  混录: 0
+
+kun lu er:
+  坤角儿: 0
+
+kun luan:
+  混乱: 1329
+
+kun luan de:
+  混乱地: 4
+
+kun luan di:
+  混乱地: 4
+
+kun luan za jiao:
+  混乱杂交: 0
+
+kun luan zhuang tai:
+  混乱状态: 19
+
+kun lun:
+  昆仑: 145
+
+kun lv:
+  混录: 0
+
+kun mei su:
+  醌霉素: 0
+
+kun mi zi:
+  混日子: 33
+
+kun mian:
+  混棉: 0
+
+kun ming:
+  昆明: 266
+
+kun ming shi:
+  昆明市: 11
+
+kun nan:
+  困难: 3104
+
+kun nan chong chong:
+  困难重重: 134
+
+kun nan chong tong:
+  困难重重: 134
+
+kun nan chong zhong:
+  困难重重: 134
+
+kun nan hu:
+  困难户: 10
+
+kun nan tong chong:
+  困难重重: 134
+
+kun nan tong tong:
+  困难重重: 134
+
+kun nan tong zhong:
+  困难重重: 134
+
+kun nan yan chong:
+  困难严重: 0
+
+kun nan yan tong:
+  困难严重: 0
+
+kun nan yan zhong:
+  困难严重: 0
+
+kun nan zhong chong:
+  困难重重: 134
+
+kun nan zhong tong:
+  困难重重: 134
+
+kun nan zhong zhong:
+  困难重重: 134
+
+kun ning ji:
+  混凝剂: 0
+
+kun ning tu:
+  混凝土: 100
+
+kun nuo:
+  困难: 3104
+
+kun nuo chong chong:
+  困难重重: 134
+
+kun nuo chong tong:
+  困难重重: 134
+
+kun nuo chong zhong:
+  困难重重: 134
+
+kun nuo hu:
+  困难户: 10
+
+kun nuo tong chong:
+  困难重重: 134
+
+kun nuo tong tong:
+  困难重重: 134
+
+kun nuo tong zhong:
+  困难重重: 134
+
+kun nuo yan chong:
+  困难严重: 0
+
+kun nuo yan tong:
+  困难严重: 0
+
+kun nuo yan zhong:
+  困难严重: 0
+
+kun nuo zhong chong:
+  困难重重: 134
+
+kun nuo zhong tong:
+  困难重重: 134
+
+kun nuo zhong zhong:
+  困难重重: 134
+
+kun peng:
+  鲲鹏: 9
+
+kun peng zhan chi:
+  鲲鹏展翅: 1
+
+kun pin qi:
+  混频器: 0
+
+kun qiang:
+  昆腔: 8
+
+kun qu:
+  昆曲: 89
+
+kun rao:
+  困扰: 362
+
+kun ren:
+  困人: 56
+
+kun ri zi:
+  混日子: 33
+
+kun rou:
+  困扰: 362
+
+kun ru:
+  混入: 69
+
+kun shan:
+  昆山: 18
+
+kun shan pan yu:
+  昆山片玉: 0
+
+kun shan pian yu:
+  昆山片玉: 0
+
+kun shan xian:
+  昆山县: 0
+
+kun shan xuan:
+  昆山县: 0
+
+kun sheng:
+  混声: 6
+
+kun shi:
+  混世: 25
+  混事: 8
+
+kun shi mo wang:
+  混世魔王: 16
+
+kun shi mo yu:
+  混世魔王: 16
+
+kun shou:
+  困兽: 52
+  困守: 23
+
+kun shou you dou:
+  困兽犹斗: 7
+
+kun shuang:
+  混双: 0
+
+kun shui:
+  混水: 39
+
+kun shui mo yu:
+  混水摸鱼: 16
+
+kun sun:
+  昆孙: 0
+
+kun teng:
+  昆腾: 3
+
+kun ti zhi hao:
+  昆弟之好: 0
+
+kun tie lu:
+  混铁炉: 0
+
+kun tong:
+  混同: 58
+
+kun tun:
+  混沌: 547
+
+kun wa:
+  坤鞋: 0
+
+kun wei yi ben:
+  混为一体: 14
+
+kun wei yi tan:
+  混为一谈: 71
+
+kun wei yi ti:
+  混为一体: 14
+
+kun xiang:
+  混响: 5
+
+kun xiao:
+  混淆: 298
+
+kun xiao he bai:
+  混淆黑白: 4
+
+kun xiao he bo:
+  混淆黑白: 4
+
+kun xiao hei bai:
+  混淆黑白: 4
+
+kun xiao hei bo:
+  混淆黑白: 4
+
+kun xiao shi fei:
+  混淆是非: 16
+
+kun xiao shi ting:
+  混淆视听: 26
+
+kun xiao shi yin:
+  混淆视听: 26
+
+kun xie:
+  混血: 105
+  坤鞋: 0
+
+kun xie er:
+  混血儿: 49
+
+kun xin heng lv:
+  困心衡虑: 0
+
+kun xue:
+  混血: 105
+
+kun xue er:
+  混血儿: 49
+
+kun xun:
+  昆孙: 0
+
+kun yang:
+  昆阳: 3
+  混养: 0
+
+kun yao:
+  混淆: 298
+
+kun yao he bai:
+  混淆黑白: 4
+
+kun yao he bo:
+  混淆黑白: 4
+
+kun yao hei bai:
+  混淆黑白: 4
+
+kun yao hei bo:
+  混淆黑白: 4
+
+kun yao shi fei:
+  混淆是非: 16
+
+kun yao shi ting:
+  混淆视听: 26
+
+kun yao shi yin:
+  混淆视听: 26
+
+kun yin:
+  混音: 8
+
+kun yong:
+  混用: 23
+
+kun you:
+  混有: 14
+  昆友: 0
+
+kun za:
+  混杂: 253
+  捆扎: 24
+
+kun za wu:
+  混杂物: 0
+
+kun zao:
+  坤造: 0
+
+kun zha:
+  捆扎: 24
+
+kun zhai:
+  坤宅: 0
+
+kun zhan:
+  混战: 140
+
+kun zhang:
+  混帐: 146
+  混账: 69
+
+kun zhi:
+  困踬: 0
+
+kun zhi mian hang:
+  困知勉行: 0
+
+kun zhi mian heng:
+  困知勉行: 0
+
+kun zhi mian xing:
+  困知勉行: 0
+
+kun zhong:
+  昆仲: 2
+
+kun zhu:
+  捆住: 46
+  困住: 32
+
+kun zhuan:
+  混沌: 547
+
+kun zhun:
+  困顿: 52
+
+kun zhun bu kan:
+  困顿不堪: 3
+
+kun zhun fou kan:
+  困顿不堪: 3
+
+kun zhuo:
+  混浊: 128
+
+kun zi:
+  混子: 15
+
+kun zuo:
+  混作: 7
+
+kuo:
+  扩: 16000000
+  阔: 12000000
+
+kuo ban:
+  扩版: 1
+
+kuo bian:
+  扩编: 19
+
+kuo bian mao:
+  阔边帽: 1
+
+kuo bie:
+  阔别: 44
+
+kuo bo:
+  括发: 14
+
+kuo bu:
+  阔步: 64
+  扩布: 3
+
+kuo bu qian jin:
+  阔步前进: 3
+
+kuo bu xiang qian:
+  阔步向前: 3
+
+kuo cai:
+  适才: 112
+
+kuo chao:
+  阔绰: 60
+
+kuo chong:
+  扩充: 291
+
+kuo chong ma:
+  扩充码: 0
+
+kuo chong xing:
+  扩充性: 6
+
+kuo chuo:
+  阔绰: 60
+
+kuo cong:
+  适从: 126
+
+kuo da:
+  扩大: 2048
+
+kuo da chu kou:
+  扩大出口: 21
+
+kuo da da du:
+  廓达大度: 0
+
+kuo da da duo:
+  廓达大度: 0
+
+kuo da dai du:
+  廓达大度: 0
+
+kuo da dai duo:
+  廓达大度: 0
+
+kuo da fan wei:
+  扩大范围: 6
+
+kuo da gui:
+  扩大会: 138
+
+kuo da gui yi:
+  扩大会议: 130
+
+kuo da hua:
+  扩大化: 48
+
+kuo da hui:
+  扩大会: 138
+
+kuo da hui yi:
+  扩大会议: 130
+
+kuo da kai fang:
+  扩大开放: 26
+
+kuo da kuai:
+  扩大会: 138
+
+kuo da kuai yi:
+  扩大会议: 130
+
+kuo da nei nuo:
+  扩大内需: 41
+
+kuo da nei ru:
+  扩大内需: 41
+
+kuo da nei ruan:
+  扩大内需: 41
+
+kuo da nei xu:
+  扩大内需: 41
+
+kuo da sheng chan:
+  扩大生产: 14
+
+kuo da tai du:
+  廓达大度: 0
+
+kuo da tai duo:
+  廓达大度: 0
+
+kuo da ying xiang:
+  扩大影响: 11
+
+kuo dai:
+  扩大: 2048
+
+kuo dai chu kou:
+  扩大出口: 21
+
+kuo dai fan wei:
+  扩大范围: 6
+
+kuo dai gui:
+  扩大会: 138
+
+kuo dai gui yi:
+  扩大会议: 130
+
+kuo dai hua:
+  扩大化: 48
+
+kuo dai hui:
+  扩大会: 138
+
+kuo dai hui yi:
+  扩大会议: 130
+
+kuo dai kai fang:
+  扩大开放: 26
+
+kuo dai kuai:
+  扩大会: 138
+
+kuo dai kuai yi:
+  扩大会议: 130
+
+kuo dai nei nuo:
+  扩大内需: 41
+
+kuo dai nei ru:
+  扩大内需: 41
+
+kuo dai nei ruan:
+  扩大内需: 41
+
+kuo dai nei xu:
+  扩大内需: 41
+
+kuo dai sheng chan:
+  扩大生产: 14
+
+kuo dai ying xiang:
+  扩大影响: 11
+
+kuo dang:
+  适当: 1011
+
+kuo dang de:
+  适当地: 81
+
+kuo dang di:
+  适当地: 81
+
+kuo dang ren suan:
+  适当人选: 1
+
+kuo dang ren xuan:
+  适当人选: 1
+
+kuo de ji fan:
+  适得其反: 46
+
+kuo de qi fan:
+  适得其反: 46
+
+kuo dei ji fan:
+  适得其反: 46
+
+kuo dei qi fan:
+  适得其反: 46
+
+kuo du:
+  适度: 110
+
+kuo duo:
+  适度: 110
+
+kuo fa:
+  括发: 14
+
+kuo feng:
+  适逢: 40
+
+kuo feng ji gui:
+  适逢其会: 6
+
+kuo feng ji hui:
+  适逢其会: 6
+
+kuo feng ji kuai:
+  适逢其会: 6
+
+kuo feng jia jie:
+  适逢佳节: 0
+
+kuo feng qi gui:
+  适逢其会: 6
+
+kuo feng qi hui:
+  适逢其会: 6
+
+kuo feng qi kuai:
+  适逢其会: 6
+
+kuo ge:
+  适合: 1719
+
+kuo ge xu:
+  适合于: 115
+
+kuo ge yu:
+  适合于: 115
+
+kuo hang:
+  适航: 3
+
+kuo hao:
+  括号: 209
+
+kuo he:
+  适合: 1719
+
+kuo he xu:
+  适合于: 115
+
+kuo he yu:
+  适合于: 115
+
+kuo hu:
+  括弧: 47
+
+kuo jian:
+  扩建: 59
+
+kuo jian gong cheng:
+  扩建工程: 8
+
+kuo jun:
+  扩军: 44
+
+kuo jun bei zhan:
+  扩军备战: 10
+
+kuo kai da ji:
+  廓开大计: 0
+
+kuo kai dai ji:
+  廓开大计: 0
+
+kuo kai tai ji:
+  廓开大计: 0
+
+kuo ke er zhi:
+  适可而止: 46
+
+kuo ke neng zhi:
+  适可而止: 46
+
+kuo kong:
+  扩孔: 0
+
+kuo kou:
+  适口: 7
+
+kuo la:
+  廓落: 0
+
+kuo lao:
+  阔佬: 23
+  阔老: 7
+  廓落: 0
+
+kuo liang:
+  适量: 25
+
+kuo liang biao zhun:
+  适量标准: 0
+
+kuo ling:
+  适龄: 23
+
+kuo ling er tong:
+  适龄儿童: 3
+
+kuo ling er zhong:
+  适龄儿童: 3
+
+kuo ling jing nian:
+  适龄青年: 1
+
+kuo ling qing nian:
+  适龄青年: 1
+
+kuo lou:
+  蛞蝼: 0
+
+kuo lun:
+  阔论: 109
+
+kuo luo:
+  廓落: 0
+
+kuo nang gong shou:
+  括囊拱手: 0
+
+kuo nang shou lu:
+  括囊守禄: 0
+
+kuo pang:
+  适逢: 40
+
+kuo pang ji gui:
+  适逢其会: 6
+
+kuo pang ji hui:
+  适逢其会: 6
+
+kuo pang ji kuai:
+  适逢其会: 6
+
+kuo pang jia jie:
+  适逢佳节: 0
+
+kuo pang qi gui:
+  适逢其会: 6
+
+kuo pang qi hui:
+  适逢其会: 6
+
+kuo pang qi kuai:
+  适逢其会: 6
+
+kuo pei qi:
+  适配器: 21
+
+kuo peng:
+  适逢: 40
+
+kuo peng ji gui:
+  适逢其会: 6
+
+kuo peng ji hui:
+  适逢其会: 6
+
+kuo peng ji kuai:
+  适逢其会: 6
+
+kuo peng jia jie:
+  适逢佳节: 0
+
+kuo peng qi gui:
+  适逢其会: 6
+
+kuo peng qi hui:
+  适逢其会: 6
+
+kuo peng qi kuai:
+  适逢其会: 6
+
+kuo qi:
+  阔气: 58
+
+kuo qiao:
+  扩招: 4
+
+kuo qing:
+  廓清: 33
+
+kuo ren:
+  阔人: 56
+
+kuo rong:
+  扩容: 13
+
+kuo san:
+  扩散: 432
+
+kuo san ji cu:
+  扩散系数: 7
+
+kuo san ji shu:
+  扩散系数: 7
+
+kuo san ji shuo:
+  扩散系数: 7
+
+kuo san kong zhi:
+  扩散控制: 0
+
+kuo san qi:
+  扩散器: 0
+
+kuo san qiang zhi:
+  扩散控制: 0
+
+kuo san wen zhi:
+  扩散限制: 0
+
+kuo san xi cu:
+  扩散系数: 7
+
+kuo san xi shu:
+  扩散系数: 7
+
+kuo san xi shuo:
+  扩散系数: 7
+
+kuo san xian zhi:
+  扩散限制: 0
+
+kuo san zhu li:
+  扩散阻力: 0
+
+kuo san zu li:
+  扩散阻力: 0
+
+kuo shao:
+  阔少: 19
+  扩招: 4
+
+kuo she:
+  阔叶: 19
+
+kuo she lin:
+  阔叶林: 5
+
+kuo she shu:
+  阔叶树: 4
+
+kuo shi:
+  适时: 150
+
+kuo shi de:
+  适时地: 32
+
+kuo shi di:
+  适时地: 32
+
+kuo ta da du:
+  廓达大度: 0
+
+kuo ta da duo:
+  廓达大度: 0
+
+kuo ta dai du:
+  廓达大度: 0
+
+kuo ta dai duo:
+  廓达大度: 0
+
+kuo ta tai du:
+  廓达大度: 0
+
+kuo ta tai duo:
+  廓达大度: 0
+
+kuo tai:
+  扩大: 2048
+
+kuo tai chu kou:
+  扩大出口: 21
+
+kuo tai fan wei:
+  扩大范围: 6
+
+kuo tai gui:
+  扩大会: 138
+
+kuo tai gui yi:
+  扩大会议: 130
+
+kuo tai hua:
+  扩大化: 48
+
+kuo tai hui:
+  扩大会: 138
+
+kuo tai hui yi:
+  扩大会议: 130
+
+kuo tai kai fang:
+  扩大开放: 26
+
+kuo tai kuai:
+  扩大会: 138
+
+kuo tai kuai yi:
+  扩大会议: 130
+
+kuo tai nei nuo:
+  扩大内需: 41
+
+kuo tai nei ru:
+  扩大内需: 41
+
+kuo tai nei ruan:
+  扩大内需: 41
+
+kuo tai nei xu:
+  扩大内需: 41
+
+kuo tai sheng chan:
+  扩大生产: 14
+
+kuo tai ying xiang:
+  扩大影响: 11
+
+kuo ti da du:
+  廓达大度: 0
+
+kuo ti da duo:
+  廓达大度: 0
+
+kuo ti dai du:
+  廓达大度: 0
+
+kuo ti dai duo:
+  廓达大度: 0
+
+kuo ti tai du:
+  廓达大度: 0
+
+kuo ti tai duo:
+  廓达大度: 0
+
+kuo xiao:
+  适销: 9
+
+kuo xiao dui lu:
+  适销对路: 8
+
+kuo xiao dui luo:
+  适销对路: 8
+
+kuo xie:
+  阔叶: 19
+
+kuo xie lin:
+  阔叶林: 5
+
+kuo xie shu:
+  阔叶树: 4
+
+kuo xiong:
+  扩胸: 9
+
+kuo xiong qi:
+  扩胸器: 4
+
+kuo xu:
+  适于: 123
+
+kuo xu hang hang:
+  适于航行: 0
+
+kuo xu hang heng:
+  适于航行: 0
+
+kuo xu hang xing:
+  适于航行: 0
+
+kuo xu xiao shou:
+  适于销售: 0
+
+kuo yan:
+  扩延: 2
+
+kuo ye:
+  阔叶: 19
+
+kuo ye lin:
+  阔叶林: 5
+
+kuo ye shu:
+  阔叶树: 4
+
+kuo yi:
+  适宜: 213
+  适意: 56
+
+kuo yi xing:
+  适宜性: 0
+
+kuo yi xu:
+  适宜于: 25
+
+kuo yi yu:
+  适宜于: 25
+
+kuo yin:
+  扩音: 68
+  扩印: 2
+
+kuo yin ji:
+  扩音机: 8
+
+kuo yin qi:
+  扩音器: 49
+
+kuo ying:
+  适应: 1236
+
+kuo ying gong zuo:
+  适应工作: 0
+
+kuo ying nai li:
+  适应能力: 23
+
+kuo ying neng li:
+  适应能力: 23
+
+kuo ying nuo yao:
+  适应需要: 1
+
+kuo ying ru yao:
+  适应需要: 1
+
+kuo ying ruan yao:
+  适应需要: 1
+
+kuo ying tai li:
+  适应能力: 23
+
+kuo ying xing:
+  适应性: 41
+
+kuo ying xiong li:
+  适应能力: 23
+
+kuo ying xu yao:
+  适应需要: 1
+
+kuo ying zheng:
+  适应症: 2
+
+kuo yong:
+  适用: 740
+
+kuo yong fan wei:
+  适用范围: 48
+
+kuo yong ji shu:
+  适用技术: 12
+
+kuo yong ji zhu:
+  适用技术: 12
+
+kuo yong xing:
+  适用性: 14
+
+kuo yong xu:
+  适用于: 260
+
+kuo yong yu:
+  适用于: 260
+
+kuo yu:
+  适于: 123
+  蛞蝓: 9
+
+kuo yu hang hang:
+  适于航行: 0
+
+kuo yu hang heng:
+  适于航行: 0
+
+kuo yu hang xing:
+  适于航行: 0
+
+kuo yu xiao shou:
+  适于销售: 0
+
+kuo yue ji:
+  括约肌: 4
+
+kuo zai yi qi:
+  括在一起: 1
+
+kuo zeng:
+  扩增: 10
+
+kuo zeng yin wu:
+  扩增引物: 0
+
+kuo zeng zi:
+  扩增子: 0
+
+kuo zhan:
+  扩展: 833
+
+kuo zhan ming:
+  扩展名: 25
+
+kuo zhang:
+  扩张: 418
+  廓张: 0
+
+kuo zhang xing:
+  扩张型: 1
+
+kuo zhang zhan guo:
+  扩张战果: 3
+
+kuo zhang zhan ke:
+  扩张战果: 3
+
+kuo zhang zhan luo:
+  扩张战果: 3
+
+kuo zhang zhan wo:
+  扩张战果: 3
+
+kuo zhang zhu yi:
+  扩张主义: 12
+
+kuo zhao:
+  扩招: 4
+
+kuo zhe sheng cun:
+  适者生存: 33
+
+kuo zhi:
+  适值: 12
+
+kuo zhong:
+  适中: 94
+
+kuo zhu sheng cun:
+  适者生存: 33
+
+kuo zong:
+  适从: 126

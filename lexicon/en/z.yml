@@ -1,0 +1,26 @@
+# cnime 英文词库 - 首字母 z
+# 格式：单词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+zealand: 27740
+zone: 26860
+zero: 24040
+zones: 12290
+z: 12020
+zoo: 8080
+zambia: 7700
+zimbabwe: 6920
+zinc: 4640
+zen: 4520
+zip: 3920
+zurich: 3690
+zeal: 3520
+zoe: 3130
+zuwaya: 2880
+zoom: 2740
+zenith: 2430
+zebra: 2360
+zeinab: 2310
+zach: 2170
+zeta: 2080

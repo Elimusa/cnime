@@ -1,0 +1,6 @@
+# cnime 中文词库 - 拼音首字母 i
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+

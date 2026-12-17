@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.freedesktop.IBus.cnime" path="/desktop/ibus/engine/cnime/">
+    <key name="candidate-count" type="i">
+      <default>9</default>
+      <range min="3" max="60"/>
+      <summary>每页候选词数量</summary>
+      <description>候选列表中每页显示的候选词个数。</description>
+    </key>
+    <key name="enable-abbreviation" type="b">
+      <default>true</default>
+      <summary>启用简拼</summary>
+      <description>允许用声母首字母查询词组，例如 zg 匹配「中国」。</description>
+    </key>
+    <key name="enable-typo-tolerance" type="b">
+      <default>true</default>
+      <summary>启用叠字母容错</summary>
+      <description>少打连续重复的字母时仍能命中词组，例如 madaochengong 匹配「马到成功」。</description>
+    </key>
+    <key name="horizontal-layout" type="b">
+      <default>false</default>
+      <summary>候选词横排显示</summary>
+      <description>开启后候选词横向排列，关闭则纵向排列。</description>
+    </key>
+    <key name="custom-phrases" type="s">
+      <default>''</default>
+      <summary>自定义词组</summary>
+      <description>用户自定义词组，每行格式为「拼音音节(空格分隔);词组」，分号后为词组。</description>
+    </key>
+    <key name="key-commit" type="s">
+      <default>'space KP_Space'</default>
+      <summary>提交候选按键</summary>
+      <description>提交当前高亮候选词。多个按键用空格分隔，使用 IBus keysym 名。</description>
+    </key>
+    <key name="key-raw-commit" type="s">
+      <default>'Return KP_Enter'</default>
+      <summary>原文上屏按键</summary>
+      <description>把当前输入的拼音原文直接上屏。</description>
+    </key>
+    <key name="key-next-candidate" type="s">
+      <default>'Down'</default>
+      <summary>下移候选按键</summary>
+      <description>将候选光标向下移动一个。</description>
+    </key>
+    <key name="key-prev-candidate" type="s">
+      <default>'Up'</default>
+      <summary>上移候选按键</summary>
+      <description>将候选光标向上移动一个。</description>
+    </key>
+    <key name="key-next-page" type="s">
+      <default>'Page_Down bracketright equal'</default>
+      <summary>下一页按键</summary>
+      <description>候选列表翻到下一页。</description>
+    </key>
+    <key name="key-prev-page" type="s">
+      <default>'Page_Up bracketleft minus'</default>
+      <summary>上一页按键</summary>
+      <description>候选列表翻到上一页。</description>
+    </key>
+    <key name="key-clear" type="s">
+      <default>'Escape'</default>
+      <summary>清空输入按键</summary>
+      <description>清空当前拼音及候选，取消造词。</description>
+    </key>
+    <key name="key-compose" type="s">
+      <default>'Tab'</default>
+      <summary>造词按键</summary>
+      <description>进入逐音节造词模式。</description>
+    </key>
+    <key name="key-backspace" type="s">
+      <default>'BackSpace'</default>
+      <summary>删除拼音按键</summary>
+      <description>删除拼音缓冲的最后一个字母。</description>
+    </key>
+  </schema>
+</schemalist>

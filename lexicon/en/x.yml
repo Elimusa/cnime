@@ -1,0 +1,10 @@
+# cnime 英文词库 - 首字母 x
+# 格式：单词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+x: 70930
+xi: 4210
+xv: 3230
+xerox: 2570
+xiv: 2440

@@ -1,0 +1,556 @@
+# cnime 中文词库 - 拼音首字母 o
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+
+o:
+  喔: 105000000
+  噢: 20900000
+
+o kai ji ke:
+  哦开机可: 0
+
+o leng ku:
+  噢冷酷: 0
+
+o o:
+  喔喔: 16
+
+o wo:
+  喔喔: 16
+
+ou:
+  欧: 176000000
+  偶: 129000000
+  歐: 34800000
+
+ou an gui:
+  欧安会: 2
+
+ou an hui:
+  欧安会: 2
+
+ou an kuai:
+  欧安会: 2
+
+ou bi:
+  沤肥: 0
+
+ou bie:
+  区别: 1757
+
+ou bie dui dai:
+  区别对待: 22
+
+ou bie qing kuang:
+  区别情况: 1
+
+ou bo:
+  偶发: 31
+
+ou bo shi jian:
+  偶发事件: 12
+
+ou bo xing:
+  偶发性: 3
+
+ou cha guo:
+  欧查果: 0
+
+ou cha ke:
+  欧查果: 0
+
+ou cha luo:
+  欧查果: 0
+
+ou cha wo:
+  欧查果: 0
+
+ou chan:
+  区产: 5
+
+ou chang:
+  区长: 89
+
+ou chu zhen:
+  区淑贞: 0
+
+ou cu:
+  偶数: 112
+
+ou da:
+  殴打: 148
+  欧打: 1
+
+ou dan:
+  偶氮: 2
+
+ou dan chen:
+  偶氮胂: 0
+
+ou dan hua wu:
+  偶氮化物: 0
+
+ou dan ran liao:
+  偶氮染料: 1
+
+ou dan shen:
+  偶氮胂: 0
+
+ou di:
+  偶提: 0
+
+ou duan:
+  区段: 44
+
+ou duan si lian:
+  藕断丝连: 25
+
+ou er:
+  偶尔: 1871
+  偶而: 268
+  欧尔: 3
+
+ou fa:
+  偶发: 31
+
+ou fa shi jian:
+  偶发事件: 12
+
+ou fa xing:
+  偶发性: 3
+
+ou fa yuan:
+  区法院: 43
+
+ou fang feng:
+  欧防风: 0
+
+ou fei:
+  沤肥: 0
+
+ou fen:
+  区分: 541
+  藕粉: 14
+  沤粪: 0
+
+ou feng:
+  偶逢: 1
+
+ou feng dong chan:
+  欧风东渐: 3
+
+ou feng dong jian:
+  欧风东渐: 3
+
+ou feng dong qian:
+  欧风东渐: 3
+
+ou gan:
+  偶感: 18
+
+ou ge:
+  耦合: 97
+  讴歌: 35
+  偶合: 8
+  藕合: 2
+
+ou ge qi:
+  耦合器: 0
+
+ou geng:
+  耦耕: 0
+
+ou gong ben:
+  欧共体: 20
+
+ou gong ti:
+  欧共体: 20
+
+ou hai:
+  欧海: 15
+  瓯海: 0
+
+ou hai xian:
+  瓯海县: 0
+
+ou hai xuan:
+  瓯海县: 0
+
+ou hao:
+  区号: 22
+
+ou he:
+  耦合: 97
+  藕荷: 16
+  偶合: 8
+  藕合: 2
+
+ou he qi:
+  耦合器: 0
+
+ou hua:
+  区划: 44
+  欧化: 16
+
+ou ji li de:
+  欧几里得: 64
+
+ou ji li dei:
+  欧几里得: 64
+
+ou jian:
+  区间: 131
+
+ou jian che:
+  区间车: 0
+
+ou jian ju:
+  区间车: 0
+
+ou jie:
+  藕节: 1
+
+ou jin sai:
+  欧锦赛: 2
+
+ou jin tang:
+  欧锦棠: 0
+
+ou kai ling:
+  区凯玲: 0
+
+ou ke:
+  藕荷: 16
+
+ou lian:
+  偶联: 0
+  耦联: 0
+
+ou lian ju ge:
+  偶联聚合: 0
+
+ou lian ju he:
+  偶联聚合: 0
+
+ou mei:
+  欧美: 368
+
+ou mei guo gu:
+  欧美国家: 12
+
+ou mei guo jia:
+  欧美国家: 12
+
+ou mei guo jie:
+  欧美国家: 12
+
+ou meng:
+  欧盟: 542
+
+ou ming:
+  欧盟: 542
+
+ou mu:
+  欧姆: 21
+
+ou mu dian zhu:
+  欧姆电阻: 0
+
+ou mu dian zu:
+  欧姆电阻: 0
+
+ou mu ding lv:
+  欧姆定律: 4
+
+ou mu ji:
+  欧姆计: 0
+
+ou nei:
+  区内: 350
+
+ou neng:
+  偶而: 268
+
+ou ou:
+  区区: 180
+
+ou ou xiao shi:
+  区区小事: 10
+
+ou pang:
+  偶逢: 1
+
+ou pei ke:
+  欧佩克: 10
+
+ou peng:
+  偶逢: 1
+
+ou qi:
+  呕气: 32
+  怄气: 27
+
+ou qin:
+  欧芹: 0
+
+ou qu:
+  区区: 180
+
+ou qu xiao shi:
+  区区小事: 10
+
+ou ran:
+  偶然: 1773
+
+ou ran bian yi:
+  偶然变异: 1
+
+ou ran de:
+  偶然的: 463
+  偶然地: 35
+
+ou ran di:
+  偶然的: 463
+  偶然地: 35
+
+ou ran xing:
+  偶然性: 68
+
+ou san:
+  沤粪: 0
+
+ou se:
+  藕色: 20
+
+ou shai:
+  藕色: 20
+
+ou shang:
+  殴伤: 6
+
+ou shi:
+  区市: 32
+  欧式: 25
+  偶提: 0
+
+ou shu:
+  偶数: 112
+  区书: 4
+  区属: 4
+
+ou shu zhen:
+  区淑贞: 0
+
+ou shuo:
+  偶数: 112
+
+ou tai hua:
+  渥太华: 99
+
+ou ti:
+  偶提: 0
+
+ou tu:
+  呕吐: 397
+
+ou tu wu:
+  呕吐物: 15
+
+ou tu zhe:
+  呕吐者: 0
+
+ou tu zhu:
+  呕吐者: 0
+
+ou wai:
+  区外: 66
+
+ou wei:
+  区委: 89
+  区位: 24
+  欧威: 1
+
+ou wei ma:
+  区位码: 0
+
+ou wen:
+  欧文: 80
+
+ou wen zhe jian:
+  区闻陬见: 0
+
+ou wen zhe xian:
+  区闻陬见: 0
+
+ou wen zou jian:
+  区闻陬见: 0
+
+ou wen zou xian:
+  区闻陬见: 0
+
+ou xian:
+  区县: 19
+
+ou xiang:
+  偶像: 313
+  偶象: 9
+  区乡: 7
+
+ou xiang chong bai:
+  偶像崇拜: 8
+
+ou xie:
+  呕血: 8
+
+ou xin:
+  呕心: 58
+
+ou xin li xie:
+  呕心沥血: 46
+  沤心沥血: 0
+
+ou xin li xue:
+  呕心沥血: 46
+  沤心沥血: 0
+
+ou xuan:
+  区县: 19
+
+ou xue:
+  呕血: 8
+
+ou ya:
+  欧亚: 148
+
+ou ya da liu:
+  欧亚大陆: 36
+
+ou ya da lu:
+  欧亚大陆: 36
+
+ou ya dai liu:
+  欧亚大陆: 36
+
+ou ya dai lu:
+  欧亚大陆: 36
+
+ou ya tai liu:
+  欧亚大陆: 36
+
+ou ya tai lu:
+  欧亚大陆: 36
+
+ou yan ping:
+  欧燕萍: 0
+
+ou yang:
+  欧阳: 430
+
+ou yang fen jiang:
+  欧阳奋强: 0
+
+ou yang fen qiang:
+  欧阳奋强: 0
+
+ou yang shen hua:
+  欧阳震华: 0
+
+ou yang zhen hua:
+  欧阳震华: 0
+
+ou yi wei zhi:
+  偶一为之: 3
+
+ou yin:
+  偶姻: 0
+
+ou you:
+  区有: 140
+
+ou yu:
+  区域: 1709
+  偶遇: 64
+
+ou yu ge zuo:
+  区域合作: 85
+
+ou yu he zuo:
+  区域合作: 85
+
+ou yu hua:
+  区域化: 9
+
+ou yu jing ji:
+  区域经济: 34
+
+ou yu xing:
+  区域性: 47
+
+ou yu yi qing:
+  区宇一清: 0
+
+ou yu zi chi:
+  区域自治: 22
+
+ou yu zi yi:
+  区域自治: 22
+
+ou yu zi zhi:
+  区域自治: 22
+
+ou yuan:
+  欧元: 137
+
+ou yuan ou:
+  欧元区: 21
+
+ou yuan qu:
+  欧元区: 21
+
+ou zha guo:
+  欧查果: 0
+
+ou zha ke:
+  欧查果: 0
+
+ou zha luo:
+  欧查果: 0
+
+ou zha wo:
+  欧查果: 0
+
+ou zhang:
+  区长: 89
+
+ou zheng:
+  区政: 356
+
+ou zheng fu:
+  区政府: 285
+
+ou zhou:
+  欧洲: 2386
+
+ou zhou guo gu:
+  欧洲国家: 103
+
+ou zhou guo jia:
+  欧洲国家: 103
+
+ou zhou guo jie:
+  欧洲国家: 103
+
+ou zhou ji tuan:
+  欧洲集团: 0
+
+ou zhou ren:
+  欧洲人: 122
+
+ou zhou shan li:
+  欧洲山梨: 0
+
+ou zhu:
+  区属: 4

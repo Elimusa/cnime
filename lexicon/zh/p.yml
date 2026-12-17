@@ -1,0 +1,19017 @@
+# cnime 中文词库 - 拼音首字母 p
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+
+pa:
+  怕: 257000000
+  爬: 53500000
+  帕: 39800000
+  趴: 25600000
+  啪: 17900000
+
+pa ba la:
+  芭芭拉: 32
+  帕巴拉: 3
+
+pa ben:
+  扒本: 0
+
+pa bi:
+  芭比: 13
+
+pa bie:
+  派别: 105
+
+pa bing:
+  派兵: 138
+
+pa bo:
+  派发: 14
+
+pa bu pa:
+  怕不怕: 45
+
+pa bu qi lai:
+  爬不起来: 47
+
+pa bu shi:
+  派不是: 5
+
+pa cha:
+  派差: 5
+
+pa chai:
+  派差: 5
+
+pa chang:
+  派场: 0
+
+pa che:
+  扒车: 3
+
+pa chong:
+  爬虫: 36
+
+pa chu:
+  派出: 943
+  爬出: 222
+
+pa chu ji gou:
+  派出机构: 4
+
+pa chu suo:
+  派出所: 382
+
+pa da:
+  啪达: 7
+
+pa dao:
+  爬到: 466
+  趴倒: 14
+
+pa ding:
+  派定: 13
+
+pa dui:
+  派对: 87
+  派队: 9
+
+pa er:
+  帕尔: 86
+
+pa er ma:
+  帕尔马: 6
+
+pa fa:
+  派发: 14
+
+pa fou pa:
+  怕不怕: 45
+
+pa fou qi lai:
+  爬不起来: 47
+
+pa fou shi:
+  派不是: 5
+
+pa fu:
+  趴伏: 12
+
+pa gan qu wu:
+  爬竿取物: 0
+
+pa gao:
+  爬高: 13
+  扒糕: 0
+
+pa ge ni ni:
+  帕格尼尼: 3
+
+pa ge zi:
+  爬格子: 8
+
+pa gei:
+  派给: 50
+
+pa gou:
+  派购: 5
+
+pa gu:
+  怕苦: 31
+
+pa guo:
+  爬过: 155
+  派活: 17
+
+pa ha er:
+  帕哈尔: 0
+
+pa hang:
+  爬行: 132
+
+pa hang bo ban:
+  爬行拍板: 0
+
+pa hang dong wu:
+  爬行动物: 15
+
+pa hang gang:
+  爬行纲: 1
+
+pa hang pai ban:
+  爬行拍板: 0
+
+pa hang po ban:
+  爬行拍板: 0
+
+pa heng:
+  爬行: 132
+
+pa heng bo ban:
+  爬行拍板: 0
+
+pa heng dong wu:
+  爬行动物: 15
+
+pa heng gang:
+  爬行纲: 1
+
+pa heng pai ban:
+  爬行拍板: 0
+
+pa heng po ban:
+  爬行拍板: 0
+
+pa hui:
+  爬虫: 36
+
+pa huo:
+  派活: 17
+
+pa ji:
+  派系: 101
+  派给: 50
+
+pa jiao:
+  芭蕉: 168
+
+pa jiao shan:
+  芭蕉扇: 33
+
+pa jin sen bing:
+  帕金森病: 4
+
+pa ju:
+  扒车: 3
+
+pa jun:
+  派军: 58
+
+pa kai:
+  扒开: 36
+
+pa ke bi:
+  派克笔: 4
+
+pa ku:
+  怕苦: 31
+
+pa la:
+  扒拉: 54
+
+pa la tu:
+  帕拉图: 0
+
+pa lao:
+  帕劳: 8
+
+pa lei:
+  芭蕾: 201
+  怕累: 16
+
+pa lei wu:
+  芭蕾舞: 92
+
+pa lei wu tuan:
+  芭蕾舞团: 9
+
+pa lei wu wa:
+  芭蕾舞鞋: 0
+
+pa lei wu xie:
+  芭蕾舞鞋: 0
+
+pa leng:
+  怕冷: 115
+
+pa li:
+  爬犁: 15
+  扒犁: 0
+
+pa li shi:
+  派利是: 0
+
+pa lie:
+  怕累: 16
+
+pa lou:
+  爬楼: 42
+
+pa luo ning:
+  派洛宁: 0
+
+pa luo ti jue:
+  爬罗剔抉: 1
+
+pa luo zhu:
+  派洛宁: 0
+
+pa lv:
+  怕累: 16
+
+pa mi er:
+  帕米尔: 9
+
+pa nuo ning:
+  派诺宁: 0
+
+pa nuo zhu:
+  派诺宁: 0
+
+pa pa:
+  啪啪: 247
+
+pa pa la:
+  芭芭拉: 32
+
+pa pi:
+  芭比: 13
+  扒皮: 11
+
+pa po:
+  爬坡: 24
+
+pa qi:
+  爬起: 688
+
+pa qi lai:
+  爬起来: 550
+
+pa qian:
+  派遣: 467
+
+pa qiang:
+  爬墙: 50
+
+pa qiao:
+  芭蕉: 168
+
+pa qiao shan:
+  芭蕉扇: 33
+
+pa qie:
+  扒窃: 11
+
+pa qu:
+  派去: 96
+
+pa re:
+  怕热: 30
+
+pa ren:
+  派人: 923
+  怕人: 340
+
+pa sa te:
+  帕萨特: 1
+
+pa shan:
+  爬山: 222
+
+pa shan die shui:
+  爬山涉水: 4
+
+pa shan hu:
+  爬山虎: 21
+
+pa shan huo ling:
+  爬山越岭: 3
+
+pa shan she shui:
+  爬山涉水: 4
+
+pa shan yue ling:
+  爬山越岭: 3
+
+pa shang:
+  爬上: 876
+  派上: 105
+
+pa shang lai:
+  爬上来: 81
+
+pa sheng:
+  派生: 70
+  爬升: 65
+  怕生: 46
+
+pa sheng wu:
+  派生物: 3
+
+pa shi:
+  怕事: 56
+
+pa shou:
+  扒手: 46
+
+pa shu:
+  爬树: 43
+
+pa si:
+  怕死: 324
+
+pa si gui:
+  怕死鬼: 6
+
+pa si ka:
+  帕斯卡: 24
+
+pa si qia:
+  帕斯卡: 24
+
+pa song:
+  派送: 15
+
+pa sui:
+  派队: 9
+
+pa ta:
+  啪达: 7
+
+pa teng:
+  怕疼: 23
+
+pa ti:
+  啪达: 7
+
+pa tian:
+  耙田: 2
+
+pa tou:
+  派头: 163
+
+pa wa luo di:
+  帕瓦罗蒂: 7
+
+pa wang:
+  派往: 127
+
+pa xi:
+  派系: 101
+
+pa xia:
+  趴下: 100
+  爬下: 98
+
+pa xiao:
+  派销: 0
+
+pa xing:
+  爬行: 132
+  派性: 14
+
+pa xing bo ban:
+  爬行拍板: 0
+
+pa xing dong wu:
+  爬行动物: 15
+
+pa xing gang:
+  爬行纲: 1
+
+pa xing pai ban:
+  爬行拍板: 0
+
+pa xing po ban:
+  爬行拍板: 0
+
+pa xiu:
+  怕羞: 38
+
+pa yong:
+  爬泳: 2
+
+pa yuan:
+  派员: 289
+
+pa yun:
+  派员: 289
+
+pa zai:
+  爬在: 108
+
+pa zhu:
+  派驻: 89
+
+pa zhui:
+  派队: 9
+
+pa zi:
+  耙子: 9
+  杷子: 0
+  筢子: 0
+
+pa zu:
+  耙组: 0
+
+pai:
+  拍: 479000000
+  派: 409000000
+  排: 270000000
+  牌: 156000000
+
+pai an:
+  拍案: 109
+
+pai an chen ji:
+  拍案称奇: 0
+
+pai an chen qi:
+  拍案称奇: 0
+
+pai an cheng ji:
+  拍案称奇: 0
+
+pai an cheng qi:
+  拍案称奇: 0
+
+pai an er qi:
+  拍案而起: 51
+
+pai an jiao jue:
+  拍案叫绝: 12
+
+pai an neng qi:
+  拍案而起: 51
+
+pai ba zhang:
+  拍巴掌: 22
+
+pai ban:
+  排版: 152
+  拍板: 46
+
+pai ban cheng jiao:
+  拍板成交: 1
+
+pai bei chang:
+  排排长: 1
+
+pai bei zhang:
+  排排长: 1
+
+pai bi:
+  排比: 15
+  排笔: 2
+
+pai bi gou:
+  排比句: 5
+
+pai bi ju:
+  排比句: 5
+
+pai bian:
+  牌匾: 31
+  排便: 12
+
+pai bie:
+  派别: 105
+
+pai bin:
+  拍频: 0
+
+pai bing:
+  派兵: 138
+
+pai bo:
+  拍拍: 758
+  派发: 14
+  拍发: 10
+
+pai bu:
+  排布: 12
+
+pai bu de yi:
+  迫不得已: 73
+
+pai bu dei yi:
+  迫不得已: 73
+
+pai bu ji dai:
+  迫不及待: 280
+  迫不急待: 43
+
+pai bu shi:
+  派不是: 5
+
+pai cha:
+  排查: 12
+  派差: 5
+
+pai chai:
+  派差: 5
+
+pai chang:
+  排长: 220
+  排场: 130
+  派场: 0
+
+pai chang long:
+  排长龙: 6
+
+pai chang mang:
+  排长龙: 6
+
+pai cheng:
+  排成: 199
+
+pai cheng dian ying:
+  拍成电影: 16
+
+pai cheng yi lie:
+  排成一列: 12
+
+pai chi:
+  排斥: 396
+
+pai chi yi ji:
+  排斥异己: 7
+
+pai chu:
+  派出: 943
+  排除: 823
+  排出: 128
+
+pai chu fa:
+  排除法: 5
+
+pai chu gan nao:
+  排除干挠: 0
+
+pai chu gu zhang:
+  排除故障: 0
+
+pai chu han nao:
+  排除干挠: 0
+
+pai chu ji gou:
+  派出机构: 4
+
+pai chu mo nan:
+  排除万难: 10
+
+pai chu mo nuo:
+  排除万难: 10
+
+pai chu suo:
+  派出所: 382
+
+pai chu wan nan:
+  排除万难: 10
+
+pai chu wan nuo:
+  排除万难: 10
+
+pai chu yi ji:
+  排除异己: 1
+
+pai chu zai wai:
+  排除在外: 36
+
+pai chu zhang ai:
+  排除障碍: 3
+
+pai chu zhu li:
+  排除阻力: 0
+
+pai chu zu li:
+  排除阻力: 0
+
+pai da:
+  拍打: 283
+  排打: 2
+
+pai dan:
+  排氮: 0
+
+pai dang:
+  排档: 30
+  排挡: 29
+
+pai dao:
+  排到: 132
+
+pai dian ying:
+  拍电影: 60
+
+pai ding:
+  排定: 33
+  派定: 13
+  哌啶: 0
+
+pai dui:
+  排队: 347
+  派对: 87
+  派队: 9
+
+pai fa:
+  派发: 14
+  拍发: 10
+  排筏: 0
+
+pai fang:
+  排放: 104
+  牌坊: 90
+
+pai feng shan:
+  排风扇: 2
+
+pai fou de yi:
+  迫不得已: 73
+
+pai fou dei yi:
+  迫不得已: 73
+
+pai fou ji dai:
+  迫不及待: 280
+  迫不急待: 43
+
+pai fou shi:
+  派不是: 5
+
+pai gan:
+  排汗: 0
+
+pai gei:
+  派给: 50
+
+pai gou:
+  俳句: 18
+  派购: 5
+
+pai gu:
+  排骨: 409
+  排鼓: 1
+
+pai guan:
+  排灌: 4
+
+pai guo:
+  派活: 17
+
+pai hai:
+  迫害: 336
+
+pai hai zhi si:
+  迫害致死: 5
+
+pai hai zhui si:
+  迫害致死: 5
+
+pai han:
+  排汗: 0
+  脾寒: 0
+
+pai hang:
+  排行: 184
+
+pai hang bang:
+  排行榜: 59
+
+pai hang beng:
+  排行榜: 59
+
+pai hang pang:
+  排行榜: 59
+
+pai hao:
+  牌号: 56
+  拍号: 0
+
+pai he:
+  迫害: 336
+
+pai he zhi si:
+  迫害致死: 5
+
+pai he zhui si:
+  迫害致死: 5
+
+pai heng:
+  排行: 184
+
+pai heng bang:
+  排行榜: 59
+
+pai heng beng:
+  排行榜: 59
+
+pai heng pang:
+  排行榜: 59
+
+pai hong:
+  排洪: 1
+
+pai hu:
+  拍戏: 24
+  排戏: 18
+
+pai hua:
+  排华: 14
+
+pai hua ren shi:
+  排华人士: 0
+
+pai huai:
+  徘徊: 639
+
+pai huai qi lu:
+  徘徊歧路: 0
+
+pai huai qi luo:
+  徘徊歧路: 0
+
+pai huan:
+  排灌: 4
+
+pai huang gua:
+  拍黄瓜: 0
+
+pai hui:
+  徘徊: 639
+  拍戏: 24
+  排戏: 18
+
+pai hui qi lu:
+  徘徊歧路: 0
+
+pai hui qi luo:
+  徘徊歧路: 0
+
+pai huo:
+  派活: 17
+
+pai ji:
+  派系: 101
+  排挤: 89
+  迫近: 89
+  派给: 50
+  拍击: 43
+  排齐: 4
+
+pai ji bao:
+  迫击炮: 62
+
+pai ji pao:
+  迫击炮: 62
+
+pai jia:
+  牌价: 12
+  排架: 3
+
+pai jian:
+  排齐: 4
+
+pai jiang:
+  迫降: 144
+
+pai jie:
+  排解: 43
+  牌价: 12
+
+pai jin:
+  迫近: 89
+
+pai jiu:
+  牌九: 10
+
+pai ju:
+  牌局: 25
+  俳句: 18
+
+pai jun:
+  派军: 58
+
+pai kai:
+  排开: 97
+
+pai kang zhang feng:
+  排糠障风: 0
+
+pai ke:
+  排课: 3
+
+pai ke bi:
+  派克笔: 4
+
+pai kong:
+  排空: 13
+
+pai lang:
+  排浪: 3
+
+pai lao:
+  排涝: 2
+
+pai lei:
+  排雷: 9
+
+pai li shi:
+  派利是: 0
+
+pai lian:
+  排练: 186
+
+pai lie:
+  排列: 572
+
+pai lie tu biao:
+  排列图标: 0
+
+pai lie you xu:
+  排列有序: 3
+
+pai lie zheng ji:
+  排列整齐: 14
+
+pai lie zheng jian:
+  排列整齐: 14
+
+pai lie zheng qi:
+  排列整齐: 14
+
+pai lie zheng zhai:
+  排列整齐: 14
+
+pai lie zheng zi:
+  排列整齐: 14
+
+pai ling:
+  迫令: 3
+
+pai lou:
+  牌楼: 66
+  牌搂: 1
+
+pai lu:
+  拍录: 1
+
+pai luan:
+  排卵: 7
+
+pai luo ning:
+  派洛宁: 0
+
+pai luo zhu:
+  派洛宁: 0
+
+pai lv:
+  拍录: 1
+
+pai ma:
+  拍马: 167
+
+pai ma feng cheng:
+  拍马奉承: 2
+
+pai ma feng zheng:
+  拍马奉承: 2
+
+pai ma liu xu:
+  拍马溜须: 1
+
+pai ma pi:
+  拍马屁: 44
+
+pai ma zhe:
+  拍马者: 0
+
+pai ma zhu:
+  拍马者: 0
+
+pai mai:
+  拍卖: 209
+
+pai mai biao de:
+  拍卖标的: 1
+
+pai mai biao di:
+  拍卖标的: 1
+
+pai mai cheng jiao:
+  拍卖成交: 0
+
+pai mai fa:
+  拍卖法: 0
+
+pai mai gong gao:
+  拍卖公告: 0
+
+pai mai gui:
+  拍卖会: 5
+
+pai mai hang:
+  拍卖行: 34
+
+pai mai hang fei:
+  拍卖行非: 0
+
+pai mai heng:
+  拍卖行: 34
+
+pai mai heng fei:
+  拍卖行非: 0
+
+pai mai hui:
+  拍卖会: 5
+
+pai mai kuai:
+  拍卖会: 5
+
+pai mai mo xiao:
+  拍卖无效: 0
+
+pai mai ni:
+  拍卖拟: 0
+
+pai mai ren:
+  拍卖人: 8
+
+pai mai shi:
+  拍卖时: 2
+
+pai mai wu xiao:
+  拍卖无效: 0
+
+pai mai xing:
+  拍卖行: 34
+
+pai mai xing fei:
+  拍卖行非: 0
+
+pai men:
+  拍门: 29
+
+pai ming:
+  排名: 220
+
+pai nan jie fen:
+  排难解纷: 7
+
+pai nan jie you:
+  排难解忧: 0
+
+pai nan xie fen:
+  排难解纷: 7
+
+pai nan xie you:
+  排难解忧: 0
+
+pai niao:
+  排尿: 17
+
+pai nie:
+  拍摄: 346
+
+pai nie gu du:
+  拍摄角度: 3
+
+pai nie gu duo:
+  拍摄角度: 3
+
+pai nie jiao du:
+  拍摄角度: 3
+
+pai nie jiao duo:
+  拍摄角度: 3
+
+pai nie jue du:
+  拍摄角度: 3
+
+pai nie jue duo:
+  拍摄角度: 3
+
+pai nie lu du:
+  拍摄角度: 3
+
+pai nie lu duo:
+  拍摄角度: 3
+
+pai nuo jie fen:
+  排难解纷: 7
+
+pai nuo jie you:
+  排难解忧: 0
+
+pai nuo ning:
+  派诺宁: 0
+
+pai nuo xie fen:
+  排难解纷: 7
+
+pai nuo xie you:
+  排难解忧: 0
+
+pai nuo zhu:
+  派诺宁: 0
+
+pai ou:
+  排偶: 1
+
+pai pai:
+  拍拍: 758
+
+pai pai chang:
+  排排长: 1
+
+pai pai zhang:
+  排排长: 1
+
+pai pan:
+  拍片: 46
+
+pai pi:
+  排比: 15
+
+pai pi gou:
+  排比句: 5
+
+pai pi ju:
+  排比句: 5
+
+pai pian:
+  拍片: 46
+  排便: 12
+
+pai pin:
+  拍频: 0
+
+pai po:
+  拍拍: 758
+
+pai qi:
+  脾气: 1377
+  迫切: 321
+  排气: 31
+  排齐: 4
+
+pai qi bao:
+  脾气暴: 43
+
+pai qi bao zao:
+  脾气暴躁: 35
+  脾气爆躁: 0
+
+pai qi bo:
+  脾气暴: 43
+
+pai qi bo zao:
+  脾气暴躁: 35
+  脾气爆躁: 0
+
+pai qi fa men:
+  排气阀门: 0
+
+pai qi guan:
+  排气管: 11
+
+pai qi huai:
+  脾气坏: 10
+
+pai qi huai de:
+  脾气坏的: 2
+
+pai qi huai di:
+  脾气坏的: 2
+
+pai qi ji zao:
+  脾气急躁: 3
+
+pai qi nuo yao:
+  迫切需要: 67
+
+pai qi pei:
+  脾气坏: 10
+
+pai qi pei de:
+  脾气坏的: 2
+
+pai qi pei di:
+  脾气坏的: 2
+
+pai qi pi:
+  脾气坏: 10
+
+pai qi pi de:
+  脾气坏的: 2
+
+pai qi pi di:
+  脾气坏的: 2
+
+pai qi pu:
+  脾气暴: 43
+
+pai qi pu zao:
+  脾气暴躁: 35
+
+pai qi ru yao:
+  迫切需要: 67
+
+pai qi ruan yao:
+  迫切需要: 67
+
+pai qi shan:
+  排气扇: 6
+
+pai qi xi wang:
+  迫切希望: 14
+
+pai qi xing:
+  迫切性: 11
+
+pai qi xu yao:
+  迫切需要: 67
+
+pai qi yao qiu:
+  迫切要求: 17
+
+pai qi yuan wang:
+  迫切愿望: 2
+
+pai qi zhuang zhi:
+  排气装置: 0
+
+pai qian:
+  派遣: 467
+  排遣: 90
+
+pai qie:
+  迫切: 321
+
+pai qie nuo yao:
+  迫切需要: 67
+
+pai qie ru yao:
+  迫切需要: 67
+
+pai qie ruan yao:
+  迫切需要: 67
+
+pai qie xi wang:
+  迫切希望: 14
+
+pai qie xing:
+  迫切性: 11
+
+pai qie xu yao:
+  迫切需要: 67
+
+pai qie yao qiu:
+  迫切要求: 17
+
+pai qie yuan wang:
+  迫切愿望: 2
+
+pai qiu:
+  排球: 54
+  拍球: 6
+
+pai qiu bi sai:
+  排球比赛: 0
+
+pai qiu dui:
+  排球队: 8
+
+pai qiu pi sai:
+  排球比赛: 0
+
+pai qiu sai:
+  排球赛: 3
+
+pai qiu sui:
+  排球队: 8
+
+pai qiu zhui:
+  排球队: 8
+
+pai qu:
+  派去: 96
+
+pai ren:
+  派人: 923
+
+pai ru:
+  排入: 24
+
+pai sha jian jin:
+  排沙简金: 0
+
+pai shan dao hai:
+  排山倒海: 49
+
+pai shan ya luan:
+  排山压卵: 0
+
+pai shang:
+  派上: 105
+
+pai she:
+  拍摄: 346
+
+pai she gu du:
+  拍摄角度: 3
+
+pai she gu duo:
+  拍摄角度: 3
+
+pai she jiao du:
+  拍摄角度: 3
+
+pai she jiao duo:
+  拍摄角度: 3
+
+pai she jue du:
+  拍摄角度: 3
+
+pai she jue duo:
+  拍摄角度: 3
+
+pai she lu du:
+  拍摄角度: 3
+
+pai she lu duo:
+  拍摄角度: 3
+
+pai sheng:
+  派生: 70
+
+pai sheng wu:
+  派生物: 3
+
+pai shi:
+  迫使: 581
+
+pai shou:
+  拍手: 279
+
+pai shou chen kuai:
+  拍手称快: 31
+
+pai shou cheng kuai:
+  拍手称快: 31
+
+pai shou jiao hao:
+  拍手叫好: 25
+
+pai shu:
+  排除: 823
+  脾俞: 0
+
+pai shu fa:
+  排除法: 5
+
+pai shu gan nao:
+  排除干挠: 0
+
+pai shu gu zhang:
+  排除故障: 0
+
+pai shu han nao:
+  排除干挠: 0
+
+pai shu mo nan:
+  排除万难: 10
+
+pai shu mo nuo:
+  排除万难: 10
+
+pai shu wan nan:
+  排除万难: 10
+
+pai shu wan nuo:
+  排除万难: 10
+
+pai shu yi ji:
+  排除异己: 1
+
+pai shu zai wai:
+  排除在外: 36
+
+pai shu zhang ai:
+  排除障碍: 3
+
+pai shu zhu li:
+  排除阻力: 0
+
+pai shu zu li:
+  排除阻力: 0
+
+pai shui:
+  排水: 140
+
+pai shui cao:
+  排水槽: 1
+
+pai shui gou:
+  排水沟: 16
+
+pai shui guan:
+  排水管: 18
+
+pai shui ji tong:
+  排水系统: 7
+
+pai shui ju:
+  排水渠: 0
+
+pai shui liang:
+  排水量: 49
+
+pai shui qu:
+  排水渠: 0
+
+pai shui xi tong:
+  排水系统: 7
+
+pai shui zao:
+  排水槽: 1
+
+pai song:
+  派送: 15
+
+pai sui:
+  排队: 347
+  排尿: 17
+  派队: 9
+
+pai suo jian jin:
+  排沙简金: 0
+
+pai ta:
+  排他: 97
+
+pai ta xing:
+  排他性: 11
+
+pai tan:
+  排坛: 0
+  脾炎: 0
+
+pai tang:
+  排挡: 29
+
+pai tou:
+  派头: 163
+  排头: 30
+
+pai tou bing:
+  排头兵: 6
+
+pai tuan:
+  拍砖: 28
+
+pai tuo:
+  拍拖: 34
+  拍砖: 28
+
+pai wa:
+  排污: 9
+
+pai wai:
+  排外: 42
+
+pai wan:
+  蒎烷: 0
+
+pai wang:
+  派往: 127
+
+pai wei:
+  牌位: 81
+  脾胃: 29
+  排尾: 5
+
+pai wei lun:
+  脾胃论: 0
+
+pai wu:
+  排污: 9
+
+pai xi:
+  派系: 101
+  拍戏: 24
+  排戏: 18
+  蒎烯: 0
+
+pai xian:
+  排险: 0
+
+pai xiang:
+  迫降: 144
+
+pai xiao:
+  排箫: 3
+  排萧: 2
+  派销: 0
+
+pai xie:
+  排泄: 130
+  排解: 43
+
+pai xie ji tong:
+  排泄系统: 1
+
+pai xie qi guan:
+  排泄器官: 0
+
+pai xie wu:
+  排泄物: 24
+
+pai xie xi tong:
+  排泄系统: 1
+
+pai xing:
+  排行: 184
+  脾性: 61
+  派性: 14
+
+pai xing bang:
+  排行榜: 59
+
+pai xing beng:
+  排行榜: 59
+
+pai xing pang:
+  排行榜: 59
+
+pai xiong fu:
+  拍胸脯: 28
+
+pai xiong pu:
+  拍胸脯: 28
+
+pai xu:
+  排序: 164
+  迫于: 109
+
+pai xu cheng xu:
+  排序程序: 0
+
+pai yan:
+  排演: 35
+  排险: 0
+  脾炎: 0
+
+pai yi:
+  排泄: 130
+  排椅: 13
+  排尾: 5
+
+pai yi ji tong:
+  排泄系统: 1
+
+pai yi qi guan:
+  排泄器官: 0
+
+pai yi wu:
+  排泄物: 24
+
+pai yi xi tong:
+  排泄系统: 1
+
+pai yin:
+  排印: 27
+
+pai you:
+  排忧: 11
+
+pai you jie nan:
+  排忧解难: 9
+
+pai you jie nuo:
+  排忧解难: 9
+
+pai you xie nan:
+  排忧解难: 9
+
+pai you xie nuo:
+  排忧解难: 9
+
+pai yu:
+  迫于: 109
+  排污: 9
+  脾俞: 0
+
+pai yuan:
+  派员: 289
+
+pai yun:
+  派员: 289
+
+pai zai:
+  排在: 369
+  迫在: 105
+
+pai zai mei jie:
+  迫在眉睫: 61
+
+pai zai mei she:
+  迫在眉睫: 61
+
+pai zang:
+  脾脏: 4
+
+pai zha:
+  排查: 12
+
+pai zhai:
+  排齐: 4
+
+pai zhang:
+  排长: 220
+  拍掌: 21
+
+pai zhang long:
+  排长龙: 6
+
+pai zhang mang:
+  排长龙: 6
+
+pai zhao:
+  拍照: 239
+  牌照: 42
+
+pai zhi bo:
+  拍纸簿: 2
+
+pai zhi bu:
+  拍纸簿: 2
+
+pai zhong da:
+  脾肿大: 0
+
+pai zhong dai:
+  脾肿大: 0
+
+pai zhong lv:
+  排中律: 13
+
+pai zhong tai:
+  脾肿大: 0
+
+pai zhu:
+  排除: 823
+  派驻: 89
+
+pai zhu ceng xi:
+  排阻层析: 0
+
+pai zhu fa:
+  排除法: 5
+
+pai zhu gan nao:
+  排除干挠: 0
+
+pai zhu gu zhang:
+  排除故障: 0
+
+pai zhu han nao:
+  排除干挠: 0
+
+pai zhu mo nan:
+  排除万难: 10
+
+pai zhu mo nuo:
+  排除万难: 10
+
+pai zhu wan nan:
+  排除万难: 10
+
+pai zhu wan nuo:
+  排除万难: 10
+
+pai zhu wen:
+  排阻限: 0
+
+pai zhu xian:
+  排阻限: 0
+
+pai zhu yi ji:
+  排除异己: 1
+
+pai zhu zai wai:
+  排除在外: 36
+
+pai zhu zhang ai:
+  排除障碍: 3
+
+pai zhu zhu li:
+  排除阻力: 0
+
+pai zhu zu li:
+  排除阻力: 0
+
+pai zhuan:
+  拍砖: 28
+
+pai zhui:
+  排队: 347
+  派队: 9
+
+pai zhuo:
+  牌桌: 45
+
+pai zhuo da deng:
+  拍桌打凳: 1
+
+pai zi:
+  牌子: 727
+  拍子: 105
+  排字: 25
+  排齐: 4
+
+pai zi che:
+  排子车: 7
+
+pai zi guan:
+  排字管: 0
+
+pai zi ju:
+  排子车: 7
+
+pai zu ceng xi:
+  排阻层析: 0
+
+pai zu wen:
+  排阻限: 0
+
+pai zu xian:
+  排阻限: 0
+
+pan:
+  盘: 193000000
+  盤: 80000000
+  潘: 61100000
+  判: 41200000
+  盼: 37400000
+  畔: 14500000
+  攀: 14300000
+  磐: 11600000
+
+pan ai ling:
+  潘爱玲: 0
+
+pan an:
+  判案: 18
+  磐安: 2
+
+pan bai dan bai:
+  伴白蛋白: 0
+
+pan bai dan bo:
+  伴白蛋白: 0
+
+pan bang:
+  番邦: 14
+
+pan bao:
+  盘剥: 27
+
+pan ben:
+  繁体: 142
+  扳本: 1
+
+pan ben bao:
+  繁体包: 0
+
+pan ben zi:
+  繁体字: 56
+
+pan bi:
+  攀比: 23
+  盘费: 17
+
+pan bian:
+  叛变: 118
+  判变: 2
+
+pan bie:
+  判别: 69
+
+pan bie fen xi:
+  判别分析: 0
+
+pan bie shi:
+  判别式: 4
+
+pan bing:
+  叛兵: 6
+
+pan bo:
+  盘剥: 27
+  拚搏: 25
+  繁博: 0
+
+pan bo dan bai:
+  伴白蛋白: 0
+
+pan bo dan bo:
+  伴白蛋白: 0
+
+pan bu:
+  攀附: 31
+
+pan bu dao er:
+  扳不倒儿: 0
+
+pan cai:
+  番菜: 0
+
+pan cha:
+  盘查: 46
+
+pan chan:
+  盘缠: 128
+
+pan chang:
+  伴唱: 15
+  片长: 13
+  繁昌: 4
+
+pan chang jiang:
+  潘长江: 1
+
+pan chang xian:
+  繁昌县: 0
+
+pan chang xuan:
+  繁昌县: 0
+
+pan che:
+  攀扯: 6
+
+pan chen:
+  盘秤: 0
+
+pan cheng:
+  繁盛: 28
+  盘秤: 0
+
+pan cheng ping ju:
+  扳成平局: 1
+
+pan chi:
+  叛离: 10
+  判离: 7
+
+pan chong:
+  繁重: 108
+  拌种: 0
+  樊崇: 0
+
+pan chou:
+  片酬: 1
+
+pan chu:
+  判处: 396
+
+pan chu si xing:
+  判处死刑: 157
+
+pan chu xing fa:
+  判处刑罚: 1
+
+pan chuan:
+  盘川: 0
+
+pan ci:
+  判词: 1
+
+pan cun:
+  盘存: 1
+
+pan da hai:
+  胖大海: 3
+
+pan dai hai:
+  胖大海: 3
+
+pan dan:
+  磐石: 55
+
+pan dan liu:
+  番石榴: 5
+
+pan dan shi:
+  磐石市: 0
+
+pan dan zhi an:
+  磐石之安: 0
+
+pan dang:
+  叛党: 15
+
+pan dang pan guo:
+  叛党叛国: 1
+
+pan dao:
+  扳倒: 30
+  扳道: 11
+  盘道: 6
+
+pan dao fu:
+  扳道夫: 1
+
+pan dao yuan:
+  扳道员: 1
+
+pan dao yun:
+  扳道员: 1
+
+pan de:
+  般的: 4351
+  攀登: 147
+  片地: 98
+  盘地: 12
+
+pan de gao feng:
+  攀登高峰: 0
+
+pan de zhe:
+  攀登者: 7
+
+pan de zhu:
+  攀登者: 7
+
+pan deng:
+  攀登: 147
+
+pan deng gao feng:
+  攀登高峰: 0
+
+pan deng zhe:
+  攀登者: 7
+
+pan deng zhu:
+  攀登者: 7
+
+pan di:
+  般的: 4351
+  片地: 98
+  盘地: 12
+
+pan dian:
+  盘点: 10
+
+pan ding:
+  判定: 264
+
+pan dong:
+  扳动: 11
+
+pan dou:
+  伴读: 18
+
+pan du:
+  伴读: 18
+
+pan du du:
+  胖嘟嘟: 20
+
+pan duan:
+  判断: 1887
+  片段: 290
+  片断: 239
+
+pan duan cai jue:
+  判断裁决: 0
+
+pan duan li:
+  判断力: 51
+
+pan duan nai li:
+  判断能力: 17
+
+pan duan neng li:
+  判断能力: 17
+
+pan duan tai li:
+  判断能力: 17
+
+pan duan xiong li:
+  判断能力: 17
+
+pan duan zheng que:
+  判断正确: 3
+
+pan dun dun:
+  胖墩墩: 9
+
+pan dun er:
+  胖墩儿: 3
+
+pan duo:
+  繁多: 84
+
+pan duo wu za:
+  繁多芜杂: 0
+
+pan er:
+  片儿: 403
+  伴儿: 121
+  襻儿: 7
+
+pan er cai:
+  盘儿菜: 0
+
+pan er jing:
+  片儿警: 326
+
+pan fa:
+  判罚: 31
+
+pan fang:
+  潘芳: 0
+
+pan fei:
+  盘费: 17
+  叛匪: 8
+  判匪: 1
+
+pan fen:
+  判分: 8
+  盼盼: 3
+
+pan fen cu:
+  繁分数: 0
+
+pan fen shu:
+  繁分数: 0
+
+pan fen shuo:
+  繁分数: 0
+
+pan feng:
+  繁峰: 0
+
+pan feng xian:
+  繁峰县: 0
+
+pan feng xuan:
+  繁峰县: 0
+
+pan fou dao er:
+  扳不倒儿: 0
+
+pan fu:
+  繁复: 119
+  攀附: 31
+  盘符: 8
+  盼复: 1
+
+pan gao qi:
+  攀高枝: 5
+
+pan gao qi er:
+  攀高枝儿: 1
+
+pan gao zhi:
+  攀高枝: 5
+
+pan gao zhi er:
+  攀高枝儿: 1
+
+pan gen:
+  盘亘: 2
+
+pan gen cu ji:
+  盘根错结: 0
+
+pan gen cu jie:
+  盘根错节: 19
+  盘根错结: 0
+
+pan gen cuo ji:
+  盘根错结: 0
+
+pan gen cuo jie:
+  盘根错节: 19
+  盘根错结: 0
+
+pan gen jiu de:
+  盘根究底: 1
+
+pan gen jiu di:
+  盘根究底: 1
+
+pan gen wen de:
+  盘根问底: 2
+
+pan gen wen di:
+  盘根问底: 2
+
+pan geng:
+  盘庚: 7
+  盘亘: 2
+
+pan gong:
+  番红: 3
+  潘虹: 0
+
+pan gong hua:
+  番红花: 3
+
+pan gu:
+  盘古: 58
+  盘沽: 0
+
+pan gua:
+  番瓜: 4
+
+pan guan:
+  判官: 110
+
+pan guo:
+  叛国: 59
+  盘活: 2
+
+pan hao:
+  番号: 45
+
+pan he:
+  拌和: 6
+
+pan hong:
+  番红: 3
+  潘虹: 0
+
+pan hong hua:
+  番红花: 3
+
+pan hu:
+  伴护: 0
+
+pan hu hu:
+  胖乎乎: 57
+
+pan hua:
+  片花: 720
+  繁华: 475
+  繁花: 63
+  繁化: 1
+
+pan hua dou shi:
+  繁华都市: 6
+
+pan hua du shi:
+  繁华都市: 6
+
+pan hua sheng de:
+  繁华胜地: 0
+
+pan hua sheng di:
+  繁华胜地: 0
+
+pan hua shi jin:
+  繁花似锦: 16
+
+pan hua si jin:
+  繁花似锦: 16
+
+pan hua sun qi:
+  繁华损枝: 0
+
+pan hua sun zhi:
+  繁华损枝: 0
+
+pan huan:
+  盘桓: 69
+
+pan hui:
+  扳回: 18
+
+pan hun:
+  盼婚: 0
+
+pan huo:
+  攀越: 8
+  拌和: 6
+  盘活: 2
+  盘货: 2
+
+pan huo yun:
+  潘越云: 4
+
+pan ji:
+  扳机: 65
+  盘结: 25
+  片剂: 3
+  潘洁: 0
+
+pan jia:
+  番茄: 71
+
+pan jia bu cun:
+  片甲不存: 0
+
+pan jia bu hui:
+  片甲不回: 3
+
+pan jia bu liu:
+  片甲不留: 14
+
+pan jia fou cun:
+  片甲不存: 0
+
+pan jia fou hui:
+  片甲不回: 3
+
+pan jia fou liu:
+  片甲不留: 14
+
+pan jia gan:
+  番茄苷: 0
+
+pan jia ming:
+  片假名: 8
+
+pan jian:
+  繁简: 9
+
+pan jian ben:
+  繁简体: 0
+
+pan jian gong rong:
+  繁简共容: 0
+
+pan jian ti:
+  繁简体: 0
+
+pan jiang:
+  潘虹: 0
+
+pan jiao:
+  番椒: 0
+
+pan jiao zuo:
+  盘脚坐: 5
+
+pan jie:
+  盘结: 25
+  盘诘: 7
+  潘洁: 0
+
+pan jin:
+  盘锦: 3
+
+pan jin lian:
+  潘金莲: 392
+
+pan jin xian:
+  盘锦县: 0
+
+pan jin xuan:
+  盘锦县: 0
+
+pan jing:
+  片警: 19
+  伴靓: 0
+
+pan ju:
+  盘踞: 82
+  盘据: 16
+  判据: 9
+
+pan ju fen rao:
+  繁剧纷扰: 0
+
+pan ju fen rou:
+  繁剧纷扰: 0
+
+pan jue:
+  判决: 762
+
+pan jue e:
+  判决额: 0
+
+pan jue shu:
+  判决书: 93
+
+pan jue zuo:
+  盘脚坐: 5
+
+pan jun:
+  叛军: 90
+  判军: 0
+  盘菌: 0
+
+pan ke:
+  片刻: 1158
+
+pan ku:
+  盘库: 0
+
+pan kun long:
+  潘坤龙: 0
+
+pan kun mang:
+  潘坤龙: 0
+
+pan lang:
+  伴郎: 9
+
+pan li:
+  叛离: 10
+  判例: 9
+  判离: 7
+  樊篱: 5
+  繁丽: 2
+
+pan li duo yi:
+  繁礼多仪: 0
+
+pan li hui bian:
+  判例汇编: 0
+
+pan ling:
+  判令: 2
+
+pan ling ling:
+  潘玲玲: 0
+
+pan liu:
+  伴游: 9
+
+pan long:
+  樊笼: 13
+  蟠龙: 5
+  盘弄: 4
+
+pan long bu feng:
+  攀龙附凤: 2
+
+pan long fu feng:
+  攀龙附凤: 2
+
+pan long pou feng:
+  攀龙附凤: 2
+
+pan long wo hu:
+  盘龙卧虎: 0
+
+pan luan:
+  叛乱: 152
+  判乱: 0
+
+pan luan zhe:
+  叛乱者: 1
+
+pan luan zhu:
+  叛乱者: 1
+
+pan lv:
+  伴侣: 275
+
+pan lv dan bai:
+  伴侣蛋白: 0
+
+pan lv dan bo:
+  伴侣蛋白: 0
+
+pan ma wan gong:
+  盘马弯弓: 1
+
+pan mai:
+  叛卖: 15
+
+pan mang:
+  繁忙: 185
+  蟠龙: 5
+
+pan mang bu feng:
+  攀龙附凤: 2
+
+pan mang fu feng:
+  攀龙附凤: 2
+
+pan mang pou feng:
+  攀龙附凤: 2
+
+pan mang shi jie:
+  繁忙时节: 0
+
+pan mang wo hu:
+  盘龙卧虎: 0
+
+pan mao:
+  繁茂: 53
+
+pan mei:
+  胖妹: 2
+
+pan mei chen:
+  潘美辰: 0
+
+pan men:
+  片门: 0
+
+pan mi:
+  繁密: 17
+
+pan mian:
+  片面: 173
+  盘面: 11
+  拌面: 4
+
+pan mian hua:
+  片面化: 0
+
+pan mian jiang diao:
+  片面强调: 4
+
+pan mian jiang tiao:
+  片面强调: 4
+
+pan mian jiang zhou:
+  片面强调: 4
+
+pan mian qiang diao:
+  片面强调: 4
+
+pan mian qiang tiao:
+  片面强调: 4
+
+pan mian qiang zhou:
+  片面强调: 4
+
+pan mian xing:
+  片面性: 21
+
+pan ming:
+  拚命: 300
+  片名: 26
+  判明: 20
+
+pan ming shi fei:
+  判明是非: 0
+
+pan mu gua:
+  番木瓜: 1
+
+pan nan:
+  繁难: 7
+
+pan ni:
+  叛逆: 188
+  伴你: 42
+  盼你: 30
+
+pan ni hang wei:
+  叛逆行为: 0
+
+pan ni heng wei:
+  叛逆行为: 0
+
+pan ni xi lin:
+  盘尼西林: 5
+
+pan ni xing wei:
+  叛逆行为: 0
+
+pan ni zhe:
+  叛逆者: 26
+
+pan ni zhu:
+  叛逆者: 26
+
+pan niang:
+  伴娘: 27
+
+pan nong:
+  盘弄: 4
+
+pan nuo:
+  繁难: 7
+
+pan ou:
+  番禺: 20
+
+pan ou xian:
+  番禺县: 1
+
+pan ou xuan:
+  番禺县: 1
+
+pan pan:
+  片片: 298
+  胖胖: 246
+  盘片: 28
+  片盘: 4
+  盼盼: 3
+
+pan pan de:
+  胖胖的: 160
+
+pan pan di:
+  胖胖的: 160
+
+pan pang:
+  胖胖: 246
+
+pan pang de:
+  胖胖的: 160
+
+pan pang di:
+  胖胖的: 160
+
+pan pei:
+  般配: 83
+
+pan pi:
+  攀比: 23
+
+pan pian:
+  片片: 298
+  盘片: 28
+
+pan ping:
+  扳平: 20
+  盘秤: 0
+
+pan pou:
+  攀附: 31
+
+pan pu:
+  盘剥: 27
+
+pan qi hua:
+  攀枝花: 4
+
+pan qi hua shi:
+  攀枝花市: 1
+
+pan qie:
+  番茄: 71
+
+pan qie gan:
+  番茄苷: 0
+
+pan qin:
+  攀亲: 16
+
+pan qin dao gu:
+  攀亲道故: 0
+
+pan qing:
+  攀亲: 16
+
+pan qing dao gu:
+  攀亲道故: 0
+
+pan qu:
+  盘曲: 17
+  蟠曲: 3
+
+pan rao:
+  盘绕: 21
+
+pan re:
+  般若: 292
+  判若: 49
+
+pan re hong gou:
+  判若鸿沟: 0
+
+pan re liang ren:
+  判若两人: 37
+
+pan re tian yuan:
+  判若天渊: 0
+
+pan re yun ni:
+  判若云泥: 1
+
+pan re yun nie:
+  判若云泥: 1
+
+pan re yun ning:
+  判若云泥: 1
+
+pan ren:
+  番人: 18
+
+pan rong:
+  繁荣: 749
+  繁冗: 9
+
+pan rong chang cheng:
+  繁荣昌盛: 28
+
+pan rong chang sheng:
+  繁荣昌盛: 28
+
+pan rong fu jiang:
+  繁荣富强: 25
+
+pan rong fu qiang:
+  繁荣富强: 25
+
+pan rong jing ji:
+  繁荣经济: 2
+
+pan rong jing xiang:
+  繁荣景象: 6
+
+pan rong shi chang:
+  繁荣市场: 0
+
+pan rong xing wang:
+  繁荣兴旺: 8
+
+pan rong ying xiang:
+  繁荣景象: 6
+
+pan ru:
+  繁缛: 5
+
+pan ruo:
+  般若: 292
+  判若: 49
+
+pan ruo hong gou:
+  判若鸿沟: 0
+
+pan ruo liang ren:
+  判若两人: 37
+
+pan ruo tian yuan:
+  判若天渊: 0
+
+pan ruo yun ni:
+  判若云泥: 1
+
+pan ruo yun nie:
+  判若云泥: 1
+
+pan ruo yun ning:
+  判若云泥: 1
+
+pan shan:
+  蹒跚: 231
+  盘山: 51
+
+pan shan gong lu:
+  盘山公路: 13
+
+pan shan gong luo:
+  盘山公路: 13
+
+pan shan hang zou:
+  蹒跚行走: 1
+
+pan shan heng zou:
+  蹒跚行走: 1
+
+pan shan sui yue:
+  蹒跚岁月: 0
+
+pan shan xing zou:
+  蹒跚行走: 1
+
+pan shang:
+  片商: 23
+
+pan shao huang:
+  樊少皇: 0
+
+pan shao wang:
+  樊少皇: 0
+
+pan she:
+  攀折: 4
+
+pan sheng:
+  攀升: 47
+  繁盛: 28
+
+pan shi:
+  繁殖: 333
+  繁峙: 97
+  片时: 74
+  磐石: 55
+
+pan shi ji cu:
+  繁殖系数: 0
+
+pan shi ji shu:
+  繁殖系数: 0
+
+pan shi ji shuo:
+  繁殖系数: 0
+
+pan shi li:
+  繁殖力: 22
+
+pan shi liu:
+  番石榴: 5
+
+pan shi lv:
+  繁殖率: 0
+
+pan shi lve:
+  繁殖率: 0
+
+pan shi shi:
+  磐石市: 0
+
+pan shi shuai:
+  繁殖率: 0
+
+pan shi xi cu:
+  繁殖系数: 0
+
+pan shi xi shu:
+  繁殖系数: 0
+
+pan shi xi shuo:
+  繁殖系数: 0
+
+pan shi zai xiang:
+  伴时宰相: 0
+  伴食宰相: 0
+
+pan shi zhi an:
+  磐石之安: 0
+
+pan shi zhong shu:
+  伴食中书: 0
+
+pan shou:
+  扳手: 42
+  胖瘦: 17
+
+pan shu:
+  番薯: 14
+  攀树: 3
+
+pan si zai xiang:
+  伴食宰相: 0
+
+pan si zhong shu:
+  伴食中书: 0
+
+pan song:
+  伴送: 13
+
+pan suan:
+  盘算: 281
+  拌蒜: 0
+
+pan sui:
+  伴随: 575
+
+pan sui wu:
+  伴随物: 1
+
+pan suo:
+  繁琐: 108
+  繁锁: 1
+
+pan suo zhe xue:
+  繁琐哲学: 3
+
+pan tai hai:
+  胖大海: 3
+
+pan tan:
+  攀谈: 139
+
+pan tang:
+  潘糖: 0
+
+pan tao:
+  蟠桃: 130
+  叛逃: 28
+
+pan te ou:
+  盘特区: 0
+
+pan te qu:
+  盘特区: 0
+
+pan ti:
+  繁体: 142
+  盘梯: 0
+
+pan ti bao:
+  繁体包: 0
+
+pan ti zi:
+  繁体字: 56
+
+pan tong:
+  繁重: 108
+  伴同: 31
+
+pan tou:
+  片头: 73
+  盼头: 19
+
+pan tou yu:
+  胖头鱼: 55
+
+pan tu:
+  叛徒: 358
+  判徒: 6
+
+pan tui:
+  盘腿: 112
+
+pan wa:
+  胖娃: 3
+
+pan wa mo cun:
+  片瓦无存: 2
+
+pan wa wu cun:
+  片瓦无存: 2
+
+pan wang:
+  盼望: 696
+
+pan wang yi jiu:
+  盼望已久: 19
+
+pan wei:
+  判为: 34
+
+pan wei qu:
+  片尾曲: 2
+
+pan wen:
+  盘问: 230
+
+pan wen ru jie:
+  繁文缛节: 19
+
+pan wen ru li:
+  繁文缛礼: 1
+
+pan wo:
+  伴我: 95
+
+pan wu:
+  伴舞: 21
+  繁芜: 3
+
+pan wu le dui:
+  伴舞乐队: 0
+
+pan wu le sui:
+  伴舞乐队: 0
+
+pan wu le zhui:
+  伴舞乐队: 0
+
+pan wu liao dui:
+  伴舞乐队: 0
+
+pan wu liao sui:
+  伴舞乐队: 0
+
+pan wu liao zhui:
+  伴舞乐队: 0
+
+pan wu luo dui:
+  伴舞乐队: 0
+
+pan wu luo sui:
+  伴舞乐队: 0
+
+pan wu luo zhui:
+  伴舞乐队: 0
+
+pan wu yao dui:
+  伴舞乐队: 0
+
+pan wu yao sui:
+  伴舞乐队: 0
+
+pan wu yao zhui:
+  伴舞乐队: 0
+
+pan wu yue dui:
+  伴舞乐队: 0
+
+pan wu yue sui:
+  伴舞乐队: 0
+
+pan wu yue zhui:
+  伴舞乐队: 0
+
+pan xi:
+  盘膝: 52
+
+pan xia ming:
+  片假名: 8
+
+pan xian:
+  盘县: 0
+
+pan xian ji guan:
+  繁弦急管: 1
+
+pan xian te ou:
+  盘县特区: 0
+
+pan xian te qu:
+  盘县特区: 0
+
+pan xiang:
+  盘香: 0
+
+pan xiao:
+  樊晓: 0
+
+pan xie she:
+  番泻叶: 0
+
+pan xie xie:
+  番泻叶: 0
+
+pan xie ye:
+  番泻叶: 0
+
+pan xin:
+  攀亲: 16
+
+pan xin dao gu:
+  攀亲道故: 0
+
+pan xing:
+  繁星: 374
+  判刑: 145
+  伴星: 17
+
+pan xing chong fu:
+  繁刑重赋: 0
+
+pan xing tong fu:
+  繁刑重赋: 0
+
+pan xing zhong fu:
+  繁刑重赋: 0
+
+pan xuan:
+  盘旋: 358
+  盘县: 0
+
+pan xuan te ou:
+  盘县特区: 0
+
+pan xuan te qu:
+  盘县特区: 0
+
+pan yan:
+  繁衍: 240
+  片言: 40
+  攀岩: 4
+
+pan yan she yu:
+  片言折狱: 0
+
+pan yan sheng xi:
+  繁衍生息: 17
+
+pan yan zhe yu:
+  片言折狱: 0
+
+pan yan zhi yu:
+  片言只语: 26
+
+pan yan zhi zi:
+  片言只字: 4
+
+pan yang:
+  鄱阳: 10
+  盘羊: 2
+
+pan yang hu:
+  鄱阳湖: 10
+
+pan yao wu:
+  潘耀武: 0
+
+pan yi min:
+  樊亦敏: 0
+
+pan yi qu:
+  片尾曲: 2
+
+pan yi wu:
+  潘义务: 0
+
+pan yi zai xiang:
+  伴食宰相: 0
+
+pan yi zhong shu:
+  伴食中书: 0
+
+pan yin:
+  片言: 40
+  伴音: 8
+
+pan yin she yu:
+  片言折狱: 0
+
+pan yin zhe yu:
+  片言折狱: 0
+
+pan yin zhi yu:
+  片言只语: 26
+
+pan yin zhi zi:
+  片言只字: 4
+
+pan ying zi:
+  潘迎紫: 0
+
+pan yo:
+  繁育: 3
+
+pan yo jie:
+  潘育杰: 0
+
+pan you:
+  伴有: 58
+  伴游: 9
+
+pan yu:
+  片语: 64
+  番禺: 20
+  繁育: 3
+
+pan yu chen:
+  潘雨晨: 0
+
+pan yu jie:
+  潘育杰: 0
+
+pan yu xian:
+  番禺县: 1
+
+pan yu xuan:
+  番禺县: 1
+
+pan yuan:
+  攀援: 26
+  攀缘: 21
+  片源: 2
+
+pan yuan wo che:
+  攀辕卧辙: 0
+
+pan yuan wo zhe:
+  攀辕卧辙: 0
+
+pan yuan yun dong:
+  攀缘运动: 0
+
+pan yue:
+  攀越: 8
+  片约: 4
+
+pan yue ming:
+  潘粤明: 0
+
+pan yue yun:
+  潘越云: 4
+
+pan yun:
+  拌匀: 8
+  盘运: 0
+
+pan za:
+  繁杂: 74
+
+pan ze:
+  叛贼: 12
+
+pan zei:
+  叛贼: 12
+
+pan zha:
+  盘查: 46
+  扳闸: 2
+
+pan zhang:
+  片长: 13
+  盘帐: 4
+  盘账: 4
+
+pan zhang jiang:
+  潘长江: 1
+
+pan zhe:
+  攀折: 4
+
+pan zheng:
+  胖症: 6
+  盘整: 2
+
+pan zhi:
+  繁殖: 333
+  繁峙: 97
+  扳指: 3
+
+pan zhi hua:
+  攀枝花: 4
+
+pan zhi hua shi:
+  攀枝花市: 1
+
+pan zhi ji cu:
+  繁殖系数: 0
+
+pan zhi ji shu:
+  繁殖系数: 0
+
+pan zhi ji shuo:
+  繁殖系数: 0
+
+pan zhi li:
+  繁殖力: 22
+
+pan zhi lv:
+  繁殖率: 0
+
+pan zhi lve:
+  繁殖率: 0
+
+pan zhi qi:
+  樊志启: 0
+  樊志起: 0
+
+pan zhi shuai:
+  繁殖率: 0
+
+pan zhi wen:
+  潘志文: 0
+
+pan zhi xi cu:
+  繁殖系数: 0
+
+pan zhi xi shu:
+  繁殖系数: 0
+
+pan zhi xi shuo:
+  繁殖系数: 0
+
+pan zhi zhi zi:
+  片纸只字: 2
+
+pan zhong:
+  繁重: 108
+  拌种: 0
+
+pan zhuang:
+  片状: 8
+
+pan zi:
+  胖子: 809
+  盘子: 667
+  片子: 424
+  扳子: 2
+
+pan zou:
+  伴奏: 179
+
+pan zou zhe:
+  伴奏者: 2
+
+pan zou zhu:
+  伴奏者: 2
+
+pan zui:
+  拌嘴: 34
+  判罪: 19
+
+pang:
+  旁: 71700000
+  胖: 69200000
+  庞: 20200000
+
+pang an:
+  方案: 1885
+
+pang bai:
+  旁白: 57
+
+pang ban:
+  仿办: 0
+
+pang bei:
+  膀臂: 6
+
+pang bi:
+  房费: 7
+  膀臂: 6
+
+pang bian:
+  旁边: 4175
+  方便: 2284
+
+pang bian de:
+  方便地: 77
+
+pang bian di:
+  方便地: 77
+
+pang bian mian:
+  方便面: 164
+
+pang bian qun zhong:
+  方便群众: 3
+
+pang bian shi yong:
+  方便使用: 16
+
+pang bian zhi men:
+  方便之门: 14
+
+pang bin:
+  房斌: 0
+
+pang bo:
+  旁白: 57
+  磅礴: 49
+
+pang bu:
+  方步: 52
+  房扑: 1
+
+pang cai:
+  方才: 1313
+  方材: 1
+
+pang cang:
+  房舱: 9
+
+pang cao:
+  仿造: 35
+
+pang ce xu lie:
+  旁侧序列: 0
+
+pang cha:
+  方差: 20
+
+pang chai:
+  方差: 20
+
+pang chan:
+  房产: 84
+  仿单: 1
+  房颤: 0
+
+pang chan ke:
+  房产科: 0
+
+pang chan shui:
+  房产税: 0
+
+pang chan tuan:
+  房产税: 0
+
+pang chan tui:
+  房产税: 0
+
+pang chan tuo:
+  房产税: 0
+
+pang chan zheng:
+  房产证: 4
+
+pang chang zuo hu:
+  逢场作戏: 54
+
+pang chang zuo hui:
+  逢场作戏: 54
+
+pang chang zuo xi:
+  逢场作戏: 54
+
+pang chao:
+  方超: 101
+
+pang che:
+  房车: 28
+
+pang chen:
+  磅秤: 4
+  磅称: 2
+
+pang cheng:
+  方程: 1694
+  方城: 66
+  磅秤: 4
+  磅称: 2
+
+pang cheng shi:
+  方程式: 157
+
+pang cheng xian:
+  方城县: 1
+
+pang cheng xuan:
+  方城县: 1
+
+pang cheng zu:
+  方程组: 174
+
+pang chi:
+  滂沱: 60
+
+pang chong:
+  磅重: 6
+
+pang cu yao yuan:
+  膀粗腰圆: 0
+
+pang cun:
+  方寸: 97
+
+pang cun yi luan:
+  方寸已乱: 6
+
+pang da:
+  庞大: 743
+
+pang da de:
+  庞大的: 411
+
+pang da di:
+  庞大的: 411
+
+pang da hai:
+  胖大海: 3
+
+pang da yao yuan:
+  膀大腰圆: 15
+
+pang dai:
+  庞大: 743
+
+pang dai de:
+  庞大的: 411
+
+pang dai di:
+  庞大的: 411
+
+pang dai hai:
+  胖大海: 3
+
+pang dai yao yuan:
+  膀大腰圆: 15
+
+pang dan:
+  房檐: 75
+  仿单: 1
+
+pang dao:
+  逢到: 103
+
+pang de:
+  方得: 81
+  庞德: 20
+
+pang de chan:
+  房地产: 149
+
+pang de chan ye:
+  房地产业: 7
+
+pang de ju:
+  房地局: 0
+
+pang de yuan gai:
+  方底圆盖: 0
+
+pang de yuan ge:
+  方底圆盖: 0
+
+pang de yuan he:
+  方底圆盖: 0
+
+pang dei:
+  方得: 81
+
+pang di:
+  庞蒂: 4
+
+pang di chan:
+  房地产: 149
+
+pang di chan ye:
+  房地产业: 7
+
+pang di ju:
+  房地局: 0
+
+pang di yuan gai:
+  方底圆盖: 0
+
+pang di yuan ge:
+  方底圆盖: 0
+
+pang di yuan he:
+  方底圆盖: 0
+
+pang ding:
+  房顶: 300
+
+pang dong:
+  房东: 425
+
+pang du du:
+  胖嘟嘟: 20
+
+pang dui:
+  方队: 65
+
+pang dun dun:
+  胖墩墩: 9
+
+pang dun er:
+  胖墩儿: 3
+
+pang duo:
+  滂沱: 60
+
+pang fa:
+  方法: 8039
+
+pang fa lun:
+  方法论: 136
+
+pang fang mian mian:
+  方方面面: 49
+
+pang fang zheng zheng:
+  方方正正: 40
+
+pang fei:
+  房费: 7
+
+pang feng mian mian:
+  方方面面: 49
+
+pang feng you:
+  房凤友: 3
+
+pang feng zheng zheng:
+  方方正正: 40
+
+pang fo:
+  仿佛: 6526
+
+pang fu:
+  仿佛: 6526
+
+pang gai:
+  房改: 23
+
+pang gang:
+  方刚: 66
+
+pang ge:
+  方格: 97
+  逢合: 0
+
+pang ge hua bu:
+  方格花布: 1
+
+pang gen:
+  方根: 69
+
+pang gu:
+  方家: 186
+  仿古: 19
+  房角: 18
+
+pang gu bao:
+  庞家堡: 0
+
+pang gu bu:
+  庞家堡: 0
+
+pang gu pu:
+  庞家堡: 0
+
+pang gua hao:
+  方括号: 8
+
+pang guan:
+  旁观: 449
+
+pang guan ju:
+  房管局: 2
+
+pang guan ke:
+  房管科: 0
+
+pang guan zhe:
+  旁观者: 191
+
+pang guan zhe qing:
+  旁观者清: 11
+
+pang guan zhu:
+  旁观者: 191
+
+pang guan zhu qing:
+  旁观者清: 11
+
+pang guang:
+  膀胱: 28
+  滂胱: 0
+
+pang guang shu:
+  膀胱俞: 0
+
+pang guang yu:
+  膀胱俞: 0
+
+pang hang:
+  仿行: 3
+
+pang hao:
+  房号: 8
+
+pang hao min:
+  方皓玟: 0
+
+pang hao wen:
+  方皓玟: 0
+
+pang he:
+  傍黑: 10
+  逢合: 0
+
+pang hei:
+  傍黑: 10
+
+pang heng:
+  仿行: 3
+
+pang hong chan:
+  方鸿渐: 225
+
+pang hong jian:
+  方鸿渐: 225
+
+pang hong qian:
+  方鸿渐: 225
+
+pang hu hu:
+  胖乎乎: 57
+
+pang hua:
+  方化: 32
+
+pang hua sui liu:
+  傍花随柳: 1
+
+pang huang:
+  彷徨: 253
+
+pang hui min:
+  方皓玟: 0
+
+pang hui wen:
+  方皓玟: 0
+
+pang ji:
+  方技: 16
+  房脊: 14
+  房基: 13
+  逢集: 11
+  旁系: 8
+  旁及: 5
+  方剂: 1
+
+pang ji qin shu:
+  旁系亲属: 1
+
+pang ji qin zhu:
+  旁系亲属: 1
+
+pang ji qing shu:
+  旁系亲属: 1
+
+pang ji qing zhu:
+  旁系亲属: 1
+
+pang ji wei:
+  方季惟: 1
+
+pang ji xin shu:
+  旁系亲属: 1
+
+pang ji xin zhu:
+  旁系亲属: 1
+
+pang ji xue:
+  方剂学: 0
+
+pang jia:
+  方家: 186
+  房价: 39
+
+pang jia bao:
+  庞家堡: 0
+
+pang jia bu:
+  庞家堡: 0
+
+pang jia pu:
+  庞家堡: 0
+
+pang jian:
+  房间: 6341
+  逢见: 2
+  仿建: 1
+
+pang jian ce chu:
+  旁见侧出: 0
+
+pang jian ze chu:
+  旁见侧出: 0
+
+pang jiao:
+  房角: 18
+
+pang jie:
+  方家: 186
+  房价: 39
+
+pang jie bao:
+  庞家堡: 0
+
+pang jie bu:
+  庞家堡: 0
+
+pang jie dan:
+  方解石: 3
+
+pang jie pu:
+  庞家堡: 0
+
+pang jie shi:
+  方解石: 3
+
+pang jin:
+  方巾: 19
+
+pang jing zhuo:
+  方青卓: 0
+
+pang ju:
+  房租: 263
+  房车: 28
+
+pang ju bi:
+  房租费: 0
+
+pang ju fei:
+  房租费: 0
+
+pang ju shui dian:
+  房租水电: 7
+
+pang juan:
+  房捐: 1
+  仿绢: 0
+
+pang jue:
+  房角: 18
+
+pang jun zhi e:
+  逢君之恶: 0
+
+pang jun zhi wu:
+  逢君之恶: 0
+
+pang kao:
+  傍靠: 2
+
+pang ke:
+  方可: 343
+  房客: 120
+
+pang kou:
+  方口: 49
+
+pang kuai:
+  方块: 161
+
+pang kuai zi:
+  方块字: 16
+
+pang kuan:
+  方宽: 10
+
+pang kuang:
+  方框: 45
+
+pang kuang tu:
+  方框图: 0
+
+pang kuo hao:
+  方括号: 8
+
+pang kuo yao yuan:
+  膀阔腰圆: 5
+
+pang la:
+  方腊: 324
+  旁落: 21
+
+pang lao:
+  旁落: 21
+
+pang ling ju bu:
+  方领矩步: 0
+
+pang lu:
+  房角: 18
+  旁路: 3
+
+pang luo:
+  旁落: 21
+  旁路: 3
+
+pang lve:
+  方略: 86
+
+pang mao:
+  仿冒: 4
+
+pang mei:
+  胖妹: 2
+  房楣: 0
+
+pang men:
+  房门: 1323
+  旁门: 36
+
+pang men zuo dao:
+  旁门左道: 13
+
+pang mian:
+  方面: 12789
+
+pang mian duo ma:
+  方面多么: 0
+
+pang mian duo me:
+  方面多么: 0
+
+pang mian duo mo:
+  方面多么: 0
+
+pang mian duo yao:
+  方面多么: 0
+
+pang mian jun:
+  方面军: 185
+
+pang min:
+  庞敏: 0
+
+pang mo:
+  仿冒: 4
+
+pang mou:
+  仿冒: 4
+
+pang mou duan xin:
+  房谋断新: 0
+
+pang mu:
+  方牧: 0
+
+pang nai:
+  方能: 263
+
+pang neng:
+  方能: 263
+
+pang nian guo jie:
+  逢年过节: 43
+
+pang pan:
+  胖胖: 246
+
+pang pan de:
+  胖胖的: 160
+
+pang pan di:
+  胖胖的: 160
+
+pang pang:
+  胖胖: 246
+
+pang pang de:
+  胖胖的: 160
+
+pang pang di:
+  胖胖的: 160
+
+pang pang mian mian:
+  方方面面: 49
+
+pang pang zheng zheng:
+  方方正正: 40
+
+pang pian:
+  方便: 2284
+
+pang pian de:
+  方便地: 77
+
+pang pian di:
+  方便地: 77
+
+pang pian mian:
+  方便面: 164
+
+pang pian qun zhong:
+  方便群众: 3
+
+pang pian shi yong:
+  方便使用: 16
+
+pang pian zhi men:
+  方便之门: 14
+
+pang ping:
+  磅秤: 4
+
+pang pu:
+  房扑: 1
+
+pang qi:
+  房契: 9
+  旁枝: 8
+
+pang qian kuang:
+  方铅矿: 0
+
+pang qiao ce ji:
+  旁敲侧击: 35
+
+pang qiao ze ji:
+  旁敲侧击: 35
+
+pang qie:
+  房契: 9
+
+pang qing zhuo:
+  方青卓: 0
+
+pang qiu yan:
+  庞秋雁: 0
+
+pang ran da wu:
+  庞然大物: 78
+
+pang ran dai wu:
+  庞然大物: 78
+
+pang ran tai wu:
+  庞然大物: 78
+
+pang re mo ren:
+  旁若无人: 132
+
+pang re wu ren:
+  旁若无人: 132
+
+pang ren:
+  方人: 716
+  旁人: 467
+
+pang ren bian jiang:
+  逢人便讲: 1
+
+pang ren men hu:
+  傍人门户: 0
+
+pang ren pian jiang:
+  逢人便讲: 1
+
+pang ren shui xiang:
+  逢人说项: 0
+
+pang ren shuo xiang:
+  逢人说项: 0
+
+pang ren tuo xiang:
+  逢人说项: 0
+
+pang ren yi hu:
+  傍人依户: 0
+
+pang ren yue xiang:
+  逢人说项: 0
+
+pang rui yuan zao:
+  方枘圆凿: 0
+
+pang rui yuan zuo:
+  方枘圆凿: 0
+
+pang ruo mo ren:
+  旁若无人: 132
+
+pang ruo wu ren:
+  旁若无人: 132
+
+pang shan:
+  方山: 25
+  房山: 17
+  仿单: 1
+  房颤: 0
+
+pang shan xian:
+  方山县: 0
+
+pang shan xuan:
+  方山县: 0
+
+pang shang:
+  榜上: 58
+
+pang shang mo ming:
+  榜上无名: 2
+
+pang shang wu ming:
+  榜上无名: 2
+
+pang shang you ming:
+  榜上有名: 16
+
+pang she:
+  房舍: 103
+
+pang sheng:
+  仿生: 7
+
+pang sheng xue:
+  仿生学: 1
+
+pang shi:
+  方式: 7666
+  房舍: 103
+  逢时: 53
+  方始: 32
+  方士: 30
+  房事: 19
+  房室: 5
+  房式: 3
+
+pang shi fang fa:
+  方式方法: 11
+
+pang shi feng fa:
+  方式方法: 11
+
+pang shi pang fa:
+  方式方法: 11
+
+pang shi wang fa:
+  方式方法: 11
+
+pang shou:
+  榜首: 43
+  胖瘦: 17
+
+pang shu:
+  方书: 6
+  方舒: 1
+
+pang shu qiao:
+  方树桥: 0
+
+pang shu qing:
+  方舒倾: 0
+
+pang shun dan:
+  方顺石: 0
+
+pang shun shi:
+  方顺石: 0
+
+pang song:
+  仿宋: 17
+
+pang song ben:
+  仿宋体: 12
+
+pang song ti:
+  仿宋体: 12
+
+pang sui:
+  方队: 65
+
+pang tai:
+  庞大: 743
+  方能: 263
+
+pang tai de:
+  庞大的: 411
+
+pang tai di:
+  庞大的: 411
+
+pang tai hai:
+  胖大海: 3
+
+pang tai yao yuan:
+  膀大腰圆: 15
+
+pang tang:
+  方糖: 32
+
+pang tao pi li:
+  方桃譬李: 0
+
+pang tiao:
+  方超: 101
+
+pang tie:
+  房贴: 3
+
+pang ting:
+  旁听: 286
+
+pang ting sheng:
+  旁听生: 6
+
+pang tong:
+  旁通: 14
+  磅重: 6
+
+pang tou yu:
+  胖头鱼: 55
+
+pang tuo:
+  滂沱: 60
+
+pang wa:
+  胖娃: 3
+
+pang wai zhi guo:
+  方外之国: 0
+
+pang wai zhi ren:
+  方外之人: 4
+
+pang wan:
+  傍晚: 1324
+
+pang wang mian mian:
+  方方面面: 49
+
+pang wang zheng zheng:
+  方方正正: 40
+
+pang wei:
+  方位: 294
+  榜尾: 1
+
+pang wei ci:
+  方位词: 0
+
+pang wei gu:
+  方位角: 1
+
+pang wei jiao:
+  方位角: 1
+
+pang wei jue:
+  方位角: 1
+
+pang wei lu:
+  方位角: 1
+
+pang wen:
+  榜文: 27
+  榜眼: 20
+
+pang wen lin:
+  方文琳: 0
+
+pang wu:
+  房屋: 762
+
+pang wu chu ju:
+  房屋出租: 0
+
+pang wu chu zu:
+  房屋出租: 0
+
+pang xi:
+  方腊: 324
+  旁系: 8
+
+pang xi qin shu:
+  旁系亲属: 1
+
+pang xi qin zhu:
+  旁系亲属: 1
+
+pang xi qing shu:
+  旁系亲属: 1
+
+pang xi qing zhu:
+  旁系亲属: 1
+
+pang xi xin shu:
+  旁系亲属: 1
+
+pang xi xin zhu:
+  旁系亲属: 1
+
+pang xian:
+  房县: 8
+  逢见: 2
+
+pang xian ce chu:
+  旁见侧出: 0
+
+pang xian ze chu:
+  旁见侧出: 0
+
+pang xiang:
+  方向: 4990
+  榜样: 269
+  方相: 77
+
+pang xiang biao:
+  方向标: 2
+
+pang xiang duo:
+  方向舵: 7
+
+pang xiang pan:
+  方向盘: 129
+
+pang xiang tuo:
+  方向舵: 7
+
+pang xiang xing:
+  方向性: 43
+
+pang xiao:
+  仿效: 73
+
+pang xie:
+  螃蟹: 220
+  房契: 9
+
+pang xie dan:
+  方解石: 3
+
+pang xie shi:
+  方解石: 3
+
+pang xin:
+  旁心: 4
+
+pang xin min:
+  方新民: 0
+
+pang xing:
+  方形: 380
+  仿行: 3
+
+pang xing wei ai:
+  方兴未艾: 26
+
+pang xing wei yi:
+  方兴未艾: 26
+
+pang xing zao bo:
+  房性早搏: 0
+
+pang xiong:
+  方能: 263
+
+pang xiong hua ji:
+  逢凶化吉: 14
+
+pang xuan:
+  房县: 8
+
+pang xue qin:
+  庞学勤: 0
+
+pang yan:
+  方言: 320
+  房檐: 75
+  榜眼: 20
+
+pang yan kuang:
+  方铅矿: 0
+
+pang yan li yu:
+  方言俚语: 8
+
+pang yan tu yu:
+  方言土语: 2
+
+pang yang:
+  榜样: 269
+
+pang yao:
+  方药: 57
+
+pang yi:
+  榜尾: 1
+  方熠: 0
+
+pang yi xia chu:
+  旁逸斜出: 2
+
+pang yi xie chu:
+  旁逸斜出: 2
+
+pang yi ye chu:
+  旁逸斜出: 2
+
+pang yin:
+  方言: 320
+  旁听: 286
+  方音: 9
+
+pang yin li yu:
+  方言俚语: 8
+
+pang yin sheng:
+  旁听生: 6
+
+pang yin tu yu:
+  方言土语: 2
+
+pang ying:
+  逢迎: 47
+
+pang yu:
+  逢遇: 7
+  方舒: 1
+
+pang yu qing:
+  方舒倾: 0
+
+pang yuan:
+  方圆: 166
+  房捐: 1
+  房源: 0
+
+pang yuan ke shi:
+  方圆可施: 0
+
+pang yuan ke yi:
+  方圆可施: 0
+
+pang yue:
+  方药: 57
+
+pang za:
+  庞杂: 33
+
+pang zao:
+  仿造: 35
+  房早: 3
+
+pang ze xu lie:
+  旁侧序列: 0
+
+pang zhan:
+  房颤: 0
+
+pang zhang:
+  方丈: 289
+
+pang zhao:
+  仿照: 43
+
+pang zhao xiang:
+  方兆祥: 3
+
+pang zhe pu:
+  旁遮普: 13
+
+pang zhe pu yu:
+  旁遮普语: 1
+
+pang zhen:
+  方针: 1227
+  方阵: 110
+  仿真: 81
+
+pang zhen du:
+  仿真度: 0
+
+pang zhen duo:
+  仿真度: 0
+
+pang zhen ji shu:
+  仿真技术: 2
+
+pang zhen ji zhu:
+  仿真技术: 2
+
+pang zhen qi:
+  仿真器: 4
+
+pang zhen zheng ce:
+  方针政策: 91
+
+pang zheng:
+  方正: 239
+  旁证: 28
+  胖症: 6
+
+pang zheng bo yin:
+  旁征博引: 13
+  旁证博引: 1
+
+pang zheng bu a:
+  方正不阿: 0
+
+pang zheng bu e:
+  方正不阿: 0
+
+pang zheng dian nao:
+  方正电脑: 0
+
+pang zheng fou a:
+  方正不阿: 0
+
+pang zheng fou e:
+  方正不阿: 0
+
+pang zheng xian:
+  方正县: 0
+
+pang zheng xian liang:
+  方正贤亮: 0
+
+pang zheng xuan:
+  方正县: 0
+
+pang zhi:
+  方知: 128
+  仿制: 99
+  方志: 93
+  旁支: 10
+  旁枝: 8
+  仿纸: 0
+
+pang zhi yuan lu:
+  方趾圆颅: 0
+
+pang zhong:
+  方中: 416
+  磅重: 6
+
+pang zhong shen:
+  方中信: 362
+
+pang zhong xin:
+  方中信: 362
+
+pang zhou:
+  方舟: 411
+  旁注: 7
+
+pang zhou bei:
+  方舟波: 0
+
+pang zhou bi:
+  方舟波: 0
+
+pang zhou bo:
+  方舟波: 0
+
+pang zhu:
+  房主: 103
+  旁注: 7
+
+pang zhui:
+  方队: 65
+
+pang zhuo:
+  方桌: 84
+
+pang zi:
+  房子: 5086
+  胖子: 809
+  膀子: 216
+  方子: 65
+  方字: 4
+
+pang zi ge:
+  方子哥: 0
+
+pang zu:
+  房租: 263
+
+pang zu bi:
+  房租费: 0
+
+pang zu fei:
+  房租费: 0
+
+pang zu shui dian:
+  房租水电: 7
+
+pao:
+  跑: 159000000
+  泡: 98200000
+  抛: 44600000
+  炮: 28200000
+  袍: 22200000
+
+pao ba:
+  跑吧: 36
+  泡吧: 16
+
+pao bei:
+  胞波: 0
+
+pao bi:
+  抛费: 0
+  胞波: 0
+
+pao bi suan:
+  胞壁酸: 0
+
+pao bi zhi:
+  胞壁质: 0
+
+pao bian:
+  跑遍: 75
+
+pao biao:
+  跑表: 1
+
+pao bing:
+  炮兵: 321
+  刨冰: 19
+
+pao bing hao:
+  泡病号: 0
+
+pao bing lian:
+  炮兵连: 10
+
+pao bo:
+  胞波: 0
+
+pao bo dian dian:
+  跑跑颠颠: 3
+
+pao bo dian tian:
+  跑跑颠颠: 3
+
+pao bo diao diao:
+  跑跑跳跳: 2
+
+pao bo diao tao:
+  跑跑跳跳: 2
+
+pao bo diao tiao:
+  跑跑跳跳: 2
+
+pao bo tao diao:
+  跑跑跳跳: 2
+
+pao bo tao tao:
+  跑跑跳跳: 2
+
+pao bo tao tiao:
+  跑跑跳跳: 2
+
+pao bo tian dian:
+  跑跑颠颠: 3
+
+pao bo tian tian:
+  跑跑颠颠: 3
+
+pao bo tiao diao:
+  跑跑跳跳: 2
+
+pao bo tiao tao:
+  跑跑跳跳: 2
+
+pao bo tiao tiao:
+  跑跑跳跳: 2
+
+pao bu:
+  跑步: 364
+
+pao cai:
+  泡菜: 56
+
+pao cha:
+  泡茶: 75
+
+pao chan bang:
+  跑单帮: 7
+
+pao che:
+  跑车: 141
+
+pao chen:
+  疱疹: 5
+  泡疹: 2
+
+pao chen bing dai:
+  疱疹病毒: 0
+
+pao chen bing du:
+  疱疹病毒: 0
+
+pao chen dan bai:
+  胞衬蛋白: 0
+
+pao chen dan bo:
+  胞衬蛋白: 0
+
+pao cheng:
+  跑程: 5
+
+pao chu:
+  跑出: 973
+  抛出: 201
+  庖厨: 14
+  刨除: 2
+  抛除: 0
+
+pao chuang:
+  刨床: 2
+
+pao cui:
+  抛洒: 17
+
+pao dan:
+  炮弹: 365
+
+pao dan bang:
+  跑单帮: 7
+
+pao dao:
+  跑到: 2320
+  跑道: 218
+  刨刀: 0
+
+pao de:
+  跑得: 323
+  刨地: 3
+
+pao de kuai:
+  跑的快: 8
+
+pao dei:
+  跑得: 323
+
+pao di:
+  跑题: 52
+  胞弟: 27
+  刨地: 3
+
+pao di kuai:
+  跑的快: 8
+
+pao dian:
+  跑电: 2
+
+pao diao:
+  跑掉: 204
+  跑调: 15
+
+pao ding jie niu:
+  庖丁解牛: 4
+
+pao ding xie niu:
+  庖丁解牛: 4
+
+pao dong:
+  跑动: 51
+
+pao dong zi:
+  炮筒子: 2
+
+pao du:
+  跑肚: 1
+
+pao duo:
+  袍泽: 4
+
+pao fan:
+  泡饭: 19
+  跑反: 1
+
+pao fei:
+  抛费: 0
+
+pao feng peng long:
+  炮凤烹龙: 0
+
+pao feng peng mang:
+  炮凤烹龙: 0
+
+pao gan suan:
+  胞苷酸: 0
+
+pao ge:
+  炮烙: 9
+  袍哥: 5
+
+pao ge qi jia:
+  抛戈弃甲: 0
+
+pao gen er:
+  刨根儿: 1
+
+pao gen wen de:
+  刨根问底: 26
+
+pao gen wen di:
+  刨根问底: 26
+
+pao gong:
+  刨工: 0
+
+pao gong xiao:
+  跑供销: 1
+
+pao gu:
+  苞谷: 20
+
+pao gua:
+  袍褂: 19
+
+pao guang:
+  抛光: 13
+
+pao hai:
+  泡海: 0
+
+pao han chuan:
+  跑旱船: 4
+
+pao hong:
+  炮轰: 122
+
+pao hu de chang:
+  袍笏登场: 0
+
+pao hu deng chang:
+  袍笏登场: 0
+
+pao hua:
+  刨花: 13
+
+pao huai dao:
+  跑坏道: 0
+
+pao huang:
+  抛荒: 1
+  胞肓: 0
+
+pao hui:
+  炮灰: 19
+
+pao huo:
+  炮火: 268
+
+pao huo lian tian:
+  炮火连天: 3
+
+pao ji:
+  炮击: 159
+
+pao jian:
+  炮舰: 24
+
+pao jian ceng:
+  胞间层: 0
+
+pao jian lian si:
+  胞间连丝: 0
+
+pao jian zheng ce:
+  炮舰政策: 4
+
+pao jiang hu:
+  跑江湖: 16
+
+pao jin:
+  泡浸: 2
+
+pao jiu ba:
+  泡酒吧: 8
+
+pao ju:
+  跑车: 141
+
+pao jue tai:
+  泡蛙肽: 0
+
+pao kai:
+  跑开: 179
+  抛开: 167
+
+pao kang:
+  抛荒: 1
+
+pao keng:
+  刨坑: 7
+
+pao kong:
+  抛空: 0
+
+pao kou:
+  炮口: 24
+
+pao lai:
+  跑来: 678
+
+pao lao:
+  炮烙: 9
+
+pao le:
+  跑了: 1577
+
+pao lei:
+  跑垒: 1
+
+pao liao:
+  跑了: 1577
+
+pao long tao:
+  跑龙套: 25
+
+pao lou:
+  炮楼: 26
+
+pao lu:
+  跑路: 35
+  苞谷: 20
+
+pao luo:
+  跑路: 35
+  炮烙: 9
+
+pao lv:
+  跑垒: 1
+
+pao ma:
+  跑马: 61
+
+pao ma guan hua:
+  跑马观花: 2
+
+pao ma zi:
+  泡马子: 5
+
+pao mai mai:
+  跑买卖: 8
+
+pao mang tao:
+  跑龙套: 25
+
+pao mao:
+  抛锚: 37
+
+pao mao chu:
+  抛锚处: 0
+
+pao mei:
+  胞妹: 5
+
+pao mei mei:
+  泡美眉: 0
+
+pao mei su:
+  胞霉素: 0
+
+pao men:
+  炮门: 1
+
+pao mi:
+  苞米: 29
+
+pao mi ding:
+  胞嘧啶: 21
+
+pao mian:
+  泡面: 64
+
+pao mo:
+  泡沫: 416
+  胞膜: 16
+
+pao mo gu:
+  泡蘑菇: 2
+
+pao mo jing ji:
+  泡沫经济: 17
+
+pao mo su liao:
+  泡沫塑料: 14
+
+pao nang:
+  胞囊: 0
+
+pao nei mei:
+  胞内酶: 0
+
+pao ning:
+  刨冰: 19
+
+pao niu:
+  泡妞: 83
+
+pao pao:
+  泡泡: 160
+
+pao pao dian dian:
+  跑跑颠颠: 3
+
+pao pao dian tian:
+  跑跑颠颠: 3
+
+pao pao diao diao:
+  跑跑跳跳: 2
+
+pao pao diao tao:
+  跑跑跳跳: 2
+
+pao pao diao tiao:
+  跑跑跳跳: 2
+
+pao pao long:
+  泡泡龙: 3
+
+pao pao mang:
+  泡泡龙: 3
+
+pao pao sha:
+  泡泡纱: 6
+
+pao pao tang:
+  泡泡糖: 14
+
+pao pao tao diao:
+  跑跑跳跳: 2
+
+pao pao tao tao:
+  跑跑跳跳: 2
+
+pao pao tao tiao:
+  跑跑跳跳: 2
+
+pao pao tian dian:
+  跑跑颠颠: 3
+
+pao pao tian tian:
+  跑跑颠颠: 3
+
+pao pao tiao diao:
+  跑跑跳跳: 2
+
+pao pao tiao tao:
+  跑跑跳跳: 2
+
+pao pao tiao tiao:
+  跑跑跳跳: 2
+
+pao pei dao:
+  跑坏道: 0
+
+pao pi dao:
+  跑坏道: 0
+
+pao qi:
+  抛弃: 918
+
+pao qin:
+  泡浸: 2
+
+pao qiu:
+  抛球: 3
+
+pao que:
+  抛却: 38
+
+pao sa:
+  抛洒: 17
+  抛撒: 13
+
+pao sen:
+  抛洒: 17
+
+pao shan bang:
+  跑单帮: 7
+
+pao shang:
+  泡上: 68
+  泡汤: 38
+
+pao shang lai:
+  跑上来: 56
+
+pao she:
+  抛射: 9
+  抛舍: 1
+
+pao she ben:
+  抛射体: 4
+
+pao she ti:
+  抛射体: 4
+
+pao sheng:
+  炮声: 198
+
+pao shi:
+  袍泽: 4
+  抛舍: 1
+
+pao shou:
+  炮手: 41
+  抛售: 15
+
+pao shu:
+  刨除: 2
+  抛除: 0
+
+pao ta:
+  炮塔: 37
+
+pao tai:
+  胞胎: 238
+  炮台: 50
+
+pao tan:
+  炮弹: 365
+
+pao tan zi:
+  泡坛子: 0
+
+pao tang:
+  跑堂: 158
+  泡汤: 38
+
+pao tang er de:
+  跑堂儿的: 45
+
+pao tang er di:
+  跑堂儿的: 45
+
+pao ti:
+  跑题: 52
+  胞弟: 27
+
+pao tiao:
+  跑调: 15
+
+pao ting:
+  炮艇: 26
+
+pao tong:
+  泡桐: 16
+
+pao tong zi:
+  炮筒子: 2
+
+pao tou:
+  抛投: 1
+
+pao tou lou mian:
+  抛头露面: 39
+
+pao tou lu mian:
+  抛头露面: 39
+
+pao tu:
+  刨土: 12
+  胞吐: 0
+
+pao tu quan:
+  趵突泉: 3
+
+pao tuan:
+  抛砖: 60
+
+pao tuan yin yu:
+  抛砖引玉: 48
+
+pao tui:
+  跑腿: 61
+
+pao tui er:
+  跑腿儿: 4
+
+pao tun:
+  胞吞: 0
+
+pao tuo:
+  抛砖: 60
+
+pao tuo yin yu:
+  抛砖引玉: 48
+
+pao wa:
+  跑鞋: 10
+
+pao wa tai:
+  泡蛙肽: 0
+
+pao wai:
+  跑外: 14
+
+pao wai ji zhi:
+  胞外基质: 0
+
+pao wai lian si:
+  胞外连丝: 0
+
+pao wai mei:
+  胞外酶: 0
+
+pao wai ou:
+  胞外区: 0
+
+pao wai qu:
+  胞外区: 0
+
+pao wai yu:
+  胞外域: 0
+
+pao wang:
+  泡网: 31
+
+pao wang ba:
+  泡网吧: 4
+
+pao wei:
+  炮位: 11
+
+pao wen:
+  炮眼: 5
+
+pao wen de chang:
+  袍笏登场: 0
+
+pao wen deng chang:
+  袍笏登场: 0
+
+pao wu:
+  抛物: 52
+
+pao wu de chang:
+  袍笏登场: 0
+
+pao wu deng chang:
+  袍笏登场: 0
+
+pao wu mian:
+  抛物面: 2
+
+pao wu xian:
+  抛物线: 40
+
+pao xi:
+  抛洒: 17
+
+pao xia:
+  抛下: 133
+
+pao xian:
+  抛洒: 17
+
+pao xiang:
+  抛向: 50
+
+pao xiao:
+  咆哮: 250
+  咆啸: 5
+  跑哮: 0
+
+pao xiao de:
+  咆哮地: 2
+
+pao xiao di:
+  咆哮地: 2
+
+pao xiao ru lei:
+  咆哮如雷: 0
+
+pao xie:
+  跑鞋: 10
+
+pao xiong:
+  胞兄: 16
+
+pao xun:
+  抛洒: 17
+
+pao ya:
+  龅牙: 4
+  胞芽: 0
+
+pao yan:
+  炮眼: 5
+  胞咽: 0
+
+pao yang:
+  泡汤: 38
+
+pao ye:
+  抛射: 9
+  胞咽: 0
+
+pao ye ben:
+  抛射体: 4
+
+pao ye ti:
+  抛射体: 4
+
+pao yi:
+  炮台: 50
+  抛射: 9
+  袍泽: 4
+  胞衣: 3
+  炮衣: 1
+
+pao yi ben:
+  抛射体: 4
+
+pao yi ti:
+  抛射体: 4
+
+pao yin:
+  胞饮: 0
+
+pao yin zuo yong:
+  胞饮作用: 0
+
+pao ying:
+  泡影: 114
+
+pao ying dan bai:
+  胞影蛋白: 0
+
+pao ying dan bo:
+  胞影蛋白: 0
+
+pao yu:
+  苞谷: 20
+
+pao zai:
+  泡在: 295
+
+pao ze:
+  袍泽: 4
+
+pao zhang:
+  炮仗: 39
+
+pao zhao:
+  跑着: 327
+
+pao zhao ta:
+  泡罩塔: 0
+
+pao zhe:
+  跑着: 327
+
+pao zhen:
+  疱疹: 5
+  泡疹: 2
+
+pao zhen bing dai:
+  疱疹病毒: 0
+
+pao zhen bing du:
+  疱疹病毒: 0
+
+pao zheng jie niu:
+  庖丁解牛: 4
+
+pao zheng xie niu:
+  庖丁解牛: 4
+
+pao zhi:
+  炮制: 151
+  抛掷: 34
+
+pao zhi ban:
+  胞质斑: 0
+
+pao zhi ben:
+  胞质体: 0
+
+pao zhi ding wei:
+  胞质定位: 0
+
+pao zhi huan liu:
+  胞质环流: 0
+
+pao zhi ji yin:
+  胞质基因: 0
+
+pao zhi kong:
+  胞质腔: 0
+
+pao zhi ou:
+  胞质区: 0
+
+pao zhi pei ge:
+  胞质配合: 0
+
+pao zhi pei he:
+  胞质配合: 0
+
+pao zhi qiang:
+  胞质腔: 0
+
+pao zhi qu:
+  胞质区: 0
+
+pao zhi rong jiao:
+  胞质溶胶: 0
+
+pao zhi rong xiao:
+  胞质溶胶: 0
+
+pao zhi shou ben:
+  胞质受体: 0
+
+pao zhi shou ti:
+  胞质受体: 0
+
+pao zhi ti:
+  胞质体: 0
+
+pao zhi wei ou:
+  胞质尾区: 0
+
+pao zhi wei qu:
+  胞质尾区: 0
+
+pao zhi ya chu:
+  胞质压出: 0
+
+pao zhi yi ou:
+  胞质尾区: 0
+
+pao zhi yi qu:
+  胞质尾区: 0
+
+pao zhi yun dong:
+  胞质运动: 0
+
+pao zhi za chong:
+  胞质杂种: 0
+
+pao zhi za jiao:
+  胞质杂交: 0
+
+pao zhi za zhong:
+  胞质杂种: 0
+
+pao zhou:
+  跑调: 15
+
+pao zhu:
+  刨除: 2
+  抛除: 0
+
+pao zhuan:
+  抛砖: 60
+
+pao zhuan dan bai:
+  胞转蛋白: 0
+
+pao zhuan dan bo:
+  胞转蛋白: 0
+
+pao zhuan xiao pao:
+  胞转小泡: 0
+
+pao zhuan yin yu:
+  抛砖引玉: 48
+
+pao zhuo:
+  跑着: 327
+
+pao zi:
+  袍子: 231
+  泡子: 18
+  刨子: 12
+  狍子: 7
+  胞子: 0
+
+pei:
+  配: 316000000
+  陪: 138000000
+  佩: 50300000
+  赔: 36500000
+  培: 26800000
+  呸: 13000000
+
+pei ai:
+  肺癌: 29
+
+pei ban:
+  陪伴: 438
+
+pei bang:
+  陪绑: 14
+
+pei bei:
+  配备: 268
+
+pei bei you:
+  配备有: 30
+
+pei ben:
+  赔本: 27
+  配体: 5
+  胚体: 2
+
+pei ben sheng yi:
+  赔本生意: 0
+
+pei bi:
+  佩服: 936
+  配比: 11
+
+pei bi qi:
+  坏脾气: 43
+
+pei bi zhi zhi:
+  佩服之致: 0
+
+pei bi zhi zhui:
+  佩服之致: 0
+
+pei bing:
+  肺病: 59
+
+pei bing re:
+  肺病热: 0
+
+pei bo:
+  配发: 33
+
+pei bu:
+  肺部: 56
+
+pei bu shi:
+  赔不是: 24
+  陪不是: 11
+
+pei can:
+  配餐: 1
+
+pei ceng:
+  胚层: 4
+
+pei chang:
+  赔偿: 603
+  配唱: 0
+
+pei chang bi:
+  赔偿费: 13
+
+pei chang fa:
+  赔偿法: 5
+
+pei chang fei:
+  赔偿费: 13
+
+pei chang ji guan:
+  赔偿机关: 0
+
+pei chang ji wan:
+  赔偿机关: 0
+
+pei chang jin:
+  赔偿金: 36
+
+pei chang shen qing:
+  赔偿申请: 0
+
+pei chang sun shi:
+  赔偿损失: 29
+
+pei chang yi wu:
+  赔偿义务: 0
+
+pei chen:
+  陪衬: 36
+
+pei cheng:
+  配成: 47
+
+pei chi pei he:
+  陪吃陪喝: 0
+
+pei chong:
+  配种: 18
+  坏种: 7
+
+pei chu:
+  坏处: 142
+
+pei chuang:
+  陪床: 8
+
+pei da:
+  配搭: 11
+
+pei dai:
+  佩戴: 67
+  佩带: 59
+
+pei dai gui guan:
+  佩戴桂冠: 0
+
+pei dan:
+  坏蛋: 270
+
+pei dan feng qing:
+  肺石风清: 0
+
+pei dao:
+  佩刀: 44
+  坏道: 4
+
+pei de:
+  坏的: 812
+
+pei de yun:
+  裴德云: 0
+
+pei di:
+  坏的: 812
+  配第: 2
+  佩迪: 0
+
+pei dian:
+  配电: 51
+  配殿: 31
+  赔垫: 0
+
+pei dian pan:
+  配电盘: 36
+
+pei diao:
+  坏掉: 66
+  陪吊: 0
+
+pei dong mai:
+  肺动脉: 4
+
+pei dong mo:
+  肺动脉: 4
+
+pei dong xi:
+  坏东西: 40
+
+pei dou:
+  陪读: 15
+  陪都: 5
+
+pei du:
+  陪读: 15
+  陪都: 5
+
+pei duan liu chang:
+  蜚短流长: 2
+
+pei duan liu zhang:
+  蜚短流长: 2
+
+pei dui:
+  配对: 98
+
+pei e:
+  配额: 105
+
+pei fa:
+  配发: 33
+
+pei fang:
+  配方: 78
+  陪房: 1
+
+pei fei:
+  蜚诽: 0
+
+pei fen zi:
+  坏分子: 31
+
+pei feng:
+  配方: 78
+
+pei fou shi:
+  赔不是: 24
+  陪不是: 11
+
+pei fu:
+  佩服: 936
+  肺腑: 145
+  赔付: 29
+
+pei fu lv:
+  赔付率: 0
+
+pei fu lve:
+  赔付率: 0
+
+pei fu shuai:
+  赔付率: 0
+
+pei fu zhi yan:
+  肺腑之言: 29
+
+pei fu zhi yin:
+  肺腑之言: 29
+
+pei fu zhi zhi:
+  佩服之致: 0
+
+pei fu zhi zhui:
+  佩服之致: 0
+
+pei ge:
+  配合: 1329
+
+pei ge he:
+  配合和: 5
+
+pei ge huo:
+  配合和: 5
+
+pei ge mo qi:
+  配合默契: 15
+
+pei ge mo qie:
+  配合默契: 15
+
+pei ge mo xie:
+  配合默契: 15
+
+pei gei:
+  配给: 206
+
+pei gen:
+  培根: 122
+  胚根: 0
+
+pei gou:
+  配购: 2
+
+pei gu:
+  配角: 61
+  配股: 9
+
+pei gu jiao kuan:
+  配股缴款: 0
+
+pei gu jiao xin:
+  配股缴款: 0
+
+pei gu zhuo kuan:
+  配股缴款: 0
+
+pei gu zhuo xin:
+  配股缴款: 0
+
+pei guo liang:
+  肺活量: 19
+
+pei hai:
+  赔还: 5
+
+pei he:
+  配合: 1329
+
+pei he he:
+  配合和: 5
+
+pei he huo:
+  配合和: 5
+
+pei he mo qi:
+  配合默契: 15
+
+pei he mo qie:
+  配合默契: 15
+
+pei he mo xie:
+  配合默契: 15
+
+pei hu:
+  陪护: 16
+  配戏: 4
+
+pei hua:
+  坏话: 164
+
+pei huai:
+  徘徊: 639
+
+pei huai qi lu:
+  徘徊歧路: 0
+
+pei huai qi luo:
+  徘徊歧路: 0
+
+pei huan:
+  赔还: 5
+
+pei hui:
+  徘徊: 639
+  配戏: 4
+
+pei hui qi lu:
+  徘徊歧路: 0
+
+pei hui qi luo:
+  徘徊歧路: 0
+
+pei huo liang:
+  肺活量: 19
+
+pei ji:
+  配给: 206
+  配基: 1
+  陪祭: 0
+
+pei ji he:
+  肺结核: 62
+
+pei ji hu:
+  肺结核: 62
+
+pei ji pei he:
+  陪吃陪喝: 0
+
+pei jia:
+  陪嫁: 41
+
+pei jian:
+  佩剑: 54
+  赔钱: 42
+  配件: 41
+
+pei jian wei hua:
+  肺纤维化: 0
+
+pei jiao:
+  配角: 61
+
+pei jie he:
+  肺结核: 62
+
+pei jie hu:
+  肺结核: 62
+
+pei jin:
+  佩巾: 0
+
+pei jiu:
+  陪酒: 21
+
+pei ju:
+  坏疽: 4
+
+pei jue:
+  配角: 61
+  配穴: 0
+
+pei ke:
+  陪客: 47
+
+pei kuan:
+  赔款: 156
+
+pei lan:
+  佩兰: 11
+
+pei lao:
+  肺痨: 10
+
+pei le:
+  坏了: 1973
+  赔了: 91
+  配乐: 42
+
+pei li:
+  赔礼: 55
+  陪礼: 10
+
+pei li dao qian:
+  赔礼道歉: 43
+
+pei lian:
+  陪练: 6
+  蜚廉: 0
+  蜚蠊: 0
+
+pei liao:
+  坏了: 1973
+  赔了: 91
+  配乐: 42
+  配料: 29
+
+pei lou:
+  配楼: 0
+
+pei lu:
+  配角: 61
+
+pei lu jia:
+  佩鲁甲: 0
+
+pei luo:
+  配乐: 42
+
+pei ming sheng:
+  坏名声: 15
+
+pei nan hai:
+  坏男孩: 6
+
+pei ni:
+  陪你: 513
+
+pei nong zhong:
+  肺脓肿: 0
+
+pei nv hai:
+  坏女孩: 16
+
+pei ou:
+  配偶: 115
+
+pei pai qi:
+  坏脾气: 43
+
+pei pan:
+  陪伴: 438
+  胚盘: 0
+
+pei pang:
+  配方: 78
+  陪房: 1
+
+pei pao:
+  肺泡: 5
+
+pei pei:
+  陪陪: 69
+  佩佩: 40
+
+pei pi:
+  配比: 11
+
+pei pi qi:
+  坏脾气: 43
+
+pei pin ying qiang:
+  妃嫔媵嫱: 0
+
+pei ping:
+  配平: 12
+
+pei pou:
+  肺部: 56
+
+pei qi:
+  配器: 47
+
+pei qi zhong:
+  肺气肿: 13
+
+pei qian:
+  赔钱: 42
+
+pei qian wei hua:
+  肺纤维化: 0
+
+pei qing:
+  坏情: 13
+
+pei qu:
+  配曲: 15
+
+pei ren:
+  坏人: 487
+
+pei ren dang dao:
+  坏人当道: 0
+
+pei ren huai shi:
+  坏人坏事: 3
+
+pei ren pei shi:
+  坏人坏事: 3
+
+pei ren pi shi:
+  坏人坏事: 3
+
+pei ru:
+  胚乳: 0
+
+pei ru hai:
+  坏女孩: 16
+
+pei se:
+  配色: 6
+  妃色: 2
+
+pei shai:
+  配色: 6
+  妃色: 2
+
+pei shang:
+  配上: 176
+
+pei she:
+  肺叶: 17
+
+pei shen:
+  陪审: 279
+
+pei shen tuan:
+  陪审团: 172
+
+pei shen yuan:
+  陪审员: 94
+
+pei shen yun:
+  陪审员: 94
+
+pei sheng:
+  蜚声: 14
+
+pei shi:
+  坏事: 523
+  陪侍: 24
+
+pei shi feng qing:
+  肺石风清: 0
+
+pei shou:
+  配售: 3
+
+pei shu:
+  配属: 30
+  肺俞: 2
+
+pei shui:
+  坏水: 14
+
+pei si:
+  坏死: 19
+
+pei si bing dai:
+  坏死病毒: 0
+
+pei si bing du:
+  坏死病毒: 0
+
+pei song:
+  陪送: 10
+
+pei sun:
+  配餐: 1
+
+pei ta:
+  配搭: 11
+
+pei tai:
+  胚胎: 154
+
+pei tan:
+  肺炎: 70
+
+pei tan qiu jun:
+  肺炎球菌: 2
+
+pei tao:
+  配套: 142
+
+pei tao bi wu:
+  配套服务: 4
+
+pei tao cheng long:
+  配套成龙: 0
+
+pei tao cheng mang:
+  配套成龙: 0
+
+pei tao cuo shi:
+  配套措施: 4
+
+pei tao cuo yi:
+  配套措施: 4
+
+pei tao fang an:
+  配套方案: 0
+
+pei tao feng an:
+  配套方案: 0
+
+pei tao fu wu:
+  配套服务: 4
+
+pei tao gai ge:
+  配套改革: 11
+
+pei tao gai ji:
+  配套改革: 11
+
+pei tao gong cheng:
+  配套工程: 1
+
+pei tao ji shu:
+  配套技术: 1
+
+pei tao ji zhu:
+  配套技术: 1
+
+pei tao pang an:
+  配套方案: 0
+
+pei tao wang an:
+  配套方案: 0
+
+pei tao ze shi:
+  配套措施: 4
+
+pei tao ze yi:
+  配套措施: 4
+
+pei te:
+  佩特: 172
+
+pei ti:
+  配体: 5
+  胚体: 2
+
+pei tian:
+  坏天: 7
+
+pei ting:
+  啡厅: 107
+
+pei tong:
+  陪同: 292
+
+pei tou:
+  辔头: 4
+
+pei tu:
+  培土: 4
+
+pei wang:
+  配方: 78
+
+pei wei:
+  肺痿: 0
+
+pei wo:
+  陪我: 796
+
+pei xi:
+  配戏: 4
+
+pei xi chong:
+  肺吸虫: 0
+
+pei xi hui:
+  肺吸虫: 0
+
+pei xian:
+  沛县: 10
+
+pei xian wei hua:
+  肺纤维化: 0
+
+pei xiao:
+  陪笑: 183
+  赔笑: 89
+
+pei xiao lian:
+  陪笑脸: 8
+  赔笑脸: 6
+
+pei xiao xin:
+  陪小心: 7
+
+pei xiao zi:
+  坏小子: 9
+
+pei xie:
+  肺叶: 17
+
+pei xie bing:
+  坏血病: 0
+
+pei xin:
+  赔款: 156
+
+pei xing cao:
+  肺形草: 0
+
+pei xing zao:
+  肺形草: 0
+
+pei xiu:
+  培修: 0
+
+pei xuan:
+  沛县: 10
+  赔还: 5
+
+pei xue:
+  配穴: 0
+
+pei xue bing:
+  坏血病: 0
+
+pei xun:
+  培训: 407
+
+pei xun ban:
+  培训班: 63
+
+pei xun cheng ren:
+  培训成人: 0
+
+pei xun huan:
+  肺循环: 1
+
+pei xun ji de:
+  培训基地: 4
+
+pei xun ji di:
+  培训基地: 4
+
+pei xun jiao cai:
+  培训教材: 1
+
+pei xun ke:
+  培训课: 8
+
+pei xun nei rong:
+  培训内容: 1
+
+pei xun zhong xin:
+  培训中心: 8
+
+pei ya:
+  胚芽: 8
+
+pei yan:
+  肺炎: 70
+  肺癌: 29
+
+pei yan ling:
+  裴艳玲: 0
+
+pei yan qiu jun:
+  肺炎球菌: 2
+
+pei yang:
+  培养: 1077
+
+pei yang bi:
+  培养费: 8
+
+pei yang dui xiang:
+  培养对象: 5
+
+pei yang fei:
+  培养费: 8
+
+pei yang gan qing:
+  培养感情: 7
+
+pei yang hou dai:
+  培养后代: 0
+
+pei yang ji:
+  培养基: 3
+
+pei yang jiao yo:
+  培养教育: 2
+
+pei yang jiao yu:
+  培养教育: 2
+
+pei yang mu biao:
+  培养目标: 3
+
+pei yang nai li:
+  培养能力: 0
+
+pei yang neng li:
+  培养能力: 0
+
+pei yang ren cai:
+  培养人才: 13
+
+pei yang tai li:
+  培养能力: 0
+
+pei yang xiong li:
+  培养能力: 0
+
+pei yao:
+  配乐: 42
+  配药: 7
+
+pei ye:
+  肺叶: 17
+  陪夜: 0
+
+pei yin:
+  配音: 23
+  陪音: 2
+
+pei yo:
+  培育: 207
+
+pei yong:
+  肺痈: 1
+
+pei yong jun:
+  裴勇俊: 0
+
+pei you:
+  配有: 83
+  培优: 0
+
+pei yu:
+  培育: 207
+  肺鱼: 45
+  佩玉: 3
+  肺俞: 2
+
+pei yuan gu ben:
+  培元固本: 0
+
+pei yuan xing:
+  肺原性: 0
+
+pei yue:
+  配乐: 42
+  配药: 7
+
+pei zang:
+  陪葬: 28
+  肺脏: 5
+
+pei zhai:
+  陪祭: 0
+
+pei zhang:
+  坏帐: 15
+  肺胀: 0
+  赔帐: 0
+
+pei zhao:
+  陪着: 789
+
+pei zhe:
+  陪着: 789
+
+pei zhi:
+  配置: 2657
+  配制: 151
+  培植: 62
+  肺蛭: 0
+
+pei zhi qin shen:
+  培植亲信: 1
+
+pei zhi qin xin:
+  培植亲信: 1
+
+pei zhi qing shen:
+  培植亲信: 1
+
+pei zhi qing xin:
+  培植亲信: 1
+
+pei zhi si liao:
+  配制饲料: 0
+
+pei zhi xin shen:
+  培植亲信: 1
+
+pei zhi xin xin:
+  培植亲信: 1
+
+pei zhong:
+  配种: 18
+  坏种: 7
+
+pei zhou:
+  邳州: 7
+  胚轴: 0
+
+pei zhu:
+  配属: 30
+  胚珠: 8
+  陪住: 2
+  胚轴: 0
+
+pei zhuo:
+  陪着: 789
+
+pei zi:
+  妃子: 50
+  胚子: 20
+  配子: 9
+
+pei zui:
+  赔罪: 52
+  陪罪: 6
+
+pen:
+  喷: 55800000
+  盆: 27300000
+
+pen bao:
+  喷薄: 41
+
+pen bao yu chu:
+  喷薄欲出: 9
+
+pen bi xi:
+  喷鼻息: 0
+
+pen bo:
+  喷发: 43
+  喷薄: 41
+
+pen bo yu chu:
+  喷薄欲出: 9
+
+pen bu:
+  喷薄: 41
+
+pen bu yu chu:
+  喷薄欲出: 9
+
+pen cheng:
+  喷枪: 1
+
+pen chong:
+  喷涌: 65
+
+pen chu:
+  喷出: 283
+
+pen cui:
+  喷洒: 40
+
+pen de:
+  盆地: 106
+
+pen di:
+  盆地: 106
+
+pen du:
+  喷镀: 0
+
+pen fa:
+  喷发: 43
+
+pen fan:
+  喷饭: 26
+
+pen fen:
+  喷粪: 5
+
+pen fen qi:
+  喷粉器: 0
+
+pen guan:
+  喷管: 10
+  喷灌: 1
+
+pen he:
+  汾河: 7
+
+pen hu:
+  喷壶: 16
+
+pen hua:
+  盆花: 70
+  喷花: 2
+
+pen huan:
+  喷灌: 1
+
+pen hui:
+  喷绘: 0
+
+pen huo:
+  喷火: 48
+
+pen huo qi:
+  喷火器: 2
+
+pen jian:
+  喷溅: 19
+
+pen jing:
+  盆景: 42
+
+pen jing hua hui:
+  盆景花卉: 0
+
+pen jiu:
+  汾酒: 7
+
+pen kong:
+  盆腔: 3
+
+pen mo:
+  喷墨: 2
+
+pen pen guan guan:
+  盆盆罐罐: 3
+
+pen qi:
+  喷气: 86
+  喷漆: 10
+
+pen qi ji:
+  喷气机: 6
+
+pen qi kuai ting:
+  喷气快艇: 0
+
+pen qi shi:
+  喷气式: 42
+
+pen qiang:
+  盆腔: 3
+  喷枪: 1
+
+pen quan:
+  喷泉: 142
+
+pen sa:
+  喷洒: 40
+  喷撒: 7
+
+pen san:
+  喷粪: 5
+
+pen sen:
+  喷洒: 40
+
+pen she:
+  喷射: 115
+
+pen she beng:
+  喷射泵: 0
+
+pen she fei ji:
+  喷射飞机: 0
+
+pen she liu:
+  喷射泵: 0
+
+pen she pin:
+  喷射泵: 0
+
+pen she qi:
+  喷射器: 6
+
+pen shui:
+  喷水: 57
+  汾水: 0
+
+pen shui che:
+  喷水池: 19
+
+pen shui chi:
+  喷水池: 19
+
+pen shui tuo:
+  喷水池: 19
+
+pen si tou:
+  喷丝头: 0
+
+pen ti:
+  喷嚏: 190
+
+pen tou:
+  喷头: 76
+
+pen tu:
+  喷吐: 21
+  喷涂: 4
+
+pen wu:
+  喷雾: 11
+
+pen wu qi:
+  喷雾器: 3
+
+pen xi:
+  喷洒: 40
+  汾西: 0
+
+pen xi xian:
+  汾西县: 0
+
+pen xi xuan:
+  汾西县: 0
+
+pen xian:
+  喷洒: 40
+
+pen xiang:
+  喷香: 26
+
+pen xie:
+  喷泻: 6
+
+pen xun:
+  喷洒: 40
+
+pen yang:
+  汾阳: 2
+
+pen yang xian:
+  汾阳县: 0
+
+pen yang xuan:
+  汾阳县: 0
+
+pen ye:
+  喷射: 115
+
+pen ye beng:
+  喷射泵: 0
+
+pen ye fei ji:
+  喷射飞机: 0
+
+pen ye liu:
+  喷射泵: 0
+
+pen ye pin:
+  喷射泵: 0
+
+pen ye qi:
+  喷射器: 6
+
+pen yi:
+  喷射: 115
+
+pen yi beng:
+  喷射泵: 0
+
+pen yi fei ji:
+  喷射飞机: 0
+
+pen yi liu:
+  喷射泵: 0
+
+pen yi pin:
+  喷射泵: 0
+
+pen yi qi:
+  喷射器: 6
+
+pen ying:
+  盆景: 42
+
+pen ying hua hui:
+  盆景花卉: 0
+
+pen yong:
+  喷涌: 65
+
+pen you qi:
+  喷油器: 0
+
+pen yu:
+  盆浴: 5
+
+pen yun tu wu:
+  喷云吐雾: 12
+
+pen zai:
+  盆栽: 36
+
+pen zi:
+  盆子: 131
+
+pen zui:
+  喷嘴: 11
+
+peng:
+  碰: 74500000
+  鹏: 39000000
+  彭: 37800000
+  捧: 32800000
+  棚: 30500000
+  朋: 30300000
+  蓬: 20700000
+
+peng an:
+  蓬安: 0
+
+peng an xian:
+  蓬安县: 0
+
+peng an xuan:
+  蓬安县: 0
+
+peng ba:
+  澎湃: 180
+
+peng bei:
+  碰杯: 52
+  捧杯: 9
+
+peng ben:
+  膨体: 0
+
+peng bi:
+  碰壁: 91
+
+peng bi sheng hui:
+  蓬荜生辉: 3
+  蓬筚生辉: 2
+
+peng bi wei jian:
+  朋比为奸: 2
+
+peng bi zeng hui:
+  蓬荜增辉: 1
+
+peng bo:
+  蓬勃: 248
+  迸发: 84
+
+peng bo bo zhan:
+  蓬勃发展: 64
+
+peng bo fa zhan:
+  蓬勃发展: 64
+
+peng bo kai zhan:
+  蓬勃开展: 1
+
+peng bu:
+  篷布: 9
+
+peng chang:
+  捧场: 86
+
+peng chang zuo hu:
+  逢场作戏: 54
+
+peng chang zuo hui:
+  逢场作戏: 54
+
+peng chang zuo xi:
+  逢场作戏: 54
+
+peng che:
+  篷车: 33
+  棚车: 12
+  蓬车: 6
+
+peng cheng:
+  彭城: 7
+  鹏程: 7
+  鹏城: 4
+
+peng cheng mo li:
+  鹏程万里: 2
+
+peng cheng wan li:
+  鹏程万里: 2
+
+peng chu:
+  碰触: 418
+  迸出: 114
+
+peng chuang:
+  碰撞: 478
+
+peng da:
+  膨大: 4
+
+peng dai:
+  膨大: 4
+
+peng dan:
+  彭丹: 1
+
+peng dang:
+  朋党: 22
+
+peng dang bi zhou:
+  朋党比周: 0
+
+peng dang pi zhou:
+  朋党比周: 0
+
+peng dao:
+  碰到: 1666
+  逢到: 103
+
+peng dao kun nan:
+  碰到困难: 4
+
+peng dao kun nuo:
+  碰到困难: 4
+
+peng dao mao dun:
+  碰到矛盾: 0
+
+peng dao mao shun:
+  碰到矛盾: 0
+
+peng dao mao yun:
+  碰到矛盾: 0
+
+peng dao wen di:
+  碰到问题: 8
+
+peng dao wen ti:
+  碰到问题: 8
+
+peng de er:
+  亨德尔: 11
+
+peng de huai:
+  彭德怀: 253
+
+peng diao:
+  烹调: 101
+
+peng diao fa:
+  烹调法: 1
+
+peng diao xue:
+  烹调学: 0
+
+peng diao xue gu:
+  烹调学家: 0
+
+peng diao xue jia:
+  烹调学家: 0
+
+peng diao xue jie:
+  烹调学家: 0
+
+peng ding zi:
+  碰钉子: 16
+
+peng dou:
+  捧读: 20
+
+peng du:
+  捧读: 20
+
+peng duo:
+  彭泽: 1
+
+peng fa:
+  迸发: 84
+
+peng fan:
+  篷帆: 0
+
+peng fei:
+  鹏飞: 43
+
+peng fu:
+  捧腹: 63
+
+peng fu da xiao:
+  捧腹大笑: 41
+
+peng fu dai xiao:
+  捧腹大笑: 41
+
+peng fu tai xiao:
+  捧腹大笑: 41
+
+peng ge:
+  逢合: 0
+
+peng gen:
+  捧哏: 2
+
+peng geng:
+  碰硬: 18
+
+peng guo:
+  苹果: 1425
+
+peng guo gong si:
+  苹果公司: 6
+
+peng guo jiang:
+  苹果酱: 2
+
+peng guo jiu:
+  苹果酒: 9
+
+peng guo lu:
+  苹果绿: 23
+
+peng guo lv:
+  苹果绿: 23
+
+peng guo shu:
+  苹果树: 64
+
+peng guo suan mei:
+  苹果酸酶: 0
+
+peng guo yuan:
+  苹果园: 8
+
+peng he:
+  逢合: 0
+
+peng hen:
+  捧哏: 2
+
+peng hong:
+  碰触: 418
+
+peng hu:
+  澎湖: 208
+  棚户: 3
+  彭湖: 0
+
+peng hu lie dao:
+  澎湖列岛: 37
+
+peng hu weng you:
+  蓬户瓮牖: 0
+
+peng hu xian:
+  彭湖县: 0
+
+peng hu xuan:
+  彭湖县: 0
+
+peng hua:
+  膨化: 3
+
+peng huai:
+  碰坏: 5
+
+peng huang suo:
+  碰簧锁: 1
+
+peng ji:
+  抨击: 292
+  碰击: 19
+  逢集: 11
+
+peng ji sheng:
+  碰击声: 6
+
+peng jia:
+  棚架: 13
+
+peng jia hui:
+  彭佳慧: 0
+
+peng jia le:
+  彭加勒: 13
+
+peng jia lei:
+  彭加勒: 13
+
+peng jian:
+  碰见: 479
+  迸溅: 18
+  逢见: 2
+
+peng ju:
+  篷车: 33
+  棚车: 12
+  蓬车: 6
+
+peng jun zhi e:
+  逢君之恶: 0
+
+peng jun zhi wu:
+  逢君之恶: 0
+
+peng ke:
+  苹果: 1425
+
+peng ke gong si:
+  苹果公司: 6
+
+peng ke jiang:
+  苹果酱: 2
+
+peng ke jiu:
+  苹果酒: 9
+
+peng ke lu:
+  苹果绿: 23
+
+peng ke lv:
+  苹果绿: 23
+
+peng ke shu:
+  苹果树: 64
+
+peng ke suan mei:
+  苹果酸酶: 0
+
+peng ke yuan:
+  苹果园: 8
+
+peng lai:
+  蓬莱: 64
+  蓬涞: 0
+
+peng lai xian:
+  蓬莱县: 1
+
+peng lai xian jing:
+  蓬莱仙境: 4
+
+peng lai xuan:
+  蓬莱县: 1
+
+peng li:
+  亨利: 348
+
+peng li yuan:
+  彭丽媛: 7
+
+peng lie:
+  迸裂: 31
+
+peng ling:
+  彭羚: 0
+  碰铃: 0
+
+peng luan:
+  蓬乱: 89
+
+peng luo:
+  苹果: 1425
+
+peng luo gong si:
+  苹果公司: 6
+
+peng luo jiang:
+  苹果酱: 2
+
+peng luo jiu:
+  苹果酒: 9
+
+peng luo lu:
+  苹果绿: 23
+
+peng luo lv:
+  苹果绿: 23
+
+peng luo shu:
+  苹果树: 64
+
+peng luo suan mei:
+  苹果酸酶: 0
+
+peng luo yuan:
+  苹果园: 8
+
+peng men bi hu:
+  蓬门筚户: 0
+  蓬门荜户: 0
+
+peng mian:
+  碰面: 76
+
+peng nian guo jie:
+  逢年过节: 43
+
+peng pai:
+  澎湃: 180
+
+peng pei:
+  碰坏: 5
+
+peng pei yun:
+  彭珮云: 3
+
+peng peng:
+  碰碰: 182
+  蓬蓬: 151
+  砰砰: 123
+  怦怦: 115
+
+peng peng bo bo:
+  蓬蓬勃勃: 9
+
+peng peng che:
+  碰碰车: 26
+
+peng peng chuan:
+  碰碰船: 0
+
+peng peng ju:
+  碰碰车: 26
+
+peng pi:
+  碰坏: 5
+
+peng pi du:
+  蓬皮杜: 3
+
+peng pi wei jian:
+  朋比为奸: 2
+
+peng ping:
+  砰砰: 123
+
+peng qi:
+  捧起: 145
+  蓬溪: 0
+  蟛蜞: 0
+
+peng qi ju:
+  蟛蜞菊: 0
+
+peng qi xian:
+  蓬溪县: 0
+
+peng qi xuan:
+  蓬溪县: 0
+
+peng qiao:
+  碰巧: 226
+
+peng que:
+  篷却: 1
+
+peng ran:
+  怦然: 103
+
+peng ran dong xin:
+  怦然动心: 1
+
+peng ran xin dong:
+  怦然心动: 60
+
+peng ren:
+  烹饪: 47
+
+peng ren bian jiang:
+  逢人便讲: 1
+
+peng ren pian jiang:
+  逢人便讲: 1
+
+peng ren shui xiang:
+  逢人说项: 0
+
+peng ren shuo xiang:
+  逢人说项: 0
+
+peng ren tuo xiang:
+  逢人说项: 0
+
+peng ren yue xiang:
+  逢人说项: 0
+
+peng sha:
+  硼砂: 5
+
+peng shan:
+  彭山: 2
+
+peng shan xian:
+  彭山县: 0
+
+peng shan xuan:
+  彭山县: 0
+
+peng shang:
+  碰上: 825
+  碰伤: 19
+
+peng she:
+  迸射: 16
+
+peng sheng ma zhong:
+  蓬生麻中: 0
+
+peng shi:
+  逢时: 53
+  彭泽: 1
+
+peng shou gou mian:
+  蓬首垢面: 3
+
+peng song:
+  蓬松: 120
+
+peng suan:
+  硼酸: 2
+
+peng suo:
+  碰锁: 0
+
+peng tai:
+  膨大: 4
+
+peng ti:
+  膨体: 0
+
+peng tiao:
+  烹调: 101
+
+peng tiao fa:
+  烹调法: 1
+
+peng tiao xue:
+  烹调学: 0
+
+peng tiao xue gu:
+  烹调学家: 0
+
+peng tiao xue jia:
+  烹调学家: 0
+
+peng tiao xue jie:
+  烹调学家: 0
+
+peng tong:
+  亨通: 27
+
+peng tou:
+  碰头: 116
+
+peng tou gou mian:
+  蓬头垢面: 82
+
+peng tou gui:
+  碰头会: 21
+
+peng tou hui:
+  碰头会: 21
+
+peng tou kuai:
+  碰头会: 21
+
+peng tou li chi:
+  蓬头历齿: 0
+
+peng tou san bo:
+  蓬头散发: 8
+
+peng tou san fa:
+  蓬头散发: 8
+
+peng wen:
+  捧吻: 0
+
+peng wo:
+  苹果: 1425
+
+peng wo gong si:
+  苹果公司: 6
+
+peng wo jiang:
+  苹果酱: 2
+
+peng wo jiu:
+  苹果酒: 9
+
+peng wo lu:
+  苹果绿: 23
+
+peng wo lv:
+  苹果绿: 23
+
+peng wo shu:
+  苹果树: 64
+
+peng wo suan mei:
+  苹果酸酶: 0
+
+peng wo yuan:
+  苹果园: 8
+
+peng wu:
+  棚屋: 32
+
+peng xi:
+  蓬溪: 0
+
+peng xi xian:
+  蓬溪县: 0
+
+peng xi xuan:
+  蓬溪县: 0
+
+peng xian:
+  碰见: 479
+  彭县: 2
+  逢见: 2
+
+peng xiong hua ji:
+  逢凶化吉: 14
+
+peng xuan:
+  彭县: 2
+
+peng yan:
+  彭妍: 0
+
+peng yang:
+  彭阳: 0
+  捧养: 0
+
+peng yang xian:
+  彭阳县: 0
+
+peng yang xuan:
+  彭阳县: 0
+
+peng ye:
+  迸射: 16
+
+peng yi:
+  迸射: 16
+  彭泽: 1
+
+peng ying:
+  逢迎: 47
+  碰硬: 18
+
+peng you:
+  朋友: 17000
+
+peng you men:
+  朋友们: 930
+
+peng yu:
+  逢遇: 7
+  彭玉: 0
+
+peng yun qi:
+  碰运气: 57
+
+peng ze:
+  彭泽: 1
+
+peng zhang:
+  膨胀: 825
+
+peng zhang ji cu:
+  膨胀系数: 25
+
+peng zhang ji shu:
+  膨胀系数: 25
+
+peng zhang ji shuo:
+  膨胀系数: 25
+
+peng zhang xi cu:
+  膨胀系数: 25
+
+peng zhang xi shu:
+  膨胀系数: 25
+
+peng zhang xi shuo:
+  膨胀系数: 25
+
+peng zhao:
+  捧着: 701
+
+peng zhe:
+  捧着: 701
+
+peng zhen:
+  彭真: 95
+
+peng zhi:
+  烹制: 15
+
+peng zhou:
+  烹调: 101
+  彭州: 2
+
+peng zhou fa:
+  烹调法: 1
+
+peng zhou xue:
+  烹调学: 0
+
+peng zhou xue gu:
+  烹调学家: 0
+
+peng zhou xue jia:
+  烹调学家: 0
+
+peng zhou xue jie:
+  烹调学家: 0
+
+peng zhu:
+  捧住: 61
+
+peng zhuang:
+  碰撞: 478
+
+peng zhuo:
+  捧着: 701
+
+peng zi:
+  棚子: 128
+  篷子: 7
+
+peng zi qing:
+  彭子晴: 0
+
+peng zou:
+  捧走: 6
+
+pi:
+  批: 146000000
+  皮: 132000000
+  披: 39200000
+  匹: 34100000
+  屁: 26600000
+  劈: 13600000
+  癖: 13500000
+  疲: 10200000
+
+pi ai:
+  被爱: 167
+
+pi ao:
+  皮袄: 85
+
+pi ba:
+  枇杷: 35
+
+pi ba ba:
+  罢罢罢: 15
+
+pi ba bai:
+  罢罢罢: 15
+
+pi ba men hang:
+  枇杷门巷: 0
+
+pi ba men xiang:
+  枇杷门巷: 0
+
+pi ba pi:
+  罢罢罢: 15
+
+pi ba she:
+  枇杷叶: 0
+
+pi ba xie:
+  枇杷叶: 0
+
+pi ba ye:
+  枇杷叶: 0
+
+pi bai ba:
+  罢罢罢: 15
+
+pi bai bai:
+  罢罢罢: 15
+
+pi bai pi:
+  罢罢罢: 15
+
+pi bang:
+  番邦: 14
+
+pi bao:
+  皮包: 352
+  皮袍: 64
+  披袍: 1
+
+pi bao gong si:
+  皮包公司: 5
+
+pi bao gu:
+  皮包骨: 34
+
+pi bao gu tou:
+  皮包骨头: 22
+
+pi bao hu ren:
+  被保护人: 7
+
+pi bao shang:
+  皮包商: 0
+
+pi bao xian ren:
+  被保险人: 0
+
+pi bao xiao:
+  被剥削: 12
+
+pi bao xue:
+  被剥削: 12
+
+pi bao yan ren:
+  被保险人: 0
+
+pi bao zheng ren:
+  被保证人: 0
+
+pi bei:
+  疲惫: 944
+
+pi bei bu kan:
+  疲惫不堪: 171
+
+pi bei fou kan:
+  疲惫不堪: 171
+
+pi bei zhan lang:
+  劈波斩浪: 4
+
+pi bi:
+  比比: 199
+  被逼: 174
+  被服: 31
+  披拂: 4
+  罢笔: 1
+  枇枇: 0
+
+pi bi jie shi:
+  比比皆是: 74
+
+pi bi qi:
+  坏脾气: 43
+
+pi bi zhan lang:
+  劈波斩浪: 4
+
+pi bian:
+  皮鞭: 74
+  被贬: 42
+
+pi biao mian:
+  比表面: 6
+
+pi bing:
+  罢兵: 8
+
+pi bo:
+  批发: 125
+  批驳: 121
+
+pi bo bu:
+  批发部: 0
+
+pi bo chan pin:
+  批发产品: 0
+
+pi bo jia:
+  批发价: 6
+
+pi bo jia ge:
+  批发价格: 0
+
+pi bo jie:
+  批发价: 6
+
+pi bo jie ge:
+  批发价格: 0
+
+pi bo pou:
+  批发部: 0
+
+pi bo shang:
+  批发商: 15
+
+pi bo shang pin:
+  批发商品: 0
+
+pi bo shi chang:
+  批发市场: 19
+
+pi bo xiao:
+  被剥削: 12
+
+pi bo xue:
+  被剥削: 12
+
+pi bo ying guan:
+  被发缨冠: 0
+
+pi bo zhan lang:
+  劈波斩浪: 4
+
+pi bu:
+  被捕: 661
+  蚌埠: 25
+  比附: 12
+  批捕: 7
+  坯布: 0
+
+pi bu guo:
+  比不过: 38
+
+pi bu shang:
+  比不上: 273
+
+pi bu shi:
+  蚌埠市: 7
+
+pi cai:
+  比才: 16
+  番菜: 0
+
+pi cao:
+  皮草: 19
+
+pi ceng:
+  皮层: 51
+
+pi cha:
+  被查: 78
+  劈叉: 17
+
+pi cha huo:
+  被查获: 2
+
+pi chai:
+  劈柴: 69
+  劈叉: 17
+
+pi chan:
+  被单: 120
+
+pi chang:
+  蕃昌: 0
+
+pi che:
+  皮尺: 9
+
+pi chen:
+  皮疹: 4
+
+pi chen wei:
+  被称为: 566
+
+pi cheng cu:
+  被乘数: 1
+
+pi cheng shu:
+  被乘数: 1
+
+pi cheng shuo:
+  被乘数: 1
+
+pi cheng wei:
+  被称为: 566
+
+pi chi:
+  皮尺: 9
+  仳离: 3
+
+pi chong:
+  比重: 164
+  被宠: 30
+  坏种: 7
+
+pi chong ji:
+  比重计: 1
+
+pi chou:
+  屁臭: 4
+
+pi chu:
+  坏处: 142
+  罢黜: 20
+
+pi chu bai gu:
+  罢黜百家: 0
+
+pi chu bai jia:
+  罢黜百家: 0
+
+pi chu bai jie:
+  罢黜百家: 0
+
+pi chu bo gu:
+  罢黜百家: 0
+
+pi chu bo jia:
+  罢黜百家: 0
+
+pi chu bo jie:
+  罢黜百家: 0
+
+pi chu cu:
+  被除数: 0
+
+pi chu li:
+  批处理: 27
+
+pi chu mo gu:
+  罢黜百家: 0
+
+pi chu mo jia:
+  罢黜百家: 0
+
+pi chu mo jie:
+  罢黜百家: 0
+
+pi chu shu:
+  被除数: 0
+
+pi chu shuo:
+  被除数: 0
+
+pi ci:
+  被刺: 120
+  批次: 17
+
+pi da:
+  疲沓: 9
+
+pi da luan:
+  被打乱: 16
+
+pi da yi:
+  皮大衣: 56
+
+pi dai:
+  皮带: 278
+  皮袋: 33
+  被袋: 0
+
+pi dai lun:
+  皮带轮: 0
+
+pi dai yi:
+  皮大衣: 56
+
+pi dan:
+  坏蛋: 270
+  被单: 120
+  皮蛋: 20
+  砒石: 0
+
+pi dan liu:
+  番石榴: 5
+
+pi dao:
+  被盗: 63
+  坏道: 4
+  劈刀: 3
+
+pi de:
+  坏的: 812
+  比得: 139
+
+pi de shang:
+  比得上: 96
+
+pi dei:
+  比得: 139
+
+pi dei shang:
+  比得上: 96
+
+pi di:
+  坏的: 812
+  匹敌: 46
+
+pi di ming zhe:
+  被提名者: 0
+
+pi di ming zhu:
+  被提名者: 0
+
+pi dian:
+  批点: 3
+
+pi diao:
+  坏掉: 66
+
+pi diao cha zhe:
+  被调查者: 30
+
+pi diao cha zhu:
+  被调查者: 30
+
+pi diao zha zhe:
+  被调查者: 30
+
+pi diao zha zhu:
+  被调查者: 30
+
+pi ding:
+  否定: 1391
+
+pi ding xing:
+  否定性: 12
+
+pi ding yi qi:
+  否定一切: 9
+
+pi ding yi qie:
+  否定一切: 9
+
+pi dong:
+  被动: 471
+
+pi dong ju mian:
+  被动局面: 15
+
+pi dong shi:
+  被动式: 7
+
+pi dong xi:
+  坏东西: 40
+
+pi dong xi yan:
+  被动吸烟: 1
+
+pi dong xi yin:
+  被动吸烟: 1
+
+pi dong xing:
+  被动性: 17
+
+pi dou:
+  批斗: 186
+
+pi du:
+  疲顿: 1
+
+pi dui:
+  比对: 174
+
+pi dun:
+  疲顿: 1
+  皮盾: 0
+
+pi er:
+  比尔: 539
+
+pi er bu dang:
+  比而不党: 0
+
+pi er bu zhou:
+  比而不周: 1
+
+pi er fou dang:
+  比而不党: 0
+
+pi er fou zhou:
+  比而不周: 1
+
+pi er gai ci:
+  比尔盖茨: 8
+
+pi er ge ci:
+  比尔盖茨: 8
+
+pi er he ci:
+  比尔盖茨: 8
+
+pi er shi:
+  皮尔士: 0
+
+pi er si:
+  皮尔斯: 8
+
+pi fa:
+  疲乏: 162
+  批发: 125
+  皮筏: 9
+
+pi fa bu:
+  批发部: 0
+
+pi fa chan pin:
+  批发产品: 0
+
+pi fa jia:
+  批发价: 6
+
+pi fa jia ge:
+  批发价格: 0
+
+pi fa jie:
+  批发价: 6
+
+pi fa jie ge:
+  批发价格: 0
+
+pi fa pou:
+  批发部: 0
+
+pi fa shang:
+  批发商: 15
+
+pi fa shang pin:
+  批发商品: 0
+
+pi fa shi chang:
+  批发市场: 19
+
+pi fa ying guan:
+  被发缨冠: 0
+
+pi fan:
+  比反: 7
+
+pi fang:
+  比方: 826
+
+pi fen:
+  比分: 96
+
+pi fen zi:
+  坏分子: 31
+
+pi feng:
+  比方: 826
+  被封: 178
+  披风: 92
+
+pi fou guo:
+  比不过: 38
+
+pi fou shang:
+  比不上: 273
+
+pi fu:
+  皮肤: 1793
+  被俘: 210
+  匹夫: 54
+  被覆: 38
+  批复: 33
+  被服: 31
+  被复: 23
+  比附: 12
+  蚍蜉: 5
+  披拂: 4
+  皮傅: 0
+
+pi fu bing:
+  皮肤病: 26
+
+pi fu dai pen:
+  蚍蜉戴盆: 0
+
+pi fu gan ran:
+  皮肤感染: 1
+
+pi fu han shu:
+  蚍蜉撼树: 1
+
+pi fu ke:
+  皮肤科: 3
+
+pi fu pi fu:
+  匹夫匹妇: 2
+
+pi fu you ze:
+  匹夫有责: 11
+
+pi fu you zhai:
+  匹夫有责: 11
+
+pi fu zhi yong:
+  匹夫之勇: 17
+
+pi gai:
+  批改: 43
+
+pi gai bing dai:
+  被盖病毒: 0
+
+pi gai bing du:
+  被盖病毒: 0
+
+pi gai wen zhang:
+  批改文章: 0
+
+pi gai zuo ye:
+  批改作业: 10
+
+pi gan:
+  比干: 35
+
+pi gan li da:
+  披肝沥胆: 7
+
+pi gan li dan:
+  披肝沥胆: 7
+
+pi gan li tan:
+  披肝沥胆: 7
+
+pi gang dao qu:
+  批亢捣虚: 1
+
+pi gang dao xu:
+  批亢捣虚: 1
+
+pi gao:
+  被告: 734
+  比高: 68
+
+pi gao fang:
+  被告方: 17
+
+pi gao fang mian:
+  被告方面: 11
+
+pi gao feng:
+  被告方: 17
+
+pi gao feng mian:
+  被告方面: 11
+
+pi gao pang:
+  被告方: 17
+
+pi gao pang mian:
+  被告方面: 11
+
+pi gao ren:
+  被告人: 138
+
+pi gao wang:
+  被告方: 17
+
+pi gao wang mian:
+  被告方面: 11
+
+pi gao xi:
+  被告席: 35
+
+pi ge:
+  皮革: 80
+
+pi ge bing dai:
+  被盖病毒: 0
+
+pi ge bing du:
+  被盖病毒: 0
+
+pi gei:
+  批给: 30
+
+pi gong:
+  罢工: 275
+  番红: 3
+
+pi gong dai hua:
+  披红戴花: 3
+
+pi gong gua lu:
+  披红挂绿: 7
+
+pi gong gua lv:
+  披红挂绿: 7
+
+pi gong hua:
+  番红花: 3
+
+pi gu:
+  屁股: 1947
+  辟谷: 17
+
+pi gu tou:
+  屁股头: 1
+
+pi gua:
+  披挂: 66
+  番瓜: 4
+  披褂: 0
+
+pi gua shang zhen:
+  披挂上阵: 7
+
+pi guan:
+  罢官: 53
+
+pi gun:
+  皮辊: 0
+
+pi gun niao liu:
+  屁滚尿流: 34
+
+pi gun sui liu:
+  屁滚尿流: 34
+
+pi ha er:
+  比哈尔: 1
+
+pi ha er yu:
+  比哈尔语: 0
+
+pi ha ji:
+  比哈奇: 0
+
+pi ha qi:
+  比哈奇: 0
+
+pi hai:
+  被害: 335
+
+pi hai ren:
+  被害人: 81
+
+pi hai zhe:
+  被害者: 120
+
+pi hai zhu:
+  被害者: 120
+
+pi han:
+  比干: 35
+  脾寒: 0
+
+pi hao:
+  癖好: 50
+  番号: 45
+  批号: 2
+
+pi he:
+  被害: 335
+  被黑: 141
+
+pi he bing dai:
+  被盖病毒: 0
+
+pi he bing du:
+  被盖病毒: 0
+
+pi he ren:
+  被害人: 81
+
+pi he zhe:
+  被害者: 120
+
+pi he zhu:
+  被害者: 120
+
+pi hei:
+  被黑: 141
+
+pi hong:
+  番红: 3
+
+pi hong dai hua:
+  披红戴花: 3
+
+pi hong gua lu:
+  披红挂绿: 7
+
+pi hong gua lv:
+  披红挂绿: 7
+
+pi hong hua:
+  番红花: 3
+
+pi hou er:
+  皮猴儿: 0
+
+pi hu:
+  貔虎: 0
+
+pi hu lve le:
+  被忽略了: 12
+
+pi hu lve liao:
+  被忽略了: 12
+
+pi hu shi:
+  被忽视: 38
+
+pi hua:
+  比划: 250
+  坏话: 164
+  屁话: 37
+  比画: 36
+
+pi huang:
+  皮黄: 12
+
+pi huo:
+  批货: 38
+  皮货: 17
+
+pi ji:
+  皮革: 80
+  批给: 30
+  比奇: 13
+
+pi ji ni:
+  比基尼: 30
+
+pi ji tai lai:
+  否极泰来: 13
+  否级泰来: 0
+
+pi ji tan:
+  皮肌炎: 0
+
+pi ji yan:
+  皮肌炎: 0
+
+pi jia:
+  皮夹: 135
+  番茄: 71
+  比价: 24
+  披甲: 19
+
+pi jia cu:
+  被加数: 3
+
+pi jia dai suo:
+  披枷戴锁: 2
+
+pi jia gan:
+  番茄苷: 0
+
+pi jia ke:
+  皮夹克: 43
+
+pi jia sha si:
+  蕃茄沙司: 0
+
+pi jia shu:
+  被加数: 3
+
+pi jia shuo:
+  被加数: 3
+
+pi jia suo si:
+  蕃茄沙司: 0
+
+pi jia zi:
+  皮夹子: 34
+
+pi jian:
+  披肩: 190
+  比肩: 29
+  批件: 9
+
+pi jian bing qi:
+  比肩并起: 0
+
+pi jian cu:
+  被减数: 0
+
+pi jian er li:
+  比肩而立: 4
+
+pi jian er wei:
+  比肩而立: 4
+
+pi jian guan ren:
+  被监管人: 0
+
+pi jian ji zhong:
+  比肩继踵: 0
+
+pi jian jie zhong:
+  比肩接踵: 2
+
+pi jian neng li:
+  比肩而立: 4
+
+pi jian neng wei:
+  比肩而立: 4
+
+pi jian shu:
+  被减数: 0
+
+pi jian shuo:
+  被减数: 0
+
+pi jian zhi dui:
+  披坚执锐: 3
+
+pi jian zhi rui:
+  披坚执锐: 3
+
+pi jian zhi yue:
+  披坚执锐: 3
+
+pi jiang:
+  皮匠: 17
+  裨将: 5
+
+pi jiao:
+  比较: 8147
+  被叫: 161
+  罢教: 1
+  番椒: 0
+
+pi jiao bo da:
+  比较发达: 13
+
+pi jiao bo ta:
+  比较发达: 13
+
+pi jiao bo ti:
+  比较发达: 13
+
+pi jiao er yan:
+  比较而言: 23
+
+pi jiao er yin:
+  比较而言: 23
+
+pi jiao fa da:
+  比较发达: 13
+
+pi jiao fa ta:
+  比较发达: 13
+
+pi jiao fa ti:
+  比较发达: 13
+
+pi jiao fan:
+  比较烦: 14
+
+pi jiao fan rong:
+  比较繁荣: 0
+
+pi jiao feng fu:
+  比较丰富: 12
+
+pi jiao fu za:
+  比较复杂: 79
+
+pi jiao guan xin:
+  比较关心: 8
+
+pi jiao jian chan:
+  比较简单: 117
+
+pi jiao jian dan:
+  比较简单: 117
+
+pi jiao jian shan:
+  比较简单: 117
+
+pi jiao la hou:
+  比较落后: 22
+
+pi jiao lao hou:
+  比较落后: 22
+
+pi jiao luo hou:
+  比较落后: 22
+
+pi jiao man:
+  比较慢: 29
+
+pi jiao man yi:
+  比较满意: 15
+
+pi jiao mang:
+  比较忙: 19
+
+pi jiao men yi:
+  比较满意: 15
+
+pi jiao neng yan:
+  比较而言: 23
+
+pi jiao neng yin:
+  比较而言: 23
+
+pi jiao pan rong:
+  比较繁荣: 0
+
+pi jiao po rong:
+  比较繁荣: 0
+
+pi jiao qing chu:
+  比较清楚: 39
+
+pi jiao shun li:
+  比较顺利: 19
+
+pi jiao tu chu:
+  比较突出: 25
+
+pi jiao wan shan:
+  比较完善: 15
+
+pi jiao wan xin:
+  比较关心: 8
+
+pi jiao wen ding:
+  比较稳定: 35
+
+pi jiao xian chu:
+  比较显著: 6
+
+pi jiao xian jin:
+  比较先进: 12
+
+pi jiao xian zhao:
+  比较显著: 6
+
+pi jiao xian zhe:
+  比较显著: 6
+
+pi jiao xian zhu:
+  比较显著: 6
+
+pi jiao xian zhuo:
+  比较显著: 6
+
+pi jiao yan chong:
+  比较严重: 18
+
+pi jiao yan tong:
+  比较严重: 18
+
+pi jiao yan zhong:
+  比较严重: 18
+
+pi jiao yi:
+  比较仪: 0
+
+pi jiao zhi chi:
+  比较支持: 11
+
+pi jie:
+  被劫: 98
+  比价: 24
+  比捷: 1
+  疲竭: 1
+  萆薢: 0
+
+pi jie jian zhe:
+  被接见者: 0
+
+pi jie jian zhu:
+  被接见者: 0
+
+pi jie xian zhe:
+  被接见者: 0
+
+pi jie xian zhu:
+  被接见者: 0
+
+pi jin:
+  皮筋: 110
+
+pi jing:
+  僻静: 154
+  披荆: 7
+
+pi jing tong:
+  铍青铜: 0
+
+pi jing zhan ji:
+  披荆斩棘: 7
+
+pi jiu:
+  啤酒: 1612
+  纰缪: 0
+
+pi jiu an:
+  啤酒厂: 7
+
+pi jiu chang:
+  啤酒厂: 7
+
+pi jiu han:
+  啤酒厂: 7
+
+pi jiu hua:
+  啤酒花: 1
+
+pi jiu ping:
+  啤酒瓶: 97
+
+pi ju:
+  坏疽: 4
+  皮具: 3
+
+pi ju bi:
+  批租费: 0
+
+pi ju fei:
+  批租费: 0
+
+pi ju gao:
+  被举高: 0
+
+pi juan:
+  疲倦: 839
+
+pi juan de:
+  疲倦的: 185
+
+pi juan di:
+  疲倦的: 185
+
+pi jue:
+  比较: 8147
+  否决: 181
+  否诀: 0
+
+pi jue bo da:
+  比较发达: 13
+
+pi jue bo ta:
+  比较发达: 13
+
+pi jue bo ti:
+  比较发达: 13
+
+pi jue er yan:
+  比较而言: 23
+
+pi jue er yin:
+  比较而言: 23
+
+pi jue fa da:
+  比较发达: 13
+
+pi jue fa ta:
+  比较发达: 13
+
+pi jue fa ti:
+  比较发达: 13
+
+pi jue fan:
+  比较烦: 14
+
+pi jue fan rong:
+  比较繁荣: 0
+
+pi jue feng fu:
+  比较丰富: 12
+
+pi jue fu za:
+  比较复杂: 79
+
+pi jue guan xin:
+  比较关心: 8
+
+pi jue jian chan:
+  比较简单: 117
+
+pi jue jian dan:
+  比较简单: 117
+
+pi jue jian shan:
+  比较简单: 117
+
+pi jue la hou:
+  比较落后: 22
+
+pi jue lao hou:
+  比较落后: 22
+
+pi jue luo hou:
+  比较落后: 22
+
+pi jue man:
+  比较慢: 29
+
+pi jue man yi:
+  比较满意: 15
+
+pi jue mang:
+  比较忙: 19
+
+pi jue men yi:
+  比较满意: 15
+
+pi jue neng yan:
+  比较而言: 23
+
+pi jue neng yin:
+  比较而言: 23
+
+pi jue pan rong:
+  比较繁荣: 0
+
+pi jue po rong:
+  比较繁荣: 0
+
+pi jue qing chu:
+  比较清楚: 39
+
+pi jue quan:
+  否决权: 28
+
+pi jue shun li:
+  比较顺利: 19
+
+pi jue tu chu:
+  比较突出: 25
+
+pi jue wan shan:
+  比较完善: 15
+
+pi jue wan xin:
+  比较关心: 8
+
+pi jue wen ding:
+  比较稳定: 35
+
+pi jue xian chu:
+  比较显著: 6
+
+pi jue xian jin:
+  比较先进: 12
+
+pi jue xian zhao:
+  比较显著: 6
+
+pi jue xian zhe:
+  比较显著: 6
+
+pi jue xian zhu:
+  比较显著: 6
+
+pi jue xian zhuo:
+  比较显著: 6
+
+pi jue yan chong:
+  比较严重: 18
+
+pi jue yan tong:
+  比较严重: 18
+
+pi jue yan zhong:
+  比较严重: 18
+
+pi jue yi:
+  比较仪: 0
+
+pi jue zhe:
+  否决者: 0
+
+pi jue zhi chi:
+  比较支持: 11
+
+pi jue zhu:
+  否决者: 0
+
+pi kai:
+  劈开: 71
+  辟开: 2
+
+pi kai fang cu:
+  被开方数: 0
+
+pi kai fang shu:
+  被开方数: 0
+
+pi kai fang shuo:
+  被开方数: 0
+
+pi kai feng cu:
+  被开方数: 0
+
+pi kai feng shu:
+  被开方数: 0
+
+pi kai feng shuo:
+  被开方数: 0
+
+pi kai pang cu:
+  被开方数: 0
+
+pi kai pang shu:
+  被开方数: 0
+
+pi kai pang shuo:
+  被开方数: 0
+
+pi kai rou zhan:
+  皮开肉绽: 35
+
+pi kai ru zhan:
+  皮开肉绽: 35
+
+pi kai wang cu:
+  被开方数: 0
+
+pi kai wang shu:
+  被开方数: 0
+
+pi kai wang shuo:
+  被开方数: 0
+
+pi kang dao qu:
+  批亢捣虚: 1
+
+pi kang dao xu:
+  批亢捣虚: 1
+
+pi ke:
+  罢课: 44
+  蚌壳: 11
+
+pi ke er:
+  比科尔: 0
+
+pi kong:
+  被控: 151
+
+pi kou:
+  被扣: 119
+
+pi kuang:
+  比况: 0
+
+pi kun:
+  被困: 201
+
+pi lai:
+  比来: 48
+
+pi lan:
+  疲懒: 3
+  披览: 0
+
+pi lang:
+  皮浪: 1
+
+pi lao:
+  疲劳: 326
+  疲痨: 0
+
+pi lao ji wen:
+  疲劳极限: 0
+
+pi lao ji xian:
+  疲劳极限: 0
+
+pi lao jiang du:
+  疲劳强度: 0
+
+pi lao jiang duo:
+  疲劳强度: 0
+
+pi lao qiang du:
+  疲劳强度: 0
+
+pi lao qiang duo:
+  疲劳强度: 0
+
+pi lao zhan:
+  疲劳战: 3
+
+pi le:
+  罢了: 2318
+  坏了: 1973
+
+pi lei:
+  疲累: 54
+  霹雷: 4
+  蚌类: 0
+
+pi li:
+  比例: 858
+  比利: 344
+  霹雳: 209
+  被里: 66
+  仳离: 3
+  披沥: 1
+  薜荔: 1
+  蚌类: 0
+
+pi li che:
+  比例尺: 14
+
+pi li chi:
+  比例尺: 14
+
+pi li chou rou:
+  皮里抽肉: 0
+
+pi li chou ru:
+  皮里抽肉: 0
+
+pi li chun qiu:
+  皮里春秋: 1
+
+pi li guan ji:
+  比例关系: 11
+
+pi li guan xi:
+  比例关系: 11
+
+pi li gui:
+  比例规: 0
+
+pi li pa la:
+  噼里啪啦: 34
+  劈里啪啦: 9
+
+pi li pi qi:
+  痞里痞气: 2
+
+pi li shi:
+  比利时: 204
+
+pi li shi diao:
+  比例失调: 13
+
+pi li shi ren:
+  比利时人: 12
+
+pi li shi tiao:
+  比例失调: 13
+
+pi li shi zhou:
+  比例失调: 13
+
+pi li wan ji:
+  比例关系: 11
+
+pi li wan xi:
+  比例关系: 11
+
+pi li wu:
+  霹雳舞: 5
+
+pi li yang qiu:
+  皮里阳秋: 4
+
+pi li zhong xiang:
+  比例中项: 0
+
+pi lian:
+  毗连: 20
+  批零: 1
+
+pi lian jian ying:
+  批零兼营: 1
+
+pi liang:
+  批量: 48
+  比量: 8
+
+pi liang ji guan:
+  比量齐观: 0
+
+pi liang jian guan:
+  比量齐观: 0
+
+pi liang qi guan:
+  比量齐观: 0
+
+pi liang sheng chan:
+  批量生产: 20
+
+pi liang zhai guan:
+  比量齐观: 0
+
+pi liang zi guan:
+  比量齐观: 0
+
+pi liao:
+  罢了: 2318
+  坏了: 1973
+  坯料: 0
+  纰缪: 0
+
+pi lie:
+  疲累: 54
+
+pi lin:
+  比邻: 48
+  毗邻: 41
+
+pi ling:
+  批零: 1
+
+pi ling dao zhe:
+  被领导者: 1
+
+pi ling dao zhu:
+  被领导者: 1
+
+pi ling jian ying:
+  批零兼营: 1
+
+pi lou:
+  披露: 410
+  纰漏: 25
+
+pi lu:
+  披露: 410
+  辟谷: 17
+
+pi lu qu zhe:
+  被录取者: 0
+
+pi lu qu zhu:
+  被录取者: 0
+
+pi lun:
+  罢论: 1
+
+pi lv:
+  比率: 75
+  疲累: 54
+
+pi lv qu zhe:
+  被录取者: 0
+
+pi lv qu zhu:
+  被录取者: 0
+
+pi lve:
+  比率: 75
+
+pi ma:
+  披靡: 48
+
+pi ma chan cheng:
+  匹马单枪: 2
+
+pi ma chan qiang:
+  匹马单枪: 2
+
+pi ma dai xiao:
+  披麻戴孝: 11
+  披麻带孝: 9
+
+pi ma dan cheng:
+  匹马单枪: 2
+
+pi ma dan qiang:
+  匹马单枪: 2
+
+pi ma shan cheng:
+  匹马单枪: 2
+
+pi ma shan qiang:
+  匹马单枪: 2
+
+pi mao:
+  皮毛: 130
+  皮帽: 68
+  蕃茂: 0
+
+pi mao dai gu:
+  披毛戴角: 1
+
+pi mao dai jiao:
+  披毛戴角: 1
+
+pi mao dai jue:
+  披毛戴角: 1
+
+pi mao dai lu:
+  披毛戴角: 1
+
+pi mao zi:
+  皮帽子: 23
+
+pi mei:
+  比美: 111
+  媲美: 98
+  披靡: 48
+
+pi mi:
+  披靡: 48
+
+pi mian:
+  罢免: 76
+  被面: 43
+  皮面: 34
+  劈面: 29
+  皮棉: 0
+
+pi mian quan:
+  罢免权: 2
+
+pi miao:
+  纰缪: 0
+
+pi ming sheng:
+  坏名声: 15
+
+pi miu:
+  纰缪: 0
+
+pi mo:
+  披靡: 48
+
+pi mou:
+  纰缪: 0
+
+pi mu:
+  纰缪: 0
+
+pi mu gua:
+  番木瓜: 1
+
+pi mu lian qi:
+  比目连枝: 0
+
+pi mu lian zhi:
+  比目连枝: 0
+
+pi mu yu:
+  比目鱼: 15
+
+pi nan hai:
+  坏男孩: 6
+
+pi nang:
+  皮囊: 44
+
+pi nang dong wu:
+  被囊动物: 0
+
+pi neng bu dang:
+  比而不党: 0
+
+pi neng bu zhou:
+  比而不周: 1
+
+pi neng fou dang:
+  比而不党: 0
+
+pi neng fou zhou:
+  比而不周: 1
+
+pi ni:
+  比你: 882
+  比拟: 159
+  睥睨: 28
+  比尼: 10
+
+pi ni yi qi:
+  睥睨一切: 0
+
+pi ni yi qie:
+  睥睨一切: 0
+
+pi nian:
+  比年: 26
+
+pi nong lian du:
+  比浓粘度: 0
+
+pi nong lian duo:
+  比浓粘度: 0
+
+pi nong nian du:
+  比浓粘度: 0
+
+pi nong nian duo:
+  比浓粘度: 0
+
+pi nong zhan du:
+  比浓粘度: 0
+
+pi nong zhan duo:
+  比浓粘度: 0
+
+pi nu:
+  被褥: 172
+
+pi nv hai:
+  坏女孩: 16
+
+pi ou:
+  番禺: 20
+
+pi ou xian:
+  番禺县: 1
+
+pi ou xuan:
+  番禺县: 1
+
+pi pa:
+  琵琶: 216
+  噼啪: 120
+  劈啪: 58
+  枇杷: 35
+
+pi pa bie bao:
+  琵琶别抱: 3
+
+pi pa men hang:
+  枇杷门巷: 0
+
+pi pa men xiang:
+  枇杷门巷: 0
+
+pi pa she:
+  枇杷叶: 0
+
+pi pa xie:
+  枇杷叶: 0
+
+pi pa ye:
+  枇杷叶: 0
+
+pi pai:
+  被迫: 847
+
+pi pai qi:
+  坏脾气: 43
+
+pi pan:
+  批判: 1432
+
+pi pan de:
+  批判地: 15
+
+pi pan di:
+  批判地: 15
+
+pi pan zhe:
+  批判者: 8
+
+pi pan zhu:
+  批判者: 8
+
+pi pan zhu yi:
+  批判主义: 0
+
+pi pang:
+  比方: 826
+
+pi pao:
+  皮袍: 64
+  披袍: 1
+
+pi pao qi le:
+  被抛弃了: 11
+
+pi pao qi liao:
+  被抛弃了: 11
+
+pi pei:
+  匹配: 264
+  比配: 2
+
+pi pi:
+  比比: 199
+  皮皮: 112
+  屁屁: 41
+  枇枇: 0
+
+pi pi ba:
+  罢罢罢: 15
+
+pi pi bai:
+  罢罢罢: 15
+
+pi pi jie shi:
+  比比皆是: 74
+
+pi pi pi:
+  罢罢罢: 15
+
+pi pi qi:
+  坏脾气: 43
+
+pi pian:
+  被骗: 98
+
+pi pin:
+  比拼: 47
+
+pi ping:
+  批评: 2467
+
+pi ping gu:
+  批评家: 135
+
+pi ping jia:
+  批评家: 135
+
+pi ping jie:
+  批评家: 135
+
+pi ping wei:
+  被评为: 40
+
+pi ping zhi zheng:
+  批评指正: 25
+
+pi po:
+  被迫: 847
+
+pi po xie liu:
+  皮破血流: 2
+
+pi po xue liu:
+  皮破血流: 2
+
+pi pou:
+  比附: 12
+
+pi pu xiao:
+  被剥削: 12
+
+pi pu xue:
+  被剥削: 12
+
+pi qi:
+  脾气: 1377
+  比起: 879
+  批示: 171
+  被刺: 120
+  比奇: 13
+  被器: 1
+
+pi qi bao:
+  脾气暴: 43
+
+pi qi bao zao:
+  脾气暴躁: 35
+  脾气爆躁: 0
+
+pi qi bo:
+  脾气暴: 43
+
+pi qi bo zao:
+  脾气暴躁: 35
+  脾气爆躁: 0
+
+pi qi huai:
+  脾气坏: 10
+
+pi qi huai de:
+  脾气坏的: 2
+
+pi qi huai di:
+  脾气坏的: 2
+
+pi qi ji zao:
+  脾气急躁: 3
+
+pi qi pei:
+  脾气坏: 10
+
+pi qi pei de:
+  脾气坏的: 2
+
+pi qi pei di:
+  脾气坏的: 2
+
+pi qi pi:
+  脾气坏: 10
+
+pi qi pi de:
+  脾气坏的: 2
+
+pi qi pi di:
+  脾气坏的: 2
+
+pi qi pu:
+  脾气暴: 43
+
+pi qi pu zao:
+  脾气暴躁: 35
+
+pi qian:
+  皮筋: 110
+
+pi qiang:
+  被控: 151
+  裨将: 5
+
+pi qiao:
+  蚌壳: 11
+
+pi qie:
+  番茄: 71
+  比捷: 1
+
+pi qie gan:
+  番茄苷: 0
+
+pi qie sha si:
+  蕃茄沙司: 0
+
+pi qie suo si:
+  蕃茄沙司: 0
+
+pi qing:
+  坏情: 13
+
+pi qing chu zhe:
+  被清除者: 0
+
+pi qing chu zhu:
+  被清除者: 0
+
+pi qing shu zhe:
+  被清除者: 0
+
+pi qing shu zhu:
+  被清除者: 0
+
+pi qing tong:
+  铍青铜: 0
+
+pi qing zhu zhe:
+  被清除者: 0
+
+pi qing zhu zhu:
+  被清除者: 0
+
+pi qiu:
+  皮球: 102
+
+pi qiu ni:
+  比丘尼: 11
+
+pi rang:
+  僻壤: 45
+
+pi re:
+  比热: 59
+
+pi ren:
+  被人: 2678
+  否认: 1447
+  坏人: 487
+  番人: 18
+
+pi ren dang dao:
+  坏人当道: 0
+
+pi ren huai shi:
+  坏人坏事: 3
+
+pi ren pei shi:
+  坏人坏事: 3
+
+pi ren pi shi:
+  坏人坏事: 3
+
+pi rong:
+  比容: 6
+  罢讼: 0
+
+pi rou:
+  皮肉: 200
+
+pi ru:
+  比如: 4827
+  譬如: 795
+  皮肉: 200
+  被褥: 172
+
+pi ru hai:
+  坏女孩: 16
+
+pi ru shui:
+  比如说: 805
+
+pi ru shuo:
+  比如说: 805
+
+pi ru tuo:
+  比如说: 805
+
+pi ru xian:
+  比如县: 1
+
+pi ru xuan:
+  比如县: 1
+
+pi ru yue:
+  比如说: 805
+
+pi ruan:
+  疲软: 49
+
+pi ruo:
+  疲弱: 21
+
+pi sa:
+  被杀: 614
+  劈杀: 2
+
+pi sa yang:
+  比萨扬: 0
+
+pi sai:
+  比赛: 1589
+
+pi sai chang de:
+  比赛场地: 4
+
+pi sai chang di:
+  比赛场地: 4
+
+pi sai gui ze:
+  比赛规则: 8
+
+pi sai ji guo:
+  比赛结果: 13
+
+pi sai ji ke:
+  比赛结果: 13
+
+pi sai ji luo:
+  比赛结果: 13
+
+pi sai ji wo:
+  比赛结果: 13
+
+pi sai jie guo:
+  比赛结果: 13
+
+pi sai jie ke:
+  比赛结果: 13
+
+pi sai jie luo:
+  比赛结果: 13
+
+pi sai jie wo:
+  比赛结果: 13
+
+pi sai ta:
+  比塞塔: 6
+
+pi sai xiang mu:
+  比赛项目: 6
+
+pi sai zhe:
+  比赛者: 0
+
+pi sai zhu:
+  比赛者: 0
+
+pi san:
+  披散: 118
+
+pi se ji:
+  比色计: 0
+
+pi se ta:
+  比塞塔: 6
+
+pi sha:
+  被杀: 614
+  劈杀: 2
+
+pi sha jian jin:
+  披沙拣金: 4
+
+pi shai:
+  被杀: 614
+  劈杀: 2
+
+pi shai ji:
+  比色计: 0
+
+pi shan:
+  被删: 133
+  被单: 120
+  劈山: 4
+  皮山: 0
+
+pi shan dai he:
+  被山带河: 0
+
+pi shan xian:
+  皮山县: 0
+
+pi shan xuan:
+  皮山县: 0
+
+pi shang:
+  披上: 254
+
+pi shang bu ju:
+  比上不足: 5
+
+pi shang bu zu:
+  比上不足: 5
+
+pi shang fou ju:
+  比上不足: 5
+
+pi shang fou zu:
+  比上不足: 5
+
+pi shang su ren:
+  被上诉人: 0
+
+pi shang yi:
+  皮上衣: 2
+
+pi shao:
+  比绍: 3
+  螵蛸: 0
+
+pi she:
+  被杀: 614
+  辟邪: 17
+  劈杀: 2
+
+pi shen qing ren:
+  被申请人: 0
+
+pi sheng cu:
+  被乘数: 1
+
+pi sheng shu:
+  被乘数: 1
+
+pi sheng shuo:
+  被乘数: 1
+
+pi shi:
+  坏事: 523
+  批示: 171
+  比试: 77
+  屁事: 67
+  罢市: 14
+  皮实: 7
+  砒石: 0
+
+pi shi liu:
+  番石榴: 5
+
+pi shi ming zhe:
+  被提名者: 0
+
+pi shi ming zhu:
+  被提名者: 0
+
+pi shou:
+  罢手: 55
+  劈手: 37
+
+pi shou dong:
+  皮手筒: 1
+
+pi shou hua jiao:
+  比手画脚: 2
+
+pi shou hua jue:
+  比手画脚: 2
+
+pi shou tong:
+  皮手筒: 1
+
+pi shu:
+  番薯: 14
+  脾俞: 0
+
+pi shu cu:
+  被除数: 0
+
+pi shu shu:
+  被除数: 0
+
+pi shu shuo:
+  被除数: 0
+
+pi shuai:
+  比率: 75
+
+pi shuang:
+  砒霜: 67
+
+pi shui:
+  坏水: 14
+
+pi shun:
+  皮盾: 0
+
+pi si:
+  坏死: 19
+
+pi si bing dai:
+  坏死病毒: 0
+
+pi si bing du:
+  坏死病毒: 0
+
+pi song:
+  罢讼: 0
+
+pi suan ju quan:
+  被选举权: 5
+
+pi suan wei:
+  被选为: 75
+
+pi suo:
+  比索: 23
+
+pi suo jian jin:
+  披沙拣金: 4
+
+pi ta:
+  比他: 983
+  比她: 500
+  比它: 88
+  疲沓: 9
+  疲塌: 4
+
+pi tai yi:
+  皮大衣: 56
+
+pi tan:
+  皮炎: 7
+  脾炎: 0
+
+pi tang:
+  陂塘: 1
+
+pi tao:
+  被套: 38
+
+pi te:
+  比特: 158
+
+pi te lv:
+  比特率: 4
+
+pi te lve:
+  比特率: 4
+
+pi te shuai:
+  比特率: 4
+
+pi ti chu zhe:
+  被剔除者: 0
+
+pi ti chu zhu:
+  被剔除者: 0
+
+pi ti ming zhe:
+  被提名者: 0
+
+pi ti ming zhu:
+  被提名者: 0
+
+pi ti shu zhe:
+  被剔除者: 0
+
+pi ti shu zhu:
+  被剔除者: 0
+
+pi ti zhu zhe:
+  被剔除者: 0
+
+pi ti zhu zhu:
+  被剔除者: 0
+
+pi tian:
+  坏天: 7
+
+pi tian xi de:
+  被天席地: 0
+
+pi tian xi di:
+  被天席地: 0
+
+pi tiao:
+  批条: 15
+
+pi tiao cha zhe:
+  被调查者: 30
+
+pi tiao cha zhu:
+  被调查者: 30
+
+pi tiao zha zhe:
+  被调查者: 30
+
+pi tiao zha zhu:
+  被调查者: 30
+
+pi tiao zi:
+  批条子: 2
+
+pi tie:
+  罢贴: 0
+
+pi tong:
+  比重: 164
+
+pi tong chi zhe:
+  被统治者: 6
+
+pi tong chi zhu:
+  被统治者: 6
+
+pi tong ji:
+  比重计: 1
+
+pi tong yi zhe:
+  被统治者: 6
+
+pi tong yi zhu:
+  被统治者: 6
+
+pi tong zhi zhe:
+  被统治者: 6
+
+pi tong zhi zhu:
+  被统治者: 6
+
+pi tou:
+  劈头: 153
+
+pi tou gai lian:
+  劈头盖脸: 35
+
+pi tou gai nao:
+  劈头盖脑: 18
+
+pi tou ge lian:
+  劈头盖脸: 35
+
+pi tou ge nao:
+  劈头盖脑: 18
+
+pi tou he lian:
+  劈头盖脸: 35
+
+pi tou he nao:
+  劈头盖脑: 18
+
+pi tou san bo:
+  披头散发: 69
+
+pi tou san fa:
+  披头散发: 69
+
+pi tui jian zhe:
+  被推荐者: 1
+
+pi tui jian zhu:
+  被推荐者: 1
+
+pi tuo:
+  比它: 88
+  被驼: 1
+
+pi wa:
+  皮鞋: 530
+
+pi wang:
+  比方: 826
+
+pi wei:
+  脾胃: 29
+
+pi wei lun:
+  脾胃论: 0
+
+pi wei qi:
+  被遗弃: 71
+
+pi wei qi zhe:
+  被遗弃者: 0
+
+pi wei qi zhu:
+  被遗弃者: 0
+
+pi wen:
+  批文: 40
+
+pi wo:
+  比我: 2322
+  被窝: 476
+
+pi wo er:
+  被窝儿: 15
+
+pi wo men:
+  比我们: 362
+
+pi wu:
+  比武: 69
+
+pi wu ci zhi:
+  比物此志: 1
+
+pi wu er feng:
+  比屋而封: 0
+
+pi wu ke feng:
+  比屋可封: 0
+
+pi wu lian lei:
+  比物连类: 0
+
+pi wu lian li:
+  比物连类: 0
+
+pi wu neng feng:
+  比屋而封: 0
+
+pi wu qiao qin:
+  比武招亲: 3
+
+pi wu qiao qing:
+  比武招亲: 3
+
+pi wu qiao xin:
+  比武招亲: 3
+
+pi wu shao qin:
+  比武招亲: 3
+
+pi wu shao qing:
+  比武招亲: 3
+
+pi wu shao xin:
+  比武招亲: 3
+
+pi wu zhao qin:
+  比武招亲: 3
+
+pi wu zhao qing:
+  比武招亲: 3
+
+pi wu zhao xin:
+  比武招亲: 3
+
+pi xi:
+  蕃息: 1
+  癖习: 0
+
+pi xi ru:
+  被吸入: 14
+
+pi xi shi:
+  被稀释: 2
+
+pi xi yi:
+  被稀释: 2
+
+pi xia:
+  皮下: 56
+
+pi xia you xu:
+  比下有余: 5
+
+pi xia you yu:
+  比下有余: 5
+
+pi xia zhou she:
+  皮下注射: 3
+
+pi xia zhou ye:
+  皮下注射: 3
+
+pi xia zhou yi:
+  皮下注射: 3
+
+pi xia zhu she:
+  皮下注射: 3
+
+pi xia zhu ye:
+  皮下注射: 3
+
+pi xia zhu yi:
+  皮下注射: 3
+
+pi xia zu zhi:
+  皮下组织: 1
+
+pi xian:
+  披肩: 190
+  比肩: 29
+  郫县: 2
+  皮线: 1
+
+pi xian bing qi:
+  比肩并起: 0
+
+pi xian er li:
+  比肩而立: 4
+
+pi xian er wei:
+  比肩而立: 4
+
+pi xian ji zhong:
+  比肩继踵: 0
+
+pi xian jie zhong:
+  比肩接踵: 2
+
+pi xian neng li:
+  比肩而立: 4
+
+pi xian neng wei:
+  比肩而立: 4
+
+pi xiang:
+  皮箱: 151
+  皮相: 20
+  仳向: 0
+
+pi xiang zhi jian:
+  皮相之见: 0
+
+pi xiang zhi xian:
+  皮相之见: 0
+
+pi xiao:
+  螵蛸: 0
+
+pi xiao zi:
+  坏小子: 9
+
+pi xie:
+  皮鞋: 530
+  辟邪: 17
+  萆薢: 0
+
+pi xie bing:
+  坏血病: 0
+
+pi xie luo:
+  皮耶罗: 16
+
+pi xie she:
+  番泻叶: 0
+
+pi xie xie:
+  番泻叶: 0
+
+pi xie ye:
+  番泻叶: 0
+
+pi xing:
+  脾性: 61
+  比兴: 23
+  癖性: 8
+
+pi xing dai yue:
+  披星戴月: 14
+
+pi xiu:
+  罢休: 172
+  屁臭: 4
+  貔貅: 4
+
+pi xu:
+  辟邪: 17
+
+pi xu ben ming:
+  疲于奔命: 32
+
+pi xuan:
+  郫县: 2
+
+pi xuan ju quan:
+  被选举权: 5
+
+pi xuan wei:
+  被选为: 75
+
+pi xue:
+  皮靴: 145
+
+pi xue bing:
+  坏血病: 0
+
+pi xue gan bang:
+  比学赶帮: 0
+
+pi xue kun zhu:
+  被雪困住: 0
+
+pi xue qian bang:
+  比学赶帮: 0
+
+pi ya:
+  辟邪: 17
+
+pi ya pai:
+  被压迫: 65
+
+pi ya po:
+  被压迫: 65
+
+pi ya qin cha:
+  皮亚琴察: 1
+
+pi yan:
+  皮炎: 7
+  罢宴: 1
+  罢演: 1
+  脾炎: 0
+  蕃衍: 0
+
+pi yang:
+  鄱阳: 10
+
+pi yang hu:
+  鄱阳湖: 10
+
+pi yao:
+  辟谣: 17
+
+pi yao qing zhe:
+  被邀请者: 0
+
+pi yao qing zhu:
+  被邀请者: 0
+
+pi ye:
+  辟邪: 17
+
+pi ye luo:
+  皮耶罗: 16
+
+pi yi:
+  皮衣: 65
+  比翼: 37
+  裨益: 22
+
+pi yi bi:
+  比一比: 20
+
+pi yi diao:
+  比翼鸟: 3
+
+pi yi ji fei:
+  比翼齐飞: 6
+
+pi yi jian fei:
+  比翼齐飞: 6
+
+pi yi lian qi:
+  比翼连枝: 0
+
+pi yi lian zhi:
+  比翼连枝: 0
+
+pi yi niao:
+  比翼鸟: 3
+
+pi yi pi:
+  比一比: 20
+
+pi yi qi:
+  被遗弃: 71
+
+pi yi qi fei:
+  比翼齐飞: 6
+
+pi yi qi zhe:
+  被遗弃者: 0
+
+pi yi qi zhu:
+  被遗弃者: 0
+
+pi yi shuang fei:
+  比翼双飞: 12
+
+pi yi zhai fei:
+  比翼齐飞: 6
+
+pi yi zi fei:
+  比翼齐飞: 6
+
+pi ying hu:
+  皮影戏: 10
+
+pi ying hui:
+  皮影戏: 10
+
+pi ying xi:
+  皮影戏: 10
+
+pi yong:
+  屁用: 24
+
+pi yu:
+  比喻: 527
+  批语: 90
+  譬喻: 63
+  番禺: 20
+  辟谷: 17
+  辟邪: 17
+  脾俞: 0
+
+pi yu ben ming:
+  疲于奔命: 32
+
+pi yu wei:
+  被誉为: 80
+
+pi yu xian:
+  番禺县: 1
+
+pi yu xuan:
+  番禺县: 1
+
+pi yue:
+  批阅: 41
+  披阅: 21
+
+pi yun:
+  皮盾: 0
+
+pi zai mang huo:
+  被灾蒙祸: 0
+
+pi zai meng huo:
+  被灾蒙祸: 0
+
+pi zang:
+  脾脏: 4
+
+pi zao:
+  皮草: 19
+
+pi ze:
+  否则: 3445
+
+pi zha:
+  被炸: 348
+  被查: 78
+
+pi zha huo:
+  被查获: 2
+
+pi zhai:
+  劈柴: 69
+
+pi zhan:
+  被占: 124
+  罢战: 8
+
+pi zhan ling tu:
+  被占领土: 32
+
+pi zhang:
+  坏帐: 15
+  皮张: 2
+
+pi zhao:
+  披着: 314
+  比着: 65
+  比照: 53
+  被罩: 28
+
+pi zhe:
+  披着: 314
+  比着: 65
+
+pi zhen:
+  皮疹: 4
+
+pi zhen cai lan:
+  披榛采兰: 0
+
+pi zhi:
+  批示: 171
+  皮纸: 126
+  比值: 37
+  皮质: 19
+  罢职: 4
+  被值: 2
+  皮脂: 1
+
+pi zhi bu cun:
+  皮之不存: 9
+
+pi zhi chun:
+  皮质醇: 0
+
+pi zhi fou cun:
+  皮之不存: 9
+
+pi zhi hang:
+  被执行: 143
+
+pi zhi hang ren:
+  被执行人: 8
+
+pi zhi heng:
+  被执行: 143
+
+pi zhi heng ren:
+  被执行人: 8
+
+pi zhi ming ren:
+  被指名人: 0
+
+pi zhi xian:
+  皮脂腺: 0
+
+pi zhi xing:
+  被执行: 143
+
+pi zhi xing ren:
+  被执行人: 8
+
+pi zhong:
+  比重: 164
+  坏种: 7
+
+pi zhong da:
+  脾肿大: 0
+
+pi zhong dai:
+  脾肿大: 0
+
+pi zhong ji:
+  比重计: 1
+
+pi zhong tai:
+  脾肿大: 0
+
+pi zhou:
+  批注: 74
+  邳州: 7
+
+pi zhou cha zhe:
+  被调查者: 30
+
+pi zhou cha zhu:
+  被调查者: 30
+
+pi zhou zha zhe:
+  被调查者: 30
+
+pi zhou zha zhu:
+  被调查者: 30
+
+pi zhu:
+  批注: 74
+  比诸: 4
+
+pi zhu cu:
+  被除数: 0
+
+pi zhu shu:
+  被除数: 0
+
+pi zhu shuo:
+  被除数: 0
+
+pi zhuan:
+  批转: 143
+
+pi zhui qu mian:
+  劈锥曲面: 0
+
+pi zhun:
+  批准: 1067
+  疲顿: 1
+
+pi zhun dai bu:
+  批准逮捕: 9
+
+pi zhun di bu:
+  批准逮捕: 9
+
+pi zhun shu:
+  批准书: 8
+
+pi zhun zhe:
+  批准者: 0
+
+pi zhun zhu:
+  批准者: 0
+
+pi zhuo:
+  披着: 314
+  比着: 65
+
+pi zi:
+  被子: 881
+  痞子: 572
+  皮子: 153
+  劈柴: 69
+  坯子: 18
+  篦子: 7
+  痦子: 5
+  貔子: 0
+
+pi zi ca:
+  痞子蔡: 104
+
+pi zi cai:
+  痞子蔡: 104
+
+pi zi sa:
+  痞子蔡: 104
+
+pi zi zhi wu:
+  被子植物: 6
+
+pi zu bi:
+  批租费: 0
+
+pi zu fei:
+  批租费: 0
+
+pi zuo:
+  比作: 213
+  比做: 61
+
+pian:
+  篇: 658000000
+  片: 309000000
+  偏: 84600000
+  骗: 58900000
+  騙: 15800000
+
+pian ai:
+  偏爱: 176
+
+pian an:
+  偏安: 15
+
+pian an yi yu:
+  偏安一隅: 4
+
+pian ba:
+  便把: 741
+
+pian bai:
+  辩白: 40
+
+pian bang:
+  偏旁: 16
+
+pian bang bu shou:
+  偏旁部首: 3
+
+pian bang pou shou:
+  偏旁部首: 3
+
+pian ben:
+  骈体: 2
+
+pian bi:
+  便服: 72
+  便秘: 44
+
+pian bie:
+  辨别: 157
+  便秘: 44
+
+pian bie fang xiang:
+  辨别方向: 3
+
+pian bie feng xiang:
+  辨别方向: 3
+
+pian bie li:
+  辨别力: 5
+
+pian bie pang xiang:
+  辨别方向: 3
+
+pian bie shi fei:
+  辨别是非: 2
+
+pian bie wang xiang:
+  辨别方向: 3
+
+pian bie zhen jia:
+  辨别真假: 0
+
+pian bie zhen xia:
+  辨别真假: 0
+
+pian bo:
+  辩驳: 92
+  辩白: 40
+
+pian bu:
+  偏不: 234
+
+pian cai:
+  辩才: 12
+
+pian cai mo ai:
+  辨才无碍: 0
+  辩才无碍: 0
+
+pian cai wu ai:
+  辨才无碍: 0
+  辩才无碍: 0
+
+pian can:
+  便餐: 3
+
+pian cha:
+  偏差: 139
+
+pian chai:
+  偏差: 139
+
+pian chang:
+  片长: 13
+  扁长: 5
+
+pian che:
+  便池: 39
+  便车: 25
+
+pian chen:
+  辩称: 31
+
+pian cheng:
+  辩称: 31
+
+pian chi:
+  偏离: 149
+  偏移: 112
+  便池: 39
+
+pian chi zhi:
+  胼胝质: 0
+
+pian chong:
+  偏重: 54
+  扁虫: 13
+
+pian chong xu:
+  偏重于: 14
+
+pian chong yu:
+  偏重于: 14
+
+pian chou:
+  片酬: 1
+
+pian ci:
+  辩词: 7
+  辩辞: 4
+
+pian cong:
+  便从: 236
+
+pian cuo:
+  扁锉: 0
+
+pian da:
+  便打: 258
+  偏大: 21
+
+pian dai:
+  偏大: 21
+
+pian dan:
+  扁担: 131
+
+pian dang:
+  便当: 176
+
+pian dao:
+  便道: 407
+
+pian de:
+  片地: 98
+  骗得: 52
+
+pian dei:
+  骗得: 52
+
+pian di:
+  片地: 98
+  偏低: 23
+  偏题: 5
+
+pian di zhi:
+  胼胝质: 0
+
+pian dong:
+  偏东: 11
+
+pian dou:
+  扁豆: 31
+
+pian dou hua:
+  扁豆花: 0
+
+pian du:
+  篇牍: 0
+
+pian duan:
+  片段: 290
+  片断: 239
+
+pian er:
+  片儿: 403
+
+pian er jing:
+  片儿警: 326
+
+pian fan:
+  便饭: 119
+
+pian fang:
+  偏方: 37
+  偏房: 19
+
+pian fei:
+  偏废: 12
+
+pian feng:
+  偏方: 37
+  偏锋: 9
+  偏峰: 0
+
+pian fou:
+  偏不: 234
+
+pian fu:
+  篇幅: 232
+  蝙蝠: 169
+  便服: 72
+
+pian fu shan:
+  蝙蝠衫: 2
+
+pian gao:
+  偏高: 23
+
+pian gu:
+  偏角: 5
+  扁骨: 0
+
+pian guai:
+  骗拐: 0
+
+pian guan:
+  偏关: 2
+
+pian guan xian:
+  偏关县: 0
+
+pian guan xuan:
+  偏关县: 0
+
+pian gui:
+  便会: 615
+
+pian han:
+  便函: 1
+
+pian hang:
+  偏航: 3
+
+pian hao:
+  偏好: 54
+
+pian hu:
+  辩护: 709
+  便壶: 3
+  偏护: 3
+
+pian hu ci:
+  辩护词: 5
+
+pian hu lv shi:
+  辩护律师: 103
+
+pian hu quan:
+  辩护权: 3
+
+pian hu ren:
+  辩护人: 31
+
+pian hu shi:
+  辩护士: 4
+
+pian hu zhe:
+  辩护者: 3
+
+pian hu zhu:
+  辩护者: 3
+
+pian hua:
+  片花: 720
+
+pian hui:
+  便会: 615
+  扁虫: 13
+
+pian ji:
+  偏激: 165
+  片剂: 3
+  褊急: 1
+  偏己: 0
+
+pian jia bu cun:
+  片甲不存: 0
+
+pian jia bu hui:
+  片甲不回: 3
+
+pian jia bu liu:
+  片甲不留: 14
+
+pian jia fou cun:
+  片甲不存: 0
+
+pian jia fou hui:
+  片甲不回: 3
+
+pian jia fou liu:
+  片甲不留: 14
+
+pian jia ming:
+  片假名: 8
+
+pian jian:
+  偏见: 796
+  骗钱: 46
+  便笺: 21
+
+pian jian ben:
+  便笺本: 1
+
+pian jiao:
+  偏激: 165
+  偏角: 5
+
+pian jie:
+  辩解: 356
+  便捷: 26
+
+pian jie zhe:
+  辩解者: 0
+
+pian jie zhu:
+  辩解者: 0
+
+pian jing:
+  片警: 19
+
+pian ju:
+  骗局: 231
+  便车: 25
+
+pian jue:
+  偏角: 5
+
+pian ke:
+  片刻: 1158
+  便可: 752
+  偏科: 5
+
+pian kou yu:
+  偏口鱼: 0
+
+pian kuai:
+  便会: 615
+
+pian lan:
+  便览: 8
+
+pian lao:
+  偏劳: 12
+
+pian li:
+  便利: 343
+  偏离: 149
+  偏历: 0
+  骈俪: 0
+
+pian li de:
+  便利的: 34
+
+pian li di:
+  便利的: 34
+
+pian lin suan:
+  偏磷酸: 0
+
+pian ling suan:
+  偏磷酸: 0
+
+pian liu:
+  偏流: 1
+
+pian lu:
+  偏角: 5
+  便路: 1
+
+pian lun:
+  辩论: 725
+  辨论: 2
+
+pian lun gui:
+  辩论会: 22
+
+pian lun hui:
+  辩论会: 22
+
+pian lun kuai:
+  辩论会: 22
+
+pian luo:
+  便路: 1
+
+pian mai pian mai:
+  骗买骗卖: 0
+
+pian mao:
+  便帽: 36
+
+pian men:
+  便门: 23
+  偏门: 8
+  片门: 0
+
+pian mi:
+  便秘: 44
+
+pian mian:
+  片面: 173
+
+pian mian hua:
+  片面化: 0
+
+pian mian jiang diao:
+  片面强调: 4
+
+pian mian jiang tiao:
+  片面强调: 4
+
+pian mian jiang zhou:
+  片面强调: 4
+
+pian mian qiang diao:
+  片面强调: 4
+
+pian mian qiang tiao:
+  片面强调: 4
+
+pian mian qiang zhou:
+  片面强调: 4
+
+pian mian xing:
+  片面性: 21
+
+pian min:
+  便民: 7
+
+pian min bi wu:
+  便民服务: 0
+
+pian min cuo shi:
+  便民措施: 1
+
+pian min cuo yi:
+  便民措施: 1
+
+pian min fu wu:
+  便民服务: 0
+
+pian min ze shi:
+  便民措施: 1
+
+pian min ze yi:
+  便民措施: 1
+
+pian ming:
+  篇名: 40
+  片名: 26
+  辨明: 16
+  辩明: 3
+
+pian ming shi fei:
+  辨明是非: 2
+
+pian mo quan:
+  便无权: 1
+
+pian mu:
+  篇目: 6
+
+pian mu qi zhi:
+  骈拇枝指: 0
+
+pian mu zhi zhi:
+  骈拇枝指: 0
+
+pian nai:
+  便能: 222
+
+pian neng:
+  便能: 222
+
+pian ni:
+  骗你: 314
+  便溺: 4
+
+pian niao:
+  便溺: 4
+
+pian niu:
+  犏牛: 0
+
+pian pan:
+  片片: 298
+  片盘: 4
+  偏胖: 0
+
+pian pang:
+  偏方: 37
+  偏房: 19
+  偏旁: 16
+  偏胖: 0
+
+pian pang bu shou:
+  偏旁部首: 3
+
+pian pang pou shou:
+  偏旁部首: 3
+
+pian pen:
+  便盆: 44
+
+pian pi:
+  偏僻: 224
+
+pian pian:
+  偏偏: 1077
+  翩翩: 304
+  片片: 298
+  篇篇: 47
+  骗骗: 42
+
+pian pian qi wu:
+  翩翩起舞: 64
+
+pian pian shao nian:
+  翩翩少年: 12
+
+pian ping:
+  扁平: 109
+
+pian ping ju:
+  扁平足: 2
+
+pian ping you:
+  扁平疣: 0
+
+pian ping zu:
+  扁平足: 2
+
+pian po:
+  偏颇: 50
+
+pian qi:
+  骈枝: 0
+
+pian qian:
+  骗钱: 46
+
+pian qiao:
+  偏巧: 25
+  便桥: 9
+
+pian qie:
+  扁担: 131
+  便捷: 26
+
+pian qing:
+  辨清: 13
+
+pian qu:
+  骗取: 59
+
+pian qu jian cai:
+  骗取钱财: 3
+
+pian qu qian cai:
+  骗取钱财: 3
+
+pian qu shen ren:
+  骗取信任: 1
+
+pian qu xin ren:
+  骗取信任: 1
+
+pian que:
+  扁鹊: 4
+
+pian qun:
+  扁蝽: 0
+
+pian ran:
+  翩然: 72
+
+pian ran qi wu:
+  翩然起舞: 6
+
+pian re jing hong:
+  翩若惊鸿: 3
+
+pian re liang hong:
+  翩若惊鸿: 3
+
+pian ren:
+  辨认: 408
+  骗人: 385
+  辩认: 30
+
+pian ru:
+  骗入: 2
+
+pian ruo jing hong:
+  翩若惊鸿: 3
+
+pian ruo liang hong:
+  翩若惊鸿: 3
+
+pian shang:
+  片商: 23
+  偏上: 9
+
+pian shen:
+  偏信: 8
+
+pian shen ze an:
+  偏信则暗: 1
+
+pian shi:
+  便是: 4093
+  便士: 211
+  片时: 74
+  辨识: 73
+  辩士: 7
+  扁食: 5
+  偏失: 1
+  偏食: 0
+
+pian shou:
+  篇首: 8
+  偏瘦: 6
+
+pian shou chi ju:
+  胼手胝足: 5
+
+pian shou chi zu:
+  胼手胝足: 5
+
+pian shou di ju:
+  胼手胝足: 5
+
+pian shou di zu:
+  胼手胝足: 5
+
+pian shou zhi ju:
+  胼手胝足: 5
+
+pian shou zhi zu:
+  胼手胝足: 5
+
+pian shu:
+  骗术: 98
+
+pian shui:
+  辩说: 62
+  骗税: 16
+
+pian shui shu ci:
+  辩说属辞: 0
+
+pian shui zhu ci:
+  辩说属辞: 0
+
+pian shuo:
+  辩说: 62
+
+pian shuo shu ci:
+  辩说属辞: 0
+
+pian shuo zhu ci:
+  辩说属辞: 0
+
+pian si:
+  偏私: 8
+  扁食: 5
+  偏食: 0
+
+pian si li liu:
+  胼四俪六: 0
+  骈四俪六: 0
+
+pian si li lu:
+  胼四俪六: 0
+  骈四俪六: 0
+
+pian su:
+  辩诉: 2
+
+pian sun:
+  便餐: 3
+
+pian ta:
+  骗他: 102
+
+pian tai:
+  便能: 222
+  偏大: 21
+
+pian tan:
+  偏袒: 91
+  偏瘫: 11
+
+pian tao:
+  扁桃: 12
+
+pian tao ben:
+  扁桃体: 3
+
+pian tao ben tan:
+  扁桃体炎: 0
+
+pian tao ben yan:
+  扁桃体炎: 0
+
+pian tao ti:
+  扁桃体: 3
+
+pian tao ti tan:
+  扁桃体炎: 0
+
+pian tao ti yan:
+  扁桃体炎: 0
+
+pian tao xian:
+  扁桃腺: 5
+
+pian tao xian tan:
+  扁桃腺炎: 0
+
+pian tao xian yan:
+  扁桃腺炎: 0
+
+pian teng:
+  偏疼: 1
+
+pian ti:
+  偏题: 5
+  骈体: 2
+
+pian tiao:
+  便条: 73
+
+pian ting:
+  偏听: 12
+
+pian ting pian shen:
+  偏听偏信: 2
+
+pian ting pian xin:
+  偏听偏信: 2
+
+pian ting ze an:
+  偏听则暗: 6
+
+pian tong:
+  偏重: 54
+  便桶: 8
+
+pian tong xu:
+  偏重于: 14
+
+pian tong yu:
+  偏重于: 14
+
+pian tou:
+  片头: 73
+
+pian tou tong:
+  偏头痛: 12
+
+pian tuan:
+  骗税: 16
+
+pian tui:
+  骗税: 16
+
+pian tuo:
+  辩说: 62
+  便池: 39
+  骗税: 16
+
+pian tuo shu ci:
+  辩说属辞: 0
+
+pian tuo zhu ci:
+  辩说属辞: 0
+
+pian wa:
+  便鞋: 27
+
+pian wa mo cun:
+  片瓦无存: 2
+
+pian wa wu cun:
+  片瓦无存: 2
+
+pian wan:
+  偏关: 2
+
+pian wan xian:
+  偏关县: 0
+
+pian wan xuan:
+  偏关县: 0
+
+pian wang:
+  偏方: 37
+
+pian wei qu:
+  片尾曲: 2
+
+pian wen:
+  骈文: 8
+
+pian wo:
+  骗我: 411
+
+pian wu:
+  辩诬: 0
+
+pian wu quan:
+  便无权: 1
+
+pian xi:
+  偏西: 43
+  便携: 40
+  辨析: 10
+  偏析: 1
+
+pian xi de:
+  便携的: 2
+
+pian xi di:
+  便携的: 2
+
+pian xi ji:
+  便携机: 3
+
+pian xi shi:
+  便携式: 22
+
+pian xia:
+  偏狭: 19
+  偏下: 13
+  偏斜: 9
+  褊狭: 3
+
+pian xia ming:
+  片假名: 8
+
+pian xian:
+  偏见: 796
+  翩跹: 9
+  蹁跹: 7
+  骗线: 0
+
+pian xian qi wu:
+  翩跹起舞: 0
+
+pian xiang:
+  偏向: 160
+
+pian xiao:
+  偏小: 8
+
+pian xie:
+  辩解: 356
+  便携: 40
+  便鞋: 27
+  偏斜: 9
+  便血: 2
+
+pian xie de:
+  便携的: 2
+
+pian xie di:
+  便携的: 2
+
+pian xie ji:
+  便携机: 3
+
+pian xie shi:
+  便携式: 22
+
+pian xie zhe:
+  辩解者: 0
+
+pian xie zhu:
+  辩解者: 0
+
+pian xin:
+  偏心: 78
+  偏信: 8
+
+pian xin lun:
+  偏心轮: 0
+
+pian xin ze an:
+  偏信则暗: 1
+
+pian xing:
+  扁形: 9
+
+pian xing dong wu:
+  扁形动物: 1
+
+pian xiong:
+  便能: 222
+
+pian xu:
+  便于: 242
+  偏于: 27
+  扁蓄: 0
+  萹蓄: 0
+
+pian xu gong zuo:
+  便于工作: 0
+
+pian xu guan li:
+  便于管理: 2
+
+pian xu jie jue:
+  便于解决: 0
+
+pian xu xie jue:
+  便于解决: 0
+
+pian xue:
+  便学: 20
+  便血: 2
+
+pian ya:
+  偏压: 0
+
+pian yan:
+  片言: 40
+  便宴: 2
+
+pian yan she yu:
+  片言折狱: 0
+
+pian yan zhe yu:
+  片言折狱: 0
+
+pian yan zhi yu:
+  片言只语: 26
+
+pian yan zhi zi:
+  片言只字: 4
+
+pian yao:
+  偏要: 274
+
+pian ye:
+  偏斜: 9
+  篇页: 4
+
+pian yi:
+  便宜: 1357
+  便衣: 180
+  偏移: 112
+  扁食: 5
+  偏倚: 2
+  偏宜: 0
+  偏食: 0
+
+pian yi hang shi:
+  便宜行事: 4
+
+pian yi heng shi:
+  便宜行事: 4
+
+pian yi jing cha:
+  便衣警察: 24
+
+pian yi qu:
+  片尾曲: 2
+
+pian yi shi hang:
+  便宜施行: 0
+
+pian yi shi heng:
+  便宜施行: 0
+
+pian yi shi xing:
+  便宜施行: 0
+
+pian yi xing shi:
+  便宜行事: 4
+
+pian yi yi hang:
+  便宜施行: 0
+
+pian yi yi heng:
+  便宜施行: 0
+
+pian yi yi xing:
+  便宜施行: 0
+
+pian yin:
+  片言: 40
+  偏听: 12
+
+pian yin pian shen:
+  偏听偏信: 2
+
+pian yin pian xin:
+  偏听偏信: 2
+
+pian yin she yu:
+  片言折狱: 0
+
+pian yin ze an:
+  偏听则暗: 6
+
+pian yin zhe yu:
+  片言折狱: 0
+
+pian yin zhi yu:
+  片言只语: 26
+
+pian yin zhi zi:
+  片言只字: 4
+
+pian you:
+  便有: 722
+
+pian yu:
+  便于: 242
+  片语: 64
+  偏于: 27
+
+pian yu gong zuo:
+  便于工作: 0
+
+pian yu guan li:
+  便于管理: 2
+
+pian yu jie jue:
+  便于解决: 0
+
+pian yu xie jue:
+  便于解决: 0
+
+pian yuan:
+  偏远: 62
+  扁圆: 15
+  片源: 2
+
+pian yuan de ou:
+  偏远地区: 7
+
+pian yuan de qu:
+  偏远地区: 7
+
+pian yuan di ou:
+  偏远地区: 7
+
+pian yuan di qu:
+  偏远地区: 7
+
+pian yuan xing:
+  扁圆形: 6
+
+pian yue:
+  辩说: 62
+  片约: 4
+
+pian yue shu ci:
+  辩说属辞: 0
+
+pian yue zhu ci:
+  辩说属辞: 0
+
+pian zhan:
+  偏袒: 91
+
+pian zhang:
+  篇章: 130
+  片长: 13
+  扁长: 5
+
+pian zhen:
+  偏振: 92
+
+pian zhen guang:
+  偏振光: 15
+
+pian zhen pan:
+  偏振片: 21
+
+pian zhen pian:
+  偏振片: 21
+
+pian zheng:
+  辩证: 315
+  辨证: 44
+  辩正: 4
+  偏正: 3
+  辨正: 1
+
+pian zheng fa:
+  辩证法: 172
+
+pian zheng guan ji:
+  辩证关系: 6
+
+pian zheng guan xi:
+  辩证关系: 6
+
+pian zheng ji gou:
+  偏正结构: 0
+
+pian zheng jie gou:
+  偏正结构: 0
+
+pian zheng lun chi:
+  辨证论治: 0
+
+pian zheng lun yi:
+  辨证论治: 0
+
+pian zheng lun zhi:
+  辨证论治: 0
+
+pian zheng luo ji:
+  辩证逻辑: 1
+
+pian zheng tong yi:
+  辩证统一: 12
+
+pian zheng wan ji:
+  辩证关系: 6
+
+pian zheng wan xi:
+  辩证关系: 6
+
+pian zhi:
+  偏执: 133
+  辨识: 73
+  骈枝: 0
+
+pian zhi zhi:
+  胼胝质: 0
+
+pian zhi zhi zi:
+  片纸只字: 2
+
+pian zhong:
+  偏重: 54
+
+pian zhong xu:
+  偏重于: 14
+
+pian zhong yu:
+  偏重于: 14
+
+pian zhou:
+  扁舟: 53
+
+pian zhu:
+  骗术: 98
+
+pian zhuan:
+  偏转: 80
+
+pian zhuan xian juan:
+  偏转线圈: 0
+
+pian zhuan xian quan:
+  偏转线圈: 0
+
+pian zhuang:
+  便装: 55
+  片状: 8
+
+pian zhuo:
+  便酌: 0
+
+pian zi:
+  骗子: 537
+  片子: 424
+
+pian zong:
+  便从: 236
+
+pian zou:
+  骗走: 29
+
+piao:
+  票: 180000000
+  飘: 83500000
+  漂: 18000000
+
+piao bai:
+  漂白: 39
+
+piao bai fen:
+  漂白粉: 8
+
+piao bai ji:
+  漂白剂: 1
+
+piao bao:
+  票暴: 2
+
+piao bi:
+  飘拂: 31
+  膘肥: 12
+
+piao bi ben pan:
+  膘肥体胖: 0
+
+piao bi ben pang:
+  膘肥体胖: 0
+
+piao bi ben zhuang:
+  膘肥体壮: 8
+
+piao bi ti pan:
+  膘肥体胖: 0
+
+piao bi ti pang:
+  膘肥体胖: 0
+
+piao bi ti zhuang:
+  膘肥体壮: 8
+
+piao bo:
+  漂泊: 330
+  飘泊: 48
+  漂白: 39
+  瓢泼: 36
+  票暴: 2
+
+piao bo bu ding:
+  飘泊不定: 1
+
+piao bo da yu:
+  瓢泼大雨: 22
+
+piao bo dai yu:
+  瓢泼大雨: 22
+
+piao bo fen:
+  漂白粉: 8
+
+piao bo fou ding:
+  飘泊不定: 1
+
+piao bo ji:
+  漂白剂: 1
+
+piao bo liu dang:
+  漂泊游荡: 0
+
+piao bo mo ding:
+  飘泊无定: 0
+
+piao bo tai yu:
+  瓢泼大雨: 22
+
+piao bo wa guan:
+  瓢泼瓦灌: 0
+
+piao bo wa huan:
+  瓢泼瓦灌: 0
+
+piao bo wu ding:
+  飘泊无定: 0
+
+piao bo you dang:
+  漂泊游荡: 0
+
+piao chang:
+  嫖娼: 44
+
+piao chen:
+  飘尘: 9
+
+piao chi:
+  漂移: 79
+  飘移: 21
+
+piao chong:
+  瓢虫: 13
+
+piao cu:
+  票数: 68
+
+piao cui:
+  飘洒: 54
+
+piao dai:
+  飘带: 29
+
+piao dang:
+  飘荡: 325
+  漂荡: 12
+
+piao dao:
+  飘到: 84
+
+piao die:
+  飘至: 4
+
+piao dong:
+  飘动: 196
+  漂动: 4
+
+piao e:
+  票额: 2
+
+piao fan zi:
+  票贩子: 7
+
+piao fang:
+  票房: 27
+
+piao fei:
+  飘飞: 93
+  膘肥: 12
+
+piao fei ben pan:
+  膘肥体胖: 0
+
+piao fei ben pang:
+  膘肥体胖: 0
+
+piao fei ben zhuang:
+  膘肥体壮: 8
+
+piao fei ti pan:
+  膘肥体胖: 0
+
+piao fei ti pang:
+  膘肥体胖: 0
+
+piao fei ti zhuang:
+  膘肥体壮: 8
+
+piao feng:
+  飘风: 17
+
+piao fu:
+  漂浮: 325
+  飘浮: 241
+  飘拂: 31
+
+piao gen:
+  票根: 13
+
+piao han:
+  剽悍: 40
+
+piao hao:
+  票号: 30
+
+piao hou:
+  朴厚: 3
+
+piao hu:
+  飘忽: 263
+  飘乎: 5
+  票戏: 2
+
+piao hu bu ding:
+  飘忽不定: 70
+
+piao hu fou ding:
+  飘忽不定: 70
+
+piao hui:
+  瓢虫: 13
+  票戏: 2
+
+piao ji:
+  嫖妓: 40
+
+piao jia:
+  票价: 111
+
+piao jie:
+  票价: 111
+
+piao ju:
+  票据: 19
+
+piao ke:
+  嫖客: 99
+
+piao kuan:
+  票款: 4
+
+piao la:
+  飘落: 239
+
+piao lai:
+  飘来: 217
+
+piao lai piao qu:
+  飘来飘去: 54
+
+piao lao:
+  飘落: 239
+
+piao lian:
+  飘零: 206
+
+piao liang:
+  漂亮: 5214
+
+piao liang de:
+  漂亮的: 1816
+
+piao liang di:
+  漂亮的: 1816
+
+piao liang hua:
+  漂亮话: 10
+
+piao liang xiao cui:
+  漂亮潇洒: 1
+
+piao liang xiao sa:
+  漂亮潇洒: 1
+
+piao liang xiao sen:
+  漂亮潇洒: 1
+
+piao liang xiao xi:
+  漂亮潇洒: 1
+
+piao liang xiao xian:
+  漂亮潇洒: 1
+
+piao liang xiao xun:
+  漂亮潇洒: 1
+
+piao liang yi bi:
+  漂亮衣服: 15
+
+piao liang yi fu:
+  漂亮衣服: 15
+
+piao liang zhang:
+  漂亮仗: 6
+
+piao ling:
+  飘零: 206
+  嘌呤: 59
+
+piao ling mei su:
+  嘌呤霉素: 0
+
+piao liu:
+  漂流: 158
+  飘流: 43
+  飘游: 11
+  漂游: 10
+
+piao luo:
+  飘落: 239
+
+piao man chang bi:
+  膘满肠肥: 0
+
+piao man chang fei:
+  膘满肠肥: 0
+
+piao men chang bi:
+  膘满肠肥: 0
+
+piao men chang fei:
+  膘满肠肥: 0
+
+piao mian:
+  票面: 7
+  飘面: 0
+
+piao mian jia ge:
+  票面价格: 0
+
+piao mian jie ge:
+  票面价格: 0
+
+piao miao:
+  飘渺: 165
+  缥缈: 124
+
+piao na cheng du:
+  朴讷诚笃: 0
+
+piao ne cheng du:
+  朴讷诚笃: 0
+
+piao pang:
+  票房: 27
+
+piao peng duan geng:
+  漂蓬断梗: 0
+  飘蓬断梗: 0
+
+piao piao:
+  飘飘: 832
+
+piao piao ran:
+  飘飘然: 93
+
+piao piao yu xian:
+  飘飘欲仙: 27
+
+piao ping:
+  飘萍: 10
+
+piao po:
+  漂泊: 330
+  飘泊: 48
+  瓢泼: 36
+
+piao po bu ding:
+  飘泊不定: 1
+
+piao po da yu:
+  瓢泼大雨: 22
+
+piao po dai yu:
+  瓢泼大雨: 22
+
+piao po fou ding:
+  飘泊不定: 1
+
+piao po liu dang:
+  漂泊游荡: 0
+
+piao po mo ding:
+  飘泊无定: 0
+
+piao po tai yu:
+  瓢泼大雨: 22
+
+piao po wa guan:
+  瓢泼瓦灌: 0
+
+piao po wa huan:
+  瓢泼瓦灌: 0
+
+piao po wu ding:
+  飘泊无定: 0
+
+piao po you dang:
+  漂泊游荡: 0
+
+piao pu:
+  票暴: 2
+
+piao qi:
+  飘起: 117
+
+piao qie:
+  剽窃: 72
+
+piao qie zhe:
+  剽窃者: 2
+
+piao qie zhu:
+  剽窃者: 2
+
+piao qing:
+  膘情: 0
+
+piao qu:
+  飘去: 111
+  剽取: 0
+
+piao quan:
+  票券: 10
+
+piao ran:
+  飘然: 251
+  漂染: 6
+  票然: 0
+
+piao sa:
+  飘洒: 54
+
+piao san:
+  飘散: 136
+  朴散: 0
+
+piao sen:
+  飘洒: 54
+
+piao shao:
+  螵蛸: 0
+
+piao shi:
+  朴实: 207
+  飘逝: 33
+
+piao shi mo hua:
+  朴实无华: 23
+
+piao shi wu hua:
+  朴实无华: 23
+
+piao shu:
+  票数: 68
+  朴树: 26
+
+piao shui:
+  飘水: 3
+
+piao shuo:
+  票数: 68
+
+piao su:
+  朴素: 416
+  嫖宿: 4
+
+piao su da fang:
+  朴素大方: 6
+
+piao su da feng:
+  朴素大方: 6
+
+piao su da pang:
+  朴素大方: 6
+
+piao su da wang:
+  朴素大方: 6
+
+piao su dai fang:
+  朴素大方: 6
+
+piao su dai feng:
+  朴素大方: 6
+
+piao su dai pang:
+  朴素大方: 6
+
+piao su dai wang:
+  朴素大方: 6
+
+piao su de:
+  朴素的: 167
+
+piao su di:
+  朴素的: 167
+
+piao su mo hua:
+  朴素无华: 3
+
+piao su tai fang:
+  朴素大方: 6
+
+piao su tai feng:
+  朴素大方: 6
+
+piao su tai pang:
+  朴素大方: 6
+
+piao su tai wang:
+  朴素大方: 6
+
+piao su wu hua:
+  朴素无华: 3
+
+piao suan:
+  票选: 30
+
+piao wu:
+  飘舞: 57
+
+piao xi:
+  飘洒: 54
+  漂洗: 14
+  票戏: 2
+  剽袭: 0
+
+piao xian:
+  飘洒: 54
+  漂洗: 14
+
+piao xiang:
+  飘香: 64
+  票箱: 5
+
+piao xiang guo hai:
+  漂洋过海: 23
+  飘洋过海: 19
+
+piao xiang min:
+  朴相民: 0
+
+piao xiao:
+  螵蛸: 0
+
+piao xin:
+  票款: 4
+
+piao xiu:
+  嫖宿: 4
+
+piao xuan:
+  票选: 30
+
+piao xue:
+  飘雪: 42
+  朴学: 26
+
+piao xun:
+  飘洒: 54
+
+piao ya:
+  朴雅: 0
+
+piao yang:
+  飘扬: 201
+
+piao yang guo hai:
+  漂洋过海: 23
+  飘洋过海: 19
+
+piao yao:
+  飘摇: 132
+
+piao ye:
+  飘曳: 5
+  飘曵: 0
+
+piao yi:
+  飘逸: 186
+  漂移: 79
+  飘移: 21
+  飘溢: 13
+  飘曳: 5
+
+piao yong:
+  骠勇: 0
+
+piao yong yu:
+  朴永宇: 0
+
+piao you:
+  票友: 27
+  飘游: 11
+  漂游: 10
+
+piao yu:
+  飘雨: 7
+
+piao yuan:
+  飘远: 28
+  票源: 6
+
+piao zheng:
+  票证: 16
+
+piao zhi:
+  朴质: 14
+  朴直: 4
+  飘至: 4
+
+piao zhi xing:
+  朴智星: 8
+
+piao zhi yin:
+  朴志胤: 0
+
+piao zhuang:
+  膘壮: 1
+
+piao zi:
+  票子: 179
+  飘自: 2
+
+pie:
+  撇: 12500000
+
+pie diao:
+  撇掉: 5
+
+pie jian:
+  瞥见: 210
+
+pie kai:
+  撇开: 143
+
+pie qi:
+  撇弃: 0
+
+pie qu:
+  撇去: 5
+
+pie ru qi:
+  撇乳器: 0
+
+pie san:
+  瘪三: 38
+
+pie xia:
+  撇下: 144
+
+pie xian:
+  瞥见: 210
+  瘪陷: 0
+
+pie zui:
+  撇嘴: 169
+
+pin:
+  品: 332000000
+  聘: 272000000
+  拼: 61600000
+  频: 29500000
+  頻: 20500000
+  贫: 15400000
+
+pin ban:
+  拼版: 0
+
+pin bin:
+  频频: 446
+
+pin bin gao ji:
+  频频告急: 0
+
+pin bing jiao jia:
+  贫病交加: 10
+
+pin bing jiao pai:
+  贫病交迫: 2
+
+pin bing jiao po:
+  贫病交迫: 2
+
+pin bo:
+  拼搏: 85
+  拚搏: 25
+  拼博: 3
+
+pin bo jing shen:
+  拼搏精神: 7
+
+pin bo qing shen:
+  拼搏精神: 7
+
+pin bu guo:
+  拼不过: 0
+
+pin cha:
+  品茶: 37
+
+pin chang:
+  品尝: 267
+
+pin cheng:
+  拼成: 44
+  拼抢: 12
+
+pin chong:
+  品种: 247
+
+pin chong fan duo:
+  品种繁多: 2
+
+pin chong ji quan:
+  品种齐全: 8
+
+pin chong jian quan:
+  品种齐全: 8
+
+pin chong pan duo:
+  品种繁多: 2
+
+pin chong po duo:
+  品种繁多: 2
+
+pin chong qi quan:
+  品种齐全: 8
+
+pin chong zhai quan:
+  品种齐全: 8
+
+pin chong zi quan:
+  品种齐全: 8
+
+pin chu:
+  拼出: 40
+
+pin chuan:
+  频传: 20
+
+pin chuo:
+  拼缀: 1
+
+pin ci:
+  拼刺: 12
+
+pin cou:
+  拼凑: 139
+
+pin dai:
+  频带: 15
+
+pin dao:
+  频道: 126
+  贫道: 73
+
+pin dao wen jian:
+  频道文件: 0
+
+pin de:
+  品德: 103
+
+pin de gao chang:
+  品德高尚: 10
+
+pin de gao shang:
+  品德高尚: 10
+
+pin di:
+  品题: 2
+
+pin dou:
+  拼斗: 9
+
+pin du:
+  频度: 10
+
+pin duan:
+  频段: 15
+
+pin duo:
+  频度: 10
+
+pin fa:
+  贫乏: 203
+  拼法: 23
+
+pin fan:
+  频繁: 422
+
+pin fang:
+  泵房: 2
+
+pin fou guo:
+  拼不过: 0
+
+pin fu:
+  贫富: 105
+  姘妇: 19
+  姘夫: 7
+
+pin fu bu jun:
+  贫富不均: 5
+
+pin fu bu yun:
+  贫富不均: 5
+
+pin fu fou jun:
+  贫富不均: 5
+
+pin fu fou yun:
+  贫富不均: 5
+
+pin ge:
+  品格: 158
+  拼合: 17
+
+pin gong:
+  品红: 8
+
+pin gong se:
+  品红色: 0
+
+pin gong shai:
+  品红色: 0
+
+pin gu:
+  贫苦: 89
+
+pin gu chu juan:
+  贫苦出身: 1
+
+pin gu chu shen:
+  贫苦出身: 1
+
+pin gu chu yuan:
+  贫苦出身: 1
+
+pin guan:
+  品管: 21
+  品冠: 1
+  泵管: 0
+
+pin guang:
+  拼光: 0
+
+pin guo:
+  苹果: 1425
+
+pin guo gong si:
+  苹果公司: 6
+
+pin guo jiang:
+  苹果酱: 2
+
+pin guo jiu:
+  苹果酒: 9
+
+pin guo lu:
+  苹果绿: 23
+
+pin guo lv:
+  苹果绿: 23
+
+pin guo shu:
+  苹果树: 64
+
+pin guo suan mei:
+  苹果酸酶: 0
+
+pin guo yuan:
+  苹果园: 8
+
+pin han:
+  贫寒: 84
+
+pin hang:
+  品行: 104
+
+pin hang bu duan:
+  品行不端: 3
+
+pin hang duan zheng:
+  品行端正: 14
+
+pin hang fou duan:
+  品行不端: 3
+
+pin he:
+  拼合: 17
+
+pin heng:
+  品行: 104
+
+pin heng bu duan:
+  品行不端: 3
+
+pin heng duan zheng:
+  品行端正: 14
+
+pin heng fou duan:
+  品行不端: 3
+
+pin hong:
+  品红: 8
+
+pin hong se:
+  品红色: 0
+
+pin hong shai:
+  品红色: 0
+
+pin hua:
+  贫化: 0
+
+pin hua bao jian:
+  品花宝鉴: 2
+
+pin ji:
+  贫瘠: 79
+  品级: 20
+  品系: 10
+  姘居: 5
+  聘期: 1
+  品绩: 0
+
+pin ji si chen:
+  牝鸡司晨: 1
+
+pin jian:
+  贫贱: 59
+  品鉴: 4
+
+pin jian bu chi:
+  贫贱不移: 2
+
+pin jian bu yi:
+  贫贱不移: 2
+
+pin jian fou chi:
+  贫贱不移: 2
+
+pin jian fou yi:
+  贫贱不移: 2
+
+pin jian jiao ren:
+  贫贱骄人: 0
+
+pin jian xiao ren:
+  贫贱骄人: 0
+
+pin jie:
+  拼接: 23
+
+pin jie zi:
+  拼接子: 0
+
+pin jin:
+  聘金: 8
+
+pin ju:
+  姘居: 5
+
+pin ke:
+  苹果: 1425
+
+pin ke gong si:
+  苹果公司: 6
+
+pin ke jiang:
+  苹果酱: 2
+
+pin ke jiu:
+  苹果酒: 9
+
+pin ke lu:
+  苹果绿: 23
+
+pin ke lv:
+  苹果绿: 23
+
+pin ke shu:
+  苹果树: 64
+
+pin ke suan mei:
+  苹果酸酶: 0
+
+pin ke yuan:
+  苹果园: 8
+
+pin ku:
+  贫苦: 89
+
+pin ku chu juan:
+  贫苦出身: 1
+
+pin ku chu shen:
+  贫苦出身: 1
+
+pin ku chu yuan:
+  贫苦出身: 1
+
+pin kuang:
+  贫矿: 0
+
+pin kun:
+  贫困: 544
+
+pin kun de ou:
+  贫困地区: 54
+
+pin kun de qu:
+  贫困地区: 54
+
+pin kun di ou:
+  贫困地区: 54
+
+pin kun di qu:
+  贫困地区: 54
+
+pin kun hu:
+  贫困户: 12
+
+pin kun hua:
+  贫困化: 1
+
+pin kun la hou:
+  贫困落后: 12
+
+pin kun lao hou:
+  贫困落后: 12
+
+pin kun luo hou:
+  贫困落后: 12
+
+pin kun xian:
+  贫困线: 11
+  贫困县: 8
+
+pin kun xuan:
+  贫困县: 8
+
+pin la:
+  品蓝: 3
+
+pin lan:
+  品蓝: 3
+
+pin lei:
+  品类: 8
+
+pin li:
+  聘礼: 28
+  品类: 8
+
+pin lu:
+  品绿: 0
+
+pin luo:
+  苹果: 1425
+
+pin luo gong si:
+  苹果公司: 6
+
+pin luo jiang:
+  苹果酱: 2
+
+pin luo jiu:
+  苹果酒: 9
+
+pin luo lu:
+  苹果绿: 23
+
+pin luo lv:
+  苹果绿: 23
+
+pin luo shu:
+  苹果树: 64
+
+pin luo suan mei:
+  苹果酸酶: 0
+
+pin luo yuan:
+  苹果园: 8
+
+pin lv:
+  频率: 637
+  品绿: 0
+
+pin lv ji:
+  频率计: 0
+
+pin lve:
+  频率: 637
+
+pin lve ji:
+  频率计: 0
+
+pin ma:
+  牝马: 6
+
+pin mao:
+  品貌: 7
+
+pin mao shuang quan:
+  品貌双全: 2
+
+pin min:
+  贫民: 106
+
+pin min ku:
+  贫民窟: 35
+
+pin min ou:
+  贫民区: 18
+
+pin min qu:
+  贫民区: 18
+
+pin min yuan:
+  贫民院: 0
+
+pin ming:
+  拼命: 1458
+  拚命: 300
+  品名: 16
+  品茗: 10
+
+pin mu li huang:
+  牝牡骊黄: 0
+
+pin nong:
+  贫农: 45
+
+pin pai:
+  品牌: 185
+
+pin pai ji:
+  品牌机: 5
+
+pin pai xing xiang:
+  品牌形象: 0
+
+pin pan:
+  频繁: 422
+  拼盘: 24
+
+pin pang:
+  泵房: 2
+
+pin pin:
+  频频: 446
+
+pin pin gao ji:
+  频频告急: 0
+
+pin ping:
+  品评: 52
+
+pin po:
+  频繁: 422
+
+pin pu:
+  频谱: 29
+
+pin qi:
+  拼刺: 12
+  聘期: 1
+
+pin qiang:
+  拼抢: 12
+
+pin qing:
+  聘请: 116
+
+pin qiong:
+  贫穷: 422
+
+pin qiong la hou:
+  贫穷落后: 18
+
+pin qiong lao hou:
+  贫穷落后: 18
+
+pin qiong luo hou:
+  贫穷落后: 18
+
+pin ren:
+  聘任: 10
+
+pin ren zhi:
+  聘任制: 5
+
+pin reng:
+  频仍: 14
+
+pin ruo:
+  贫弱: 19
+
+pin sa:
+  拼杀: 47
+
+pin seng:
+  贫僧: 38
+
+pin sha:
+  拼杀: 47
+
+pin shai:
+  拼杀: 47
+
+pin shang:
+  聘上: 0
+
+pin she:
+  拼杀: 47
+
+pin shu:
+  聘书: 35
+
+pin shuai:
+  频率: 637
+
+pin shuai ji:
+  频率计: 0
+
+pin si:
+  拼死: 112
+
+pin si pin guo:
+  拼死拼活: 17
+
+pin si pin huo:
+  拼死拼活: 17
+
+pin suan:
+  聘选: 2
+
+pin ti:
+  品题: 2
+
+pin tie:
+  拼贴: 11
+
+pin tou:
+  姘头: 13
+
+pin tou lun ju:
+  品头论足: 24
+
+pin tou lun zu:
+  品头论足: 24
+
+pin tu liu hu:
+  拼图游戏: 6
+
+pin tu liu hui:
+  拼图游戏: 6
+
+pin tu liu xi:
+  拼图游戏: 6
+
+pin tu you hu:
+  拼图游戏: 6
+
+pin tu you hui:
+  拼图游戏: 6
+
+pin tu you xi:
+  拼图游戏: 6
+
+pin tuo:
+  品脱: 35
+
+pin wei:
+  品味: 363
+  品位: 115
+  聘为: 23
+
+pin wo:
+  苹果: 1425
+
+pin wo gong si:
+  苹果公司: 6
+
+pin wo jiang:
+  苹果酱: 2
+
+pin wo jiu:
+  苹果酒: 9
+
+pin wo lu:
+  苹果绿: 23
+
+pin wo lv:
+  苹果绿: 23
+
+pin wo shu:
+  苹果树: 64
+
+pin wo suan mei:
+  苹果酸酶: 0
+
+pin wo yuan:
+  苹果园: 8
+
+pin xi:
+  品系: 10
+
+pin xia zhong nong:
+  贫下中农: 83
+
+pin xiang:
+  频响: 1
+
+pin xie:
+  贫血: 58
+  拼写: 41
+
+pin xie cu wu:
+  拼写错误: 2
+
+pin xie cuo wu:
+  拼写错误: 2
+
+pin xing:
+  品行: 104
+  品性: 96
+  拼形: 0
+
+pin xing bu duan:
+  品行不端: 3
+
+pin xing duan zheng:
+  品行端正: 14
+
+pin xing fou duan:
+  品行不端: 3
+
+pin xing ma:
+  拼形码: 0
+
+pin xuan:
+  聘选: 2
+
+pin xue:
+  贫血: 58
+  品学: 46
+
+pin xue jian you:
+  品学兼优: 24
+
+pin yin:
+  拼音: 186
+
+pin yin ma:
+  拼音码: 0
+
+pin yin wang:
+  拼音王: 0
+
+pin yin wen zi:
+  拼音文字: 12
+
+pin yin yu:
+  拼音王: 0
+
+pin yin zi mu:
+  拼音字母: 10
+
+pin yin zi wu:
+  拼音字母: 10
+
+pin yong:
+  聘用: 44
+
+pin yong zhi:
+  聘用制: 1
+
+pin you:
+  贫油: 6
+
+pin you dan:
+  贫铀弹: 17
+
+pin you tan:
+  贫铀弹: 17
+
+pin yue:
+  品月: 3
+  聘约: 2
+
+pin zhan:
+  泵站: 2
+
+pin zheng:
+  拼争: 0
+
+pin zhi:
+  品质: 530
+
+pin zhi chao qun:
+  品质超群: 0
+
+pin zhi e lie:
+  品质恶劣: 1
+
+pin zhi tiao qun:
+  品质超群: 0
+
+pin zhi wu lie:
+  品质恶劣: 1
+
+pin zhi yin cu:
+  品质因数: 0
+
+pin zhi yin shu:
+  品质因数: 0
+
+pin zhi yin shuo:
+  品质因数: 0
+
+pin zhong:
+  品种: 247
+
+pin zhong fan duo:
+  品种繁多: 2
+
+pin zhong ji quan:
+  品种齐全: 8
+
+pin zhong jian quan:
+  品种齐全: 8
+
+pin zhong pan duo:
+  品种繁多: 2
+
+pin zhong po duo:
+  品种繁多: 2
+
+pin zhong qi quan:
+  品种齐全: 8
+
+pin zhong zhai quan:
+  品种齐全: 8
+
+pin zhong zi quan:
+  品种齐全: 8
+
+pin zhu dan si:
+  品竹弹丝: 2
+
+pin zhu tan si:
+  品竹弹丝: 2
+
+pin zhuan:
+  频传: 20
+
+pin zhui:
+  拼缀: 1
+
+pin zi:
+  贫瘠: 79
+  拼字: 20
+
+pin zui:
+  贫嘴: 67
+
+pin zui bao gua:
+  贫嘴薄舌: 1
+
+pin zui bao she:
+  贫嘴薄舌: 1
+
+pin zui bo gua:
+  贫嘴薄舌: 1
+
+pin zui bo she:
+  贫嘴薄舌: 1
+
+pin zui bu gua:
+  贫嘴薄舌: 1
+
+pin zui bu she:
+  贫嘴薄舌: 1
+
+pin zui jian gua:
+  贫嘴贱舌: 0
+
+pin zui jian she:
+  贫嘴贱舌: 0
+
+ping:
+  屏: 177000000
+  平: 170000000
+  评: 85800000
+  凭: 65000000
+  瓶: 61400000
+  評: 31900000
+  坪: 28800000
+  萍: 24200000
+
+ping ai ci:
+  冯爱慈: 0
+
+ping an:
+  平安: 962
+  平阴: 25
+
+ping an gong cheng:
+  平安工程: 0
+
+ping an mo shi:
+  平安无事: 107
+
+ping an wu shi:
+  平安无事: 107
+
+ping an xian:
+  平阴县: 6
+  平安县: 0
+
+ping an xuan:
+  平阴县: 6
+  平安县: 0
+
+ping an ye:
+  平安夜: 56
+
+ping ba:
+  坪坝: 19
+  平坝: 10
+
+ping ba xian:
+  平坝县: 0
+
+ping ba xuan:
+  平坝县: 0
+
+ping bai mo gu:
+  平白无故: 37
+
+ping bai wu gu:
+  平白无故: 37
+
+ping ban:
+  平板: 97
+  平版: 2
+
+ping ban che:
+  平板车: 15
+
+ping ban ju:
+  平板车: 15
+
+ping ban yi:
+  平板仪: 0
+
+ping ban yin shua:
+  平版印刷: 0
+
+ping bao:
+  屏保: 9
+
+ping bao bao:
+  冯宝宝: 0
+
+ping bei:
+  平辈: 11
+
+ping bi:
+  屏蔽: 183
+  评比: 37
+
+ping bo:
+  瓶脖: 0
+
+ping bo mo gu:
+  平白无故: 37
+
+ping bo wu gu:
+  平白无故: 37
+
+ping bu jing yun:
+  平步青云: 12
+
+ping bu qing yun:
+  平步青云: 12
+
+ping ce:
+  评测: 73
+
+ping chan:
+  凭单: 3
+
+ping chang:
+  平常: 1465
+  平昌: 3
+
+ping chang de:
+  平常的: 310
+
+ping chang di:
+  平常的: 310
+
+ping chang xian:
+  平昌县: 1
+
+ping chang xuan:
+  平昌县: 1
+
+ping che:
+  平车: 11
+
+ping chi:
+  平移: 23
+
+ping chu:
+  评出: 38
+  屏除: 5
+
+ping chuan:
+  平川: 48
+  评传: 10
+  平喘: 2
+
+ping chui:
+  秤锤: 1
+
+ping chun zhe:
+  冯春哲: 0
+
+ping cui bo cai:
+  冯粹发财: 0
+
+ping cui fa cai:
+  冯粹发财: 0
+
+ping cui fan:
+  冯淬帆: 0
+  冯粹帆: 0
+
+ping cuo:
+  平昔: 11
+
+ping da:
+  瓶胆: 0
+
+ping dan:
+  平淡: 716
+  评弹: 21
+  平潭: 8
+  凭单: 3
+  瓶胆: 0
+
+ping dan mo ji:
+  平淡无奇: 75
+
+ping dan mo qi:
+  平淡无奇: 75
+
+ping dan wu ji:
+  平淡无奇: 75
+
+ping dan wu qi:
+  平淡无奇: 75
+
+ping dan xian:
+  平潭县: 0
+
+ping dan xuan:
+  平潭县: 0
+
+ping de:
+  平地: 333
+  平底: 83
+  瓶底: 18
+
+ping de chuan:
+  平底船: 5
+
+ping de feng bei:
+  平地风波: 2
+
+ping de feng bi:
+  平地风波: 2
+
+ping de feng bo:
+  平地风波: 2
+
+ping de guo:
+  平底锅: 35
+
+ping de lou tai:
+  平地楼台: 0
+
+ping de lou yi:
+  平地楼台: 0
+
+ping de lun:
+  冯德伦: 0
+
+ping de pei:
+  冯德培: 1
+
+ping de pou:
+  冯德培: 1
+
+ping deng:
+  平等: 1700
+
+ping deng dai ren:
+  平等待人: 2
+
+ping deng de:
+  平等地: 29
+
+ping deng di:
+  平等地: 29
+
+ping deng hu hui:
+  平等互惠: 4
+
+ping deng hu li:
+  平等互利: 35
+
+ping deng jing zheng:
+  平等竞争: 16
+
+ping deng quan li:
+  平等权利: 11
+
+ping di:
+  平地: 333
+  平底: 83
+  瓶底: 18
+
+ping di chuan:
+  平底船: 5
+
+ping di feng bei:
+  平地风波: 2
+
+ping di feng bi:
+  平地风波: 2
+
+ping di feng bo:
+  平地风波: 2
+
+ping di guo:
+  平底锅: 35
+
+ping di lou tai:
+  平地楼台: 0
+
+ping di lou yi:
+  平地楼台: 0
+
+ping dian:
+  评点: 47
+
+ping diao:
+  凭吊: 84
+  平调: 17
+
+ping ding:
+  平定: 123
+  平顶: 59
+  评定: 55
+
+ping ding biao:
+  评定表: 0
+
+ping ding shan:
+  平顶山: 21
+
+ping ding xian:
+  平定县: 0
+
+ping ding xuan:
+  平定县: 0
+
+ping ding zhi chen:
+  评定职称: 3
+
+ping ding zhi cheng:
+  评定职称: 3
+
+ping dong:
+  平动: 47
+  屏东: 14
+
+ping dong xian:
+  屏东县: 2
+
+ping dong xuan:
+  屏东县: 2
+
+ping du:
+  平度: 2
+
+ping du xian:
+  平度县: 0
+
+ping du xuan:
+  平度县: 0
+
+ping duan:
+  评断: 12
+
+ping duo:
+  平度: 2
+
+ping duo xian:
+  平度县: 0
+
+ping duo xuan:
+  平度县: 0
+
+ping e:
+  平邑: 2
+
+ping e xian:
+  平邑县: 0
+
+ping e xuan:
+  平邑县: 0
+
+ping en he:
+  冯恩鹤: 0
+
+ping fan:
+  平凡: 2984
+  平反: 239
+  屏藩: 15
+
+ping fan de:
+  平凡的: 911
+
+ping fan di:
+  平凡的: 911
+
+ping fan yuan yu:
+  平反冤狱: 0
+
+ping fan zhao xue:
+  平反昭雪: 13
+
+ping fang:
+  平方: 909
+  平房: 221
+  平放: 56
+
+ping fang gen:
+  平方根: 30
+
+ping fang gong li:
+  平方公里: 292
+
+ping fang hao mi:
+  平方毫米: 1
+
+ping fang li mi:
+  平方厘米: 11
+
+ping fang mi:
+  平方米: 185
+
+ping fang yang che:
+  平方英尺: 3
+
+ping fang yang chi:
+  平方英尺: 3
+
+ping fang yang li:
+  平方英里: 4
+
+ping fang ying che:
+  平方英尺: 3
+
+ping fang ying chi:
+  平方英尺: 3
+
+ping fang ying li:
+  平方英里: 4
+
+ping fen:
+  平分: 93
+  评分: 28
+
+ping fen qiu se:
+  平分秋色: 13
+
+ping fen qiu shai:
+  平分秋色: 13
+
+ping fen xian:
+  平分线: 1
+
+ping feng:
+  平方: 909
+  屏风: 251
+
+ping feng gen:
+  平方根: 30
+
+ping feng gong li:
+  平方公里: 292
+
+ping feng hao mi:
+  平方毫米: 1
+
+ping feng li mi:
+  平方厘米: 11
+
+ping feng mi:
+  平方米: 185
+
+ping feng yang che:
+  平方英尺: 3
+
+ping feng yang chi:
+  平方英尺: 3
+
+ping feng yang li:
+  平方英里: 4
+
+ping feng ying che:
+  平方英尺: 3
+
+ping feng ying chi:
+  平方英尺: 3
+
+ping feng ying li:
+  平方英里: 4
+
+ping fu:
+  屏蔽: 183
+  平复: 75
+  冯妇: 2
+
+ping fu sheng:
+  冯福生: 0
+
+ping gai:
+  瓶盖: 61
+  评改: 4
+
+ping gan:
+  秤杆: 1
+
+ping gan jiao:
+  凭感觉: 29
+
+ping gan jue:
+  凭感觉: 29
+
+ping gan qian yang:
+  平肝潜阳: 0
+
+ping ge:
+  瓶盖: 61
+
+ping ge zhuang cun:
+  冯格庄村: 0
+
+ping ge zhuang zhen:
+  冯格庄镇: 0
+
+ping geng:
+  瓶颈: 77
+
+ping gong:
+  评功: 5
+  冯巩: 1
+  评工: 0
+
+ping gong bai hao:
+  评功摆好: 2
+
+ping gou:
+  秤钩: 0
+
+ping gu:
+  评估: 480
+  平滑: 95
+  平谷: 7
+  平角: 2
+
+ping gu de:
+  平滑的: 28
+
+ping gu di:
+  平滑的: 28
+
+ping gu ji:
+  平滑肌: 6
+
+ping gu jun:
+  冯家俊: 0
+
+ping gu qi:
+  评估器: 0
+
+ping guang:
+  平光: 20
+
+ping guang rong:
+  冯光荣: 0
+
+ping guo:
+  苹果: 1425
+  冯国: 1
+  平果: 1
+
+ping guo gong si:
+  苹果公司: 6
+
+ping guo jiang:
+  苹果酱: 2
+  冯国强: 0
+
+ping guo jiu:
+  苹果酒: 9
+
+ping guo lu:
+  苹果绿: 23
+
+ping guo lv:
+  苹果绿: 23
+
+ping guo qiang:
+  冯国强: 0
+
+ping guo qing:
+  冯国庆: 0
+
+ping guo shu:
+  苹果树: 64
+
+ping guo suan mei:
+  苹果酸酶: 0
+
+ping guo yuan:
+  苹果园: 8
+
+ping guo zhang:
+  冯国璋: 0
+
+ping hang:
+  平行: 297
+  平巷: 1
+
+ping hang xian:
+  平行线: 37
+
+ping hang zhan wei:
+  平行站位: 0
+
+ping hang zuo ye:
+  平行作业: 0
+
+ping hao:
+  秤毫: 0
+
+ping he:
+  平和: 631
+  瓶盖: 61
+
+ping he xian:
+  平和县: 2
+
+ping he xuan:
+  平和县: 2
+
+ping heng:
+  平衡: 1352
+  平行: 297
+
+ping heng biao:
+  平衡表: 4
+
+ping heng chang cu:
+  平衡常数: 0
+
+ping heng chang shu:
+  平衡常数: 0
+
+ping heng chang shuo:
+  平衡常数: 0
+
+ping heng chen:
+  平衡秤: 0
+
+ping heng cheng:
+  平衡秤: 0
+
+ping heng dian:
+  平衡点: 20
+
+ping heng gan:
+  平衡杆: 0
+
+ping heng ji qiao:
+  平衡技巧: 0
+
+ping heng li:
+  平衡力: 3
+
+ping heng mu:
+  平衡木: 6
+
+ping heng ping:
+  平衡秤: 0
+
+ping heng xian:
+  平行线: 37
+
+ping heng zhan wei:
+  平行站位: 0
+
+ping heng zhuang zhi:
+  平衡装置: 0
+
+ping heng zuo ye:
+  平行作业: 0
+
+ping hou:
+  平喉: 0
+
+ping hu:
+  平湖: 49
+  评戏: 1
+
+ping hu xian:
+  平湖县: 0
+
+ping hu xuan:
+  平湖县: 0
+
+ping hua:
+  平滑: 95
+  评话: 15
+  平话: 8
+
+ping hua de:
+  平滑的: 28
+
+ping hua di:
+  平滑的: 28
+
+ping hua ji:
+  平滑肌: 6
+
+ping huan:
+  平缓: 105
+
+ping hui:
+  评戏: 1
+
+ping huo:
+  平和: 631
+
+ping huo xian:
+  平和县: 2
+
+ping huo xuan:
+  平和县: 2
+
+ping ji:
+  评级: 9
+  聘期: 1
+  冯吉: 0
+  屏极: 0
+  屏迹: 0
+
+ping jia:
+  评价: 1291
+  平价: 27
+
+ping jia jun:
+  冯家俊: 0
+
+ping jia ming:
+  平假名: 15
+
+ping jia po gao:
+  评价颇高: 0
+
+ping jia zhe:
+  评价者: 3
+
+ping jia zhu:
+  评价者: 3
+
+ping jiang:
+  评奖: 30
+  平江: 20
+
+ping jiang xian:
+  平江县: 2
+
+ping jiang xuan:
+  平江县: 2
+
+ping jiao:
+  平角: 2
+
+ping jie:
+  评价: 1291
+  凭借: 355
+  平价: 27
+  评介: 10
+
+ping jie jun:
+  冯家俊: 0
+
+ping jie po gao:
+  评价颇高: 0
+
+ping jie zhe:
+  评价者: 3
+
+ping jie zhu:
+  评价者: 3
+
+ping jin:
+  聘金: 8
+
+ping jing:
+  平静: 2865
+  瓶颈: 77
+  冯氏: 2
+  平靖: 1
+
+ping jing de:
+  平静地: 467
+  平静的: 462
+
+ping jing di:
+  平静地: 467
+  平静的: 462
+
+ping jing jian:
+  平井坚: 0
+
+ping ju:
+  凭据: 36
+  平局: 33
+  平车: 11
+  平剧: 3
+  平足: 3
+  评剧: 2
+
+ping juan:
+  平身: 36
+  评卷: 6
+
+ping jue:
+  平角: 2
+
+ping jun:
+  平均: 1182
+
+ping jun cu:
+  平均数: 18
+
+ping jun de quan:
+  平均地权: 0
+
+ping jun di quan:
+  平均地权: 0
+
+ping jun fen pei:
+  平均分配: 12
+
+ping jun gong lv:
+  平均功率: 0
+
+ping jun gong lve:
+  平均功率: 0
+
+ping jun gong shuai:
+  平均功率: 0
+
+ping jun gong zi:
+  平均工资: 11
+
+ping jun jia ge:
+  平均价格: 0
+
+ping jun jiang:
+  平均奖: 0
+
+ping jun jie ge:
+  平均价格: 0
+
+ping jun li run:
+  平均利润: 1
+
+ping jun nian ling:
+  平均年龄: 33
+
+ping jun qi wen:
+  平均气温: 8
+
+ping jun qi yun:
+  平均气温: 8
+
+ping jun shou ming:
+  平均寿命: 14
+
+ping jun shou ru:
+  平均收入: 10
+
+ping jun shu:
+  平均数: 18
+
+ping jun shui ping:
+  平均水平: 17
+
+ping jun shuo:
+  平均数: 18
+
+ping jun su du:
+  平均速度: 20
+
+ping jun su duo:
+  平均速度: 20
+
+ping jun wei:
+  平均为: 11
+
+ping jun zhi:
+  平均值: 118
+
+ping jun zhi biao:
+  平均指标: 0
+
+ping jun zhu yi:
+  平均主义: 15
+
+ping kao:
+  凭靠: 9
+
+ping ke:
+  苹果: 1425
+  平果: 1
+
+ping ke gong si:
+  苹果公司: 6
+
+ping ke jiang:
+  苹果酱: 2
+
+ping ke jiu:
+  苹果酒: 9
+
+ping ke lu:
+  苹果绿: 23
+
+ping ke lv:
+  苹果绿: 23
+
+ping ke shu:
+  苹果树: 64
+
+ping ke suan mei:
+  苹果酸酶: 0
+
+ping ke yuan:
+  苹果园: 8
+
+ping kong:
+  凭空: 170
+  平空: 15
+
+ping kong cai ce:
+  凭空猜测: 0
+
+ping kong nie cao:
+  凭空捏造: 8
+
+ping kong nie zao:
+  凭空捏造: 8
+
+ping kong wang duan:
+  凭空妄断: 0
+
+ping kong xiang xiang:
+  凭空想象: 9
+
+ping kou:
+  瓶口: 45
+
+ping lan:
+  凭栏: 136
+
+ping lan yuan tiao:
+  凭栏远眺: 3
+
+ping lei:
+  冯雷: 0
+
+ping li:
+  聘礼: 28
+  评理: 28
+  平利: 22
+
+ping li xian:
+  平利县: 0
+
+ping li xuan:
+  平利县: 0
+
+ping lian:
+  凭栏: 136
+
+ping lian yuan tiao:
+  凭栏远眺: 3
+
+ping liang:
+  平凉: 55
+
+ping liang shi:
+  平凉市: 0
+
+ping liang xin:
+  凭良心: 42
+
+ping lie:
+  平列: 2
+
+ping liu:
+  平流: 22
+  平陆: 8
+
+ping liu huan jin:
+  平流缓进: 0
+
+ping liu xian:
+  平陆县: 2
+
+ping liu xuan:
+  平陆县: 2
+
+ping lu:
+  平陆: 8
+  平谷: 7
+  平炉: 4
+  平角: 2
+  平鲁: 0
+
+ping lu xian:
+  平陆县: 2
+  平鲁县: 0
+
+ping lu xuan:
+  平陆县: 2
+  平鲁县: 0
+
+ping luan:
+  平乱: 14
+
+ping lun:
+  评论: 2138
+
+ping lun gu:
+  评论家: 162
+
+ping lun jia:
+  评论家: 162
+
+ping lun jie:
+  评论家: 162
+
+ping lun yuan:
+  评论员: 123
+
+ping lun yun:
+  评论员: 123
+
+ping luo:
+  苹果: 1425
+  平果: 1
+  平罗: 1
+
+ping luo gong si:
+  苹果公司: 6
+
+ping luo jiang:
+  苹果酱: 2
+
+ping luo jiu:
+  苹果酒: 9
+
+ping luo lu:
+  苹果绿: 23
+
+ping luo lv:
+  苹果绿: 23
+
+ping luo shu:
+  苹果树: 64
+
+ping luo suan mei:
+  苹果酸酶: 0
+
+ping luo xian:
+  平罗县: 0
+
+ping luo xuan:
+  平罗县: 0
+
+ping luo yuan:
+  苹果园: 8
+
+ping men:
+  屏门: 12
+
+ping meng long:
+  冯梦龙: 5
+
+ping meng mang:
+  冯梦龙: 5
+
+ping mi:
+  平日: 938
+  平米: 81
+
+ping mian:
+  平面: 617
+
+ping mian gu:
+  平面角: 0
+
+ping mian hua:
+  平面化: 3
+
+ping mian ji he:
+  平面几何: 9
+
+ping mian jiao:
+  平面角: 0
+
+ping mian jing:
+  平面镜: 3
+
+ping mian jue:
+  平面角: 0
+
+ping mian lu:
+  平面角: 0
+
+ping mian tu:
+  平面图: 19
+
+ping min:
+  平民: 751
+
+ping min bai xing:
+  平民百姓: 68
+
+ping min bo xing:
+  平民百姓: 68
+
+ping min mo xing:
+  平民百姓: 68
+
+ping mu:
+  屏幕: 964
+
+ping na:
+  平南: 45
+  屏南: 0
+
+ping na xian:
+  屏南县: 0
+
+ping na xuan:
+  屏南县: 0
+
+ping nan:
+  平南: 45
+  屏南: 0
+
+ping nan xian:
+  屏南县: 0
+
+ping nan xuan:
+  屏南县: 0
+
+ping nian:
+  平年: 33
+
+ping niu:
+  秤纽: 0
+
+ping pan:
+  评判: 174
+  秤盘: 21
+  平叛: 19
+  平盘: 1
+
+ping pan ren:
+  评判人: 1
+
+ping pan zi:
+  秤盘子: 2
+
+ping pang:
+  平方: 909
+  乒乓: 232
+  平房: 221
+
+ping pang gen:
+  平方根: 30
+
+ping pang gong li:
+  平方公里: 292
+
+ping pang hao mi:
+  平方毫米: 1
+
+ping pang li mi:
+  平方厘米: 11
+
+ping pang mi:
+  平方米: 185
+
+ping pang qiu:
+  乒乓球: 149
+
+ping pang qiu sai:
+  乒乓球赛: 4
+
+ping pang yang che:
+  平方英尺: 3
+
+ping pang yang chi:
+  平方英尺: 3
+
+ping pang yang li:
+  平方英里: 4
+
+ping pang ying che:
+  平方英尺: 3
+
+ping pang ying chi:
+  平方英尺: 3
+
+ping pang ying li:
+  平方英里: 4
+
+ping peng:
+  砰砰: 123
+
+ping pi:
+  评比: 37
+
+ping piao:
+  凭票: 19
+
+ping piao gong ying:
+  凭票供应: 8
+
+ping pin:
+  评聘: 1
+
+ping ping:
+  平平: 404
+  砰砰: 123
+  评评: 28
+  评聘: 1
+
+ping ping an an:
+  平平安安: 43
+
+ping ping chang chang:
+  平平常常: 49
+
+ping ping dan dan:
+  平平淡淡: 71
+
+ping ping dan tan:
+  平平淡淡: 71
+
+ping ping dan yan:
+  平平淡淡: 71
+
+ping ping dou man:
+  秤平斗满: 0
+
+ping ping dou men:
+  秤平斗满: 0
+
+ping ping he he:
+  平平和和: 1
+
+ping ping he huo:
+  平平和和: 1
+
+ping ping huo he:
+  平平和和: 1
+
+ping ping huo huo:
+  平平和和: 1
+
+ping ping jia:
+  平平加: 0
+
+ping ping jing jing:
+  平平静静: 21
+
+ping ping tan dan:
+  平平淡淡: 71
+
+ping ping tan tan:
+  平平淡淡: 71
+
+ping ping tan yan:
+  平平淡淡: 71
+
+ping ping wen wen:
+  平平稳稳: 7
+
+ping ping yan dan:
+  平平淡淡: 71
+
+ping ping yan tan:
+  平平淡淡: 71
+
+ping ping yan yan:
+  平平淡淡: 71
+
+ping ping zhan zhan:
+  平平展展: 8
+
+ping pu zhi xu:
+  平铺直叙: 5
+
+ping qi:
+  屏气: 26
+  屏弃: 4
+  聘期: 1
+
+ping qi lian sheng:
+  屏气敛声: 0
+
+ping qi lian xi:
+  屏气敛息: 0
+
+ping qi ning shen:
+  屏气凝神: 10
+
+ping qi ping zuo:
+  平起平坐: 50
+
+ping qi she xi:
+  屏气慑息: 0
+
+ping qi zhe xi:
+  屏气慑息: 0
+
+ping qing:
+  聘请: 116
+
+ping qu ya feng:
+  冯虚御风: 0
+
+ping qu yu feng:
+  冯虚御风: 0
+
+ping quan:
+  平拳: 10
+  评卷: 6
+  平泉: 4
+
+ping quan xian:
+  平泉县: 0
+
+ping quan xuan:
+  平泉县: 0
+
+ping rang:
+  平壤: 45
+
+ping ren:
+  聘任: 10
+
+ping ren zhi:
+  聘任制: 5
+
+ping ri:
+  平日: 938
+
+ping rong:
+  平绒: 4
+
+ping sai:
+  瓶塞: 27
+  乒赛: 5
+
+ping se:
+  瓶塞: 27
+
+ping sha mo yin:
+  平沙无垠: 0
+
+ping sha wu yin:
+  平沙无垠: 0
+
+ping shan:
+  平山: 165
+  屏山: 24
+  凭单: 3
+
+ping shan xian:
+  平山县: 4
+  屏山县: 0
+
+ping shan xuan:
+  平山县: 4
+  屏山县: 0
+
+ping shang:
+  聘上: 0
+
+ping shen:
+  评审: 70
+  平身: 36
+  平信: 9
+  凭信: 6
+
+ping shen ma:
+  凭什么: 431
+
+ping shen me:
+  凭什么: 431
+
+ping shen mo:
+  凭什么: 431
+
+ping shen yao:
+  凭什么: 431
+
+ping sheng:
+  平生: 350
+  平声: 3
+
+ping sheng lian qi:
+  屏声敛气: 1
+
+ping sheng xi qi:
+  屏声息气: 1
+
+ping sheng zhi yuan:
+  平生之愿: 8
+
+ping shi:
+  平时: 1893
+  平实: 59
+  平视: 43
+  冯氏: 2
+
+ping shi ji zhong:
+  冯恃其众: 0
+
+ping shi ma:
+  凭什么: 431
+
+ping shi me:
+  凭什么: 431
+
+ping shi mo:
+  凭什么: 431
+
+ping shi qi zhong:
+  冯恃其众: 0
+
+ping shi yao:
+  凭什么: 431
+
+ping shou:
+  平手: 51
+
+ping shu:
+  评述: 86
+  评书: 70
+  聘书: 35
+  屏除: 5
+
+ping shui:
+  评说: 101
+
+ping shui xiang feng:
+  萍水相逢: 63
+
+ping shui xiang pang:
+  萍水相逢: 63
+
+ping shui xiang peng:
+  萍水相逢: 63
+
+ping shun:
+  平顺: 25
+
+ping shun xian:
+  平顺县: 0
+
+ping shun xuan:
+  平顺县: 0
+
+ping shuo:
+  评说: 101
+
+ping su:
+  平素: 142
+
+ping su bei:
+  冯素波: 0
+
+ping su bi:
+  冯素波: 0
+
+ping su bo:
+  冯素波: 0
+
+ping suan:
+  评选: 189
+  聘选: 2
+
+ping suan guo dong:
+  评选活动: 6
+
+ping suan huo dong:
+  评选活动: 6
+
+ping suan xian jin:
+  评选先进: 1
+
+ping sui bo cai:
+  冯粹发财: 0
+
+ping sui fa cai:
+  冯粹发财: 0
+
+ping sui fan:
+  冯粹帆: 0
+
+ping suo mo yin:
+  平沙无垠: 0
+
+ping suo wu yin:
+  平沙无垠: 0
+
+ping tai:
+  平台: 1027
+
+ping tan:
+  平淡: 716
+  平坦: 216
+  平摊: 28
+  评弹: 21
+  平潭: 8
+  乒坛: 1
+  瓶胆: 0
+
+ping tan mo ji:
+  平淡无奇: 75
+
+ping tan mo qi:
+  平淡无奇: 75
+
+ping tan wu ji:
+  平淡无奇: 75
+
+ping tan wu qi:
+  平淡无奇: 75
+
+ping tan xian:
+  平潭县: 0
+
+ping tan xuan:
+  平潭县: 0
+
+ping tang:
+  平躺: 86
+  平塘: 0
+
+ping tang xian:
+  平塘县: 0
+
+ping tang xuan:
+  平塘县: 0
+
+ping te:
+  冯特: 3
+
+ping tian:
+  平添: 83
+
+ping tiao:
+  平调: 17
+  屏条: 4
+  平粜: 2
+  凭眺: 0
+
+ping ting:
+  娉婷: 20
+
+ping tou:
+  平头: 145
+
+ping tou bai xing:
+  平头百姓: 12
+
+ping tou bo xing:
+  平头百姓: 12
+
+ping tou ding:
+  平头钉: 1
+
+ping tou lun ju:
+  评头论足: 16
+
+ping tou lun zu:
+  评头论足: 16
+
+ping tou mo xing:
+  平头百姓: 12
+
+ping tou pin ju:
+  评头品足: 12
+
+ping tou pin zu:
+  评头品足: 12
+
+ping tou zheng lian:
+  平头正脸: 0
+
+ping tui:
+  屏退: 9
+
+ping tuo:
+  评说: 101
+  秤砣: 17
+
+ping wang:
+  平方: 909
+
+ping wang gen:
+  平方根: 30
+
+ping wang gong li:
+  平方公里: 292
+
+ping wang hao mi:
+  平方毫米: 1
+
+ping wang li mi:
+  平方厘米: 11
+
+ping wang mi:
+  平方米: 185
+
+ping wang yang che:
+  平方英尺: 3
+
+ping wang yang chi:
+  平方英尺: 3
+
+ping wang yang li:
+  平方英里: 4
+
+ping wang ying che:
+  平方英尺: 3
+
+ping wang ying chi:
+  平方英尺: 3
+
+ping wang ying li:
+  平方英里: 4
+
+ping wei:
+  评为: 90
+  评委: 80
+  聘为: 23
+  冯威: 0
+
+ping wei gui:
+  评委会: 31
+
+ping wei hui:
+  评委会: 31
+
+ping wei kuai:
+  评委会: 31
+
+ping wen:
+  平稳: 340
+  平纹: 6
+
+ping wen guo du:
+  平稳过渡: 20
+
+ping wen min:
+  冯文敏: 0
+
+ping wo:
+  苹果: 1425
+  平卧: 5
+  平果: 1
+
+ping wo gong si:
+  苹果公司: 6
+
+ping wo jiang:
+  苹果酱: 2
+
+ping wo jiu:
+  苹果酒: 9
+
+ping wo lu:
+  苹果绿: 23
+
+ping wo lv:
+  苹果绿: 23
+
+ping wo shu:
+  苹果树: 64
+
+ping wo suan mei:
+  苹果酸酶: 0
+
+ping wo yuan:
+  苹果园: 8
+
+ping wu:
+  平武: 0
+
+ping wu xian:
+  平武县: 0
+
+ping wu xuan:
+  平武县: 0
+
+ping xi:
+  平息: 333
+  屏息: 129
+  平西: 96
+  评析: 26
+  平昔: 11
+  评戏: 1
+
+ping xia ming:
+  平假名: 15
+
+ping xiang:
+  凭祥: 17
+  萍乡: 15
+  平巷: 1
+  平乡: 0
+
+ping xiang shi:
+  萍乡市: 0
+
+ping xiang xian:
+  平乡县: 0
+
+ping xiang xuan:
+  平乡县: 0
+
+ping xiao gang:
+  冯小刚: 58
+
+ping xie:
+  乒协: 2
+
+ping xin:
+  平心: 174
+  平信: 9
+  凭信: 6
+  评薪: 0
+
+ping xin er lun:
+  平心而论: 65
+
+ping xin jing qi:
+  平心静气: 61
+
+ping xin neng lun:
+  平心而论: 65
+
+ping xing:
+  平行: 297
+  秤星: 0
+
+ping xing guan:
+  平型关: 59
+
+ping xing wan:
+  平型关: 59
+
+ping xing xian:
+  平行线: 37
+
+ping xing zhan wei:
+  平行站位: 0
+
+ping xing zuo ye:
+  平行作业: 0
+
+ping xu ya feng:
+  冯虚御风: 0
+
+ping xu yu feng:
+  冯虚御风: 0
+
+ping xuan:
+  评选: 189
+  聘选: 2
+
+ping xuan guo dong:
+  评选活动: 6
+
+ping xuan huo dong:
+  评选活动: 6
+
+ping xuan xian jin:
+  评选先进: 1
+
+ping xue feng:
+  冯雪峰: 16
+
+ping xun:
+  平潭: 8
+
+ping xun xian:
+  平潭县: 0
+
+ping xun xuan:
+  平潭县: 0
+
+ping yan:
+  平淡: 716
+
+ping yan mo ji:
+  平淡无奇: 75
+
+ping yan mo qi:
+  平淡无奇: 75
+
+ping yan wu ji:
+  平淡无奇: 75
+
+ping yan wu qi:
+  平淡无奇: 75
+
+ping yang:
+  平阳: 24
+
+ping yang xian:
+  平阳县: 0
+
+ping yang xuan:
+  平阳县: 0
+
+ping yao:
+  平遥: 17
+
+ping yao xian:
+  平遥县: 4
+
+ping yao xuan:
+  平遥县: 4
+
+ping ye:
+  平野: 138
+
+ping yi:
+  平台: 1027
+  平一: 189
+  评议: 71
+  平易: 56
+  平移: 23
+  平抑: 13
+  平邑: 2
+
+ping yi ji ren:
+  平易近人: 34
+
+ping yi jin ren:
+  平易近人: 34
+
+ping yi xian:
+  平邑县: 0
+
+ping yi xuan:
+  平邑县: 0
+
+ping yin:
+  平阴: 25
+  平潭: 8
+
+ping yin xian:
+  平阴县: 6
+  平潭县: 0
+
+ping yin xuan:
+  平阴县: 6
+  平潭县: 0
+
+ping yong:
+  平庸: 330
+  聘用: 44
+
+ping yong zhi:
+  聘用制: 1
+
+ping yong zhi bei:
+  平庸之辈: 6
+
+ping you:
+  评优: 10
+
+ping yu:
+  评语: 120
+  平鱼: 33
+  平谷: 7
+  平舆: 0
+
+ping yu xian:
+  平舆县: 0
+
+ping yu xiang:
+  冯玉祥: 130
+
+ping yu xuan:
+  平舆县: 0
+
+ping yuan:
+  平原: 2362
+  平身: 36
+  平远: 4
+  平圆: 2
+
+ping yuan xian:
+  平原县: 0
+  平远县: 0
+
+ping yuan xuan:
+  平原县: 0
+  平远县: 0
+
+ping yuan zheng:
+  冯远征: 0
+
+ping yue:
+  评说: 101
+  评阅: 5
+  聘约: 2
+  平月: 1
+
+ping yun:
+  平均: 1182
+  平允: 2
+
+ping yun cu:
+  平均数: 18
+
+ping yun de quan:
+  平均地权: 0
+
+ping yun di quan:
+  平均地权: 0
+
+ping yun fen pei:
+  平均分配: 12
+
+ping yun gong lv:
+  平均功率: 0
+
+ping yun gong lve:
+  平均功率: 0
+
+ping yun gong shuai:
+  平均功率: 0
+
+ping yun gong zi:
+  平均工资: 11
+
+ping yun jia ge:
+  平均价格: 0
+
+ping yun jiang:
+  平均奖: 0
+
+ping yun jie ge:
+  平均价格: 0
+
+ping yun li run:
+  平均利润: 1
+
+ping yun nian ling:
+  平均年龄: 33
+
+ping yun qi wen:
+  平均气温: 8
+
+ping yun qi yun:
+  平均气温: 8
+
+ping yun shou ming:
+  平均寿命: 14
+
+ping yun shou ru:
+  平均收入: 10
+
+ping yun shu:
+  平均数: 18
+
+ping yun shui ping:
+  平均水平: 17
+
+ping yun shuo:
+  平均数: 18
+
+ping yun su du:
+  平均速度: 20
+
+ping yun su duo:
+  平均速度: 20
+
+ping yun wei:
+  平均为: 11
+
+ping yun zhi:
+  平均值: 118
+
+ping yun zhi biao:
+  平均指标: 0
+
+ping yun zhu yi:
+  平均主义: 15
+
+ping ze:
+  平仄: 13
+
+ping zhan:
+  平展: 44
+
+ping zhang:
+  屏障: 116
+  凭仗: 2
+
+ping zhao:
+  凭着: 439
+  凭照: 2
+
+ping zhe:
+  凭着: 439
+
+ping zheng:
+  平整: 105
+  平正: 48
+  凭证: 46
+
+ping zheng tu de:
+  平整土地: 1
+
+ping zheng tu di:
+  平整土地: 1
+
+ping zhi:
+  平直: 62
+  冯氏: 2
+  坪值: 0
+
+ping zhi jiao:
+  凭直觉: 61
+
+ping zhi jue:
+  凭直觉: 61
+
+ping zhou:
+  评注: 36
+  平调: 17
+
+ping zhu:
+  评注: 36
+  屏除: 5
+
+ping zhuan:
+  评传: 10
+
+ping zhuang:
+  瓶装: 34
+  平装: 5
+
+ping zhuang ben:
+  平装本: 0
+
+ping zhun ji jin:
+  平准基金: 0
+
+ping zhuo:
+  凭着: 439
+
+ping zi:
+  瓶子: 792
+
+ping zong:
+  萍踪: 6
+
+ping zong lang ji:
+  萍踪浪迹: 1
+
+ping zu:
+  平足: 3
+
+ping zu fan:
+  冯淬帆: 0
+
+ping zuo:
+  平坐: 70
+
+po:
+  破: 127000000
+  颇: 46500000
+  迫: 37600000
+  婆: 31400000
+  坡: 29500000
+  朴: 17800000
+
+po an:
+  破案: 218
+  拍案: 109
+
+po an chen ji:
+  拍案称奇: 0
+
+po an chen qi:
+  拍案称奇: 0
+
+po an cheng ji:
+  拍案称奇: 0
+
+po an cheng qi:
+  拍案称奇: 0
+
+po an er qi:
+  拍案而起: 51
+
+po an jiao jue:
+  拍案叫绝: 12
+
+po an lv:
+  破案率: 2
+
+po an lve:
+  破案率: 2
+
+po an neng qi:
+  拍案而起: 51
+
+po an shuai:
+  破案率: 2
+
+po ba zhang:
+  拍巴掌: 22
+
+po bai:
+  破败: 133
+
+po ban:
+  拍板: 46
+
+po ban cheng jiao:
+  拍板成交: 1
+
+po bang:
+  番邦: 14
+
+po ben:
+  繁体: 142
+
+po ben bao:
+  繁体包: 0
+
+po ben zi:
+  繁体字: 56
+
+po bi:
+  破费: 65
+  颇费: 38
+
+po bi cai ce:
+  颇费猜测: 0
+
+po bi fei qu:
+  破壁飞去: 0
+
+po bi zhou she:
+  颇费周折: 3
+
+po bi zhou zhe:
+  颇费周折: 3
+
+po bie qian li:
+  跛鳖千里: 0
+
+po bin:
+  拍频: 0
+
+po bing chuan:
+  破冰船: 5
+
+po bo:
+  拍拍: 758
+  拍发: 10
+  繁博: 0
+
+po bu:
+  颇不: 98
+  破布: 62
+
+po bu de yi:
+  迫不得已: 73
+
+po bu dei yi:
+  迫不得已: 73
+
+po bu ji dai:
+  迫不及待: 280
+  迫不急待: 43
+
+po cai:
+  破财: 17
+  番菜: 0
+
+po ce:
+  叵测: 88
+
+po chan:
+  破产: 464
+
+po chan dao bi:
+  破产倒闭: 0
+
+po chan zhe:
+  破产者: 2
+
+po chan zhu:
+  破产者: 2
+
+po chang:
+  繁昌: 4
+
+po chang xian:
+  繁昌县: 0
+
+po chang xuan:
+  繁昌县: 0
+
+po che:
+  泊车: 10
+
+po cheng:
+  繁盛: 28
+
+po cheng dian ying:
+  拍成电影: 16
+
+po chong:
+  繁重: 108
+
+po chu:
+  破除: 67
+
+po chu mei shen:
+  破除迷信: 11
+
+po chu mei xin:
+  破除迷信: 11
+
+po chu mi shen:
+  破除迷信: 11
+
+po chu mi xin:
+  破除迷信: 11
+
+po chuan:
+  泊船: 13
+
+po cui:
+  泼洒: 24
+
+po da:
+  拍打: 283
+  颇大: 32
+
+po dai:
+  颇大: 32
+
+po dan liu:
+  番石榴: 5
+
+po dao:
+  霸道: 222
+  坡道: 50
+
+po de:
+  坡地: 28
+  颇得: 26
+  跛的: 9
+
+po dei:
+  颇得: 26
+
+po di:
+  坡地: 28
+  跛的: 9
+
+po dian ying:
+  拍电影: 60
+
+po dong:
+  破洞: 52
+
+po du:
+  坡度: 35
+
+po duo:
+  繁多: 84
+  颇多: 55
+  坡度: 35
+
+po duo wu za:
+  繁多芜杂: 0
+
+po fa:
+  拍发: 10
+
+po fei:
+  破费: 65
+  颇费: 38
+
+po fei cai ce:
+  颇费猜测: 0
+
+po fei zhou she:
+  颇费周折: 3
+
+po fei zhou zhe:
+  颇费周折: 3
+
+po fen cu:
+  繁分数: 0
+
+po fen shu:
+  繁分数: 0
+
+po fen shuo:
+  繁分数: 0
+
+po feng:
+  颇丰: 20
+  繁峰: 0
+
+po feng xian:
+  繁峰县: 0
+
+po feng xuan:
+  繁峰县: 0
+
+po fou:
+  颇不: 98
+
+po fou de yi:
+  迫不得已: 73
+
+po fou dei yi:
+  迫不得已: 73
+
+po fou ji dai:
+  迫不及待: 280
+  迫不急待: 43
+
+po fu:
+  繁复: 119
+  泼妇: 53
+
+po fu chen zhou:
+  破釜沉舟: 29
+
+po fu ma jie:
+  泼妇骂街: 7
+
+po gan:
+  颇感: 75
+
+po gan xing cou:
+  颇感兴趣: 16
+
+po gan xing cu:
+  颇感兴趣: 16
+
+po gan xing qu:
+  颇感兴趣: 16
+
+po gan xing zou:
+  颇感兴趣: 16
+
+po gao:
+  颇高: 44
+
+po ge:
+  破格: 54
+
+po ge di ba:
+  破格提拔: 10
+
+po ge di bei:
+  破格提拔: 10
+
+po ge jin sheng:
+  破格晋升: 1
+
+po ge lu qu:
+  破格录取: 3
+
+po ge lu yong:
+  破格录用: 1
+
+po ge lv qu:
+  破格录取: 3
+
+po ge lv yong:
+  破格录用: 1
+
+po ge shi ba:
+  破格提拔: 10
+
+po ge shi bei:
+  破格提拔: 10
+
+po ge ti ba:
+  破格提拔: 10
+
+po ge ti bei:
+  破格提拔: 10
+
+po gong:
+  番红: 3
+
+po gong hua:
+  番红花: 3
+
+po gu:
+  婆家: 187
+
+po gu xian ling:
+  破家县令: 0
+
+po gu xuan ling:
+  破家县令: 0
+
+po gua:
+  番瓜: 4
+
+po gua zhi nian:
+  破瓜之年: 0
+
+po guan po shuai:
+  破罐破摔: 5
+
+po guan zhan jiang:
+  破关斩将: 0
+
+po guan zhan qiang:
+  破关斩将: 0
+
+po gui:
+  颇会: 1
+
+po hai:
+  迫害: 336
+
+po hai zhi si:
+  迫害致死: 5
+
+po hai zhui si:
+  迫害致死: 5
+
+po hang:
+  跛行: 4
+
+po hao:
+  番号: 45
+  颇好: 12
+  拍号: 0
+
+po he:
+  迫害: 336
+
+po he zhi si:
+  迫害致死: 5
+
+po he zhui si:
+  迫害致死: 5
+
+po heng:
+  跛行: 4
+
+po hong:
+  番红: 3
+
+po hong hua:
+  番红花: 3
+
+po hou:
+  朴厚: 3
+
+po hu:
+  拍戏: 24
+  魄户: 0
+
+po hua:
+  繁华: 475
+  繁花: 63
+  繁化: 1
+
+po hua dou shi:
+  繁华都市: 6
+
+po hua du shi:
+  繁华都市: 6
+
+po hua sheng de:
+  繁华胜地: 0
+
+po hua sheng di:
+  繁华胜地: 0
+
+po hua shi jin:
+  繁花似锦: 16
+
+po hua si jin:
+  繁花似锦: 16
+
+po hua sun qi:
+  繁华损枝: 0
+
+po hua sun zhi:
+  繁华损枝: 0
+
+po huai:
+  破坏: 2259
+
+po huai fen zi:
+  破坏分子: 8
+
+po huai guo dong:
+  破坏活动: 35
+
+po huai huo dong:
+  破坏活动: 35
+
+po huai li:
+  破坏力: 34
+
+po huai shen:
+  破坏神: 1
+
+po huai xing:
+  破坏性: 67
+
+po huai zhe:
+  破坏者: 33
+
+po huai zhu:
+  破坏者: 33
+
+po huang gua:
+  拍黄瓜: 0
+
+po hui:
+  拍戏: 24
+  颇会: 1
+
+po huo:
+  破获: 62
+
+po huo an jian:
+  破获案件: 0
+
+po ji:
+  迫近: 89
+  拍击: 43
+  破击: 14
+
+po ji bao:
+  迫击炮: 62
+
+po ji lu:
+  破纪录: 5
+
+po ji lv:
+  破纪录: 5
+
+po ji pao:
+  迫击炮: 62
+
+po jia:
+  婆家: 187
+  番茄: 71
+  颇佳: 24
+
+po jia gan:
+  番茄苷: 0
+
+po jia xian ling:
+  破家县令: 0
+
+po jia xuan ling:
+  破家县令: 0
+
+po jian:
+  繁简: 9
+
+po jian ben:
+  繁简体: 0
+
+po jian gong rong:
+  繁简共容: 0
+
+po jian ti:
+  繁简体: 0
+
+po jiang:
+  迫降: 144
+
+po jiao:
+  跛脚: 24
+  番椒: 0
+
+po jie:
+  婆家: 187
+  破解: 168
+  破戒: 10
+
+po jie ban:
+  破解版: 0
+
+po jie xian ling:
+  破家县令: 0
+
+po jie xuan ling:
+  破家县令: 0
+
+po jin:
+  迫近: 89
+  破禁: 10
+
+po jing chong yuan:
+  破镜重圆: 16
+
+po jing nan yuan:
+  破镜难圆: 1
+
+po jing nuo yuan:
+  破镜难圆: 1
+
+po jing tong yuan:
+  破镜重圆: 16
+
+po jing zhong yuan:
+  破镜重圆: 16
+
+po jiu:
+  破旧: 388
+
+po jiu bu kan:
+  破旧不堪: 25
+
+po jiu de:
+  破旧地: 1
+
+po jiu di:
+  破旧地: 1
+
+po jiu fou kan:
+  破旧不堪: 25
+
+po jiu li xin:
+  破旧立新: 1
+
+po jiu wei xin:
+  破旧立新: 1
+
+po ju:
+  颇具: 135
+  跛足: 11
+  泊车: 10
+  颇据: 0
+
+po ju fen rao:
+  繁剧纷扰: 0
+
+po ju fen rou:
+  繁剧纷扰: 0
+
+po ju wei yuan:
+  破矩为圆: 0
+
+po jue:
+  跛脚: 24
+
+po kai:
+  破开: 21
+
+po ke:
+  颇可: 12
+
+po kou:
+  破口: 240
+
+po kou da ma:
+  破口大骂: 131
+
+po kou dai ma:
+  破口大骂: 131
+
+po kou tai ma:
+  破口大骂: 131
+
+po kuai:
+  颇会: 1
+
+po la:
+  泼辣: 84
+  破落: 74
+
+po la hu:
+  破落户: 16
+
+po lan:
+  破烂: 422
+  笸篮: 0
+
+po lan bu kan:
+  破烂不堪: 31
+
+po lan fou kan:
+  破烂不堪: 31
+
+po lan huo:
+  破烂货: 7
+
+po lang shen:
+  破浪神: 0
+
+po lao:
+  破落: 74
+
+po lao hu:
+  破落户: 16
+
+po le ge dong:
+  破了个洞: 7
+
+po le ge kou:
+  破了个口: 1
+
+po le ge tong:
+  破了个洞: 7
+
+po leng shui:
+  泼冷水: 16
+
+po li:
+  破例: 106
+  魄力: 93
+  繁丽: 2
+
+po li duo yi:
+  繁礼多仪: 0
+
+po liao ge dong:
+  破了个洞: 7
+
+po liao ge kou:
+  破了个口: 1
+
+po liao ge tong:
+  破了个洞: 7
+
+po lie:
+  破裂: 301
+
+po lie sheng:
+  破裂声: 10
+
+po ling:
+  迫令: 3
+
+po lou:
+  破陋: 3
+
+po lu:
+  拍录: 1
+
+po luo:
+  破落: 74
+  笸箩: 12
+
+po luo hu:
+  破落户: 16
+
+po luo men:
+  婆罗门: 14
+
+po luo men can:
+  婆罗门参: 0
+
+po luo men cen:
+  婆罗门参: 0
+
+po luo men den:
+  婆罗门参: 0
+
+po luo men san:
+  婆罗门参: 0
+
+po luo men shen:
+  婆罗门参: 0
+
+po lv:
+  拍录: 1
+
+po ma:
+  拍马: 167
+  婆妈: 89
+
+po ma feng cheng:
+  拍马奉承: 2
+
+po ma feng zheng:
+  拍马奉承: 2
+
+po ma liu xu:
+  拍马溜须: 1
+
+po ma pi:
+  拍马屁: 44
+
+po ma zhe:
+  拍马者: 0
+
+po ma zhu:
+  拍马者: 0
+
+po mai:
+  拍卖: 209
+
+po mai biao de:
+  拍卖标的: 1
+
+po mai biao di:
+  拍卖标的: 1
+
+po mai cheng jiao:
+  拍卖成交: 0
+
+po mai fa:
+  拍卖法: 0
+
+po mai gong gao:
+  拍卖公告: 0
+
+po mai gui:
+  拍卖会: 5
+
+po mai hang:
+  拍卖行: 34
+
+po mai hang fei:
+  拍卖行非: 0
+
+po mai heng:
+  拍卖行: 34
+
+po mai heng fei:
+  拍卖行非: 0
+
+po mai hui:
+  拍卖会: 5
+
+po mai kuai:
+  拍卖会: 5
+
+po mai mo xiao:
+  拍卖无效: 0
+
+po mai ni:
+  拍卖拟: 0
+
+po mai ren:
+  拍卖人: 8
+
+po mai shi:
+  拍卖时: 2
+
+po mai wu xiao:
+  拍卖无效: 0
+
+po mai xing:
+  拍卖行: 34
+
+po mai xing fei:
+  拍卖行非: 0
+
+po mang:
+  繁忙: 185
+
+po mang shi jie:
+  繁忙时节: 0
+
+po mao:
+  繁茂: 53
+
+po mei er:
+  破谜儿: 0
+
+po men:
+  破门: 85
+  拍门: 29
+
+po men er chu:
+  破门而出: 3
+
+po men er ru:
+  破门而入: 32
+
+po men neng chu:
+  破门而出: 3
+
+po men neng ru:
+  破门而入: 32
+
+po mi:
+  繁密: 17
+  破密: 1
+
+po mi er:
+  破谜儿: 0
+
+po mian:
+  破面: 4
+
+po miao:
+  破庙: 68
+
+po mie:
+  破灭: 216
+
+po mo:
+  泼墨: 22
+
+po mu:
+  婆母: 11
+
+po mu gua:
+  番木瓜: 1
+
+po na cheng du:
+  朴讷诚笃: 0
+
+po nai:
+  颇能: 31
+
+po nan:
+  繁难: 7
+
+po ne cheng du:
+  朴讷诚笃: 0
+
+po neng:
+  颇能: 31
+
+po niang:
+  婆娘: 186
+
+po nie:
+  拍摄: 346
+
+po nie gu du:
+  拍摄角度: 3
+
+po nie gu duo:
+  拍摄角度: 3
+
+po nie jiao du:
+  拍摄角度: 3
+
+po nie jiao duo:
+  拍摄角度: 3
+
+po nie jue du:
+  拍摄角度: 3
+
+po nie jue duo:
+  拍摄角度: 3
+
+po nie lu du:
+  拍摄角度: 3
+
+po nie lu duo:
+  拍摄角度: 3
+
+po ning chuan:
+  破冰船: 5
+
+po nuo:
+  繁难: 7
+
+po ou:
+  番禺: 20
+
+po ou xian:
+  番禺县: 1
+
+po ou xuan:
+  番禺县: 1
+
+po pai:
+  拍拍: 758
+
+po pan:
+  拍片: 46
+
+po pei:
+  破坏: 2259
+
+po pei fen zi:
+  破坏分子: 8
+
+po pei guo dong:
+  破坏活动: 35
+
+po pei huo dong:
+  破坏活动: 35
+
+po pei li:
+  破坏力: 34
+
+po pei shen:
+  破坏神: 1
+
+po pei xing:
+  破坏性: 67
+
+po pei zhe:
+  破坏者: 33
+
+po pei zhu:
+  破坏者: 33
+
+po pi:
+  破坏: 2259
+  泼皮: 183
+
+po pi fen zi:
+  破坏分子: 8
+
+po pi guo dong:
+  破坏活动: 35
+
+po pi huo dong:
+  破坏活动: 35
+
+po pi li:
+  破坏力: 34
+
+po pi shen:
+  破坏神: 1
+
+po pi xing:
+  破坏性: 67
+
+po pi zhe:
+  破坏者: 33
+
+po pi zhu:
+  破坏者: 33
+
+po pian:
+  拍片: 46
+
+po pin:
+  拍频: 0
+
+po po:
+  婆婆: 928
+  拍拍: 758
+
+po po lan lan:
+  破破烂烂: 58
+
+po po ma ma:
+  婆婆妈妈: 72
+
+po po zui:
+  婆婆嘴: 7
+
+po qi:
+  迫切: 321
+  霸气: 56
+
+po qi nuo yao:
+  迫切需要: 67
+
+po qi ru yao:
+  迫切需要: 67
+
+po qi ruan yao:
+  迫切需要: 67
+
+po qi xi wang:
+  迫切希望: 14
+
+po qi xing:
+  迫切性: 11
+
+po qi xu yao:
+  迫切需要: 67
+
+po qi yao qiu:
+  迫切要求: 17
+
+po qi yuan wang:
+  迫切愿望: 2
+
+po qie:
+  迫切: 321
+  番茄: 71
+
+po qie gan:
+  番茄苷: 0
+
+po qie nuo yao:
+  迫切需要: 67
+
+po qie ru yao:
+  迫切需要: 67
+
+po qie ruan yao:
+  迫切需要: 67
+
+po qie xi wang:
+  迫切希望: 14
+
+po qie xing:
+  迫切性: 11
+
+po qie xu yao:
+  迫切需要: 67
+
+po qie yao qiu:
+  迫切要求: 17
+
+po qie yuan wang:
+  迫切愿望: 2
+
+po qiu:
+  拍球: 6
+
+po quan:
+  霸权: 402
+
+po quan zhu yi:
+  霸权主义: 192
+
+po ren:
+  番人: 18
+
+po rong:
+  繁荣: 749
+  繁冗: 9
+
+po rong chang cheng:
+  繁荣昌盛: 28
+
+po rong chang sheng:
+  繁荣昌盛: 28
+
+po rong fu jiang:
+  繁荣富强: 25
+
+po rong fu qiang:
+  繁荣富强: 25
+
+po rong jing ji:
+  繁荣经济: 2
+
+po rong jing xiang:
+  繁荣景象: 6
+
+po rong shi chang:
+  繁荣市场: 0
+
+po rong xing wang:
+  繁荣兴旺: 8
+
+po rong ying xiang:
+  繁荣景象: 6
+
+po ru:
+  繁缛: 5
+
+po sa:
+  泼洒: 24
+
+po san:
+  朴散: 0
+
+po sen:
+  泼洒: 24
+
+po shang feng:
+  破伤风: 7
+
+po shao:
+  颇少: 3
+
+po she:
+  拍摄: 346
+
+po she gu du:
+  拍摄角度: 3
+
+po she gu duo:
+  拍摄角度: 3
+
+po she hao:
+  破折号: 22
+
+po she jiao du:
+  拍摄角度: 3
+
+po she jiao duo:
+  拍摄角度: 3
+
+po she jue du:
+  拍摄角度: 3
+
+po she jue duo:
+  拍摄角度: 3
+
+po she lu du:
+  拍摄角度: 3
+
+po she lu duo:
+  拍摄角度: 3
+
+po shen:
+  颇深: 48
+
+po sheng:
+  繁盛: 28
+
+po shi:
+  迫使: 581
+  繁殖: 333
+  朴实: 207
+  繁峙: 97
+
+po shi ji cu:
+  繁殖系数: 0
+
+po shi ji shu:
+  繁殖系数: 0
+
+po shi ji shuo:
+  繁殖系数: 0
+
+po shi li:
+  繁殖力: 22
+
+po shi liu:
+  番石榴: 5
+
+po shi lv:
+  繁殖率: 0
+
+po shi lve:
+  繁殖率: 0
+
+po shi mo hua:
+  朴实无华: 23
+
+po shi shuai:
+  繁殖率: 0
+
+po shi wu hua:
+  朴实无华: 23
+
+po shi xi cu:
+  繁殖系数: 0
+
+po shi xi shu:
+  繁殖系数: 0
+
+po shi xi shuo:
+  繁殖系数: 0
+
+po shou:
+  拍手: 279
+  颇受: 46
+
+po shou chen kuai:
+  拍手称快: 31
+
+po shou cheng kuai:
+  拍手称快: 31
+
+po shou huan ying:
+  颇受欢迎: 1
+
+po shou jiao hao:
+  拍手叫好: 25
+
+po shu:
+  破除: 67
+  朴树: 26
+  番薯: 14
+
+po shu mei shen:
+  破除迷信: 11
+
+po shu mei xin:
+  破除迷信: 11
+
+po shu mi shen:
+  破除迷信: 11
+
+po shu mi xin:
+  破除迷信: 11
+
+po shui:
+  泼水: 68
+
+po shui jie:
+  泼水节: 21
+
+po shui nan shou:
+  泼水难收: 1
+
+po shui nuo shou:
+  泼水难收: 1
+
+po si li gong:
+  破私立公: 0
+
+po si wei gong:
+  破私立公: 0
+
+po su:
+  朴素: 416
+
+po su da fang:
+  朴素大方: 6
+
+po su da feng:
+  朴素大方: 6
+
+po su da pang:
+  朴素大方: 6
+
+po su da wang:
+  朴素大方: 6
+
+po su dai fang:
+  朴素大方: 6
+
+po su dai feng:
+  朴素大方: 6
+
+po su dai pang:
+  朴素大方: 6
+
+po su dai wang:
+  朴素大方: 6
+
+po su de:
+  朴素的: 167
+
+po su di:
+  朴素的: 167
+
+po su mo hua:
+  朴素无华: 3
+
+po su tai fang:
+  朴素大方: 6
+
+po su tai feng:
+  朴素大方: 6
+
+po su tai pang:
+  朴素大方: 6
+
+po su tai wang:
+  朴素大方: 6
+
+po su wu hua:
+  朴素无华: 3
+
+po sui:
+  破碎: 690
+
+po sun:
+  破损: 60
+
+po suo:
+  繁琐: 108
+  婆娑: 98
+  繁锁: 1
+
+po suo qi wu:
+  婆娑起舞: 2
+
+po suo zhe xue:
+  繁琐哲学: 3
+
+po tai:
+  颇大: 32
+  颇能: 31
+
+po tang:
+  陂塘: 1
+
+po ti:
+  繁体: 142
+
+po ti bao:
+  繁体包: 0
+
+po ti wei xiao:
+  破涕为笑: 51
+
+po ti zi:
+  繁体字: 56
+
+po tian:
+  坡田: 0
+
+po tian da huo:
+  泼天大祸: 7
+
+po tian dai huo:
+  泼天大祸: 7
+
+po tian huang:
+  破天荒: 70
+
+po tian kang:
+  破天荒: 70
+
+po tian tai huo:
+  泼天大祸: 7
+
+po tong:
+  繁重: 108
+  破洞: 52
+
+po tou:
+  泊头: 4
+
+po tou shi:
+  泊头市: 0
+
+po tu:
+  破土: 39
+
+po tu dong gong:
+  破土动工: 11
+
+po tu er chu:
+  破土而出: 6
+
+po tu neng chu:
+  破土而出: 6
+
+po tu xing gong:
+  破土兴工: 0
+
+po tuan:
+  拍砖: 28
+
+po tui:
+  跛腿: 7
+
+po tuo:
+  拍拖: 34
+  拍砖: 28
+
+po wa:
+  破鞋: 163
+
+po wa han yao:
+  破瓦寒窑: 0
+
+po wan zhan jiang:
+  破关斩将: 0
+
+po wan zhan qiang:
+  破关斩将: 0
+
+po wang:
+  霸王: 184
+  破网: 18
+
+po wang feng yue:
+  霸王风月: 0
+
+po wang long:
+  霸王龙: 0
+
+po wang mang:
+  霸王龙: 0
+
+po wang wan:
+  霸王丸: 3
+
+po wei:
+  颇为: 596
+  泊位: 4
+
+po wei bi:
+  泊位费: 0
+
+po wei chong yao:
+  颇为重要: 3
+
+po wei de yi:
+  颇为得意: 13
+
+po wei dei yi:
+  颇为得意: 13
+
+po wei fei:
+  泊位费: 0
+
+po wei tong yao:
+  颇为重要: 3
+
+po wei zhong yao:
+  颇为重要: 3
+
+po wen ru jie:
+  繁文缛节: 19
+
+po wen ru li:
+  繁文缛礼: 1
+
+po wu:
+  婆母: 11
+  繁芜: 3
+
+po xi:
+  婆媳: 48
+  拍戏: 24
+  泼洒: 24
+
+po xi guan ji:
+  婆媳关系: 2
+
+po xi guan xi:
+  婆媳关系: 2
+
+po xi wan ji:
+  婆媳关系: 2
+
+po xi wan xi:
+  婆媳关系: 2
+
+po xian:
+  泼洒: 24
+  颇显: 5
+
+po xian ji guan:
+  繁弦急管: 1
+
+po xiang:
+  迫降: 144
+  破相: 24
+
+po xiang min:
+  朴相民: 0
+
+po xiao:
+  破晓: 58
+
+po xie:
+  破解: 168
+  破鞋: 163
+
+po xie ban:
+  破解版: 0
+
+po xie she:
+  番泻叶: 0
+
+po xie xie:
+  番泻叶: 0
+
+po xie ye:
+  番泻叶: 0
+
+po xing:
+  繁星: 374
+  跛行: 4
+
+po xing chong fu:
+  繁刑重赋: 0
+
+po xing tong fu:
+  繁刑重赋: 0
+
+po xing zhong fu:
+  繁刑重赋: 0
+
+po xiong:
+  颇能: 31
+
+po xiong fu:
+  拍胸脯: 28
+
+po xiong pu:
+  拍胸脯: 28
+
+po xu:
+  迫于: 109
+
+po xue:
+  朴学: 26
+
+po xun:
+  泼洒: 24
+
+po ya:
+  朴雅: 0
+
+po yan:
+  繁衍: 240
+
+po yan sheng xi:
+  繁衍生息: 17
+
+po yan wei xiao:
+  破颜微笑: 1
+
+po yang:
+  鄱阳: 10
+
+po yang hu:
+  鄱阳湖: 10
+
+po ye:
+  霸业: 20
+
+po yi:
+  破译: 120
+  溥仪: 42
+  婆姨: 32
+
+po yi lan shan:
+  破衣烂衫: 25
+
+po yo:
+  繁育: 3
+
+po yong yu:
+  朴永宇: 0
+
+po you:
+  颇有: 874
+
+po you jia zhi:
+  颇有价值: 1
+
+po you jie zhi:
+  颇有价值: 1
+
+po you jiu huo:
+  泼油救火: 0
+
+po you tong gan:
+  颇有同感: 11
+
+po you wei ci:
+  颇有微辞: 1
+
+po yu:
+  霸王: 184
+  迫于: 109
+  番禺: 20
+  繁育: 3
+
+po yu feng yue:
+  霸王风月: 0
+
+po yu long:
+  霸王龙: 0
+
+po yu mang:
+  霸王龙: 0
+
+po yu wan:
+  霸王丸: 3
+
+po yu xian:
+  番禺县: 1
+
+po yu xuan:
+  番禺县: 1
+
+po yue:
+  破约: 1
+
+po za:
+  繁杂: 74
+
+po zai:
+  迫在: 105
+
+po zai mei jie:
+  迫在眉睫: 61
+
+po zai mei she:
+  迫在眉睫: 61
+
+po zhan:
+  破绽: 168
+  霸占: 115
+
+po zhan bai chu:
+  破绽百出: 5
+
+po zhan bo chu:
+  破绽百出: 5
+
+po zhan mo chu:
+  破绽百出: 5
+
+po zhang:
+  拍掌: 21
+
+po zhao:
+  拍照: 239
+
+po zhe hao:
+  破折号: 22
+
+po zhen:
+  破阵: 5
+
+po zheng:
+  霸正: 1
+
+po zhi:
+  繁殖: 333
+  繁峙: 97
+  朴质: 14
+  朴直: 4
+
+po zhi bo:
+  拍纸簿: 2
+
+po zhi bu:
+  拍纸簿: 2
+
+po zhi ji cu:
+  繁殖系数: 0
+
+po zhi ji shu:
+  繁殖系数: 0
+
+po zhi ji shuo:
+  繁殖系数: 0
+
+po zhi li:
+  繁殖力: 22
+
+po zhi lv:
+  繁殖率: 0
+
+po zhi lve:
+  繁殖率: 0
+
+po zhi shuai:
+  繁殖率: 0
+
+po zhi xi cu:
+  繁殖系数: 0
+
+po zhi xi shu:
+  繁殖系数: 0
+
+po zhi xi shuo:
+  繁殖系数: 0
+
+po zhi xing:
+  朴智星: 8
+
+po zhi yin:
+  朴志胤: 0
+
+po zhong:
+  繁重: 108
+
+po zhou:
+  霸州: 2
+
+po zhu:
+  破除: 67
+  霸主: 66
+
+po zhu mei shen:
+  破除迷信: 11
+
+po zhu mei xin:
+  破除迷信: 11
+
+po zhu mi shen:
+  破除迷信: 11
+
+po zhu mi xin:
+  破除迷信: 11
+
+po zhu zhi shi:
+  破竹之势: 0
+
+po zhuan:
+  拍砖: 28
+
+po zhuo da deng:
+  拍桌打凳: 1
+
+po zi:
+  拍子: 105
+  跛子: 87
+
+po zu:
+  跛足: 11
+
+pou an:
+  附案: 0
+
+pou bai:
+  剖白: 20
+
+pou ban:
+  部颁: 7
+
+pou ban biao zhun:
+  部颁标准: 1
+
+pou bi:
+  附笔: 3
+
+pou biao:
+  部标: 9
+  附表: 9
+
+pou bin:
+  部份: 1656
+
+pou bo:
+  部发: 702
+  剖白: 20
+
+pou chang:
+  部长: 3315
+
+pou chang gui yi:
+  部长会议: 85
+
+pou chang hui yi:
+  部长会议: 85
+
+pou chang ji:
+  部长级: 153
+
+pou chang kuai yi:
+  部长会议: 85
+
+pou chang zhi wu:
+  部长职务: 11
+
+pou chang zhu li:
+  部长助理: 18
+
+pou cou:
+  部族: 118
+
+pou dai:
+  附带: 149
+
+pou dang:
+  附档: 5
+
+pou dian:
+  附点: 1
+
+pou du:
+  剖肚: 2
+
+pou dui:
+  部队: 5389
+
+pou dui jian she:
+  部队建设: 15
+
+pou dui zhu fang:
+  部队驻防: 0
+
+pou duo yi gua:
+  裒多益寡: 0
+
+pou er:
+  附耳: 33
+
+pou er xi tan:
+  附耳细谈: 0
+
+pou fa:
+  部发: 702
+
+pou fen:
+  部分: 10125
+  部份: 1656
+  部颁: 7
+  附分: 0
+
+pou fen biao zhun:
+  部颁标准: 1
+
+pou fen de:
+  部分地: 172
+
+pou fen de ou:
+  部分地区: 104
+
+pou fen de qu:
+  部分地区: 104
+
+pou fen di:
+  部分地: 172
+
+pou fen di ou:
+  部分地区: 104
+
+pou fen di qu:
+  部分地区: 104
+
+pou fen ge zi:
+  部分合子: 0
+
+pou fen he zi:
+  部分合子: 0
+
+pou feng pan long:
+  附凤攀龙: 0
+
+pou feng pan mang:
+  附凤攀龙: 0
+
+pou fu:
+  剖腹: 47
+
+pou fu cang zhu:
+  剖腹藏珠: 0
+
+pou fu chan:
+  剖腹产: 6
+
+pou fu zang zhu:
+  剖腹藏珠: 0
+
+pou gan li xie:
+  剖肝泣血: 0
+
+pou gan li xue:
+  剖肝泣血: 0
+
+pou gan qi xie:
+  剖肝泣血: 0
+
+pou gan qi xue:
+  剖肝泣血: 0
+
+pou gan se xie:
+  剖肝泣血: 0
+
+pou gan se xue:
+  剖肝泣血: 0
+
+pou gao:
+  附睾: 3
+
+pou gen:
+  培根: 122
+
+pou gong chan:
+  剖宫产: 0
+
+pou gui:
+  附会: 105
+
+pou gui chuan zao:
+  附会穿凿: 0
+
+pou gui chuan zuo:
+  附会穿凿: 0
+
+pou hao:
+  附睾: 3
+
+pou he:
+  附和: 286
+
+pou hou:
+  附后: 8
+
+pou hui:
+  附会: 105
+
+pou hui chuan zao:
+  附会穿凿: 0
+
+pou hui chuan zuo:
+  附会穿凿: 0
+
+pou huo:
+  附和: 286
+
+pou ji:
+  附近: 3262
+  部级: 85
+  附记: 40
+  掊击: 4
+  附骥: 3
+
+pou ji de ou:
+  附近地区: 25
+
+pou ji de qu:
+  附近地区: 25
+
+pou ji di ou:
+  附近地区: 25
+
+pou ji di qu:
+  附近地区: 25
+
+pou ji guan:
+  部机关: 11
+
+pou ji pan hong:
+  附骥攀鸿: 0
+
+pou ji wan:
+  部机关: 11
+
+pou ji zhang ming:
+  附骥彰名: 0
+
+pou jia:
+  附加: 352
+
+pou jia bi:
+  附加费: 3
+
+pou jia bi a:
+  附加费啊: 0
+
+pou jia fei:
+  附加费: 3
+
+pou jia fei a:
+  附加费啊: 0
+
+pou jia shui:
+  附加税: 2
+
+pou jia tiao jian:
+  附加条件: 20
+
+pou jia tuan:
+  附加税: 2
+
+pou jia tui:
+  附加税: 2
+
+pou jia tuo:
+  附加税: 2
+
+pou jia wu:
+  附加物: 2
+
+pou jian:
+  部件: 221
+  附件: 103
+
+pou jian lan:
+  附件栏: 0
+
+pou jian lian:
+  附件栏: 0
+
+pou jian ta chi:
+  部件他移: 0
+
+pou jian ta yi:
+  部件他移: 0
+
+pou jian zi chi:
+  部件自移: 0
+
+pou jian zi yi:
+  部件自移: 0
+
+pou jiang:
+  部奖: 4
+
+pou jie:
+  剖解: 2
+
+pou jin:
+  附近: 3262
+
+pou jin de ou:
+  附近地区: 25
+
+pou jin de qu:
+  附近地区: 25
+
+pou jin di ou:
+  附近地区: 25
+
+pou jin di qu:
+  附近地区: 25
+
+pou juan:
+  附身: 21
+
+pou kai:
+  剖开: 46
+
+pou kong:
+  附控: 0
+
+pou kuai:
+  附会: 105
+
+pou kuai chuan zao:
+  附会穿凿: 0
+
+pou kuai chuan zuo:
+  附会穿凿: 0
+
+pou la:
+  部落: 338
+
+pou lao:
+  部落: 338
+
+pou lei:
+  部类: 6
+
+pou li:
+  附丽: 13
+  部类: 6
+
+pou ling:
+  涪陵: 5
+
+pou lu:
+  附录: 320
+
+pou luo:
+  部落: 338
+
+pou lv:
+  附录: 320
+
+pou men:
+  部门: 2838
+
+pou men gui zhang:
+  部门规章: 4
+
+pou men jing li:
+  部门经理: 30
+
+pou men suo you:
+  部门所有: 0
+
+pou mian:
+  剖面: 35
+
+pou mian tu:
+  剖面图: 2
+
+pou ming:
+  剖明: 0
+
+pou ni:
+  附逆: 13
+
+pou qiang:
+  附控: 0
+
+pou reng:
+  附耳: 33
+
+pou reng xi tan:
+  附耳细谈: 0
+
+pou shang:
+  附上: 106
+
+pou shang wang xia:
+  附上罔下: 0
+
+pou she:
+  附设: 21
+
+pou shen:
+  附身: 21
+
+pou sheng zhi wu:
+  附生植物: 0
+
+pou shi:
+  剖视: 1
+
+pou shi tu:
+  剖视图: 0
+
+pou shou:
+  部首: 40
+
+pou shu:
+  部署: 1220
+  附属: 227
+  部属: 80
+
+pou shu gong zuo:
+  部属工作: 0
+
+pou shu guo:
+  附属国: 7
+
+pou shu wu:
+  附属物: 13
+
+pou shu xiao xue:
+  附属小学: 1
+
+pou shu yuan jiao:
+  部属院校: 1
+
+pou shu yuan xiao:
+  部属院校: 1
+
+pou shu zhong xue:
+  附属中学: 6
+
+pou song:
+  附送: 11
+
+pou sui:
+  部队: 5389
+
+pou sui jian she:
+  部队建设: 15
+
+pou sui zhu fang:
+  部队驻防: 0
+
+pou tou:
+  部头: 29
+
+pou tu:
+  附图: 146
+  培土: 4
+
+pou tuo:
+  附托: 1
+
+pou wei:
+  部位: 438
+  部委: 121
+
+pou wen:
+  附文: 8
+
+pou xi:
+  剖析: 179
+
+pou xi ru wei:
+  剖析入微: 0
+
+pou xia:
+  部下: 347
+
+pou xiang:
+  附项: 0
+
+pou xiao:
+  附小: 8
+
+pou xie:
+  剖解: 2
+
+pou xin xi gan:
+  剖心析肝: 0
+
+pou xiu:
+  培修: 0
+
+pou xun:
+  培训: 407
+
+pou xun ban:
+  培训班: 63
+
+pou xun cheng ren:
+  培训成人: 0
+
+pou xun ji de:
+  培训基地: 4
+
+pou xun ji di:
+  培训基地: 4
+
+pou xun jiao cai:
+  培训教材: 1
+
+pou xun ke:
+  培训课: 8
+
+pou xun nei rong:
+  培训内容: 1
+
+pou xun zhong xin:
+  培训中心: 8
+
+pou yan:
+  附言: 38
+
+pou yang:
+  培养: 1077
+
+pou yang bi:
+  培养费: 8
+
+pou yang dui xiang:
+  培养对象: 5
+
+pou yang fei:
+  培养费: 8
+
+pou yang gan qing:
+  培养感情: 7
+
+pou yang hou dai:
+  培养后代: 0
+
+pou yang ji:
+  培养基: 3
+
+pou yang jiao yo:
+  培养教育: 2
+
+pou yang jiao yu:
+  培养教育: 2
+
+pou yang mu biao:
+  培养目标: 3
+
+pou yang nai li:
+  培养能力: 0
+
+pou yang neng li:
+  培养能力: 0
+
+pou yang ren cai:
+  培养人才: 13
+
+pou yang tai li:
+  培养能力: 0
+
+pou yang xiong li:
+  培养能力: 0
+
+pou ye:
+  附页: 0
+
+pou yi:
+  附议: 9
+
+pou yin:
+  附言: 38
+
+pou yo:
+  培育: 207
+
+pou yong:
+  附庸: 176
+
+pou yong feng ya:
+  附庸风雅: 117
+
+pou yong guo:
+  附庸国: 2
+
+pou you:
+  附有: 118
+  部优: 13
+  培优: 0
+
+pou yu:
+  培育: 207
+
+pou yuan:
+  附身: 21
+
+pou yuan gu ben:
+  培元固本: 0
+
+pou zai:
+  附在: 155
+  附载: 0
+
+pou ze:
+  附则: 12
+
+pou zhang:
+  部长: 3315
+
+pou zhang gui yi:
+  部长会议: 85
+
+pou zhang hui yi:
+  部长会议: 85
+
+pou zhang ji:
+  部长级: 153
+
+pou zhang kuai yi:
+  部长会议: 85
+
+pou zhang zhi wu:
+  部长职务: 11
+
+pou zhang zhu li:
+  部长助理: 18
+
+pou zhao:
+  附着: 116
+
+pou zhao li:
+  附着力: 1
+
+pou zhao wu:
+  附着物: 1
+
+pou zhe:
+  附着: 116
+
+pou zhe li:
+  附着力: 1
+
+pou zhe wu:
+  附着物: 1
+
+pou zhi:
+  培植: 62
+  附置: 0
+
+pou zhi qin shen:
+  培植亲信: 1
+
+pou zhi qin xin:
+  培植亲信: 1
+
+pou zhi qing shen:
+  培植亲信: 1
+
+pou zhi qing xin:
+  培植亲信: 1
+
+pou zhi xin shen:
+  培植亲信: 1
+
+pou zhi xin xin:
+  培植亲信: 1
+
+pou zhong:
+  附中: 104
+
+pou zhou:
+  附注: 48
+
+pou zhu:
+  附属: 227
+  部属: 80
+  附注: 48
+
+pou zhu gong zuo:
+  部属工作: 0
+
+pou zhu guo:
+  附属国: 7
+
+pou zhu wu:
+  附属物: 13
+
+pou zhu xiao xue:
+  附属小学: 1
+
+pou zhu yuan jiao:
+  部属院校: 1
+
+pou zhu yuan xiao:
+  部属院校: 1
+
+pou zhu zhong xue:
+  附属中学: 6
+
+pou zhui:
+  部队: 5389
+
+pou zhui jian she:
+  部队建设: 15
+
+pou zhui xuan you:
+  附赘悬疣: 0
+
+pou zhui zhu fang:
+  部队驻防: 0
+
+pou zhuo:
+  附着: 116
+
+pou zhuo li:
+  附着力: 1
+
+pou zhuo wu:
+  附着物: 1
+
+pou zi:
+  附子: 9
+
+pou zou:
+  部族: 118
+
+pou zu:
+  部族: 118
+
+pu:
+  普: 177000000
+  僕: 97800000
+  铺: 97400000
+  浦: 50700000
+  扑: 34000000
+  谱: 21200000
+  舖: 20600000
+  蒲: 13600000
+  曝: 13200000
+  埔: 12200000
+
+pu an:
+  普安: 7
+  脯氨: 0
+
+pu an suan:
+  脯氨酸: 0
+
+pu an xian:
+  普安县: 0
+
+pu an xuan:
+  普安县: 0
+
+pu bai:
+  蒲柏: 7
+
+pu bao:
+  蒲包: 13
+
+pu bao zhou zhou:
+  剥剥啄啄: 0
+
+pu bao zhou zhuo:
+  剥剥啄啄: 0
+
+pu bao zhuo zhou:
+  剥剥啄啄: 0
+
+pu bao zhuo zhuo:
+  剥剥啄啄: 0
+
+pu bei:
+  铺排: 36
+
+pu bi:
+  扑鼻: 129
+  暴毙: 1
+
+pu bi er lai:
+  扑鼻而来: 29
+
+pu bi neng lai:
+  扑鼻而来: 29
+
+pu bian:
+  普遍: 1545
+
+pu bian cai jun:
+  普遍裁军: 0
+
+pu bian cun zai:
+  普遍存在: 43
+
+pu bian di gao:
+  普遍提高: 3
+
+pu bian gui lv:
+  普遍规律: 5
+
+pu bian ren wei:
+  普遍认为: 105
+
+pu bian shen ru:
+  普遍深入: 0
+
+pu bian shi gao:
+  普遍提高: 3
+
+pu bian ti gao:
+  普遍提高: 3
+
+pu bian tui an:
+  普遍推广: 2
+
+pu bian tui guang:
+  普遍推广: 2
+
+pu bian tui hang:
+  普遍推行: 2
+
+pu bian tui heng:
+  普遍推行: 2
+
+pu bian tui xing:
+  普遍推行: 2
+
+pu bian tui yan:
+  普遍推广: 2
+
+pu bian xian xiang:
+  普遍现象: 15
+
+pu bian xing:
+  普遍性: 93
+
+pu bian yi yi:
+  普遍意义: 22
+
+pu bian zhen li:
+  普遍真理: 14
+
+pu bian zhi fa:
+  蒲鞭之罚: 0
+
+pu bian zhi zheng:
+  蒲鞭之政: 0
+
+pu biao:
+  谱表: 11
+
+pu bing:
+  暴病: 16
+  扶病: 4
+
+pu bo:
+  暴发: 160
+  蒲柏: 7
+
+pu bo hu:
+  暴发户: 73
+
+pu bo zhou zhou:
+  剥剥啄啄: 0
+
+pu bo zhou zhuo:
+  剥剥啄啄: 0
+
+pu bo zhuo zhou:
+  剥剥啄啄: 0
+
+pu bo zhuo zhuo:
+  剥剥啄啄: 0
+
+pu bu:
+  瀑布: 344
+
+pu can:
+  仆参: 0
+
+pu cao:
+  蒲草: 5
+
+pu ce:
+  普测: 0
+
+pu cen:
+  仆参: 0
+
+pu cha:
+  普查: 35
+
+pu cha ren yuan:
+  普查人员: 1
+
+pu cha ren yun:
+  普查人员: 1
+
+pu chao yang:
+  普超英: 0
+
+pu chao ying:
+  普超英: 0
+
+pu che:
+  铺彻: 1
+
+pu chen:
+  铺陈: 31
+  铺衬: 1
+
+pu cheng:
+  浦城: 0
+  蒲城: 0
+
+pu cheng le qu:
+  谱成乐曲: 0
+
+pu cheng liao qu:
+  谱成乐曲: 0
+
+pu cheng luo qu:
+  谱成乐曲: 0
+
+pu cheng xian:
+  浦城县: 0
+  蒲城县: 0
+
+pu cheng xuan:
+  浦城县: 0
+  蒲城县: 0
+
+pu cheng yao qu:
+  谱成乐曲: 0
+
+pu cheng yue qu:
+  谱成乐曲: 0
+
+pu chi:
+  扶持: 168
+  扑哧: 106
+  剥离: 65
+
+pu chong:
+  剥茧: 12
+
+pu chu:
+  普处: 0
+
+pu chuang:
+  铺床: 40
+
+pu cong:
+  仆从: 45
+
+pu cu:
+  暴卒: 7
+
+pu cun xin:
+  濮存昕: 0
+
+pu da:
+  扑打: 57
+
+pu dai:
+  仆隶: 0
+
+pu dao:
+  扑到: 189
+  甫到: 2
+
+pu den:
+  仆参: 0
+
+pu di:
+  菩提: 412
+  仆隶: 0
+
+pu di shu:
+  菩提树: 75
+
+pu dian:
+  铺垫: 73
+
+pu dian jun:
+  蒲殿俊: 0
+
+pu diao:
+  暴跳: 95
+  剥掉: 35
+
+pu diao ru lei:
+  暴跳如雷: 69
+
+pu die:
+  暴跌: 25
+  扑跌: 2
+
+pu ding:
+  甫定: 14
+  普定: 0
+
+pu ding cha:
+  璞鼎查: 5
+
+pu ding xian:
+  普定县: 0
+
+pu ding xuan:
+  普定县: 0
+
+pu ding zha:
+  璞鼎查: 5
+
+pu dong:
+  暴动: 348
+  浦东: 162
+
+pu du:
+  普渡: 31
+
+pu du zhong sheng:
+  普渡众生: 20
+
+pu duo:
+  剥夺: 417
+  普陀: 33
+
+pu duo gong quan:
+  剥夺公权: 0
+
+pu duo quan li:
+  剥夺权利: 1
+
+pu duo xian:
+  普陀县: 0
+
+pu duo xuan:
+  普陀县: 0
+
+pu er:
+  普尔: 189
+  普洱: 15
+
+pu er cha:
+  普洱茶: 10
+
+pu er min:
+  扑尔敏: 0
+
+pu fa:
+  暴发: 160
+  普法: 21
+
+pu fa hu:
+  暴发户: 73
+
+pu fa jiao yo:
+  普法教育: 4
+
+pu fa jiao yu:
+  普法教育: 4
+
+pu fa ta ding:
+  普伐他汀: 0
+
+pu fa ta ting:
+  普伐他汀: 0
+
+pu fei:
+  暴沸: 0
+
+pu fen:
+  扑粉: 12
+
+pu feng:
+  暴风: 362
+  扶风: 7
+
+pu feng sao de:
+  扑风扫地: 0
+
+pu feng sao di:
+  扑风扫地: 0
+
+pu feng xian:
+  扶风县: 0
+
+pu feng xuan:
+  扶风县: 0
+
+pu feng xue:
+  暴风雪: 63
+
+pu feng yu:
+  暴风雨: 228
+
+pu feng zhou yu:
+  暴风骤雨: 23
+
+pu feng zou yu:
+  暴风骤雨: 23
+
+pu fu:
+  匍匐: 88
+  仆妇: 71
+  暴富: 18
+  匍伏: 15
+  暴沸: 0
+
+pu fu chui sui:
+  剥肤椎髓: 0
+
+pu fu feng chen:
+  仆仆风尘: 1
+
+pu fu jin:
+  葡伏堇: 0
+
+pu fu jing:
+  匍匐茎: 0
+
+pu fu zhi tong:
+  剥肤之痛: 0
+
+pu fu zhui sui:
+  剥肤椎髓: 0
+
+pu gai:
+  铺盖: 210
+
+pu gai juan:
+  铺盖卷: 53
+
+pu gai juan er:
+  铺盖卷儿: 8
+
+pu gai quan:
+  铺盖卷: 53
+
+pu gai quan er:
+  铺盖卷儿: 8
+
+pu gan:
+  脯干: 1
+
+pu ge:
+  铺盖: 210
+  普格: 0
+
+pu ge juan:
+  铺盖卷: 53
+
+pu ge juan er:
+  铺盖卷儿: 8
+
+pu ge quan:
+  铺盖卷: 53
+
+pu ge quan er:
+  铺盖卷儿: 8
+
+pu ge xian:
+  普格县: 0
+
+pu ge xuan:
+  普格县: 0
+
+pu gong yang:
+  蒲公英: 180
+
+pu gong ying:
+  蒲公英: 180
+
+pu gou:
+  扶沟: 0
+
+pu gou xian:
+  扶沟县: 0
+
+pu gou xuan:
+  扶沟县: 0
+
+pu guan gong ren:
+  铺管工人: 0
+
+pu guang:
+  曝光: 230
+  剥光: 25
+  暴光: 9
+
+pu guang biao:
+  曝光表: 1
+
+pu gui:
+  铺轨: 1
+
+pu han:
+  脯干: 1
+
+pu hang:
+  暴行: 266
+
+pu hao:
+  谱号: 2
+
+pu he:
+  铺盖: 210
+
+pu he juan:
+  铺盖卷: 53
+
+pu he juan er:
+  铺盖卷儿: 8
+
+pu he quan:
+  铺盖卷: 53
+
+pu he quan er:
+  铺盖卷儿: 8
+
+pu heng:
+  暴行: 266
+
+pu hong:
+  暴洪: 0
+
+pu hou:
+  朴厚: 3
+
+pu hu:
+  铺户: 20
+
+pu hu feng he:
+  暴虎冯河: 0
+
+pu hu ping he:
+  暴虎冯河: 0
+
+pu hua sheng:
+  剥花生: 3
+
+pu huang:
+  蒲黄: 1
+
+pu hui zhi:
+  普惠制: 0
+
+pu huo:
+  扑火: 45
+
+pu ji:
+  普及: 438
+  谱系: 25
+  扑击: 1
+
+pu ji ben:
+  普及本: 1
+
+pu ji hua:
+  普及化: 3
+
+pu ji jiao yo:
+  普及教育: 22
+
+pu ji jiao yu:
+  普及教育: 22
+
+pu ji lv:
+  普及率: 8
+
+pu ji lve:
+  普及率: 8
+
+pu ji qun sheng:
+  普济群生: 0
+
+pu ji shuai:
+  普及率: 8
+
+pu ji xing:
+  普及型: 0
+
+pu ji zhong sheng:
+  普济众生: 0
+
+pu jian:
+  剥茧: 12
+  普建: 0
+
+pu jiang:
+  浦江: 58
+  普降: 2
+  蒲江: 1
+
+pu jiang rui xue:
+  普降瑞雪: 0
+
+pu jiang xi yu:
+  普降喜雨: 0
+
+pu jiang xian:
+  浦江县: 0
+  蒲江县: 0
+
+pu jiang xuan:
+  浦江县: 0
+  蒲江县: 0
+
+pu jin lie xiu:
+  铺锦列绣: 0
+
+pu jing:
+  普京: 385
+  蒲静: 0
+
+pu jiu:
+  扑救: 22
+
+pu ju tang:
+  葡聚糖: 0
+
+pu jun:
+  暴君: 87
+
+pu kai:
+  铺开: 91
+  剥开: 39
+
+pu kao:
+  普考: 1
+
+pu ke:
+  扑克: 183
+  剥壳: 5
+  浦克: 0
+
+pu ke pai:
+  扑克牌: 63
+
+pu kong:
+  扑空: 43
+
+pu kou:
+  浦口: 6
+
+pu kui:
+  蒲葵: 0
+
+pu la:
+  普拉: 139
+  剥落: 110
+
+pu la ya:
+  普腊亚: 0
+
+pu lai:
+  扑来: 119
+
+pu lan:
+  普兰: 34
+
+pu lan dian:
+  普兰店: 3
+
+pu lan xian:
+  普兰县: 0
+
+pu lan xuan:
+  普兰县: 0
+
+pu lang ke:
+  普朗克: 193
+
+pu lao:
+  剥落: 110
+
+pu lao xi yao:
+  扶老携幼: 20
+
+pu lao xi you:
+  扶老携幼: 20
+
+pu lao xie yao:
+  扶老携幼: 20
+
+pu lao xie you:
+  扶老携幼: 20
+
+pu lei:
+  堡垒: 198
+
+pu leng:
+  扑棱: 11
+
+pu li:
+  暴力: 985
+  剥离: 65
+  暴戾: 42
+  暴利: 34
+  圃里: 15
+  扶犁: 5
+  仆隶: 0
+
+pu li ci sui:
+  暴戾恣睢: 0
+
+pu li fan zui:
+  暴力犯罪: 18
+
+pu li ge ming:
+  暴力革命: 6
+
+pu li hang dong:
+  暴力行动: 30
+
+pu li hang wei:
+  暴力行为: 14
+
+pu li heng dong:
+  暴力行动: 30
+
+pu li heng wei:
+  暴力行为: 14
+
+pu li ji ming:
+  暴力革命: 6
+
+pu li shi jian:
+  暴力事件: 30
+
+pu li shou duan:
+  暴力手段: 13
+
+pu li xing dong:
+  暴力行动: 30
+
+pu li xing wei:
+  暴力行为: 14
+
+pu li zi sui:
+  暴戾恣睢: 0
+
+pu lian:
+  暴敛: 14
+  苻苓: 0
+
+pu lie:
+  暴烈: 73
+  暴戾: 42
+
+pu lie ci sui:
+  暴戾恣睢: 0
+
+pu lie zi sui:
+  暴戾恣睢: 0
+
+pu ling:
+  扑棱: 11
+  苻苓: 0
+
+pu liu:
+  蒲柳: 4
+
+pu liu zhi zi:
+  蒲柳之姿: 0
+
+pu lou:
+  暴露: 859
+  曝露: 7
+
+pu lou mo wei:
+  暴露无遗: 34
+
+pu lou mo yi:
+  暴露无遗: 34
+
+pu lou mu biao:
+  暴露目标: 10
+
+pu lou wu wei:
+  暴露无遗: 34
+
+pu lou wu yi:
+  暴露无遗: 34
+
+pu lu:
+  暴露: 859
+  铺路: 52
+  曝露: 7
+  扑噜: 1
+  氆氌: 0
+
+pu lu dan:
+  铺路石: 7
+
+pu lu dong:
+  蒲鲁东: 4
+
+pu lu gong:
+  铺路工: 0
+
+pu lu ka yin:
+  普鲁卡因: 0
+
+pu lu mo wei:
+  暴露无遗: 34
+
+pu lu mo yi:
+  暴露无遗: 34
+
+pu lu mu biao:
+  暴露目标: 10
+
+pu lu qia yin:
+  普鲁卡因: 0
+
+pu lu shi:
+  普鲁士: 37
+  铺路石: 7
+
+pu lu shi ren:
+  普鲁士人: 0
+
+pu lu wu wei:
+  暴露无遗: 34
+
+pu lu wu yi:
+  暴露无遗: 34
+
+pu luan:
+  暴乱: 94
+  扶鸾: 1
+
+pu luo:
+  普罗: 134
+  剥落: 110
+  铺路: 52
+  氆氇: 1
+  氆氌: 0
+
+pu luo dan:
+  铺路石: 7
+
+pu luo di nuo:
+  普罗提诺: 3
+
+pu luo gong:
+  铺路工: 0
+
+pu luo shi:
+  铺路石: 7
+
+pu luo shi nuo:
+  普罗提诺: 3
+
+pu luo ti nuo:
+  普罗提诺: 3
+
+pu lv:
+  堡垒: 198
+
+pu ma zi:
+  暴马子: 0
+
+pu man:
+  铺满: 117
+  扑满: 7
+
+pu men:
+  铺满: 117
+  扑满: 7
+
+pu mi:
+  普米: 1
+
+pu mi cou:
+  普米族: 1
+
+pu mi zou:
+  普米族: 1
+
+pu mi zu:
+  普米族: 1
+
+pu mian:
+  扑面: 140
+  铺面: 47
+
+pu mian er lai:
+  扑面而来: 92
+
+pu mian fang:
+  铺面房: 1
+
+pu mian neng lai:
+  扑面而来: 92
+
+pu mian pang:
+  铺面房: 1
+
+pu miao:
+  扶苗: 0
+
+pu mie:
+  扑灭: 86
+
+pu min:
+  暴民: 37
+
+pu mou ding ji:
+  铺谋定计: 2
+
+pu mu ming:
+  蒲慕明: 1
+
+pu na cheng du:
+  朴讷诚笃: 0
+
+pu ne cheng du:
+  朴讷诚笃: 0
+
+pu ning:
+  普宁: 30
+
+pu ning xian:
+  普宁县: 0
+
+pu ning xuan:
+  普宁县: 0
+
+pu nu:
+  暴怒: 83
+
+pu nve:
+  暴虐: 53
+
+pu nve mo dao:
+  暴虐无道: 0
+
+pu nve wu dao:
+  暴虐无道: 0
+
+pu pai:
+  铺排: 36
+
+pu pan:
+  蒲片: 0
+
+pu pi:
+  剥皮: 60
+
+pu pi chou jin:
+  剥皮抽筋: 1
+
+pu pi chou qian:
+  剥皮抽筋: 1
+
+pu pian:
+  蒲片: 0
+
+pu pin:
+  扶贫: 84
+
+pu pin bang kun:
+  扶贫帮困: 0
+
+pu ping:
+  铺平: 54
+
+pu ping dao lu:
+  铺平道路: 17
+
+pu ping dao luo:
+  铺平道路: 17
+
+pu pu feng chen:
+  仆仆风尘: 1
+
+pu pu tong tong:
+  普普通通: 124
+
+pu pu zhou zhou:
+  剥剥啄啄: 0
+
+pu pu zhou zhuo:
+  剥剥啄啄: 0
+
+pu pu zhuo zhou:
+  剥剥啄啄: 0
+
+pu pu zhuo zhuo:
+  剥剥啄啄: 0
+
+pu qi:
+  扶起: 256
+  铺砌: 7
+  蒲圻: 0
+
+pu qi ni:
+  普契尼: 4
+
+pu qi shi:
+  蒲圻市: 0
+
+pu qiang mo bi:
+  扶墙摸壁: 1
+
+pu qiao:
+  剥壳: 5
+
+pu qie:
+  铺砌: 7
+
+pu qie ni:
+  普契尼: 4
+
+pu qu:
+  剥去: 55
+  谱曲: 21
+
+pu re:
+  暴热: 3
+
+pu re xi tong:
+  扑热息痛: 0
+
+pu ren:
+  仆人: 420
+
+pu ru:
+  扑入: 20
+
+pu ruo yi jiang:
+  扶弱抑强: 1
+
+pu ruo yi qiang:
+  扶弱抑强: 1
+
+pu sa:
+  菩萨: 675
+
+pu sa bao you:
+  菩萨保佑: 14
+
+pu sa di mei:
+  菩萨低眉: 1
+
+pu sa xin chang:
+  菩萨心肠: 18
+
+pu sai long men:
+  暴腮龙门: 0
+
+pu sai mang men:
+  暴腮龙门: 0
+
+pu san:
+  仆参: 0
+  朴散: 0
+
+pu sang:
+  扶桑: 72
+
+pu sao:
+  暴燥: 5
+
+pu sao ru lei:
+  暴燥如雷: 0
+
+pu shai:
+  曝晒: 30
+  暴晒: 12
+
+pu shan:
+  蒲扇: 45
+  扑闪: 23
+
+pu shan chao hai:
+  扶山超海: 0
+
+pu shan cheng e:
+  扶善惩恶: 0
+
+pu shan cheng wu:
+  扶善惩恶: 0
+
+pu shan e guo:
+  扶善遏过: 0
+
+pu shan tiao hai:
+  扶山超海: 0
+
+pu she:
+  铺设: 80
+
+pu shen:
+  仆参: 0
+
+pu shen tu:
+  普什图: 33
+
+pu shen tu yu:
+  普什图语: 1
+
+pu shi:
+  菩提: 412
+  朴实: 207
+  剥蚀: 12
+  暴尸: 10
+
+pu shi er:
+  蒲式耳: 7
+
+pu shi mo hua:
+  朴实无华: 23
+
+pu shi reng:
+  蒲式耳: 7
+
+pu shi shu:
+  菩提树: 75
+
+pu shi tu:
+  普什图: 33
+
+pu shi tu yu:
+  普什图语: 1
+
+pu shi wu hua:
+  朴实无华: 23
+
+pu shou:
+  扶手: 175
+
+pu shu:
+  朴树: 26
+  扶疏: 15
+
+pu shuo mei chi:
+  扑朔迷离: 89
+
+pu shuo mei li:
+  扑朔迷离: 89
+
+pu shuo mi chi:
+  扑朔迷离: 89
+
+pu shuo mi li:
+  扑朔迷离: 89
+
+pu si:
+  暴死: 18
+
+pu su:
+  朴素: 416
+
+pu su da fang:
+  朴素大方: 6
+
+pu su da feng:
+  朴素大方: 6
+
+pu su da pang:
+  朴素大方: 6
+
+pu su da wang:
+  朴素大方: 6
+
+pu su dai fang:
+  朴素大方: 6
+
+pu su dai feng:
+  朴素大方: 6
+
+pu su dai pang:
+  朴素大方: 6
+
+pu su dai wang:
+  朴素大方: 6
+
+pu su de:
+  朴素的: 167
+
+pu su di:
+  朴素的: 167
+
+pu su mo hua:
+  朴素无华: 3
+
+pu su su:
+  扑簌簌: 39
+
+pu su tai fang:
+  朴素大方: 6
+
+pu su tai feng:
+  朴素大方: 6
+
+pu su tai pang:
+  朴素大方: 6
+
+pu su tai wang:
+  朴素大方: 6
+
+pu su wu hua:
+  朴素无华: 3
+
+pu suan:
+  普选: 11
+
+pu tan:
+  铺摊: 3
+
+pu tang:
+  葡糖: 0
+
+pu tang an:
+  葡糖胺: 0
+
+pu tang e:
+  葡糖胺: 0
+
+pu tao:
+  葡萄: 1252
+  暴跳: 95
+
+pu tao gan:
+  葡萄干: 36
+
+pu tao han:
+  葡萄干: 36
+
+pu tao jia:
+  葡萄架: 36
+
+pu tao jiu:
+  葡萄酒: 327
+
+pu tao jiu gong:
+  葡萄酒红: 0
+
+pu tao jiu hong:
+  葡萄酒红: 0
+
+pu tao qiu jun:
+  葡萄球菌: 1
+
+pu tao ru lei:
+  暴跳如雷: 69
+
+pu tao tang:
+  葡萄糖: 24
+
+pu tao teng:
+  葡萄藤: 14
+
+pu tao ya:
+  葡萄牙: 320
+
+pu tao ya yu:
+  葡萄牙语: 14
+
+pu tao yuan:
+  葡萄园: 15
+
+pu te:
+  普特: 18
+
+pu teng:
+  扑腾: 76
+
+pu ti:
+  菩提: 412
+  扶梯: 62
+
+pu ti shu:
+  菩提树: 75
+
+pu tian:
+  莆田: 39
+
+pu tian gai de:
+  铺天盖地: 115
+
+pu tian gai di:
+  铺天盖地: 115
+
+pu tian ge de:
+  铺天盖地: 115
+
+pu tian ge di:
+  铺天盖地: 115
+
+pu tian he de:
+  铺天盖地: 115
+
+pu tian he di:
+  铺天盖地: 115
+
+pu tian shi:
+  莆田市: 0
+
+pu tian tian wu:
+  暴殄天物: 15
+
+pu tian tong qing:
+  普天同庆: 5
+
+pu tian zhi xia:
+  普天之下: 29
+
+pu tiao:
+  暴跳: 95
+
+pu tiao ru lei:
+  暴跳如雷: 69
+
+pu tiao yang:
+  普超英: 0
+
+pu tiao ying:
+  普超英: 0
+
+pu tong:
+  普通: 3274
+  扑通: 256
+
+pu tong bai xing:
+  普通百姓: 21
+
+pu tong bo xing:
+  普通百姓: 21
+
+pu tong dang yuan:
+  普通党员: 7
+
+pu tong dang yun:
+  普通党员: 7
+
+pu tong fa:
+  普通法: 2
+
+pu tong fen cu:
+  普通分数: 0
+
+pu tong fen shu:
+  普通分数: 0
+
+pu tong fen shuo:
+  普通分数: 0
+
+pu tong gan bu:
+  普通干部: 4
+
+pu tong gan pou:
+  普通干部: 4
+
+pu tong gong ren:
+  普通工人: 14
+
+pu tong gu:
+  普通股: 2
+
+pu tong gu ting:
+  普通家庭: 12
+
+pu tong han bu:
+  普通干部: 4
+
+pu tong han pou:
+  普通干部: 4
+
+pu tong hua:
+  普通话: 207
+
+pu tong jia ting:
+  普通家庭: 12
+
+pu tong jiao yo:
+  普通教育: 5
+
+pu tong jiao yu:
+  普通教育: 5
+
+pu tong jie ting:
+  普通家庭: 12
+
+pu tong mo xing:
+  普通百姓: 21
+
+pu tong nong min:
+  普通农民: 9
+
+pu tong qun zhong:
+  普通群众: 7
+
+pu tong ren:
+  普通人: 330
+
+pu tong ren gu:
+  普通人家: 4
+
+pu tong ren jia:
+  普通人家: 4
+
+pu tong ren jie:
+  普通人家: 4
+
+pu tong shang pin:
+  普通商品: 1
+
+pu tong sheng guo:
+  普通生活: 6
+
+pu tong sheng huo:
+  普通生活: 6
+
+pu tong wai ke:
+  普通外科: 0
+
+pu tong xiao mai:
+  普通小麦: 0
+
+pu tong xing:
+  普通型: 4
+
+pu tong you piao:
+  普通邮票: 0
+
+pu tong zhao gui:
+  普通照会: 2
+
+pu tong zhao hui:
+  普通照会: 2
+
+pu tong zhao kuai:
+  普通照会: 2
+
+pu tong zhi gong:
+  普通职工: 3
+
+pu tong zhong xue:
+  普通中学: 6
+
+pu tong zhu zhai:
+  普通住宅: 2
+
+pu tou:
+  铺头: 9
+
+pu tu:
+  暴徒: 88
+  暴跌: 25
+  扑跌: 2
+  扶突: 0
+
+pu tuan:
+  蒲团: 59
+
+pu tuo:
+  普陀: 33
+  剥脱: 3
+
+pu tuo xian:
+  普陀县: 0
+
+pu tuo xuan:
+  普陀县: 0
+
+pu wei:
+  铺位: 80
+
+pu wei chi qing:
+  扶危持倾: 0
+
+pu wei ji ji:
+  扶危济急: 1
+
+pu wei ji kun:
+  扶危济困: 2
+
+pu wei ji pin:
+  扶危济贫: 2
+
+pu xi:
+  谱系: 25
+  暴徙: 0
+
+pu xi jin:
+  普希金: 43
+
+pu xi ya:
+  普腊亚: 0
+
+pu xi zi:
+  铺席子: 1
+
+pu xia:
+  剥下: 62
+
+pu xian:
+  蒲县: 0
+
+pu xiang:
+  普降: 2
+
+pu xiang min:
+  朴相民: 0
+
+pu xiang rui xue:
+  普降瑞雪: 0
+
+pu xiang xi yu:
+  普降喜雨: 0
+
+pu xiao:
+  剥削: 167
+
+pu xiao jie ji:
+  剥削阶级: 15
+
+pu xiao zhe:
+  剥削者: 3
+
+pu xiao zhi du:
+  剥削制度: 6
+
+pu xiao zhi duo:
+  剥削制度: 6
+
+pu xiao zhu:
+  剥削者: 3
+
+pu xie:
+  谱写: 53
+
+pu xie ni:
+  普契尼: 4
+
+pu xing:
+  暴行: 266
+
+pu xu:
+  铺叙: 1
+  扶余: 0
+
+pu xu xian:
+  扶余县: 0
+
+pu xu xuan:
+  扶余县: 0
+
+pu xuan:
+  普选: 11
+  蒲县: 0
+
+pu xue:
+  剥削: 167
+  朴学: 26
+
+pu xue jie ji:
+  剥削阶级: 15
+
+pu xue zhe:
+  剥削者: 3
+
+pu xue zhi du:
+  剥削制度: 6
+
+pu xue zhi duo:
+  剥削制度: 6
+
+pu xue zhu:
+  剥削者: 3
+
+pu ya:
+  朴雅: 0
+
+pu yang:
+  扶养: 16
+  濮阳: 5
+
+pu yang shi:
+  濮阳市: 0
+
+pu yang xian:
+  濮阳县: 0
+
+pu yang xuan:
+  濮阳县: 0
+
+pu yao:
+  扶摇: 21
+
+pu yao zhi shang:
+  扶摇直上: 15
+
+pu ye:
+  扶掖: 3
+
+pu yi:
+  溥仪: 42
+  仆役: 40
+  扶掖: 3
+  普益: 1
+  仆隶: 0
+
+pu yi fei ji:
+  扑翼飞机: 0
+
+pu yin:
+  蒲圻: 0
+
+pu yin bao shi:
+  暴饮暴食: 5
+
+pu yin bao si:
+  暴饮暴食: 5
+
+pu yin bao yi:
+  暴饮暴食: 5
+
+pu yin ben:
+  普印本: 0
+
+pu yin bo shi:
+  暴饮暴食: 5
+
+pu yin bo si:
+  暴饮暴食: 5
+
+pu yin bo yi:
+  暴饮暴食: 5
+
+pu yin pu shi:
+  暴饮暴食: 5
+
+pu yin pu si:
+  暴饮暴食: 5
+
+pu yin pu yi:
+  暴饮暴食: 5
+
+pu yin shi:
+  蒲圻市: 0
+
+pu yong yu:
+  朴永宇: 0
+
+pu you wen lie:
+  扶优限劣: 0
+
+pu you xian lie:
+  扶优限劣: 0
+
+pu yu:
+  暴雨: 306
+  扶余: 0
+
+pu yu cheng zai:
+  暴雨成灾: 3
+
+pu yu gun jin:
+  璞玉浑金: 2
+
+pu yu hun jin:
+  璞玉浑金: 2
+
+pu yu xian:
+  扶余县: 0
+
+pu yu xuan:
+  扶余县: 0
+
+pu yuan:
+  扶远: 0
+
+pu yuan xian:
+  扶远县: 0
+
+pu yuan xuan:
+  扶远县: 0
+
+pu zao:
+  暴躁: 135
+  暴燥: 5
+  蒲草: 5
+
+pu zao ru lei:
+  暴燥如雷: 0
+
+pu zha:
+  普查: 35
+
+pu zha ren yuan:
+  普查人员: 1
+
+pu zha ren yun:
+  普查人员: 1
+
+pu zhan:
+  铺展: 45
+
+pu zhang:
+  暴涨: 77
+  铺张: 64
+  扶杖: 3
+
+pu zhang lang bi:
+  铺张浪费: 22
+
+pu zhang lang fei:
+  铺张浪费: 22
+
+pu zhang yang li:
+  铺张扬厉: 0
+
+pu zhao:
+  普照: 61
+
+pu zhen:
+  铺陈: 31
+
+pu zhen cha:
+  璞鼎查: 5
+
+pu zhen zha:
+  璞鼎查: 5
+
+pu zheng:
+  扶正: 52
+  暴政: 46
+
+pu zheng qu she:
+  扶正祛邪: 1
+
+pu zheng qu xie:
+  扶正祛邪: 1
+
+pu zheng qu xu:
+  扶正祛邪: 1
+
+pu zheng qu ya:
+  扶正祛邪: 1
+
+pu zheng qu ye:
+  扶正祛邪: 1
+
+pu zheng qu yu:
+  扶正祛邪: 1
+
+pu zheng ya she:
+  扶正压邪: 1
+
+pu zheng ya xie:
+  扶正压邪: 1
+
+pu zheng ya xu:
+  扶正压邪: 1
+
+pu zheng ya ya:
+  扶正压邪: 1
+
+pu zheng ya ye:
+  扶正压邪: 1
+
+pu zheng ya yu:
+  扶正压邪: 1
+
+pu zhi:
+  扶植: 82
+  朴质: 14
+  朴直: 4
+
+pu zhi gang chang:
+  扶植纲常: 0
+
+pu zhi xing:
+  朴智星: 8
+
+pu zhi yin:
+  朴志胤: 0
+
+pu zhu:
+  普宁: 30
+  扶助: 19
+
+pu zhu xian:
+  普宁县: 0
+
+pu zhu xuan:
+  普宁县: 0
+
+pu zi:
+  铺子: 383
+  谱子: 52
+  堡子: 5
+
+pu zong:
+  仆从: 45
+
+pu zou:
+  暴走: 1
+
+pu zu:
+  暴卒: 7

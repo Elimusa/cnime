@@ -1,0 +1,4207 @@
+# cnime 中文词库 - 拼音首字母 e
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+
+e:
+  哦: 383000000
+  额: 90500000
+  額: 81000000
+  恶: 66200000
+  俄: 47200000
+  饿: 31800000
+  鄂: 30000000
+  惡: 19600000
+  胺: 19100000
+  悪: 17400000
+
+e ao:
+  恶棍: 124
+
+e ba:
+  哑巴: 266
+  阿爸: 79
+  恶霸: 58
+  阿伯: 28
+  哑吧: 14
+  阿坝: 7
+
+e ba de zhu:
+  恶霸地主: 7
+
+e ba di zhu:
+  恶霸地主: 7
+
+e ba er hu:
+  阿巴尔虎: 0
+
+e ba ga qi:
+  阿巴嘎旗: 0
+
+e ba kui:
+  哑巴亏: 8
+
+e ba la:
+  阿伯拉: 5
+
+e ba la er:
+  阿伯拉尔: 4
+
+e ba xian:
+  阿坝县: 0
+
+e ba xuan:
+  阿坝县: 0
+
+e ba yu:
+  哑巴亏: 8
+
+e bai:
+  阿伯: 28
+
+e bai la:
+  阿伯拉: 5
+
+e bai la er:
+  阿伯拉尔: 4
+
+e bang dai su:
+  蛤蚌毒素: 0
+
+e bang du su:
+  蛤蚌毒素: 0
+
+e bao:
+  恶报: 36
+  阿宝: 19
+  哑炮: 1
+
+e bei luo:
+  阿波罗: 95
+
+e beng dai su:
+  蛤蚌毒素: 0
+
+e beng du su:
+  蛤蚌毒素: 0
+
+e bi:
+  饿殍: 12
+  阿鼻: 8
+
+e bi bian ye:
+  饿殍遍野: 3
+
+e bi ke tang:
+  阿比可糖: 0
+
+e bi luo:
+  阿波罗: 95
+
+e bi rang:
+  阿比让: 0
+
+e bi zai dao:
+  饿殍载道: 0
+
+e bi zhen ji:
+  饿殍枕藉: 0
+
+e bi zhen jie:
+  饿殍枕藉: 0
+
+e bian:
+  恶变: 3
+  蛾蝙: 0
+
+e bin:
+  阿斌: 0
+
+e bo:
+  阿伯: 28
+
+e bo la:
+  阿伯拉: 5
+
+e bo la er:
+  阿伯拉尔: 4
+
+e bo luo:
+  阿波罗: 95
+
+e bu:
+  阿附: 1
+
+e bu lai di:
+  阿不来提: 4
+
+e bu lai shi:
+  阿不来提: 4
+
+e bu lai ti:
+  阿不来提: 4
+
+e bu shi cao:
+  鹅不食草: 0
+
+e bu shi zao:
+  鹅不食草: 0
+
+e bu si:
+  鄂布斯: 0
+
+e bu si cao:
+  鹅不食草: 0
+
+e bu si zao:
+  鹅不食草: 0
+
+e bu yi cao:
+  鹅不食草: 0
+
+e bu yi zao:
+  鹅不食草: 0
+
+e bu za bi:
+  阿布扎比: 14
+
+e bu za pi:
+  阿布扎比: 14
+
+e bu zha bi:
+  阿布扎比: 14
+
+e bu zha pi:
+  阿布扎比: 14
+
+e cha bai lai:
+  恶叉白赖: 0
+
+e cha bo lai:
+  恶叉白赖: 0
+
+e chai bai lai:
+  恶叉白赖: 0
+
+e chai bo lai:
+  恶叉白赖: 0
+
+e chan fang yin:
+  遏渐防荫: 0
+
+e chang:
+  阿昌: 18
+  哑场: 0
+
+e chang cou:
+  阿昌族: 1
+
+e chang zou:
+  阿昌族: 1
+
+e chang zu:
+  阿昌族: 1
+
+e cheng:
+  阿城: 40
+
+e cheng xian:
+  阿城县: 0
+
+e cheng xuan:
+  阿城县: 0
+
+e chong:
+  蛾虫: 1
+
+e chou:
+  恶臭: 79
+
+e chou wu:
+  恶臭物: 0
+
+e chuan:
+  讹传: 34
+  讹舛: 0
+
+e chuang:
+  恶疮: 4
+
+e ci te ke:
+  阿兹特克: 6
+
+e cou wei:
+  恶趣味: 1
+
+e cu:
+  额数: 4
+
+e cu wei:
+  恶趣味: 1
+
+e dai:
+  恶毒: 282
+  歹毒: 23
+
+e dai de:
+  恶毒地: 39
+
+e dai di:
+  恶毒地: 39
+
+e dai gong ji:
+  恶毒攻击: 5
+
+e dan:
+  鹅蛋: 32
+
+e de:
+  恶的: 1052
+
+e de ping:
+  阿的平: 0
+
+e de xiu si:
+  俄底修斯: 4
+
+e di:
+  恶的: 1052
+
+e di ping:
+  阿的平: 0
+
+e di pu si:
+  俄狄浦斯: 18
+
+e di xiu si:
+  俄底修斯: 4
+
+e diao:
+  哑调: 0
+
+e die:
+  阿爹: 6
+
+e ding:
+  额定: 4
+
+e ding zhi:
+  额定值: 0
+
+e dou:
+  恶斗: 24
+  阿斗: 20
+
+e du:
+  恶毒: 282
+  饿肚: 49
+  歹毒: 23
+  额度: 12
+  阿杜: 1
+
+e du de:
+  恶毒地: 39
+
+e du di:
+  恶毒地: 39
+
+e du gong ji:
+  恶毒攻击: 5
+
+e duo:
+  额度: 12
+  扼夺: 0
+  讹夺: 0
+
+e duo er nuo:
+  阿多尔诺: 25
+
+e duo fen:
+  胺多酚: 0
+
+e duo nuo:
+  阿多诺: 5
+
+e e yang shan:
+  遏恶扬善: 0
+
+e en hai mu:
+  阿恩海姆: 0
+
+e er:
+  俄而: 13
+
+e er ba te:
+  阿尔伯特: 106
+
+e er bai te:
+  阿尔伯特: 106
+
+e er bo te:
+  阿尔伯特: 106
+
+e er dou sai:
+  阿尔都塞: 0
+
+e er dou se:
+  阿尔都塞: 0
+
+e er du sai:
+  阿尔都塞: 0
+
+e er du se:
+  阿尔都塞: 0
+
+e er fa:
+  阿尔法: 27
+
+e er gu na:
+  额尔古纳: 0
+
+e er ji er:
+  阿尔及尔: 10
+
+e er ka te:
+  阿尔卡特: 0
+
+e er ni nuo:
+  厄尔尼诺: 278
+
+e er qia te:
+  阿尔卡特: 0
+
+e er sa si:
+  阿尔萨斯: 8
+
+e er tai shan:
+  阿尔泰山: 6
+
+e er tu luo:
+  阿尔图罗: 0
+
+e fa er yu:
+  阿法尔语: 0
+
+e fan:
+  饿饭: 7
+
+e fan di:
+  阿凡提: 3
+
+e fan shi:
+  阿凡提: 3
+
+e fan ti:
+  阿凡提: 3
+
+e fang:
+  阿房: 19
+
+e fang gong:
+  阿房宫: 17
+
+e fei:
+  阿飞: 687
+
+e feng dai su:
+  蛤蚌毒素: 0
+
+e feng du su:
+  蛤蚌毒素: 0
+
+e fou lai di:
+  阿不来提: 4
+
+e fou lai shi:
+  阿不来提: 4
+
+e fou lai ti:
+  阿不来提: 4
+
+e fou shi cao:
+  鹅不食草: 0
+
+e fou shi zao:
+  鹅不食草: 0
+
+e fou si cao:
+  鹅不食草: 0
+
+e fou si zao:
+  鹅不食草: 0
+
+e fou yi cao:
+  鹅不食草: 0
+
+e fou yi zao:
+  鹅不食草: 0
+
+e fu:
+  阿附: 1
+
+e fu gan:
+  阿富汗: 1902
+
+e fu gan ni:
+  阿富汗尼: 1
+
+e fu gan ren:
+  阿富汗人: 81
+
+e fu han:
+  阿富汗: 1902
+
+e fu han ni:
+  阿富汗尼: 1
+
+e fu han ren:
+  阿富汗人: 81
+
+e gan:
+  恶感: 126
+  阿甘: 41
+
+e gan zheng chuan:
+  阿甘正传: 7
+
+e gan zheng zhuan:
+  阿甘正传: 7
+
+e ge:
+  阿哥: 319
+
+e ge cheng mei:
+  胺合成酶: 0
+
+e ge ji:
+  阿合奇: 0
+
+e ge ji xian:
+  阿合奇县: 0
+
+e ge ji xuan:
+  阿合奇县: 0
+
+e ge qi:
+  阿合奇: 0
+
+e ge qi xian:
+  阿合奇县: 0
+
+e ge qi xuan:
+  阿合奇县: 0
+
+e gen ting:
+  阿根廷: 313
+
+e gen ting ren:
+  阿根廷人: 17
+
+e gong:
+  阿公: 17
+
+e gou a mao:
+  阿狗阿猫: 8
+
+e gou a miao:
+  阿狗阿猫: 8
+
+e gou e mao:
+  阿狗阿猫: 8
+
+e gou e miao:
+  阿狗阿猫: 8
+
+e gu:
+  额角: 139
+  颚骨: 6
+
+e gua duo er:
+  厄瓜多尔: 73
+
+e guan bo dai:
+  峨冠博带: 9
+  蛾冠博带: 0
+
+e guan guang ying:
+  恶贯潢盈: 0
+
+e guan huang ying:
+  恶贯潢盈: 0
+
+e guan man ying:
+  恶贯满盈: 17
+
+e guan men ying:
+  恶贯满盈: 17
+
+e gui:
+  恶鬼: 61
+  饿鬼: 18
+  阿贵: 7
+
+e gun:
+  恶棍: 124
+  阿混: 0
+
+e guo:
+  俄国: 1062
+  恶果: 86
+
+e hai:
+  蛾害: 0
+
+e hai e:
+  俄亥俄: 41
+
+e hai e zhou:
+  俄亥俄州: 22
+
+e han:
+  饿汉: 10
+
+e hang:
+  恶行: 81
+  饿狼: 31
+  恶狼: 20
+
+e hang duo shi:
+  扼吭夺食: 0
+
+e hang duo si:
+  扼吭夺食: 0
+
+e hang duo yi:
+  扼吭夺食: 0
+
+e hang fu bei:
+  扼吭拊背: 0
+
+e hang hang:
+  恶狠狠: 298
+
+e hang hen:
+  恶狠狠: 298
+
+e hang ken:
+  恶狠狠: 298
+
+e hang ya bu:
+  鹅行鸭步: 0
+
+e hang yan:
+  恶狠狠: 298
+
+e hang yin:
+  恶狠狠: 298
+
+e hao:
+  阿豪: 101
+  噩耗: 84
+
+e he:
+  蛾害: 0
+
+e he cheng mei:
+  胺合成酶: 0
+
+e he ji:
+  阿合奇: 0
+
+e he ji xian:
+  阿合奇县: 0
+
+e he ji xuan:
+  阿合奇县: 0
+
+e he qi:
+  阿合奇: 0
+
+e he qi xian:
+  阿合奇县: 0
+
+e he qi xuan:
+  阿合奇县: 0
+
+e hen hang:
+  恶狠狠: 298
+
+e hen hen:
+  恶狠狠: 298
+
+e hen ken:
+  恶狠狠: 298
+
+e hen yan:
+  恶狠狠: 298
+
+e hen yin:
+  恶狠狠: 298
+
+e heng:
+  恶行: 81
+  阿訇: 17
+
+e heng ya bu:
+  鹅行鸭步: 0
+
+e hong:
+  阿訇: 17
+
+e hu bu shi:
+  饿虎扑食: 5
+  恶虎扑食: 0
+
+e hu bu si:
+  饿虎扑食: 5
+  恶虎扑食: 0
+
+e hu bu yang:
+  饿虎扑羊: 5
+
+e hu bu yi:
+  饿虎扑食: 5
+  恶虎扑食: 0
+
+e hu ji ying:
+  饿虎饥鹰: 0
+
+e hu pu shi:
+  饿虎扑食: 5
+  恶虎扑食: 0
+
+e hu pu si:
+  饿虎扑食: 5
+  恶虎扑食: 0
+
+e hu pu yang:
+  饿虎扑羊: 5
+
+e hu pu yi:
+  饿虎扑食: 5
+  恶虎扑食: 0
+
+e hu qin yang:
+  饿虎擒羊: 1
+
+e hu tun yang:
+  饿虎吞羊: 0
+
+e hu zhi qi:
+  饿虎之蹊: 0
+
+e hu zhi xi:
+  饿虎之蹊: 0
+
+e hua:
+  恶化: 482
+
+e huang:
+  鹅黄: 71
+
+e hui:
+  蛾虫: 1
+
+e hun:
+  恶棍: 124
+  阿混: 0
+
+e huo:
+  哑火: 1
+
+e ji:
+  恶疾: 10
+  恶迹: 1
+
+e ji huo ying:
+  恶积祸盈: 0
+
+e ji mi de:
+  阿基米德: 74
+
+e ji na qi:
+  额济纳旗: 3
+
+e ji suo hao:
+  阿其所好: 0
+
+e ji tai:
+  鹅肌肽: 0
+
+e jian:
+  胺键: 0
+
+e jian fang yin:
+  遏渐防荫: 0
+
+e jiao:
+  额角: 139
+  阿胶: 17
+
+e jie:
+  阿姐: 34
+  蛤蚧: 4
+
+e jie gu:
+  阿姐鼓: 1
+
+e jin:
+  扼紧: 1
+
+e jing:
+  阿静: 1
+  厄境: 0
+
+e ju:
+  哑剧: 41
+  颚足: 0
+
+e jue:
+  额角: 139
+
+e jun:
+  俄军: 106
+  阿訇: 17
+
+e kai ji ke:
+  哦开机可: 0
+
+e ke:
+  恶果: 86
+  蛤壳: 2
+
+e ke dao:
+  阿克陶: 1
+
+e ke dao xian:
+  阿克陶县: 0
+
+e ke dao xuan:
+  阿克陶县: 0
+
+e ke la:
+  阿克拉: 2
+
+e ke su:
+  阿克苏: 1
+
+e ke su shi:
+  阿克苏市: 0
+
+e ke tao:
+  阿克陶: 1
+
+e ke tao xian:
+  阿克陶县: 0
+
+e ke tao xuan:
+  阿克陶县: 0
+
+e ke yao:
+  阿克陶: 1
+
+e ke yao xian:
+  阿克陶县: 0
+
+e ke yao xuan:
+  阿克陶县: 0
+
+e ken:
+  阿肯: 40
+
+e ken hang:
+  恶狠狠: 298
+
+e ken hen:
+  恶狠狠: 298
+
+e ken ken:
+  恶狠狠: 298
+
+e ken se:
+  阿肯色: 27
+
+e ken se zhou:
+  阿肯色州: 25
+
+e ken shai:
+  阿肯色: 27
+
+e ken shai zhou:
+  阿肯色州: 25
+
+e ken yan:
+  恶狠狠: 298
+
+e ken yin:
+  恶狠狠: 298
+
+e keng duo shi:
+  扼吭夺食: 0
+
+e keng duo si:
+  扼吭夺食: 0
+
+e keng duo yi:
+  扼吭夺食: 0
+
+e keng fu bei:
+  扼吭拊背: 0
+  扼坑拊背: 0
+
+e kou:
+  隘口: 16
+
+e kou chuang:
+  鹅口疮: 0
+
+e kou mo yan:
+  哑口无言: 71
+
+e kou mo yin:
+  哑口无言: 71
+
+e kou shang ren:
+  恶口伤人: 0
+
+e kou wu yan:
+  哑口无言: 71
+
+e kou wu yin:
+  哑口无言: 71
+
+e kui:
+  俄顷: 16
+
+e kui na:
+  阿奎那: 48
+
+e kui ne:
+  阿奎那: 48
+
+e kui nei:
+  阿奎那: 48
+
+e kui nuo:
+  阿奎那: 48
+
+e kun:
+  阿混: 0
+
+e la:
+  阿拉: 4166
+  阿啦: 0
+
+e la ba:
+  阿拉伯: 1468
+
+e la ba ren:
+  阿拉伯人: 226
+
+e la ba tang:
+  阿拉伯糖: 0
+
+e la ba yu:
+  阿拉伯语: 50
+
+e la bai:
+  阿拉伯: 1468
+
+e la bai ren:
+  阿拉伯人: 226
+
+e la bai tang:
+  阿拉伯糖: 0
+
+e la bai yu:
+  阿拉伯语: 50
+
+e la bo:
+  阿拉伯: 1468
+
+e la bo ren:
+  阿拉伯人: 226
+
+e la bo tang:
+  阿拉伯糖: 0
+
+e la bo yu:
+  阿拉伯语: 50
+
+e la ding:
+  阿拉丁: 19
+
+e la fa te:
+  阿拉法特: 1894
+
+e la jia er:
+  阿拉加尔: 0
+
+e la mu tu:
+  阿拉木图: 45
+
+e la shan:
+  阿拉善: 19
+
+e la shan meng:
+  阿拉善盟: 9
+
+e la shan ming:
+  阿拉善盟: 9
+
+e la si jia:
+  阿拉斯加: 38
+
+e la zheng:
+  阿拉丁: 19
+
+e lai:
+  讹赖: 0
+
+e lang:
+  饿狼: 31
+  恶狼: 20
+  恶浪: 17
+
+e le:
+  饿了: 477
+
+e le gang:
+  俄勒冈: 19
+
+e le gang zhou:
+  俄勒冈州: 10
+
+e le tai:
+  阿勒泰: 21
+
+e le tai shi:
+  阿勒泰市: 0
+
+e lei gang:
+  俄勒冈: 19
+
+e lei gang zhou:
+  俄勒冈州: 10
+
+e lei tai:
+  阿勒泰: 21
+
+e lei tai shi:
+  阿勒泰市: 0
+
+e li:
+  阿里: 268
+  蛤蜊: 22
+  屙痢: 0
+  鳄梨: 0
+
+e li ba ba:
+  阿里巴巴: 25
+
+e li tang chun:
+  鳄梨糖醇: 0
+
+e lian qiu:
+  阿联酋: 47
+
+e liao:
+  饿了: 477
+
+e lie:
+  恶劣: 485
+  腭裂: 0
+
+e lie biao xian:
+  恶劣表现: 1
+
+e lie hang jing:
+  恶劣行径: 2
+
+e lie heng jing:
+  恶劣行径: 2
+
+e lie shou duan:
+  恶劣手段: 2
+
+e lie xing jing:
+  恶劣行径: 2
+
+e lie ying xiang:
+  恶劣影响: 12
+
+e lie zhuang tai:
+  恶劣状态: 0
+
+e ling:
+  哑铃: 31
+
+e liu juan:
+  扼流圈: 0
+
+e liu quan:
+  扼流圈: 0
+
+e long:
+  恶龙: 8
+
+e lou:
+  恶露: 1
+
+e lu:
+  额角: 139
+  隘路: 3
+  恶露: 1
+
+e lu ba:
+  阿鲁巴: 4
+
+e lu ba dao:
+  阿鲁巴岛: 0
+
+e luan dan:
+  鹅卵石: 75
+
+e luan shi:
+  鹅卵石: 75
+
+e lun chun:
+  鄂伦春: 10
+
+e lun chun cou:
+  鄂伦春族: 4
+
+e lun chun zou:
+  鄂伦春族: 4
+
+e lun chun zu:
+  鄂伦春族: 4
+
+e luo:
+  俄罗: 2582
+  恶果: 86
+  隘路: 3
+
+e luo chong tang:
+  阿洛酮糖: 0
+
+e luo dong tang:
+  阿洛酮糖: 0
+
+e luo han:
+  阿罗汉: 6
+
+e luo si:
+  俄罗斯: 2505
+
+e luo si cou:
+  俄罗斯族: 2
+
+e luo si wa:
+  俄罗斯娃: 0
+
+e luo si zou:
+  俄罗斯族: 2
+
+e luo si zu:
+  俄罗斯族: 2
+
+e luo tang:
+  阿洛糖: 0
+
+e luo tong tang:
+  阿洛酮糖: 0
+
+e luo yi:
+  阿罗汉: 6
+
+e ma:
+  蛤蟆: 272
+  阿妈: 90
+  恶骂: 15
+  饿么: 1
+
+e ma jing:
+  蛤蟆镜: 9
+
+e ma ni ya:
+  阿摩尼亚: 2
+
+e man:
+  阿曼: 65
+
+e mang:
+  恶龙: 8
+
+e mao:
+  噩耗: 84
+  鹅毛: 49
+
+e mao a gou:
+  阿猫阿狗: 9
+
+e mao da xue:
+  鹅毛大雪: 10
+
+e mao dai xue:
+  鹅毛大雪: 10
+
+e mao e gou:
+  阿猫阿狗: 9
+
+e mao tai xue:
+  鹅毛大雪: 10
+
+e me:
+  饿么: 1
+
+e mei:
+  峨嵋: 42
+  峨眉: 32
+  蛾眉: 23
+  哑谜: 19
+  娥眉: 16
+  阿妹: 9
+  哑迷: 2
+  胺酶: 0
+
+e mei hao chi:
+  蛾眉皓齿: 0
+
+e mei hui chi:
+  蛾眉皓齿: 0
+
+e mei ling:
+  阿美玲: 0
+
+e mei qin shou:
+  蛾眉螓首: 0
+
+e mei shan:
+  峨眉山: 15
+  峨嵋山: 14
+
+e mei shan shi:
+  峨嵋山市: 0
+
+e mei su:
+  胺霉素: 0
+  阿霉素: 0
+
+e men:
+  阿门: 23
+  哑门: 0
+
+e meng:
+  噩梦: 370
+  恶梦: 353
+
+e meng chu cheng:
+  恶梦初醒: 0
+
+e meng chu jing:
+  恶梦初醒: 0
+
+e meng chu xing:
+  恶梦初醒: 0
+
+e mi:
+  哑谜: 19
+  哑迷: 2
+
+e mi ba:
+  阿米巴: 12
+
+e mi duo fo:
+  阿弥陀佛: 176
+
+e mi duo fu:
+  阿弥陀佛: 176
+
+e mi tuo fo:
+  阿弥陀佛: 176
+  阿弥佗佛: 0
+
+e mi tuo fu:
+  阿弥陀佛: 176
+  阿弥佗佛: 0
+
+e mi yi fo:
+  阿弥佗佛: 0
+
+e mi yi fu:
+  阿弥佗佛: 0
+
+e miao a gou:
+  阿猫阿狗: 9
+
+e miao e gou:
+  阿猫阿狗: 9
+
+e min:
+  额敏: 3
+
+e min xian:
+  额敏县: 0
+
+e min xuan:
+  额敏县: 0
+
+e ming:
+  阿明: 186
+  恶名: 54
+
+e miu:
+  讹谬: 0
+
+e mo:
+  蛤蟆: 272
+  恶魔: 254
+  饿么: 1
+
+e mo cheng:
+  恶魔城: 0
+
+e mo ji:
+  阿帕奇: 77
+
+e mo jing:
+  蛤蟆镜: 9
+
+e mo ni ya:
+  阿摩尼亚: 2
+
+e mo qi:
+  阿帕奇: 77
+
+e mo qiao sheng:
+  哑默悄声: 0
+
+e mo xi lin:
+  阿莫西林: 0
+
+e mu dong:
+  阿木冬: 1
+
+e mu lin:
+  阿木林: 1
+
+e mu xi lin:
+  阿莫西林: 0
+
+e na:
+  婀娜: 81
+
+e na duo zi:
+  婀娜多姿: 23
+
+e nan:
+  厄难: 0
+  阿囡: 0
+
+e neng:
+  俄而: 13
+
+e ni:
+  呃逆: 1
+
+e nian:
+  恶念: 15
+
+e ning jiao:
+  胺凝胶: 0
+
+e ning xiao:
+  胺凝胶: 0
+
+e niu:
+  阿牛: 108
+
+e nuo:
+  婀娜: 81
+  厄难: 0
+
+e nuo duo zi:
+  婀娜多姿: 23
+
+e nv:
+  哑女: 10
+
+e pa ji:
+  阿帕奇: 77
+
+e pa qi:
+  阿帕奇: 77
+
+e pan:
+  萼片: 2
+  阿片: 0
+
+e pang:
+  阿房: 19
+
+e pang gong:
+  阿房宫: 17
+
+e pao:
+  哑炮: 1
+
+e pei:
+  阿沛: 5
+
+e pi dai su:
+  蛤蚌毒素: 0
+
+e pi du su:
+  蛤蚌毒素: 0
+
+e pi ke tang:
+  阿比可糖: 0
+
+e pi rang:
+  阿比让: 0
+
+e pi ya:
+  阿皮亚: 0
+
+e pian:
+  萼片: 2
+  蛾蝙: 0
+  阿片: 0
+
+e piao:
+  饿殍: 12
+
+e piao bian ye:
+  饿殍遍野: 3
+
+e piao zai dao:
+  饿殍载道: 0
+
+e piao zhen ji:
+  饿殍枕藉: 0
+
+e piao zhen jie:
+  饿殍枕藉: 0
+
+e po:
+  恶霸: 58
+  阿婆: 49
+
+e po de zhu:
+  恶霸地主: 7
+
+e po di zhu:
+  恶霸地主: 7
+
+e pou:
+  阿附: 1
+
+e qi:
+  恶气: 101
+
+e qi ji xia:
+  恶湿居下: 0
+
+e qi ju xia:
+  恶湿居下: 0
+
+e qi suo hao:
+  阿其所好: 0
+
+e qian fang yin:
+  遏渐防荫: 0
+
+e qiao:
+  蛤壳: 2
+
+e qing:
+  俄顷: 16
+
+e qu wei:
+  恶趣味: 1
+
+e quan:
+  恶犬: 6
+
+e qun:
+  鹅群: 10
+
+e ran:
+  愕然: 232
+  哑然: 96
+
+e ran shi xiao:
+  哑然失笑: 59
+
+e ren:
+  恶人: 127
+  歹人: 20
+
+e ren zheng chi:
+  恶人政治: 0
+
+e ren zheng yi:
+  恶人政治: 0
+
+e ren zheng zhi:
+  恶人政治: 0
+
+e rong:
+  鹅绒: 64
+
+e rong qi:
+  阿荣旗: 1
+
+e ru:
+  哑女: 10
+
+e sa:
+  扼杀: 192
+
+e sa mu:
+  阿萨姆: 3
+
+e sa mu yu:
+  阿萨姆语: 0
+
+e sa zhe:
+  扼杀者: 0
+
+e sa zhu:
+  扼杀者: 0
+
+e sai bai jiang:
+  阿塞拜疆: 9
+  阿赛拜疆: 0
+
+e sai bai qiang:
+  阿塞拜疆: 9
+  阿赛拜疆: 0
+
+e sang:
+  哑嗓: 7
+
+e se bai jiang:
+  阿塞拜疆: 9
+
+e se bai qiang:
+  阿塞拜疆: 9
+
+e sha:
+  扼杀: 192
+  恶煞: 57
+
+e sha zhe:
+  扼杀者: 0
+
+e sha zhu:
+  扼杀者: 0
+
+e shai:
+  扼杀: 192
+
+e shai zhe:
+  扼杀者: 0
+
+e shai zhu:
+  扼杀者: 0
+
+e shao:
+  恶少: 17
+
+e she:
+  扼杀: 192
+
+e she zhe:
+  扼杀者: 0
+
+e she zhu:
+  扼杀者: 0
+
+e shen:
+  阿信: 21
+
+e sheng e qi:
+  恶声恶气: 28
+
+e sheng wu qi:
+  恶声恶气: 28
+
+e shi ji xia:
+  恶湿居下: 0
+
+e shi ju xia:
+  恶湿居下: 0
+
+e shi jue:
+  阿是穴: 0
+
+e shi li:
+  恶势力: 73
+
+e shi xue:
+  阿是穴: 0
+
+e shou:
+  扼守: 11
+
+e shou chen qing:
+  额手称庆: 5
+
+e shou cheng qing:
+  额手称庆: 5
+
+e shu:
+  阿叔: 13
+  额数: 4
+  莪术: 0
+  蛾术: 0
+
+e shu you:
+  莪术油: 0
+
+e shuo:
+  额数: 4
+
+e si:
+  饿死: 505
+  扼死: 19
+
+e si gu:
+  阿斯菇: 0
+
+e si pi lin:
+  阿司匹林: 14
+
+e si te:
+  阿斯特: 14
+
+e su:
+  恶俗: 78
+
+e suan:
+  锇酸: 0
+
+e tai:
+  阿太: 2
+
+e tang bao gan:
+  阿糖胞苷: 0
+
+e tang pao gan:
+  阿糖胞苷: 0
+
+e ti:
+  阿嚏: 4
+
+e ti pu si:
+  俄狄浦斯: 18
+
+e tiao:
+  哑调: 0
+
+e tou:
+  额头: 941
+
+e tu:
+  歹徒: 160
+  恶徒: 10
+
+e tu shen:
+  阿图什: 0
+
+e tu shen shi:
+  阿图什市: 0
+
+e tu shi:
+  阿图什: 0
+
+e tu shi shi:
+  阿图什市: 0
+
+e tuo:
+  讹脱: 1
+
+e tuo ke:
+  鄂托克: 0
+
+e tuo ke qi:
+  鄂托克旗: 0
+
+e tuo pin:
+  阿托品: 1
+
+e tuo qing mei:
+  胺脱氢酶: 0
+
+e wa di:
+  阿瓦提: 0
+
+e wa di xian:
+  阿瓦提县: 0
+
+e wa di xuan:
+  阿瓦提县: 0
+
+e wa shi:
+  阿瓦提: 0
+
+e wa shi xian:
+  阿瓦提县: 0
+
+e wa shi xuan:
+  阿瓦提县: 0
+
+e wa ti:
+  阿瓦提: 0
+
+e wa ti xian:
+  阿瓦提县: 0
+
+e wa ti xuan:
+  阿瓦提县: 0
+
+e wai:
+  额外: 379
+
+e wai fu dan:
+  额外负担: 3
+
+e wai fu qie:
+  额外负担: 3
+
+e wai huan:
+  额外环: 0
+
+e wai ji:
+  额外其: 0
+
+e wai kai zhi:
+  额外开支: 2
+
+e wai qi:
+  额外其: 0
+
+e wai shou bi:
+  额外收费: 0
+
+e wai shou fei:
+  额外收费: 0
+
+e wai xiao bi:
+  额外小费: 0
+
+e wai xiao fei:
+  额外小费: 0
+
+e wan:
+  扼腕: 36
+
+e wan guang ying:
+  恶贯潢盈: 0
+
+e wan huang ying:
+  恶贯潢盈: 0
+
+e wan man ying:
+  恶贯满盈: 17
+
+e wan men ying:
+  恶贯满盈: 17
+
+e wan tan xi:
+  扼腕叹息: 11
+
+e wei:
+  阿魏: 0
+
+e wei suan:
+  阿魏酸: 0
+
+e wen:
+  俄文: 90
+
+e wen ke:
+  鄂温克: 4
+
+e wen ke cou:
+  鄂温克族: 4
+
+e wen ke qi:
+  鄂温克旗: 0
+
+e wen ke zou:
+  鄂温克族: 4
+
+e wen ke zu:
+  鄂温克族: 4
+
+e wo:
+  恶果: 86
+
+e wu:
+  讹误: 1
+
+e wu yang shan:
+  遏恶扬善: 0
+
+e xi:
+  恶习: 134
+  鄂西: 37
+
+e xiang:
+  阿翔: 1
+
+e xiao:
+  阿胶: 17
+
+e xin:
+  恶心: 876
+  阿信: 21
+  歹心: 6
+
+e xing:
+  恶性: 200
+  恶行: 81
+
+e xing an jian:
+  恶性案件: 7
+
+e xing jing zheng:
+  恶性竞争: 7
+
+e xing peng zhang:
+  恶性膨胀: 7
+
+e xing shang han:
+  恶性伤寒: 0
+
+e xing shi gu:
+  恶性事故: 19
+
+e xing shi jian:
+  恶性事件: 21
+
+e xing xun huan:
+  恶性循环: 62
+
+e xing ya bu:
+  鹅行鸭步: 0
+
+e xing zhong liu:
+  恶性肿瘤: 3
+
+e xiu:
+  恶臭: 79
+
+e xiu wu:
+  恶臭物: 0
+
+e ya:
+  阿雅: 2
+
+e yan:
+  恶言: 23
+
+e yan hang:
+  恶狠狠: 298
+
+e yan hen:
+  恶狠狠: 298
+
+e yan ken:
+  恶狠狠: 298
+
+e yan shi xiao:
+  哑言失笑: 0
+
+e yan yan:
+  恶狠狠: 298
+
+e yan yin:
+  恶狠狠: 298
+
+e yao:
+  扼要: 66
+  饿么: 1
+
+e yi:
+  阿姨: 1193
+  恶意: 383
+  饿汉: 10
+  歹意: 8
+  遏抑: 3
+
+e yi shu zhi:
+  恶意透支: 0
+
+e yi tou zhi:
+  恶意透支: 0
+
+e yi zhong shang:
+  恶意中伤: 3
+
+e yin:
+  恶言: 23
+  恶因: 1
+
+e yin hang:
+  恶狠狠: 298
+
+e yin hen:
+  恶狠狠: 298
+
+e yin huang yu:
+  讹音谎语: 0
+
+e yin huo zhong:
+  讹音惑众: 0
+
+e yin ken:
+  恶狠狠: 298
+
+e yin shi xiao:
+  哑言失笑: 0
+
+e yin yan:
+  恶狠狠: 298
+
+e yin yin:
+  恶狠狠: 298
+
+e you e bao:
+  恶有恶报: 22
+
+e you wu bao:
+  恶有恶报: 22
+
+e yu:
+  鳄鱼: 234
+  俄语: 68
+  阿谀: 43
+  恶语: 30
+  哑语: 6
+
+e yu chan mei:
+  阿谀谄媚: 2
+
+e yu feng cheng:
+  阿谀奉承: 16
+
+e yu feng ying:
+  阿谀逢迎: 3
+
+e yu feng zheng:
+  阿谀奉承: 16
+
+e yu pang ying:
+  阿谀逢迎: 3
+
+e yu peng ying:
+  阿谀逢迎: 3
+
+e yu qu cong:
+  阿谀曲从: 0
+
+e yu qu zong:
+  阿谀曲从: 0
+
+e yu shang ren:
+  恶语伤人: 3
+
+e yu wen lei:
+  鳄鱼眼泪: 0
+
+e yu yan lei:
+  鳄鱼眼泪: 0
+
+e yu zhong shang:
+  恶语中伤: 1
+
+e yue gun zi:
+  阿月浑子: 3
+
+e yue hun zi:
+  阿月浑子: 3
+
+e yun:
+  厄运: 155
+  噩运: 3
+
+e yun ke:
+  鄂温克: 4
+
+e yun ke cou:
+  鄂温克族: 4
+
+e yun ke qi:
+  鄂温克旗: 0
+
+e yun ke zou:
+  鄂温克族: 4
+
+e yun ke zu:
+  鄂温克族: 4
+
+e zai:
+  蛾灾: 0
+
+e zan de:
+  阿赞德: 0
+
+e zha:
+  讹诈: 46
+  讹榨: 0
+
+e zhan:
+  恶战: 57
+
+e zhang:
+  鹅掌: 6
+
+e zhao:
+  恶兆: 3
+  噩兆: 0
+
+e zhi:
+  遏制: 313
+  遏止: 88
+  扼制: 18
+
+e zhou:
+  鄂州: 1
+  哑调: 0
+
+e zhou shi:
+  鄂州市: 0
+
+e zhu:
+  扼住: 40
+  遏阻: 4
+  扼阻: 0
+  莪术: 0
+  蛾术: 0
+
+e zhu you:
+  莪术油: 0
+
+e zhuan:
+  讹传: 34
+
+e zhuo:
+  恶浊: 9
+
+e zhuo tang:
+  阿卓糖: 0
+
+e zi:
+  蛾子: 32
+  哑子: 18
+  讹字: 0
+
+e zi de meng:
+  哑子得梦: 0
+
+e zi dei meng:
+  哑子得梦: 0
+
+e zi te ke:
+  阿兹特克: 6
+
+e zou wei:
+  恶趣味: 1
+
+e zu:
+  遏阻: 4
+  扼阻: 0
+  颚足: 0
+
+e zui jiang jiu:
+  恶醉强酒: 0
+
+e zui qiang jiu:
+  恶醉强酒: 0
+
+e zuo ju:
+  恶作剧: 257
+
+en:
+  恩: 121000000
+
+en ai:
+  恩爱: 142
+
+en ai fu qi:
+  恩爱夫妻: 19
+
+en chong:
+  恩宠: 48
+
+en chong ru shan:
+  恩重如山: 10
+
+en chou:
+  恩仇: 29
+
+en ci:
+  恩赐: 91
+
+en de:
+  恩德: 43
+
+en dian:
+  恩典: 112
+
+en ding:
+  摁钉: 0
+
+en ding er:
+  摁钉儿: 0
+
+en dou ci mu:
+  恩逾慈母: 0
+
+en dou ci wu:
+  恩逾慈母: 0
+
+en duan yi jue:
+  恩断义绝: 5
+
+en duo:
+  恩泽: 25
+
+en en ai ai:
+  恩恩爱爱: 17
+
+en en bu:
+  恩恩不: 0
+
+en en fou:
+  恩恩不: 0
+
+en ge si:
+  恩格斯: 85
+
+en gong:
+  恩公: 21
+
+en gu mei na:
+  恩贾梅纳: 0
+
+en hui:
+  恩惠: 95
+
+en jia la:
+  恩加拉: 0
+
+en jia mei na:
+  恩贾梅纳: 0
+
+en jiang chou bao:
+  恩将仇报: 29
+
+en jiang qiu bao:
+  恩将仇报: 29
+
+en ke lu ma:
+  恩克鲁玛: 0
+
+en kou:
+  摁扣: 0
+
+en kou er:
+  摁扣儿: 0
+
+en na ge:
+  恩哪个: 0
+
+en ne ge:
+  恩哪个: 0
+
+en nei ge:
+  恩哪个: 0
+
+en ping:
+  恩平: 2
+
+en ping xian:
+  恩平县: 0
+
+en ping xuan:
+  恩平县: 0
+
+en qiang chou bao:
+  恩将仇报: 29
+
+en qiang qiu bao:
+  恩将仇报: 29
+
+en qing:
+  恩情: 73
+
+en qiu:
+  恩仇: 29
+
+en ren:
+  恩人: 121
+
+en rong bing ji:
+  恩荣并济: 0
+
+en shen yi chong:
+  恩深义重: 3
+
+en shen yi tong:
+  恩深义重: 3
+
+en shen yi zhong:
+  恩深义重: 3
+
+en shen yuan sheng:
+  恩甚怨生: 0
+
+en shi:
+  恩师: 40
+  恩泽: 25
+  恩施: 21
+
+en shi shi:
+  恩施市: 0
+
+en shi yuan sheng:
+  恩甚怨生: 0
+
+en si:
+  恩赐: 91
+
+en si te:
+  恩斯特: 10
+
+en tong fu mu:
+  恩同父母: 1
+
+en tong fu wu:
+  恩同父母: 1
+
+en tong ru shan:
+  恩重如山: 10
+
+en tong zai cao:
+  恩同再造: 0
+
+en tong zai zao:
+  恩同再造: 0
+
+en wei bing chu:
+  恩威并著: 0
+
+en wei bing hang:
+  恩威并行: 0
+
+en wei bing heng:
+  恩威并行: 0
+
+en wei bing xing:
+  恩威并行: 0
+
+en wei bing yong:
+  恩威并用: 3
+
+en wei bing zhao:
+  恩威并著: 0
+
+en wei bing zhe:
+  恩威并著: 0
+
+en wei bing zhu:
+  恩威并著: 0
+
+en wei bing zhuo:
+  恩威并著: 0
+
+en yi:
+  恩泽: 25
+  恩施: 21
+  恩义: 16
+
+en yi shi:
+  恩施市: 0
+
+en yu:
+  恩遇: 6
+
+en yu ci mu:
+  恩逾慈母: 0
+
+en yu ci wu:
+  恩逾慈母: 0
+
+en yuan:
+  恩怨: 120
+
+en yuan fen ming:
+  恩怨分明: 1
+
+en ze:
+  恩泽: 25
+
+en zhong ru shan:
+  恩重如山: 10
+
+en zhun:
+  恩准: 36
+
+er:
+  二: 1180000000
+  而: 763000000
+  儿: 242000000
+  尔: 175000000
+  耳: 109000000
+  兒: 48400000
+  爾: 39000000
+  児: 12100000
+
+er ba:
+  二八: 168
+
+er ba dao:
+  二把刀: 3
+
+er ba jia ren:
+  二八佳人: 2
+
+er ba nian hua:
+  二八年华: 0
+
+er ba shou:
+  二把手: 25
+
+er bai:
+  二百: 1057
+
+er bai er:
+  二百二: 21
+
+er bai mo:
+  二百万: 64
+
+er bai wan:
+  二百万: 64
+
+er bai wu:
+  二百五: 104
+
+er ban gu piao:
+  二板股票: 0
+
+er bang feng:
+  耳旁风: 10
+
+er bao:
+  二炮: 112
+
+er bei:
+  二倍: 25
+  耳背: 14
+  尔辈: 0
+
+er bei ben:
+  二倍体: 3
+
+er bei ti:
+  二倍体: 3
+
+er bei xing:
+  二倍性: 0
+
+er ben an la:
+  二苯胺蓝: 0
+
+er ben an lan:
+  二苯胺蓝: 0
+
+er ben e la:
+  二苯胺蓝: 0
+
+er ben e lan:
+  二苯胺蓝: 0
+
+er ben ji zuo:
+  二苯基唑: 0
+
+er bi:
+  二笔: 7
+  二秘: 4
+  濡笔: 4
+
+er bi hou:
+  耳鼻喉: 1
+
+er bi hou ke:
+  耳鼻喉科: 0
+
+er bian:
+  耳边: 1329
+
+er bian feng:
+  耳边风: 18
+
+er bian liang:
+  二变量: 0
+
+er bie:
+  而别: 141
+  二秘: 4
+
+er bin si mo:
+  耳鬓厮磨: 18
+  耳鬓斯磨: 3
+
+er bo:
+  二百: 1057
+
+er bo er:
+  二百二: 21
+
+er bo mo:
+  二百万: 64
+
+er bo wan:
+  二百万: 64
+
+er bo wu:
+  二百五: 104
+
+er bu:
+  而不: 7423
+  耳部: 3
+
+er bu bang ting:
+  耳不旁听: 1
+
+er bu bang yin:
+  耳不旁听: 1
+
+er bu pang ting:
+  耳不旁听: 1
+
+er bu pang yin:
+  耳不旁听: 1
+
+er bu qu shi:
+  二部曲式: 0
+
+er bu shi:
+  而不是: 2726
+
+er bu xiu:
+  二不休: 43
+
+er bu zhi:
+  二部制: 0
+
+er cao:
+  尔曹: 3
+
+er ceng:
+  二层: 218
+
+er cha:
+  儿茶: 32
+
+er cha fen:
+  儿茶酚: 10
+
+er cha fen an:
+  儿茶酚胺: 9
+
+er cha fen e:
+  儿茶酚胺: 9
+
+er cha su:
+  儿茶素: 0
+
+er chen:
+  贰臣: 9
+  耳沉: 0
+
+er chen shang:
+  二陈汤: 1
+
+er chen tang:
+  二陈汤: 1
+
+er chen yang:
+  二陈汤: 1
+
+er cheng:
+  而成: 796
+
+er chi:
+  耳治: 0
+
+er chong chang:
+  二重唱: 19
+
+er chong ren ge:
+  二重人格: 1
+
+er chong xing:
+  二重性: 9
+
+er chong zou:
+  二重奏: 3
+
+er chu:
+  而出: 1300
+
+er chu hua mu:
+  二硫化钼: 0
+
+er chu hua tan:
+  二硫化碳: 0
+
+er chu hua tie:
+  二硫化铁: 0
+
+er chu hua wu:
+  二硫化物: 0
+
+er chu jian:
+  二硫键: 0
+
+er chuan shou:
+  二传手: 1
+
+er chui:
+  耳垂: 79
+
+er ci:
+  二次: 1772
+
+er ci da zhan:
+  二次大战: 75
+
+er ci dai zhan:
+  二次大战: 75
+
+er ci dian zi:
+  二次电子: 0
+
+er ci fang cheng:
+  二次方程: 13
+
+er ci feng cheng:
+  二次方程: 13
+
+er ci ge ming:
+  二次革命: 17
+
+er ci ji ming:
+  二次革命: 17
+
+er ci kai bo:
+  二次开发: 14
+
+er ci kai fa:
+  二次开发: 14
+
+er ci pang cheng:
+  二次方程: 13
+
+er ci po sui:
+  二次破碎: 0
+
+er ci qu mian:
+  二次曲面: 2
+
+er ci shou bi:
+  二次收费: 0
+
+er ci shou fei:
+  二次收费: 0
+
+er ci tai zhan:
+  二次大战: 75
+
+er ci wang cheng:
+  二次方程: 13
+
+er cong:
+  耳聪: 13
+
+er cong mu ming:
+  耳聪目明: 5
+
+er da:
+  二大: 243
+
+er dai:
+  二大: 243
+  二代: 159
+
+er dan:
+  耳石: 2
+
+er dan hu:
+  二氮芴: 0
+
+er dan wu:
+  二氮芴: 0
+
+er dang:
+  二档: 3
+
+er dao fan zi:
+  二道贩子: 8
+
+er de zhu:
+  二地主: 0
+
+er deng:
+  二等: 201
+  尔等: 115
+
+er deng bi shu:
+  二等秘书: 4
+
+er deng bie shu:
+  二等秘书: 4
+
+er deng bing:
+  二等兵: 6
+
+er deng gong:
+  二等功: 9
+
+er deng jiang:
+  二等奖: 28
+
+er deng mi shu:
+  二等秘书: 4
+
+er deng pin:
+  二等品: 0
+
+er di:
+  饵敌: 0
+
+er di mian ming:
+  耳提面命: 6
+
+er di zhu:
+  二地主: 0
+
+er die:
+  二爹: 84
+  二叠: 10
+
+er die ji:
+  二叠纪: 10
+  二叠系: 0
+
+er die jiao:
+  二踢脚: 7
+
+er die jue:
+  二踢脚: 7
+
+er die xi:
+  二叠系: 0
+
+er ding:
+  而定: 199
+
+er dong:
+  耳洞: 21
+
+er dong sheng:
+  尔冬升: 0
+
+er du:
+  二度: 41
+
+er duan:
+  二段: 64
+
+er duan shi:
+  二段式: 0
+
+er dui:
+  而对: 801
+
+er duo:
+  耳朵: 2704
+  二度: 41
+
+er e yang:
+  二恶英: 1
+
+er e ying:
+  二恶英: 1
+
+er er mu ran:
+  耳濡目染: 30
+
+er er zi:
+  二儿子: 28
+
+er fang:
+  耳房: 46
+  二房: 34
+
+er fang dong:
+  二房东: 16
+
+er fei:
+  而非: 761
+
+er fen ming yue:
+  二分明月: 0
+
+er fen xian:
+  二分线: 0
+
+er feng:
+  耳风: 0
+
+er fou:
+  而不: 7423
+
+er fou bang ting:
+  耳不旁听: 1
+
+er fou bang yin:
+  耳不旁听: 1
+
+er fou pang ting:
+  耳不旁听: 1
+
+er fou pang yin:
+  耳不旁听: 1
+
+er fou shi:
+  而不是: 2726
+
+er fou xiu:
+  二不休: 43
+
+er fu:
+  二副: 22
+  二伏: 1
+
+er gai:
+  二汽: 5
+
+er ge:
+  二哥: 521
+  尔格: 498
+  儿歌: 82
+
+er ge yi:
+  二合一: 8
+
+er gen:
+  耳根: 142
+
+er gen qing jing:
+  耳根清净: 7
+
+er gou:
+  耳垢: 4
+
+er gu:
+  耳鼓: 39
+
+er guang:
+  耳光: 445
+
+er guang zi:
+  耳光子: 4
+
+er gui:
+  而归: 154
+  臑会: 0
+
+er guo:
+  而过: 999
+
+er guo tou:
+  二锅头: 64
+
+er hang:
+  而行: 500
+
+er hao:
+  二号: 329
+
+er he liao:
+  耳和髎: 0
+
+er he yao:
+  二和药: 0
+
+er he yi:
+  二合一: 8
+
+er he yue:
+  二和药: 0
+
+er heng:
+  而行: 500
+
+er hou:
+  而后: 846
+  尔后: 239
+
+er hu:
+  二胡: 129
+  儿戏: 99
+  二忽: 11
+  二乎: 0
+
+er hua:
+  二话: 146
+  儿化: 8
+
+er hua bu shui:
+  二话不说: 55
+
+er hua bu shuo:
+  二话不说: 55
+
+er hua bu tuo:
+  二话不说: 55
+
+er hua bu yue:
+  二话不说: 55
+
+er hua fou shui:
+  二话不说: 55
+
+er hua fou shuo:
+  二话不说: 55
+
+er hua fou tuo:
+  二话不说: 55
+
+er hua fou yue:
+  二话不说: 55
+
+er hua lian:
+  二花脸: 1
+
+er hua me shui:
+  二话没说: 62
+
+er hua me shuo:
+  二话没说: 62
+
+er hua me tuo:
+  二话没说: 62
+
+er hua me yue:
+  二话没说: 62
+
+er hua mei shui:
+  二话没说: 62
+
+er hua mei shuo:
+  二话没说: 62
+
+er hua mei tuo:
+  二话没说: 62
+
+er hua mei yue:
+  二话没说: 62
+
+er hua ming:
+  二化螟: 0
+
+er hua mo shui:
+  二话没说: 62
+
+er hua mo shuo:
+  二话没说: 62
+
+er hua mo tuo:
+  二话没说: 62
+
+er hua mo yue:
+  二话没说: 62
+
+er huan:
+  耳环: 187
+  二环: 14
+
+er huang:
+  二黄: 11
+  二簧: 10
+
+er huang di:
+  儿皇帝: 2
+
+er hui:
+  二回: 284
+  儿戏: 99
+  臑会: 0
+
+er hun:
+  二婚: 8
+
+er hun tou:
+  二婚头: 1
+
+er huo liao:
+  耳和髎: 0
+
+er huo yao:
+  二和药: 0
+
+er huo yue:
+  二和药: 0
+
+er ji:
+  耳机: 197
+  二级: 180
+  二极: 115
+  二期: 83
+  耳际: 51
+
+er ji du:
+  二季度: 15
+
+er ji duo:
+  二季度: 15
+
+er ji fen hua:
+  二极分化: 0
+
+er ji gong cheng:
+  二期工程: 14
+
+er ji guan:
+  二极管: 108
+
+er ji qi ye:
+  二级企业: 0
+
+er ji zhun wei:
+  二级准尉: 0
+
+er ji zhun yu:
+  二级准尉: 0
+
+er jia:
+  二价: 9
+
+er jia an ji:
+  二甲胺基: 0
+
+er jia ben:
+  二甲苯: 0
+
+er jia ben ji:
+  二甲苯基: 0
+
+er jia de:
+  二价的: 0
+
+er jia di:
+  二价的: 0
+
+er jia e ji:
+  二甲胺基: 0
+
+er jia ji jia:
+  二甲基甲: 0
+
+er jia shuang gu:
+  二甲双胍: 0
+
+er jia shuang gua:
+  二甲双胍: 0
+
+er jia shuang hu:
+  二甲双胍: 0
+
+er jian:
+  二间: 24
+  耳尖: 13
+
+er jian wei zai:
+  二坚为灾: 0
+
+er jiang:
+  而降: 169
+
+er jie:
+  二届: 171
+  二姐: 160
+  二价: 9
+
+er jie de:
+  二价的: 0
+
+er jie di:
+  二价的: 0
+
+er jin:
+  而今: 449
+  二进: 272
+  二斤: 74
+
+er jin er hou:
+  而今而后: 1
+
+er jin gong:
+  二进宫: 6
+
+er jin neng hou:
+  而今而后: 1
+
+er jin wei zhi:
+  二进位制: 4
+
+er jin zhi:
+  二进制: 213
+
+er jin zhi ma:
+  二进制码: 3
+
+er jin zhi wei:
+  二进制位: 26
+
+er jing:
+  耳镜: 0
+
+er jiu:
+  二舅: 72
+
+er ju:
+  而且: 17997
+
+er ju ben:
+  二聚体: 0
+
+er ju hua:
+  二聚化: 0
+
+er ju ti:
+  二聚体: 0
+
+er jue:
+  耳穴: 1
+
+er ke:
+  儿科: 62
+
+er ke xue:
+  儿科学: 1
+  耳科学: 0
+
+er ke yi sheng:
+  儿科医生: 2
+
+er ke zhuan gu:
+  儿科专家: 0
+
+er ke zhuan jia:
+  儿科专家: 0
+
+er ke zhuan jie:
+  儿科专家: 0
+
+er kong:
+  耳孔: 32
+
+er kuai:
+  臑会: 0
+
+er kuang:
+  而况: 34
+
+er kui:
+  而归: 154
+
+er kuo:
+  耳廓: 17
+
+er lai:
+  而来: 2037
+  二来: 289
+  迩来: 3
+
+er lai zi:
+  二赖子: 0
+
+er lang:
+  儿郎: 61
+
+er lang shan:
+  二郎山: 3
+
+er lang tui:
+  二郎腿: 56
+
+er lao:
+  二老: 215
+
+er lao ban:
+  二老板: 9
+
+er leng zi:
+  二愣子: 0
+
+er li:
+  而立: 267
+  耳力: 1
+
+er li zhi nian:
+  而立之年: 22
+
+er lian ben:
+  二联体: 0
+
+er lian gao te:
+  二连浩特: 8
+
+er lian ge te:
+  二连浩特: 8
+
+er lian hao te:
+  二连浩特: 8
+
+er lian ti:
+  二联体: 0
+
+er liang:
+  二两: 168
+
+er liao:
+  饵料: 6
+
+er lin suan:
+  二磷酸: 0
+
+er ling suan:
+  二磷酸: 0
+
+er liu:
+  二流: 119
+
+er liu hua mu:
+  二硫化钼: 0
+
+er liu hua tan:
+  二硫化碳: 0
+
+er liu hua tie:
+  二硫化铁: 0
+
+er liu hua wu:
+  二硫化物: 0
+
+er liu jian:
+  二硫键: 0
+
+er liu zi:
+  二流子: 51
+
+er long:
+  耳聋: 31
+
+er long wen hei:
+  耳聋眼黒: 0
+
+er long yan hei:
+  耳聋眼黒: 0
+
+er lou:
+  二楼: 575
+
+er luan shuang sheng:
+  二卵双生: 0
+
+er lun:
+  而论: 260
+  二轮: 97
+  耳轮: 28
+
+er lun ying yuan:
+  二轮影院: 0
+
+er lv bei fan:
+  二律背反: 16
+
+er lv hua meng:
+  二氯化锰: 0
+
+er lv jia wan:
+  二氯甲烷: 0
+
+er lv yi wan:
+  二氯乙烷: 0
+
+er ma:
+  二妈: 20
+  儿马: 15
+
+er men:
+  二门: 144
+  耳门: 21
+
+er mi:
+  尔日: 5
+  二秘: 4
+
+er mian gu:
+  二面角: 0
+
+er mian jiao:
+  二面角: 0
+
+er mian jue:
+  二面角: 0
+
+er mian lu:
+  二面角: 0
+
+er miao:
+  鸸鹋: 0
+
+er ming:
+  耳鸣: 36
+
+er ming diao lu:
+  饵名钓禄: 0
+
+er mo:
+  二百: 1057
+  二万: 160
+  耳膜: 99
+  二无: 50
+
+er mo er:
+  二百二: 21
+
+er mo mo:
+  二百万: 64
+
+er mo wan:
+  二百万: 64
+
+er mo wu:
+  二百五: 104
+
+er mu:
+  耳目: 180
+
+er mu hou gua:
+  耳目喉舌: 0
+
+er mu hou she:
+  耳目喉舌: 0
+
+er mu shi cong:
+  耳目失聪: 0
+
+er mu yi xin:
+  耳目一新: 34
+
+er mu zhi:
+  二拇指: 3
+
+er mu zhi yu:
+  耳目之娱: 0
+
+er nai:
+  而能: 172
+  二奶: 112
+
+er nan:
+  儿男: 23
+
+er neng:
+  而能: 172
+
+er nian:
+  二年: 1453
+
+er nian ji:
+  二年级: 153
+
+er nian ji hua:
+  二年计划: 0
+
+er nian sheng:
+  二年生: 7
+
+er niang:
+  二娘: 378
+
+er nuan mu ran:
+  耳濡目染: 30
+
+er nuo mu ran:
+  耳濡目染: 30
+
+er nv:
+  儿女: 766
+
+er nv qing chang:
+  儿女情长: 36
+
+er nv qing zhang:
+  儿女情长: 36
+
+er nv xin chang:
+  儿女心肠: 6
+
+er nv zhi zhai:
+  儿女之债: 0
+
+er pang:
+  耳房: 46
+  二房: 34
+
+er pang dong:
+  二房东: 16
+
+er pang feng:
+  耳旁风: 10
+
+er pao:
+  二炮: 112
+
+er pi:
+  二批: 74
+
+er pi lian:
+  二皮脸: 1
+
+er pou:
+  耳部: 3
+
+er pou qu shi:
+  二部曲式: 0
+
+er pou zhi:
+  二部制: 0
+
+er qi:
+  而起: 658
+  二期: 83
+  濡湿: 63
+  二汽: 5
+
+er qi gong cheng:
+  二期工程: 14
+
+er qian:
+  二千: 319
+
+er qian mo:
+  二千万: 11
+
+er qian wan:
+  二千万: 11
+
+er qiao ji ben:
+  二硝基苯: 0
+
+er qie:
+  而且: 17997
+
+er qing bi ding:
+  二氢吡啶: 0
+
+er qing die ding:
+  二氢蝶啶: 0
+
+er qing e:
+  二氢苊: 0
+
+er qing ju:
+  二轻局: 2
+
+er qing niao gan:
+  二氢尿苷: 0
+
+er qing she suan:
+  二氢叶酸: 0
+
+er qing sui gan:
+  二氢尿苷: 0
+
+er qing tie ding:
+  二氢蝶啶: 0
+
+er qing xie suan:
+  二氢叶酸: 0
+
+er qing ye suan:
+  二氢叶酸: 0
+
+er qu:
+  而去: 1957
+
+er quan ying yue:
+  二泉映月: 12
+
+er que:
+  二却: 18
+
+er ran:
+  濡染: 3
+
+er re xin diao:
+  耳热心跳: 1
+
+er re xin tao:
+  耳热心跳: 1
+
+er re xin tiao:
+  耳热心跳: 1
+
+er ren:
+  二人: 1965
+
+er ren shi jie:
+  二人世界: 18
+
+er ren tai:
+  二人抬: 4
+
+er ren tong xin:
+  二人同心: 1
+
+er ren zhuan:
+  二人转: 4
+
+er ri:
+  尔日: 5
+
+er ru:
+  儿女: 766
+  而入: 390
+
+er ru mu ran:
+  耳濡目染: 30
+
+er ru qing chang:
+  儿女情长: 36
+
+er ru qing zhang:
+  儿女情长: 36
+
+er ru xin chang:
+  儿女心肠: 6
+
+er ru zhi zhai:
+  儿女之债: 0
+
+er ruan mu ran:
+  耳濡目染: 30
+
+er ruan xin guo:
+  耳软心活: 0
+
+er ruan xin huo:
+  耳软心活: 0
+
+er sai:
+  耳塞: 21
+
+er san:
+  二三: 626
+
+er san ji de:
+  二三其德: 0
+
+er san qi de:
+  二三其德: 0
+
+er se:
+  耳塞: 21
+
+er se xing:
+  二色性: 0
+
+er shai xing:
+  二色性: 0
+
+er shen:
+  二审: 35
+
+er sheng:
+  而生: 647
+  耳生: 7
+
+er shi:
+  二十: 11516
+  而是: 7746
+  而使: 617
+  儿时: 324
+  濡湿: 63
+  尔时: 41
+  耳屎: 7
+  耳石: 2
+  饵食: 1
+
+er shi ba:
+  二十八: 521
+
+er shi ba su:
+  二十八宿: 12
+
+er shi ba xiu:
+  二十八宿: 12
+
+er shi er:
+  二十二: 631
+
+er shi jiu:
+  二十九: 346
+
+er shi liu:
+  二十六: 493
+
+er shi lu:
+  二十六: 493
+
+er shi mian ming:
+  耳提面命: 6
+
+er shi mo:
+  二十万: 214
+
+er shi nian dai:
+  二十年代: 49
+
+er shi qi:
+  二十七: 498
+
+er shi san:
+  二十三: 614
+
+er shi shi ji:
+  二十世纪: 446
+
+er shi si:
+  二十四: 832
+
+er shi si shi:
+  二十四史: 23
+
+er shi tian:
+  二十天: 64
+
+er shi wan:
+  二十万: 214
+
+er shi wu:
+  二十五: 1054
+
+er shi wu shi:
+  二十五史: 8
+
+er shi yi:
+  二十一: 961
+
+er shi yi tiao:
+  二十一条: 18
+
+er shi zhi tan:
+  耳食之谈: 2
+
+er shi zhi yan:
+  耳食之言: 0
+
+er shi zhi yin:
+  耳食之言: 0
+
+er shou:
+  耳熟: 81
+  二手: 64
+
+er shou huo:
+  二手货: 12
+
+er shou nai xiang:
+  耳熟能详: 30
+
+er shou nai yang:
+  耳熟能详: 30
+
+er shou neng xiang:
+  耳熟能详: 30
+
+er shou neng yang:
+  耳熟能详: 30
+
+er shou shi chang:
+  二手市场: 0
+
+er shou tai xiang:
+  耳熟能详: 30
+
+er shou tai yang:
+  耳熟能详: 30
+
+er shou xiong xiang:
+  耳熟能详: 30
+
+er shou xiong yang:
+  耳熟能详: 30
+
+er shu:
+  耳熟: 81
+  臑俞: 0
+
+er shu nai xiang:
+  耳熟能详: 30
+
+er shu nai yang:
+  耳熟能详: 30
+
+er shu neng xiang:
+  耳熟能详: 30
+
+er shu neng yang:
+  耳熟能详: 30
+
+er shu tai xiang:
+  耳熟能详: 30
+
+er shu tai yang:
+  耳熟能详: 30
+
+er shu wei nve:
+  二竖为虐: 0
+
+er shu xiong xiang:
+  耳熟能详: 30
+
+er shu xiong yang:
+  耳熟能详: 30
+
+er shui:
+  而睡: 42
+
+er si:
+  饵食: 1
+
+er si di:
+  二四滴: 0
+
+er si zhi tan:
+  耳食之谈: 2
+
+er si zhi yan:
+  耳食之言: 0
+
+er si zhi yin:
+  耳食之言: 0
+
+er sun:
+  儿孙: 86
+
+er sun man tang:
+  儿孙满堂: 10
+
+er sun men tang:
+  儿孙满堂: 10
+
+er suo suan:
+  二羧酸: 0
+
+er tai:
+  二大: 243
+  而能: 172
+  二台: 14
+  二肽: 0
+
+er tai er qing:
+  二态二氢: 0
+
+er tai mei:
+  二肽酶: 0
+
+er tan:
+  耳炎: 11
+
+er tao:
+  耳套: 8
+
+er ti jiao:
+  二踢脚: 7
+
+er ti jue:
+  二踢脚: 7
+
+er ti mian ming:
+  耳提面命: 6
+
+er tian:
+  二天: 3509
+
+er tian shai wang:
+  二天晒网: 0
+
+er tiao:
+  二条: 247
+
+er ting ba fang:
+  耳听八方: 10
+
+er ting ba feng:
+  耳听八方: 10
+
+er ting ba pang:
+  耳听八方: 10
+
+er ting ba wang:
+  耳听八方: 10
+
+er ting shi qu:
+  耳听是虚: 0
+
+er ting shi xu:
+  耳听是虚: 0
+
+er ting wei qu:
+  耳听为虚: 7
+
+er ting wei xu:
+  耳听为虚: 7
+
+er tong:
+  儿童: 1300
+  耳洞: 21
+  耳痛: 0
+
+er tong bu yi:
+  儿童不宜: 8
+
+er tong chang:
+  二重唱: 19
+
+er tong chuang:
+  儿童床: 2
+
+er tong cun:
+  儿童村: 0
+
+er tong dou wu:
+  儿童读物: 7
+
+er tong du wu:
+  儿童读物: 7
+
+er tong fou yi:
+  儿童不宜: 8
+
+er tong jie:
+  儿童节: 22
+
+er tong le yuan:
+  儿童乐园: 11
+
+er tong liao yuan:
+  儿童乐园: 11
+
+er tong luo yuan:
+  儿童乐园: 11
+
+er tong ren ge:
+  二重人格: 1
+
+er tong tuan:
+  儿童团: 21
+
+er tong wan ju:
+  儿童玩具: 8
+
+er tong wen xue:
+  儿童文学: 20
+
+er tong xing:
+  二重性: 9
+
+er tong yao yuan:
+  儿童乐园: 11
+
+er tong yi yuan:
+  儿童医院: 4
+
+er tong yue yuan:
+  儿童乐园: 11
+
+er tong zou:
+  二重奏: 3
+
+er wai:
+  而外: 155
+
+er wan:
+  二万: 160
+
+er wang di:
+  儿皇帝: 2
+
+er wei:
+  而立: 267
+  二维: 174
+
+er wei dian yong:
+  二维电泳: 0
+
+er wei zhi nian:
+  而立之年: 22
+
+er wen:
+  耳闻: 93
+
+er wen mu du:
+  耳闻目睹: 21
+
+er wen mu jian:
+  耳闻目见: 2
+
+er wen mu xian:
+  耳闻目见: 2
+
+er wu:
+  二无: 50
+
+er wu wen:
+  二五眼: 4
+
+er wu yan:
+  二五眼: 4
+
+er wu yang:
+  二恶英: 1
+
+er wu ying:
+  二恶英: 1
+
+er wu zai:
+  二五仔: 0
+
+er wu zi:
+  二五仔: 0
+
+er xi:
+  儿媳: 275
+  儿戏: 99
+  耳屎: 7
+
+er xi fu:
+  儿媳妇: 170
+
+er xi fu er:
+  儿媳妇儿: 1
+
+er xia:
+  而下: 569
+
+er xian:
+  二线: 64
+  二弦: 2
+
+er xiang:
+  而降: 169
+
+er xiang shi:
+  二项式: 3
+
+er xiang xing:
+  二象性: 37
+
+er xiao ji ben:
+  二硝基苯: 0
+
+er xin:
+  二心: 52
+  贰心: 3
+
+er xin liang yi:
+  二心两意: 0
+
+er xing:
+  而行: 500
+  耳性: 1
+
+er xing zhi hao:
+  二姓之好: 0
+
+er xing zi:
+  二性子: 0
+
+er xiong:
+  而能: 172
+
+er xue:
+  耳穴: 1
+
+er xun:
+  儿孙: 86
+
+er xun man tang:
+  儿孙满堂: 10
+
+er xun men tang:
+  儿孙满堂: 10
+
+er xun mu ran:
+  耳熏目染: 2
+
+er ya:
+  尔雅: 157
+
+er yan:
+  而言: 2686
+  耳炎: 11
+
+er yan guan:
+  耳咽管: 0
+
+er yang:
+  二氧: 113
+
+er yang hua chu:
+  二氧化硫: 6
+
+er yang hua dan:
+  二氧化氮: 1
+
+er yang hua gui:
+  二氧化硅: 2
+
+er yang hua he:
+  二氧化硅: 2
+
+er yang hua huo:
+  二氧化硅: 2
+
+er yang hua liu:
+  二氧化硫: 6
+
+er yang hua meng:
+  二氧化锰: 0
+
+er yang hua tan:
+  二氧化碳: 93
+
+er yang hua wu:
+  二氧化物: 1
+
+er yao:
+  而要: 359
+
+er yao shui:
+  耳药水: 0
+
+er ye:
+  二爷: 275
+
+er ye guan:
+  耳咽管: 0
+
+er yi:
+  而已: 4008
+  二亿: 68
+  二台: 14
+  二汽: 5
+  饵食: 1
+  耳治: 0
+
+er yi an ji:
+  二乙胺基: 0
+
+er yi chong li:
+  饵以重利: 0
+
+er yi e ji:
+  二乙胺基: 0
+
+er yi tong li:
+  饵以重利: 0
+
+er yi xi ben:
+  二乙烯苯: 0
+
+er yi xing:
+  二义性: 2
+
+er yi zhi tan:
+  耳食之谈: 2
+
+er yi zhi yan:
+  耳食之言: 0
+
+er yi zhi yin:
+  耳食之言: 0
+
+er yi zhong li:
+  饵以重利: 0
+
+er yin:
+  而言: 2686
+  儿音: 7
+
+er yin ba fang:
+  耳听八方: 10
+
+er yin ba feng:
+  耳听八方: 10
+
+er yin ba pang:
+  耳听八方: 10
+
+er yin ba wang:
+  耳听八方: 10
+
+er yin shi qu:
+  耳听是虚: 0
+
+er yin shi xu:
+  耳听是虚: 0
+
+er yin wei qu:
+  耳听为虚: 7
+
+er yin wei xu:
+  耳听为虚: 7
+
+er you:
+  而又: 2227
+
+er yu:
+  耳语: 179
+  臑俞: 0
+
+er yu ban:
+  耳语般: 6
+
+er yu bo:
+  耳语般: 6
+
+er yu de ren:
+  耳语的人: 0
+
+er yu di ren:
+  耳语的人: 0
+
+er yu pan:
+  耳语般: 6
+
+er yu wo zha:
+  尔虞我诈: 24
+
+er yuan:
+  二元: 199
+  洱源: 0
+
+er yuan fang cheng:
+  二元方程: 0
+
+er yuan feng cheng:
+  二元方程: 0
+
+er yuan lun:
+  二元论: 37
+
+er yuan pang cheng:
+  二元方程: 0
+
+er yuan ruo suan:
+  二元弱酸: 0
+
+er yuan suan:
+  二元酸: 0
+
+er yuan wang cheng:
+  二元方程: 0
+
+er yuan xian:
+  洱源县: 0
+
+er yuan xuan:
+  洱源县: 0
+
+er yue:
+  二月: 1130
+
+er yue bin:
+  二月份: 31
+
+er yue fen:
+  二月份: 31
+
+er yue shui:
+  耳药水: 0
+
+er zai:
+  而在: 2150
+
+er zai xu:
+  而在于: 81
+
+er zai yu:
+  而在于: 81
+
+er ze:
+  二则: 104
+
+er zha wo yu:
+  尔诈我虞: 0
+
+er zhan:
+  二战: 450
+
+er zhe:
+  二者: 454
+
+er zhen:
+  耳针: 3
+
+er zhen shang:
+  二陈汤: 1
+
+er zhen tang:
+  二陈汤: 1
+
+er zhen yang:
+  二陈汤: 1
+
+er zhi:
+  而知: 463
+  二指: 26
+  耳治: 0
+
+er zhong:
+  儿童: 1300
+  耳中: 118
+
+er zhong bu yi:
+  儿童不宜: 8
+
+er zhong chang:
+  二重唱: 19
+
+er zhong chuang:
+  儿童床: 2
+
+er zhong cun:
+  儿童村: 0
+
+er zhong dou wu:
+  儿童读物: 7
+
+er zhong du wu:
+  儿童读物: 7
+
+er zhong fou yi:
+  儿童不宜: 8
+
+er zhong jie:
+  儿童节: 22
+
+er zhong le yuan:
+  儿童乐园: 11
+
+er zhong liao yuan:
+  儿童乐园: 11
+
+er zhong luo yuan:
+  儿童乐园: 11
+
+er zhong quan gui:
+  二中全会: 54
+
+er zhong quan hui:
+  二中全会: 54
+
+er zhong quan kuai:
+  二中全会: 54
+
+er zhong ren ge:
+  二重人格: 1
+
+er zhong tuan:
+  儿童团: 21
+
+er zhong wan ju:
+  儿童玩具: 8
+
+er zhong wen xue:
+  儿童文学: 20
+
+er zhong xing:
+  二重性: 9
+
+er zhong yao yuan:
+  儿童乐园: 11
+
+er zhong yi yuan:
+  儿童医院: 4
+
+er zhong yue yuan:
+  儿童乐园: 11
+
+er zhong zou:
+  二重奏: 3
+
+er zhou mu:
+  二周目: 0
+
+er zhu:
+  二者: 454
+
+er zhuan shou:
+  二传手: 1
+
+er zhui:
+  耳坠: 29
+
+er zhui zi:
+  耳坠子: 11
+
+er zi:
+  儿子: 7288
+
+er zi ban:
+  儿子般: 1
+
+er zi bo:
+  儿子般: 1
+
+er zi juan bin:
+  儿子身份: 0
+
+er zi juan fen:
+  儿子身份: 0
+
+er zi pan:
+  儿子般: 1
+
+er zi shen bin:
+  儿子身份: 0
+
+er zi shen fen:
+  儿子身份: 0
+
+er zi yuan bin:
+  儿子身份: 0
+
+er zi yuan fen:
+  儿子身份: 0
+
+er zui suan:
+  二羧酸: 0

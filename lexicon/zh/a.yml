@@ -1,0 +1,6992 @@
+# cnime 中文词库 - 拼音首字母 a
+# 格式：音节(空格分隔):
+#         词: 系统词频
+# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
+# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
+
+a:
+  啊: 464000000
+  阿: 319000000
+
+a ba:
+  阿爸: 79
+  阿伯: 28
+  阿坝: 7
+
+a ba er hu:
+  阿巴尔虎: 0
+
+a ba ga qi:
+  阿巴嘎旗: 0
+
+a ba la:
+  阿伯拉: 5
+
+a ba la er:
+  阿伯拉尔: 4
+
+a ba xian:
+  阿坝县: 0
+
+a ba xuan:
+  阿坝县: 0
+
+a bai:
+  阿伯: 28
+
+a bai la:
+  阿伯拉: 5
+
+a bai la er:
+  阿伯拉尔: 4
+
+a bao:
+  阿宝: 19
+
+a bei luo:
+  阿波罗: 95
+
+a bi:
+  阿鼻: 8
+
+a bi ke tang:
+  阿比可糖: 0
+
+a bi luo:
+  阿波罗: 95
+
+a bi rang:
+  阿比让: 0
+
+a bin:
+  阿斌: 0
+
+a bo:
+  阿伯: 28
+
+a bo la:
+  阿伯拉: 5
+
+a bo la er:
+  阿伯拉尔: 4
+
+a bo luo:
+  阿波罗: 95
+
+a bu:
+  阿附: 1
+
+a bu lai di:
+  阿不来提: 4
+
+a bu lai shi:
+  阿不来提: 4
+
+a bu lai ti:
+  阿不来提: 4
+
+a bu za bi:
+  阿布扎比: 14
+
+a bu za pi:
+  阿布扎比: 14
+
+a bu zha bi:
+  阿布扎比: 14
+
+a bu zha pi:
+  阿布扎比: 14
+
+a cai:
+  腌菜: 24
+
+a chang:
+  阿昌: 18
+
+a chang cou:
+  阿昌族: 1
+
+a chang zou:
+  阿昌族: 1
+
+a chang zu:
+  阿昌族: 1
+
+a cheng:
+  阿城: 40
+
+a cheng xian:
+  阿城县: 0
+
+a cheng xuan:
+  阿城县: 0
+
+a ci te ke:
+  阿兹特克: 6
+
+a de ping:
+  阿的平: 0
+
+a di ping:
+  阿的平: 0
+
+a die:
+  阿爹: 6
+
+a ding:
+  吖啶: 0
+
+a ding chen:
+  吖啶橙: 0
+
+a ding cheng:
+  吖啶橙: 0
+
+a ding deng:
+  吖啶橙: 0
+
+a ding huang:
+  吖啶黄: 0
+
+a ding huang su:
+  吖啶黄素: 0
+
+a dou:
+  阿斗: 20
+
+a du:
+  阿杜: 1
+
+a duo er nuo:
+  阿多尔诺: 25
+
+a duo nuo:
+  阿多诺: 5
+
+a en hai mu:
+  阿恩海姆: 0
+
+a er ba te:
+  阿尔伯特: 106
+
+a er bai te:
+  阿尔伯特: 106
+
+a er bo te:
+  阿尔伯特: 106
+
+a er dou sai:
+  阿尔都塞: 0
+
+a er dou se:
+  阿尔都塞: 0
+
+a er du sai:
+  阿尔都塞: 0
+
+a er du se:
+  阿尔都塞: 0
+
+a er fa:
+  阿尔法: 27
+
+a er ji er:
+  阿尔及尔: 10
+
+a er ka te:
+  阿尔卡特: 0
+
+a er qia te:
+  阿尔卡特: 0
+
+a er sa si:
+  阿尔萨斯: 8
+
+a er tai shan:
+  阿尔泰山: 6
+
+a er tu luo:
+  阿尔图罗: 0
+
+a fa er yu:
+  阿法尔语: 0
+
+a fan di:
+  阿凡提: 3
+
+a fan shi:
+  阿凡提: 3
+
+a fan ti:
+  阿凡提: 3
+
+a fang:
+  阿房: 19
+
+a fang gong:
+  阿房宫: 17
+
+a fei:
+  阿飞: 687
+
+a fou lai di:
+  阿不来提: 4
+
+a fou lai shi:
+  阿不来提: 4
+
+a fou lai ti:
+  阿不来提: 4
+
+a fu:
+  阿附: 1
+
+a fu gan:
+  阿富汗: 1902
+
+a fu gan ni:
+  阿富汗尼: 1
+
+a fu gan ren:
+  阿富汗人: 81
+
+a fu han:
+  阿富汗: 1902
+
+a fu han ni:
+  阿富汗尼: 1
+
+a fu han ren:
+  阿富汗人: 81
+
+a gan:
+  阿甘: 41
+
+a gan zheng chuan:
+  阿甘正传: 7
+
+a gan zheng zhuan:
+  阿甘正传: 7
+
+a ge:
+  阿哥: 319
+
+a ge ji:
+  阿合奇: 0
+
+a ge ji xian:
+  阿合奇县: 0
+
+a ge ji xuan:
+  阿合奇县: 0
+
+a ge qi:
+  阿合奇: 0
+
+a ge qi xian:
+  阿合奇县: 0
+
+a ge qi xuan:
+  阿合奇县: 0
+
+a gen ting:
+  阿根廷: 313
+
+a gen ting ren:
+  阿根廷人: 17
+
+a gong:
+  阿公: 17
+
+a gou a mao:
+  阿狗阿猫: 8
+
+a gou a miao:
+  阿狗阿猫: 8
+
+a gou e mao:
+  阿狗阿猫: 8
+
+a gou e miao:
+  阿狗阿猫: 8
+
+a gui:
+  阿贵: 7
+
+a gun:
+  阿混: 0
+
+a ha:
+  啊哈: 103
+
+a hao:
+  阿豪: 101
+
+a he ji:
+  阿合奇: 0
+
+a he ji xian:
+  阿合奇县: 0
+
+a he ji xuan:
+  阿合奇县: 0
+
+a he qi:
+  阿合奇: 0
+
+a he qi xian:
+  阿合奇县: 0
+
+a he qi xuan:
+  阿合奇县: 0
+
+a heng:
+  阿訇: 17
+
+a hong:
+  阿訇: 17
+
+a hun:
+  阿混: 0
+
+a ji mi de:
+  阿基米德: 74
+
+a ji suo hao:
+  阿其所好: 0
+
+a jiao:
+  阿胶: 17
+
+a jie:
+  阿姐: 34
+
+a jie gu:
+  阿姐鼓: 1
+
+a jing:
+  阿静: 1
+
+a jun:
+  阿訇: 17
+
+a ke dao:
+  阿克陶: 1
+
+a ke dao xian:
+  阿克陶县: 0
+
+a ke dao xuan:
+  阿克陶县: 0
+
+a ke la:
+  阿克拉: 2
+
+a ke su:
+  阿克苏: 1
+
+a ke su shi:
+  阿克苏市: 0
+
+a ke tao:
+  阿克陶: 1
+
+a ke tao xian:
+  阿克陶县: 0
+
+a ke tao xuan:
+  阿克陶县: 0
+
+a ke yao:
+  阿克陶: 1
+
+a ke yao xian:
+  阿克陶县: 0
+
+a ke yao xuan:
+  阿克陶县: 0
+
+a ken:
+  阿肯: 40
+
+a ken se:
+  阿肯色: 27
+
+a ken se zhou:
+  阿肯色州: 25
+
+a ken shai:
+  阿肯色: 27
+
+a ken shai zhou:
+  阿肯色州: 25
+
+a kui na:
+  阿奎那: 48
+
+a kui ne:
+  阿奎那: 48
+
+a kui nei:
+  阿奎那: 48
+
+a kui nuo:
+  阿奎那: 48
+
+a kun:
+  阿混: 0
+
+a la:
+  阿拉: 4166
+  阿啦: 0
+
+a la ba:
+  阿拉伯: 1468
+
+a la ba ren:
+  阿拉伯人: 226
+
+a la ba tang:
+  阿拉伯糖: 0
+
+a la ba yu:
+  阿拉伯语: 50
+
+a la bai:
+  阿拉伯: 1468
+
+a la bai ren:
+  阿拉伯人: 226
+
+a la bai tang:
+  阿拉伯糖: 0
+
+a la bai yu:
+  阿拉伯语: 50
+
+a la bo:
+  阿拉伯: 1468
+
+a la bo ren:
+  阿拉伯人: 226
+
+a la bo tang:
+  阿拉伯糖: 0
+
+a la bo yu:
+  阿拉伯语: 50
+
+a la ding:
+  阿拉丁: 19
+
+a la fa te:
+  阿拉法特: 1894
+
+a la jia er:
+  阿拉加尔: 0
+
+a la mu tu:
+  阿拉木图: 45
+
+a la shan:
+  阿拉善: 19
+
+a la shan meng:
+  阿拉善盟: 9
+
+a la shan ming:
+  阿拉善盟: 9
+
+a la si jia:
+  阿拉斯加: 38
+
+a la zheng:
+  阿拉丁: 19
+
+a le tai:
+  阿勒泰: 21
+
+a le tai shi:
+  阿勒泰市: 0
+
+a lei tai:
+  阿勒泰: 21
+
+a lei tai shi:
+  阿勒泰市: 0
+
+a li:
+  阿里: 268
+
+a li ba ba:
+  阿里巴巴: 25
+
+a lian qiu:
+  阿联酋: 47
+
+a lu ba:
+  阿鲁巴: 4
+
+a lu ba dao:
+  阿鲁巴岛: 0
+
+a luo chong tang:
+  阿洛酮糖: 0
+
+a luo dong tang:
+  阿洛酮糖: 0
+
+a luo han:
+  阿罗汉: 6
+
+a luo tang:
+  阿洛糖: 0
+
+a luo tong tang:
+  阿洛酮糖: 0
+
+a luo yi:
+  阿罗汉: 6
+
+a ma:
+  阿妈: 90
+
+a ma ni ya:
+  阿摩尼亚: 2
+
+a man:
+  阿曼: 65
+
+a mao a gou:
+  阿猫阿狗: 9
+
+a mao e gou:
+  阿猫阿狗: 9
+
+a mei:
+  阿妹: 9
+
+a mei ling:
+  阿美玲: 0
+
+a mei su:
+  阿霉素: 0
+
+a men:
+  阿门: 23
+
+a mi ba:
+  阿米巴: 12
+
+a mi duo fo:
+  阿弥陀佛: 176
+
+a mi duo fu:
+  阿弥陀佛: 176
+
+a mi tuo fo:
+  阿弥陀佛: 176
+  阿弥佗佛: 0
+
+a mi tuo fu:
+  阿弥陀佛: 176
+  阿弥佗佛: 0
+
+a mi yi fo:
+  阿弥佗佛: 0
+
+a mi yi fu:
+  阿弥佗佛: 0
+
+a miao a gou:
+  阿猫阿狗: 9
+
+a miao e gou:
+  阿猫阿狗: 9
+
+a ming:
+  阿明: 186
+
+a mo ji:
+  阿帕奇: 77
+
+a mo ni ya:
+  阿摩尼亚: 2
+
+a mo qi:
+  阿帕奇: 77
+
+a mo xi lin:
+  阿莫西林: 0
+
+a mu dong:
+  阿木冬: 1
+
+a mu lin:
+  阿木林: 1
+
+a mu xi lin:
+  阿莫西林: 0
+
+a nan:
+  阿囡: 0
+
+a niu:
+  阿牛: 108
+
+a pa ji:
+  阿帕奇: 77
+
+a pa qi:
+  阿帕奇: 77
+
+a pan:
+  阿片: 0
+
+a pang:
+  阿房: 19
+
+a pang gong:
+  阿房宫: 17
+
+a pao shi:
+  腌泡汁: 0
+
+a pao xie:
+  腌泡汁: 0
+
+a pao zhi:
+  腌泡汁: 0
+
+a pei:
+  阿沛: 5
+
+a pi ke tang:
+  阿比可糖: 0
+
+a pi rang:
+  阿比让: 0
+
+a pi ya:
+  阿皮亚: 0
+
+a pian:
+  阿片: 0
+
+a po:
+  阿婆: 49
+
+a pou:
+  阿附: 1
+
+a qi suo hao:
+  阿其所好: 0
+
+a qin:
+  吖嗪: 0
+
+a rong qi:
+  阿荣旗: 1
+
+a rou:
+  腌肉: 5
+
+a ru:
+  腌肉: 5
+
+a sa mu:
+  阿萨姆: 3
+
+a sa mu yu:
+  阿萨姆语: 0
+
+a sai bai jiang:
+  阿塞拜疆: 9
+  阿赛拜疆: 0
+
+a sai bai qiang:
+  阿塞拜疆: 9
+  阿赛拜疆: 0
+
+a se bai jiang:
+  阿塞拜疆: 9
+
+a se bai qiang:
+  阿塞拜疆: 9
+
+a shen:
+  阿信: 21
+
+a shi jue:
+  阿是穴: 0
+
+a shi xue:
+  阿是穴: 0
+
+a shu:
+  阿叔: 13
+
+a si gu:
+  阿斯菇: 0
+
+a si pi lin:
+  阿司匹林: 14
+
+a si te:
+  阿斯特: 14
+
+a tai:
+  阿太: 2
+
+a tang bao gan:
+  阿糖胞苷: 0
+
+a tang pao gan:
+  阿糖胞苷: 0
+
+a ti:
+  阿嚏: 4
+
+a tu shen:
+  阿图什: 0
+
+a tu shen shi:
+  阿图什市: 0
+
+a tu shi:
+  阿图什: 0
+
+a tu shi shi:
+  阿图什市: 0
+
+a tuo pin:
+  阿托品: 1
+
+a wa di:
+  阿瓦提: 0
+
+a wa di xian:
+  阿瓦提县: 0
+
+a wa di xuan:
+  阿瓦提县: 0
+
+a wa shi:
+  阿瓦提: 0
+
+a wa shi xian:
+  阿瓦提县: 0
+
+a wa shi xuan:
+  阿瓦提县: 0
+
+a wa ti:
+  阿瓦提: 0
+
+a wa ti xian:
+  阿瓦提县: 0
+
+a wa ti xuan:
+  阿瓦提县: 0
+
+a wei:
+  阿魏: 0
+
+a wei suan:
+  阿魏酸: 0
+
+a xiang:
+  阿翔: 1
+
+a xiao:
+  阿胶: 17
+
+a xin:
+  阿信: 21
+
+a ya:
+  啊呀: 145
+  阿雅: 2
+
+a yi:
+  阿姨: 1193
+
+a yo:
+  啊哟: 23
+  啊唷: 7
+
+a yu:
+  阿谀: 43
+
+a yu chan mei:
+  阿谀谄媚: 2
+
+a yu feng cheng:
+  阿谀奉承: 16
+
+a yu feng ying:
+  阿谀逢迎: 3
+
+a yu feng zheng:
+  阿谀奉承: 16
+
+a yu pang ying:
+  阿谀逢迎: 3
+
+a yu peng ying:
+  阿谀逢迎: 3
+
+a yu qu cong:
+  阿谀曲从: 0
+
+a yu qu zong:
+  阿谀曲从: 0
+
+a yue gun zi:
+  阿月浑子: 3
+
+a yue hun zi:
+  阿月浑子: 3
+
+a za:
+  腌臜: 2
+
+a zan:
+  腌臜: 2
+
+a zan de:
+  阿赞德: 0
+
+a zang:
+  腌臜: 2
+
+a zhi:
+  腌制: 20
+
+a zhuo tang:
+  阿卓糖: 0
+
+a zi:
+  腌渍: 0
+
+a zi pin:
+  腌渍品: 0
+
+a zi te ke:
+  阿兹特克: 6
+
+ai:
+  爱: 555000000
+  愛: 290000000
+  艾: 91200000
+  唉: 54300000
+  哎: 40000000
+  癌: 37800000
+  埃: 29400000
+  哀: 25100000
+  挨: 24600000
+  矮: 17600000
+  碍: 11700000
+
+ai ai:
+  皑皑: 72
+
+ai ai de:
+  呆呆地: 510
+
+ai ai di:
+  呆呆地: 510
+
+ai ai qi qi:
+  哀哀切切: 0
+
+ai ai qi qie:
+  哀哀切切: 0
+
+ai ai qie qi:
+  哀哀切切: 0
+
+ai ai qie qie:
+  哀哀切切: 0
+
+ai ai shi shi:
+  矮矮实实: 0
+
+ai ai yu jue:
+  哀哀欲绝: 1
+
+ai an ru gu:
+  爱厂如家: 0
+
+ai an ru jia:
+  爱厂如家: 0
+
+ai an ru jie:
+  爱厂如家: 0
+
+ai ao wa:
+  艾奥瓦: 12
+
+ai ban:
+  呆板: 112
+
+ai ban jie:
+  矮半截: 3
+
+ai ben:
+  呆笨: 9
+
+ai bian:
+  癌变: 11
+
+ai bie chi gu:
+  爱别离苦: 0
+
+ai bie chi ku:
+  爱别离苦: 0
+
+ai bie li gu:
+  爱别离苦: 0
+
+ai bie li ku:
+  爱别离苦: 0
+
+ai bing bi bai:
+  哀兵必败: 0
+
+ai bing bi sheng:
+  哀兵必胜: 3
+
+ai bo lao sao:
+  爱发牢骚: 2
+
+ai bo lou sao:
+  爱发牢骚: 2
+
+ai bu ai:
+  爱不爱: 94
+
+ai bu ren shi:
+  爱不忍释: 0
+
+ai bu ren yi:
+  爱不忍释: 0
+
+ai bu shi shou:
+  爱不释手: 39
+
+ai bu yi shou:
+  爱不释手: 39
+
+ai cai:
+  爱才: 41
+  爱财: 13
+
+ai cai re he:
+  爱才若渴: 0
+
+ai cai re jie:
+  爱才若渴: 0
+
+ai cai re kai:
+  爱才若渴: 0
+
+ai cai re ke:
+  爱才若渴: 0
+
+ai cai ru ming:
+  爱财如命: 1
+
+ai cai ruo he:
+  爱才若渴: 0
+
+ai cai ruo jie:
+  爱才若渴: 0
+
+ai cai ruo kai:
+  爱才若渴: 0
+
+ai cai ruo ke:
+  爱才若渴: 0
+
+ai chang cun duan:
+  哀肠寸断: 0
+
+ai chang ru gu:
+  爱厂如家: 0
+
+ai chang ru jia:
+  爱厂如家: 0
+
+ai chang ru jie:
+  爱厂如家: 0
+
+ai chen:
+  爱称: 31
+
+ai cheng:
+  爱称: 31
+
+ai chi:
+  爱吃: 646
+
+ai chong:
+  爱虫: 1
+
+ai chou:
+  哀愁: 128
+
+ai chu:
+  爱畜: 2
+
+ai ci:
+  爱滋: 62
+  挨次: 20
+  哀辞: 0
+
+ai ci bing:
+  艾滋病: 107
+  爱滋病: 54
+
+ai ci bing dai:
+  艾滋病毒: 5
+
+ai ci bing du:
+  艾滋病毒: 5
+
+ai ci dan bai:
+  埃兹蛋白: 0
+
+ai ci dan bo:
+  埃兹蛋白: 0
+
+ai cou:
+  挨揍: 49
+
+ai da:
+  挨打: 315
+  捱打: 1
+
+ai da bu li:
+  爱搭不理: 11
+  爱答不理: 1
+
+ai da fou li:
+  爱搭不理: 11
+  爱答不理: 1
+
+ai da he:
+  爱达荷: 3
+
+ai da he zhou:
+  爱达荷州: 2
+
+ai da ke:
+  爱达荷: 3
+
+ai da ke zhou:
+  爱达荷州: 2
+
+ai da shou ma:
+  挨打受骂: 1
+
+ai dai:
+  爱戴: 117
+
+ai dai de:
+  呆呆地: 510
+
+ai dai di:
+  呆呆地: 510
+
+ai dang:
+  爱党: 21
+
+ai dao:
+  哀悼: 217
+  呆到: 43
+  捱到: 28
+
+ai dao zhe:
+  哀悼者: 0
+
+ai dao zhu:
+  哀悼者: 0
+
+ai de cha:
+  矮地茶: 0
+
+ai de hua:
+  爱德华: 247
+
+ai deng:
+  矮凳: 15
+
+ai di:
+  艾迪: 33
+
+ai di cha:
+  矮地茶: 0
+
+ai di sen:
+  艾迪森: 0
+
+ai di sheng:
+  爱迪生: 33
+
+ai diao dan bai:
+  癌调蛋白: 0
+
+ai diao dan bo:
+  癌调蛋白: 0
+
+ai ding bao:
+  爱丁堡: 33
+
+ai ding bu:
+  爱丁堡: 33
+
+ai ding pu:
+  爱丁堡: 33
+
+ai ding zui:
+  爱顶嘴: 0
+
+ai dong gan huo:
+  爱动肝火: 0
+
+ai dou:
+  挨斗: 27
+
+ai dun dun:
+  矮墩墩: 2
+
+ai e:
+  挨饿: 149
+  捱饿: 2
+
+ai er bu shang:
+  哀而不伤: 4
+
+ai er fou shang:
+  哀而不伤: 4
+
+ai er fu te:
+  埃尔富特: 0
+
+ai er lan:
+  爱尔兰: 1671
+
+ai er lan bang:
+  爱尔兰镑: 0
+
+ai er lan yu:
+  爱尔兰语: 91
+
+ai er wei xiu:
+  爱尔维修: 0
+
+ai fa:
+  挨罚: 2
+
+ai fa lao sao:
+  爱发牢骚: 2
+
+ai fa lou sao:
+  爱发牢骚: 2
+
+ai fei she:
+  埃菲社: 8
+
+ai feng ji feng:
+  挨风缉缝: 0
+
+ai feng qi feng:
+  挨风缉缝: 0
+
+ai fou ai:
+  爱不爱: 94
+
+ai fou ren shi:
+  爱不忍释: 0
+
+ai fou ren yi:
+  爱不忍释: 0
+
+ai fou shi shou:
+  爱不释手: 39
+
+ai fou yi shou:
+  爱不释手: 39
+
+ai fu:
+  爱抚: 232
+
+ai fu du:
+  埃弗顿: 0
+
+ai fu dun:
+  埃弗顿: 0
+
+ai fu zhun:
+  埃弗顿: 0
+
+ai gan wan yan:
+  哀感顽艳: 0
+
+ai gan zuo wu:
+  矮秆作物: 0
+
+ai gang jing ye:
+  爱岗敬业: 0
+
+ai gao:
+  哀告: 33
+
+ai ge:
+  挨个: 131
+  矮个: 86
+  哀歌: 33
+
+ai ge er:
+  挨个儿: 33
+  矮个儿: 6
+
+ai gu:
+  爱家: 23
+
+ai gu ai hu:
+  挨家挨户: 35
+
+ai gu di hu:
+  挨家逐户: 0
+
+ai gu tun hu:
+  挨家逐户: 0
+
+ai gu zhou hu:
+  挨家逐户: 0
+
+ai gu zhu hu:
+  挨家逐户: 0
+
+ai guan:
+  哀矜: 7
+
+ai guan xian shi:
+  爱管闲事: 24
+
+ai guo:
+  爱国: 1086
+  挨过: 76
+
+ai guo ai gu:
+  爱国爱家: 0
+
+ai guo ai jia:
+  爱国爱家: 0
+
+ai guo ai jie:
+  爱国爱家: 0
+
+ai guo guo dong:
+  爱国活动: 4
+
+ai guo huo dong:
+  爱国活动: 4
+
+ai guo jing shen:
+  爱国精神: 7
+
+ai guo qiao bao:
+  爱国侨胞: 0
+
+ai guo qiao pao:
+  爱国侨胞: 0
+
+ai guo qing shen:
+  爱国精神: 7
+
+ai guo re qing:
+  爱国热情: 35
+
+ai guo ren shi:
+  爱国人士: 20
+
+ai guo wei shi:
+  爱国卫士: 0
+
+ai guo xin:
+  爱国心: 36
+
+ai guo yun dong:
+  爱国运动: 30
+
+ai guo zhe:
+  爱国者: 114
+
+ai guo zhen xian:
+  爱国阵线: 0
+
+ai guo zhi shi:
+  爱国志士: 22
+
+ai guo zhu:
+  爱国者: 114
+
+ai guo zhu yi:
+  爱国主义: 191
+
+ai han ru gu:
+  爱厂如家: 0
+
+ai han ru jia:
+  爱厂如家: 0
+
+ai han ru jie:
+  爱厂如家: 0
+
+ai hao:
+  爱好: 979
+  哀号: 58
+  哀嚎: 25
+
+ai hao ben yo:
+  爱好体育: 3
+
+ai hao ben yu:
+  爱好体育: 3
+
+ai hao he ping:
+  爱好和平: 62
+
+ai hao huo ping:
+  爱好和平: 62
+
+ai hao ti yo:
+  爱好体育: 3
+
+ai hao ti yu:
+  爱好体育: 3
+
+ai hao wen xue:
+  爱好文学: 21
+
+ai hao wen yi:
+  爱好文艺: 2
+
+ai hao yin le:
+  爱好音乐: 8
+
+ai hao yin liao:
+  爱好音乐: 8
+
+ai hao yin luo:
+  爱好音乐: 8
+
+ai hao yin yao:
+  爱好音乐: 8
+
+ai hao yin yue:
+  爱好音乐: 8
+
+ai hao zhe:
+  爱好者: 325
+
+ai hao zhu:
+  爱好者: 325
+
+ai he:
+  爱喝: 204
+  爱河: 43
+
+ai he shi zhong:
+  爱鹤失众: 0
+
+ai hen:
+  爱恨: 69
+
+ai hen jiao jia:
+  爱恨交加: 6
+
+ai heng bao mu:
+  艾亨鲍姆: 0
+
+ai hong:
+  哀鸿: 6
+
+ai hong bian ye:
+  哀鸿遍野: 3
+
+ai hu:
+  爱抚: 232
+  爱护: 228
+  哀呼: 6
+
+ai hu gong wu:
+  爱护公物: 1
+
+ai hua:
+  爱华: 7
+  矮化: 5
+
+ai hua zhi wu:
+  矮化植物: 0
+
+ai huan:
+  哀唤: 1
+
+ai hui:
+  爱辉: 2
+  爱虫: 1
+  瑷辉: 0
+
+ai hui gu li:
+  哀毁骨立: 0
+
+ai hui gu wei:
+  哀毁骨立: 0
+
+ai ji:
+  埃及: 817
+  爱吃: 646
+  挨近: 97
+  捱近: 0
+
+ai ji bang:
+  埃及镑: 0
+
+ai ji ren:
+  埃及人: 64
+
+ai ji yin:
+  癌基因: 0
+
+ai jia:
+  爱家: 23
+
+ai jia ai hu:
+  挨家挨户: 35
+
+ai jia di hu:
+  挨家逐户: 0
+
+ai jia tun hu:
+  挨家逐户: 0
+
+ai jia zhou hu:
+  挨家逐户: 0
+
+ai jia zhu hu:
+  挨家逐户: 0
+
+ai jian:
+  挨肩: 12
+
+ai jian ca bei:
+  挨肩擦背: 4
+
+ai jiao:
+  哀叫: 17
+  矮脚: 13
+
+ai jie:
+  爱家: 23
+
+ai jie ai hu:
+  挨家挨户: 35
+
+ai jie di hu:
+  挨家逐户: 0
+
+ai jie guo:
+  爱祖国: 39
+
+ai jie tun hu:
+  挨家逐户: 0
+
+ai jie zhou hu:
+  挨家逐户: 0
+
+ai jie zhu hu:
+  挨家逐户: 0
+
+ai jin:
+  挨近: 97
+  哀矜: 7
+  捱近: 0
+
+ai jing:
+  艾青: 39
+  爱静: 11
+  艾敬: 0
+
+ai jiu:
+  艾灸: 1
+
+ai jue:
+  矮脚: 13
+
+ai kan:
+  爱看: 292
+
+ai ke bing dai:
+  埃可病毒: 0
+
+ai ke bing du:
+  埃可病毒: 0
+
+ai ke si guang:
+  爱克斯光: 19
+
+ai ke xue:
+  爱科学: 27
+
+ai kou:
+  隘口: 16
+  碍口: 4
+
+ai ku:
+  爱哭: 29
+  哀哭: 15
+
+ai lao ci yao:
+  爱老慈幼: 0
+
+ai lao ci you:
+  爱老慈幼: 0
+
+ai lao dong:
+  爱劳动: 12
+
+ai le:
+  哀乐: 160
+  爱乐: 12
+
+ai le le tuan:
+  爱乐乐团: 1
+
+ai le liao tuan:
+  爱乐乐团: 1
+
+ai le luo tuan:
+  爱乐乐团: 1
+
+ai le yao tuan:
+  爱乐乐团: 1
+
+ai le yue tuan:
+  爱乐乐团: 1
+
+ai li:
+  哀泣: 28
+
+ai li bu li:
+  爱理不理: 32
+
+ai li fou li:
+  爱理不理: 32
+
+ai li sa jian:
+  呆里撒奸: 0
+
+ai li she gong:
+  爱丽舍宫: 0
+
+ai li shen:
+  爱立信: 28
+
+ai li shi gong:
+  爱丽舍宫: 0
+
+ai li xin:
+  爱立信: 28
+
+ai li ya:
+  艾丽娅: 0
+
+ai li zheng shi:
+  哀梨蒸食: 0
+
+ai li zheng si:
+  哀梨蒸食: 0
+
+ai li zheng yi:
+  哀梨蒸食: 0
+
+ai lian:
+  爱恋: 194
+  爱怜: 109
+  哀怜: 23
+
+ai liao:
+  哀乐: 160
+  爱乐: 12
+
+ai liao le tuan:
+  爱乐乐团: 1
+
+ai liao liao tuan:
+  爱乐乐团: 1
+
+ai liao luo tuan:
+  爱乐乐团: 1
+
+ai liao yao tuan:
+  爱乐乐团: 1
+
+ai liao yue tuan:
+  爱乐乐团: 1
+
+ai liu:
+  癌瘤: 1
+
+ai lu:
+  隘路: 3
+
+ai luo:
+  哀乐: 160
+  爱乐: 12
+  隘路: 3
+
+ai luo le tuan:
+  爱乐乐团: 1
+
+ai luo liao tuan:
+  爱乐乐团: 1
+
+ai luo luo tuan:
+  爱乐乐团: 1
+
+ai luo yao tuan:
+  爱乐乐团: 1
+
+ai luo yue tuan:
+  爱乐乐团: 1
+
+ai lv:
+  爱侣: 28
+
+ai lve te:
+  艾略特: 25
+
+ai ma:
+  挨骂: 89
+
+ai ma la:
+  艾马拉: 0
+
+ai ma la yu:
+  艾马拉语: 0
+
+ai mao fan qiu:
+  爱毛反裘: 0
+
+ai mei:
+  暧昧: 468
+  爱美: 229
+
+ai mei guan ji:
+  暧昧关系: 18
+
+ai mei guan xi:
+  暧昧关系: 18
+
+ai mei wan ji:
+  暧昧关系: 18
+
+ai mei wan xi:
+  暧昧关系: 18
+
+ai men ai hu:
+  挨门挨户: 7
+
+ai men di hu:
+  挨门逐户: 2
+
+ai men tun hu:
+  挨门逐户: 2
+
+ai men zhou hu:
+  挨门逐户: 2
+
+ai men zhu hu:
+  挨门逐户: 2
+
+ai mian zi:
+  爱面子: 26
+  碍面子: 0
+
+ai min:
+  爱民: 93
+
+ai min mo fan:
+  爱民模范: 0
+
+ai min mu fan:
+  爱民模范: 0
+
+ai min ru zi:
+  爱民如子: 8
+
+ai ming:
+  哀鸣: 51
+
+ai mo:
+  癌魔: 0
+
+ai mo li ji:
+  埃默里奇: 0
+
+ai mo li qi:
+  埃默里奇: 0
+
+ai mo nai zhu:
+  爱莫能助: 34
+
+ai mo neng zhu:
+  爱莫能助: 34
+
+ai mo tai zhu:
+  爱莫能助: 34
+
+ai mo xiong zhu:
+  爱莫能助: 34
+
+ai mu:
+  爱慕: 219
+
+ai mu nai zhu:
+  爱莫能助: 34
+
+ai mu neng zhu:
+  爱莫能助: 34
+
+ai mu qu rong:
+  爱慕虚荣: 13
+
+ai mu tai zhu:
+  爱莫能助: 34
+
+ai mu xiong zhu:
+  爱莫能助: 34
+
+ai mu xu rong:
+  爱慕虚荣: 13
+
+ai nan:
+  碍难: 5
+
+ai nao zhao wan:
+  爱闹着玩: 0
+
+ai nao zhe wan:
+  爱闹着玩: 0
+
+ai nao zhuo wan:
+  爱闹着玩: 0
+
+ai nei li cai:
+  爱内里菜: 0
+
+ai neng bu shang:
+  哀而不伤: 4
+
+ai neng fou shang:
+  哀而不伤: 4
+
+ai ni:
+  爱你: 2589
+  爱昵: 0
+
+ai nu:
+  爱奴: 2
+
+ai nuo:
+  碍难: 5
+
+ai nv:
+  爱女: 129
+
+ai pan:
+  矮胖: 75
+
+ai pang:
+  矮胖: 75
+
+ai pei kang yuan:
+  癌胚抗原: 0
+
+ai peng bao mu:
+  艾亨鲍姆: 0
+
+ai pi:
+  挨批: 25
+
+ai pu sheng:
+  爱普生: 1
+
+ai qi:
+  爱妻: 51
+  哀泣: 28
+  哀戚: 15
+  呆气: 7
+  嗳气: 0
+
+ai qiang:
+  矮墙: 49
+
+ai qie:
+  爱妾: 4
+
+ai qin:
+  哀矜: 7
+
+ai qin hai:
+  爱琴海: 18
+
+ai qing:
+  爱情: 7699
+  艾青: 39
+
+ai qing ge qu:
+  爱情歌曲: 15
+
+ai qing gu shi:
+  爱情故事: 519
+
+ai qing ling yao:
+  爱情灵药: 0
+
+ai qing ling yue:
+  爱情灵药: 0
+
+ai qing pan:
+  爱情片: 14
+
+ai qing pian:
+  爱情片: 14
+
+ai qing xiao shui:
+  爱情小说: 58
+
+ai qing xiao shuo:
+  爱情小说: 58
+
+ai qing xiao tuo:
+  爱情小说: 58
+
+ai qing xiao yue:
+  爱情小说: 58
+
+ai qiong dao qu:
+  哀穷悼屈: 0
+
+ai qiu:
+  哀求: 322
+
+ai qiu de:
+  哀求地: 10
+
+ai qiu di:
+  哀求地: 10
+
+ai quan:
+  爱犬: 17
+
+ai ran ke qin:
+  蔼然可亲: 2
+
+ai ran ke qing:
+  蔼然可亲: 2
+
+ai ran ke xin:
+  蔼然可亲: 2
+
+ai re mu ji:
+  呆若木鸡: 62
+
+ai ren:
+  爱人: 1142
+  矮人: 62
+
+ai ren kan chang:
+  矮人看场: 0
+
+ai ren kan hu:
+  矮人看戏: 0
+
+ai ren kan hui:
+  矮人看戏: 0
+
+ai ren kan xi:
+  矮人看戏: 0
+
+ai ren min:
+  爱人民: 25
+
+ai ren yi de:
+  爱人以德: 5
+
+ai ren yi deng:
+  矮人一等: 0
+
+ai rong:
+  哀荣: 2
+  艾绒: 0
+
+ai ru:
+  爱女: 129
+
+ai ruo mu ji:
+  呆若木鸡: 62
+
+ai sai:
+  哀思: 79
+
+ai san ding wu:
+  挨三顶五: 0
+
+ai se:
+  哀泣: 28
+
+ai sha:
+  呆傻: 11
+
+ai sha ni ya:
+  爱沙尼亚: 1
+
+ai shang:
+  爱上: 1907
+  哀伤: 249
+
+ai shang ni:
+  爱上你: 126
+
+ai she:
+  艾叶: 6
+
+ai she you:
+  艾叶油: 0
+
+ai shen:
+  爱神: 43
+
+ai sheng tan qi:
+  唉声叹气: 59
+
+ai shi:
+  碍事: 79
+  哀史: 2
+  爱液: 2
+
+ai shi jian:
+  挨时间: 0
+
+ai shou:
+  碍手: 26
+
+ai shou ai jiao:
+  碍手碍脚: 23
+
+ai shou ai jue:
+  碍手碍脚: 23
+
+ai shu:
+  矮树: 39
+  爱书: 18
+
+ai shui:
+  爱说: 252
+
+ai shuo:
+  爱说: 252
+
+ai si:
+  哀思: 79
+
+ai si hao zhu:
+  哀丝豪竹: 0
+
+ai si ji ma:
+  爱斯基摩: 16
+
+ai si ji mo:
+  爱斯基摩: 16
+
+ai si ku duo:
+  埃斯库多: 0
+
+ai su:
+  哀诉: 2
+
+ai suo ni ya:
+  爱沙尼亚: 1
+
+ai ta bu li:
+  爱搭不理: 11
+
+ai ta fou li:
+  爱搭不理: 11
+
+ai ta he:
+  爱达荷: 3
+
+ai ta he zhou:
+  爱达荷州: 2
+
+ai ta ke:
+  爱达荷: 3
+
+ai ta ke zhou:
+  爱达荷州: 2
+
+ai tan:
+  哀叹: 73
+  唉叹: 1
+
+ai tan ting:
+  爱探听: 0
+
+ai tan yin:
+  爱探听: 0
+
+ai ti:
+  哀啼: 3
+
+ai ti he:
+  爱达荷: 3
+
+ai ti he zhou:
+  爱达荷州: 2
+
+ai ti ke:
+  爱达荷: 3
+
+ai ti ke zhou:
+  爱达荷州: 2
+
+ai tian jiao de:
+  哀天叫地: 0
+
+ai tian jiao di:
+  哀天叫地: 0
+
+ai tiao dan bai:
+  癌调蛋白: 0
+
+ai tiao dan bo:
+  癌调蛋白: 0
+
+ai ting:
+  爱听: 277
+
+ai tong:
+  哀恸: 69
+  哀痛: 63
+
+ai tong yu jue:
+  哀痛欲绝: 3
+
+ai tou ai nao:
+  呆头呆脑: 100
+
+ai tou dai nao:
+  呆头呆脑: 100
+
+ai tuo:
+  爱说: 252
+
+ai tuo ao:
+  艾托奥: 0
+
+ai wan:
+  爱玩: 61
+  哀婉: 32
+
+ai wan shua:
+  爱玩耍: 0
+
+ai wang:
+  爱网: 1
+
+ai wei:
+  埃维: 2
+
+ai wei ban:
+  爱卫办: 0
+
+ai wei gui:
+  爱委会: 1
+  爱卫会: 0
+
+ai wei hui:
+  爱委会: 1
+  爱卫会: 0
+
+ai wei kuai:
+  爱委会: 1
+  爱卫会: 0
+
+ai wei shen:
+  爱立信: 28
+
+ai wei xin:
+  爱立信: 28
+
+ai wen:
+  碍眼: 24
+
+ai wen si:
+  埃文斯: 3
+
+ai wo:
+  爱我: 1600
+
+ai wo suo ai:
+  爱我所爱: 1
+
+ai wu ji wu:
+  爱屋及乌: 23
+  爱物及乌: 0
+
+ai xi:
+  爱惜: 167
+
+ai xi bao:
+  癌细胞: 47
+
+ai xi hu mao:
+  爱惜羽毛: 6
+
+ai xi pao:
+  癌细胞: 47
+
+ai xi ren cai:
+  爱惜人才: 1
+
+ai xi shi jian:
+  爱惜时间: 0
+
+ai xi yu mao:
+  爱惜羽毛: 6
+
+ai xian:
+  挨肩: 12
+
+ai xian ca bei:
+  挨肩擦背: 4
+
+ai xian liao:
+  爱闲聊: 0
+
+ai xian liu:
+  爱闲聊: 0
+
+ai xiang bao mu:
+  艾亨鲍姆: 0
+
+ai xiao:
+  矮小: 196
+
+ai xiao jing han:
+  矮小精悍: 0
+
+ai xiao qing han:
+  矮小精悍: 0
+
+ai xie:
+  艾叶: 6
+
+ai xie you:
+  艾叶油: 0
+
+ai xin:
+  爱心: 201
+
+ai xin jiao luo:
+  爱新觉罗: 31
+
+ai xin jue luo:
+  爱新觉罗: 31
+
+ai xu:
+  哀呼: 6
+  爱畜: 2
+
+ai xu qing mian:
+  碍于情面: 8
+
+ai xue:
+  癌学: 0
+
+ai xue xi:
+  爱学习: 22
+
+ai ya:
+  哎呀: 596
+  唉呀: 107
+
+ai ya mi:
+  爱牙日: 0
+
+ai ya ri:
+  爱牙日: 0
+
+ai yan:
+  碍眼: 24
+  哀艳: 6
+
+ai yao:
+  哀乐: 160
+  爱乐: 12
+
+ai yao le tuan:
+  爱乐乐团: 1
+
+ai yao liao tuan:
+  爱乐乐团: 1
+
+ai yao luo tuan:
+  爱乐乐团: 1
+
+ai yao yao tuan:
+  爱乐乐团: 1
+
+ai yao yue tuan:
+  爱乐乐团: 1
+
+ai ye:
+  艾叶: 6
+  爱液: 2
+  爱业: 0
+
+ai ye you:
+  艾叶油: 0
+
+ai yi:
+  爱意: 156
+  爱液: 2
+
+ai yin:
+  爱听: 277
+
+ai yin si tan:
+  爱因斯坦: 1109
+
+ai ying:
+  爱婴: 1
+
+ai yo:
+  哎哟: 259
+  哎唷: 37
+
+ai yu:
+  爱欲: 110
+
+ai yu qing mian:
+  碍于情面: 8
+
+ai yuan:
+  哀怨: 160
+
+ai yuan e ji:
+  爱远恶近: 0
+
+ai yuan e jin:
+  爱远恶近: 0
+
+ai yuan wu ji:
+  爱远恶近: 0
+
+ai yuan wu jin:
+  爱远恶近: 0
+
+ai yue:
+  爱说: 252
+  哀乐: 160
+  爱乐: 12
+
+ai yue le tuan:
+  爱乐乐团: 1
+
+ai yue liao tuan:
+  爱乐乐团: 1
+
+ai yue luo tuan:
+  爱乐乐团: 1
+
+ai yue yao tuan:
+  爱乐乐团: 1
+
+ai yue yue tuan:
+  爱乐乐团: 1
+
+ai zai:
+  呆在: 922
+  哀哉: 37
+
+ai zeng:
+  爱憎: 34
+
+ai zeng bu fen:
+  爱憎不分: 0
+
+ai zeng fen ming:
+  爱憎分明: 7
+
+ai zeng fou fen:
+  爱憎不分: 0
+
+ai zhang:
+  呆帐: 7
+
+ai zhao:
+  爱着: 780
+  挨着: 367
+  呆着: 324
+
+ai zhe:
+  爱着: 780
+  挨着: 367
+  呆着: 324
+
+ai zheng:
+  癌症: 190
+  挨整: 29
+
+ai zheng bao:
+  爱丁堡: 33
+
+ai zheng bing ren:
+  癌症病人: 5
+
+ai zheng bu:
+  爱丁堡: 33
+
+ai zheng kou cai:
+  癌症口才: 0
+
+ai zheng pu:
+  爱丁堡: 33
+
+ai zheng qian ji:
+  癌症前期: 0
+
+ai zheng qian qi:
+  癌症前期: 0
+
+ai zhi:
+  呆滞: 226
+  爱昵: 0
+
+ai zhong:
+  癌肿: 5
+
+ai zhou dan bai:
+  癌调蛋白: 0
+
+ai zhou dan bo:
+  癌调蛋白: 0
+
+ai zhu:
+  呆住: 293
+
+ai zhuo:
+  爱着: 780
+  挨着: 367
+  呆着: 324
+
+ai zi:
+  呆子: 374
+  爱滋: 62
+  爱子: 52
+  矮子: 44
+
+ai zi bing:
+  艾滋病: 107
+  爱滋病: 54
+
+ai zi bing dai:
+  艾滋病毒: 5
+
+ai zi bing du:
+  艾滋病毒: 5
+
+ai zi dan bai:
+  埃兹蛋白: 0
+
+ai zi dan bo:
+  埃兹蛋白: 0
+
+ai zou:
+  挨揍: 49
+
+ai zu guo:
+  爱祖国: 39
+
+an:
+  安: 541000000
+  按: 536000000
+  俺: 132000000
+  案: 103000000
+  暗: 96500000
+  岸: 39000000
+  庵: 23400000
+  氨: 18900000
+  闇: 16000000
+
+an an:
+  暗暗: 833
+  阴暗: 518
+  广安: 10
+  暗盒: 6
+
+an an de:
+  阴暗的: 226
+  暗暗地: 139
+
+an an di:
+  阴暗的: 226
+  暗暗地: 139
+
+an an jing jing:
+  安安静静: 103
+
+an an mian:
+  阴暗面: 13
+
+an an ran ran:
+  安安然然: 0
+
+an an wen wen:
+  安安稳稳: 45
+
+an an xian:
+  广安县: 1
+
+an an xin xin:
+  安安心心: 8
+
+an an xuan:
+  广安县: 1
+
+an ban:
+  案板: 52
+  厂办: 16
+
+an bang:
+  安邦: 13
+
+an bang chi guo:
+  安邦治国: 0
+
+an bang ding guo:
+  安邦定国: 1
+
+an bang yi guo:
+  安邦治国: 0
+
+an bang zhi guo:
+  安邦治国: 0
+
+an bao:
+  暗堡: 15
+  阴包: 0
+
+an bei:
+  安排: 3088
+
+an bei bu dang:
+  安排不当: 1
+
+an bei bu shu:
+  安排部署: 3
+
+an bei fou dang:
+  安排不当: 1
+
+an bei gong zuo:
+  安排工作: 23
+
+an bei pou shu:
+  安排部署: 3
+
+an bei ren shi:
+  安排人事: 1
+
+an bei ren suan:
+  安排人选: 0
+
+an bei ren xuan:
+  安排人选: 0
+
+an bei sheng chan:
+  安排生产: 1
+
+an bei sheng guo:
+  安排生活: 5
+
+an bei sheng huo:
+  安排生活: 5
+
+an bei tuo dang:
+  安排妥当: 13
+
+an ben huang an:
+  氨苯磺胺: 1
+
+an ben huang e:
+  氨苯磺胺: 1
+
+an ben kuang an:
+  氨苯磺胺: 1
+
+an ben kuang e:
+  氨苯磺胺: 1
+
+an bi an yuan:
+  广辟案源: 0
+
+an bi li:
+  按比例: 23
+
+an bian:
+  岸边: 468
+
+an bian xi lin:
+  氨苄西林: 0
+
+an biao:
+  岸标: 0
+
+an bing:
+  暗病: 1
+
+an bing bu dong:
+  按兵不动: 30
+
+an bing fou dong:
+  按兵不动: 30
+
+an bing shu jia:
+  按兵束甲: 0
+
+an bo:
+  广播: 1120
+  案发: 241
+  广博: 59
+  广发: 5
+
+an bo ben cao:
+  广播体操: 10
+
+an bo de dian:
+  案发地点: 2
+
+an bo di dian:
+  案发地点: 2
+
+an bo dian shi:
+  广播电视: 31
+
+an bo dian tai:
+  广播电台: 116
+
+an bo dian yi:
+  广播电台: 116
+
+an bo jiang hua:
+  广播讲话: 13
+
+an bo ju:
+  广播剧: 7
+
+an bo shi jian:
+  广播时间: 2
+
+an bo shi ye:
+  广播事业: 3
+
+an bo ti cao:
+  广播体操: 10
+
+an bo xian chang:
+  案发现场: 14
+
+an bo yuan:
+  广播员: 19
+
+an bo yun:
+  广播员: 19
+
+an bo zhan:
+  广播站: 31
+
+an bu:
+  阴部: 74
+  暗堡: 15
+  厂部: 4
+  安瓿: 3
+
+an bu dang che:
+  安步当车: 3
+
+an bu dang ju:
+  安步当车: 3
+
+an bu dang nian:
+  安步当年: 0
+
+an bu jiu ban:
+  按部就班: 57
+  按步就班: 4
+
+an bu ping:
+  安瓿瓶: 0
+
+an bu wang wei:
+  安不忘危: 1
+
+an cai:
+  腌菜: 24
+
+an cai bo shou:
+  广采博收: 1
+
+an cai bo xue:
+  广采博学: 0
+
+an cang:
+  暗藏: 89
+
+an cang sa ji:
+  暗藏杀机: 13
+
+an cang sha ji:
+  暗藏杀机: 13
+
+an cang shai ji:
+  暗藏杀机: 13
+
+an cang she ji:
+  暗藏杀机: 13
+
+an cao:
+  阴曹: 29
+
+an cao de fu:
+  阴曹地府: 19
+
+an cao di fu:
+  阴曹地府: 19
+
+an cha:
+  安插: 40
+
+an cha jian:
+  氨茶碱: 0
+
+an cha qin shen:
+  安插亲信: 1
+
+an cha qin xin:
+  安插亲信: 1
+
+an cha qing shen:
+  安插亲信: 1
+
+an cha qing xin:
+  安插亲信: 1
+
+an cha xian:
+  氨茶碱: 0
+
+an cha xin shen:
+  安插亲信: 1
+
+an cha xin xin:
+  安插亲信: 1
+
+an cha yang cu:
+  阴差阳错: 32
+
+an cha yang cuo:
+  阴差阳错: 32
+
+an chai yang cu:
+  阴差阳错: 32
+
+an chai yang cuo:
+  阴差阳错: 32
+
+an chang:
+  广场: 1132
+  厂长: 367
+  暗娼: 15
+  厂场: 0
+
+an chang chu shun:
+  安常处顺: 0
+
+an chao:
+  暗潮: 23
+
+an chen:
+  阴沉: 492
+
+an chen chen:
+  阴沉沉: 89
+
+an cheng ji:
+  安成基: 0
+
+an chi zi:
+  阴离子: 6
+
+an chong bao shou:
+  广种薄收: 2
+
+an chong bo shou:
+  广种薄收: 2
+
+an chong bu shou:
+  广种薄收: 2
+
+an chu:
+  暗处: 181
+
+an chuan:
+  广川: 29
+
+an chuang:
+  暗疮: 3
+
+an chun:
+  鹌鹑: 41
+  阴唇: 17
+
+an ci:
+  按此: 38
+  按次: 9
+
+an cu yang cha:
+  阴错阳差: 21
+
+an cu yang chai:
+  阴错阳差: 21
+
+an cuo:
+  安厝: 0
+
+an cuo yang cha:
+  阴错阳差: 21
+
+an cuo yang chai:
+  阴错阳差: 21
+
+an da:
+  广大: 1075
+  安达: 856
+  谙达: 3
+
+an da dang yuan:
+  广大党员: 13
+
+an da dang yun:
+  广大党员: 13
+
+an da dou zhe:
+  广大读者: 14
+
+an da dou zhu:
+  广大读者: 14
+
+an da du zhe:
+  广大读者: 14
+
+an da du zhu:
+  广大读者: 14
+
+an da gan bu:
+  广大干部: 33
+
+an da gan jing:
+  广大干警: 0
+
+an da gan pou:
+  广大干部: 33
+
+an da gan qun:
+  广大干群: 0
+
+an da guan zhong:
+  广大观众: 1
+
+an da han bu:
+  广大干部: 33
+
+an da han jing:
+  广大干警: 0
+
+an da han pou:
+  广大干部: 33
+
+an da han qun:
+  广大干群: 0
+
+an da jing nian:
+  广大青年: 6
+
+an da lve hu:
+  安大略湖: 6
+
+an da qing nian:
+  广大青年: 6
+
+an da qun zhong:
+  广大群众: 55
+
+an da ren min:
+  广大人民: 88
+
+an da shen:
+  安达信: 784
+
+an da shi:
+  安达市: 0
+
+an da ting zhong:
+  广大听众: 0
+
+an da xin:
+  安达信: 784
+
+an da yin zhong:
+  广大听众: 0
+
+an da zhi gong:
+  广大职工: 7
+
+an dai:
+  广大: 1075
+  盒带: 29
+  阴毒: 27
+
+an dai dang yuan:
+  广大党员: 13
+
+an dai dang yun:
+  广大党员: 13
+
+an dai dou zhe:
+  广大读者: 14
+
+an dai dou zhu:
+  广大读者: 14
+
+an dai du zhe:
+  广大读者: 14
+
+an dai du zhu:
+  广大读者: 14
+
+an dai gan bu:
+  广大干部: 33
+
+an dai gan jing:
+  广大干警: 0
+
+an dai gan pou:
+  广大干部: 33
+
+an dai gan qun:
+  广大干群: 0
+
+an dai guan zhong:
+  广大观众: 1
+
+an dai han bu:
+  广大干部: 33
+
+an dai han jing:
+  广大干警: 0
+
+an dai han pou:
+  广大干部: 33
+
+an dai han qun:
+  广大干群: 0
+
+an dai jing nian:
+  广大青年: 6
+
+an dai lve hu:
+  安大略湖: 6
+
+an dai qing nian:
+  广大青年: 6
+
+an dai qun zhong:
+  广大群众: 55
+
+an dai ren min:
+  广大人民: 88
+
+an dai ting zhong:
+  广大听众: 0
+
+an dai yin zhong:
+  广大听众: 0
+
+an dai zhi gong:
+  广大职工: 7
+
+an dan:
+  黯淡: 446
+  暗淡: 334
+
+an dan mo guang:
+  暗淡无光: 17
+
+an dan shi lin:
+  阴丹士林: 4
+
+an dan wu guang:
+  暗淡无光: 17
+
+an dao:
+  广岛: 156
+  阴道: 84
+
+an dao er:
+  安道尔: 0
+  安陶尔: 0
+
+an dao tan:
+  阴道炎: 0
+
+an dao yan:
+  阴道炎: 0
+
+an de:
+  暗地: 486
+  阴德: 16
+  阴地: 9
+  广德: 8
+  案底: 6
+
+an de jue:
+  阴地蕨: 0
+
+an de li:
+  暗地里: 205
+
+an de lie:
+  安德烈: 169
+
+an de sen:
+  安德森: 55
+
+an de xian:
+  广德县: 0
+
+an de xuan:
+  广德县: 0
+
+an di:
+  暗地: 486
+  安迪: 186
+  阴地: 9
+  案底: 6
+  阴蒂: 5
+
+an di jue:
+  阴地蕨: 0
+
+an di li:
+  暗地里: 205
+
+an di si shan:
+  安第斯山: 23
+
+an dian:
+  阴电: 19
+  广电: 9
+  暗殿: 0
+
+an dian liu:
+  暗电流: 0
+
+an ding:
+  安定: 666
+  按钉: 2
+
+an ding men:
+  安定门: 8
+
+an ding ren xin:
+  安定人心: 4
+
+an ding tuan ji:
+  安定团结: 54
+
+an ding tuan jie:
+  安定团结: 54
+
+an dong:
+  广东: 1037
+  安东: 217
+  按动: 33
+
+an dong hua:
+  广东话: 50
+
+an dong sheng:
+  广东省: 172
+
+an dong xian:
+  广东省: 172
+
+an dong xing:
+  广东省: 172
+
+an dong yin le:
+  广东音乐: 2
+
+an dong yin liao:
+  广东音乐: 2
+
+an dong yin luo:
+  广东音乐: 2
+
+an dong yin yao:
+  广东音乐: 2
+
+an dong yin yue:
+  广东音乐: 2
+
+an dou:
+  阴都: 5
+
+an du:
+  安顿: 213
+  广度: 45
+  安度: 27
+  阴毒: 27
+  阴都: 5
+  案牍: 3
+  安堵: 0
+
+an du chen cang:
+  暗渡陈仓: 13
+  暗度陈仓: 4
+
+an du lao xing:
+  案牍劳形: 0
+
+an du wan nian:
+  安度晚年: 16
+
+an du zhen cang:
+  暗渡陈仓: 13
+  暗度陈仓: 4
+
+an dun:
+  安顿: 213
+
+an duo:
+  广度: 45
+  安度: 27
+  安多: 9
+  安泽: 0
+
+an duo chen cang:
+  暗度陈仓: 4
+
+an duo fen:
+  胺多酚: 0
+
+an duo wan nian:
+  安度晚年: 16
+
+an duo xian:
+  安多县: 0
+  安泽县: 0
+
+an duo xuan:
+  安多县: 0
+  安泽县: 0
+
+an duo zhen cang:
+  暗度陈仓: 4
+
+an er gao zhi:
+  广而告之: 4
+
+an er yan zhi:
+  广而言之: 1
+
+an er yin zhi:
+  广而言之: 1
+
+an fa:
+  广泛: 1314
+  案发: 241
+  广发: 5
+
+an fa chuan bo:
+  广泛传播: 16
+
+an fa de:
+  广泛地: 67
+
+an fa de dian:
+  案发地点: 2
+
+an fa di:
+  广泛地: 67
+
+an fa di dian:
+  案发地点: 2
+
+an fa kai zhan:
+  广泛开展: 22
+
+an fa xian chang:
+  案发现场: 14
+
+an fa xing:
+  广泛性: 4
+
+an fa zhuan bo:
+  广泛传播: 16
+
+an fan:
+  广泛: 1314
+  盒饭: 93
+  案犯: 88
+
+an fan chuan bo:
+  广泛传播: 16
+
+an fan de:
+  广泛地: 67
+
+an fan di:
+  广泛地: 67
+
+an fan kai zhan:
+  广泛开展: 22
+
+an fan xing:
+  广泛性: 4
+
+an fan ying:
+  暗反应: 0
+
+an fan zhuan bo:
+  广泛传播: 16
+
+an fang:
+  安放: 227
+  厂房: 56
+  暗访: 45
+  厂方: 22
+  暗房: 20
+
+an fang she bei:
+  厂房设备: 2
+
+an fang yi:
+  广防已: 0
+
+an fang zhi xiao:
+  厂方直销: 0
+
+an fen:
+  安分: 270
+
+an fen shou ji:
+  安分守己: 37
+
+an feng:
+  广泛: 1314
+  广丰: 53
+  阴风: 26
+  厂方: 22
+
+an feng chuan bo:
+  广泛传播: 16
+
+an feng de:
+  广泛地: 67
+
+an feng di:
+  广泛地: 67
+
+an feng kai zhan:
+  广泛开展: 22
+
+an feng xing:
+  广泛性: 4
+
+an feng zhi xiao:
+  厂方直销: 0
+
+an feng zhuan bo:
+  广泛传播: 16
+
+an fou wang wei:
+  安不忘危: 1
+
+an fu:
+  安抚: 214
+  安福: 5
+
+an fu xu pin:
+  安富恤贫: 0
+
+an fu zun rong:
+  安富尊荣: 7
+
+an gai:
+  盒盖: 25
+
+an gan:
+  阴干: 9
+  广柑: 5
+  安敢: 4
+
+an gang:
+  鞍钢: 58
+
+an gang xian fa:
+  鞍钢宪法: 4
+
+an gang ze ren:
+  按岗择人: 0
+
+an gang zhai ren:
+  按岗择人: 0
+
+an gao:
+  广告: 1507
+
+an gao bi:
+  广告费: 18
+
+an gao ci:
+  广告词: 37
+
+an gao fa:
+  广告法: 1
+
+an gao fei:
+  广告费: 18
+
+an gao gong si:
+  广告公司: 34
+
+an gao mei ben:
+  广告媒体: 0
+
+an gao mei ti:
+  广告媒体: 0
+
+an gao pai:
+  广告牌: 90
+
+an gao xiao ying:
+  广告效应: 7
+
+an gao xuan chuan:
+  广告宣传: 18
+
+an gao xuan zhuan:
+  广告宣传: 18
+
+an ge:
+  盒盖: 25
+
+an ge cheng mei:
+  胺合成酶: 0
+
+an ge la:
+  安哥拉: 14
+  安格拉: 0
+
+an ge la ren:
+  安哥拉人: 0
+
+an ge la tu:
+  安哥拉兔: 0
+
+an gong:
+  暗红: 170
+
+an gou:
+  阴沟: 75
+  暗沟: 1
+
+an gu:
+  厂家: 150
+  安家: 115
+  俺家: 32
+  广角: 22
+  阴谷: 1
+  暗股: 0
+
+an gu bi:
+  安家费: 9
+
+an gu fei:
+  安家费: 9
+
+an gu fen gong:
+  按股分红: 1
+
+an gu fen hong:
+  按股分红: 1
+
+an gu jing:
+  广角镜: 12
+
+an gu la hu:
+  安家落户: 14
+
+an gu lao hu:
+  安家落户: 14
+
+an gu li ye:
+  安家立业: 3
+
+an gu luo hu:
+  安家落户: 14
+
+an gu shu jing:
+  广角透镜: 0
+
+an gu tou jing:
+  广角透镜: 0
+
+an gu wei ye:
+  安家立业: 3
+
+an gu wu lang:
+  岸谷五朗: 0
+
+an gu zhi xiao:
+  厂家直销: 0
+
+an gua:
+  安适: 35
+
+an guan:
+  暗管: 0
+
+an guan li:
+  按惯例: 26
+
+an gui:
+  厂规: 0
+
+an gui ding:
+  按规定: 91
+
+an gui la dao:
+  安圭拉岛: 0
+
+an guo:
+  安国: 139
+
+an guo ning gu:
+  安国宁家: 0
+
+an guo ning jia:
+  安国宁家: 0
+
+an guo ning jie:
+  安国宁家: 0
+
+an guo xian:
+  安国县: 0
+
+an guo xuan:
+  安国县: 0
+
+an guo zhu gu:
+  安国宁家: 0
+
+an guo zhu jia:
+  安国宁家: 0
+
+an guo zhu jie:
+  安国宁家: 0
+
+an ha la:
+  安哈拉: 0
+
+an hai:
+  暗害: 9
+
+an han:
+  暗含: 45
+  阴干: 9
+  广汉: 7
+  暗函: 0
+
+an han shi:
+  广汉市: 0
+
+an hang:
+  阴狠: 16
+
+an hang zi yi:
+  按行自抑: 0
+
+an hao:
+  暗号: 120
+  安好: 78
+
+an he:
+  暗黑: 39
+  盒盖: 25
+  暗害: 9
+  暗河: 6
+  暗盒: 6
+  阴核: 2
+  阴河: 1
+
+an he cheng mei:
+  胺合成酶: 0
+
+an he xiang:
+  广藿香: 0
+
+an hei:
+  暗黑: 39
+
+an hen:
+  阴狠: 16
+
+an heng zi yi:
+  按行自抑: 0
+
+an hong:
+  暗红: 170
+
+an hu:
+  安抚: 214
+  阴户: 11
+  暗许: 4
+  阴核: 2
+
+an hua:
+  暗花: 43
+  暗话: 3
+  氨化: 2
+  安化: 1
+
+an hua xian:
+  安化县: 0
+
+an hua xuan:
+  安化县: 0
+
+an huang an:
+  氨磺胺: 0
+
+an huang e:
+  氨磺胺: 0
+
+an hui:
+  安徽: 344
+
+an hui da xue:
+  安徽大学: 6
+
+an hui dai xue:
+  安徽大学: 6
+
+an hui mei su:
+  氨茴霉素: 0
+
+an hui mi bao:
+  安徽日报: 1
+
+an hui ri bao:
+  安徽日报: 1
+
+an hui sheng:
+  安徽省: 60
+
+an hui tai xue:
+  安徽大学: 6
+
+an hui xian:
+  安徽省: 60
+
+an hui xing:
+  安徽省: 60
+
+an hui zi:
+  岸惠子: 0
+
+an hun:
+  阴魂: 53
+  安魂: 37
+
+an hun bu san:
+  阴魂不散: 28
+
+an hun fou san:
+  阴魂不散: 28
+
+an huo:
+  广货: 3
+
+an huo xiang:
+  广藿香: 0
+
+an ji:
+  阴极: 154
+  安居: 103
+  安吉: 42
+  氨基: 37
+  按期: 27
+  案几: 13
+  暗记: 10
+  按季: 7
+  暗疾: 2
+  厂籍: 1
+  厂级: 0
+  厂纪: 0
+  铵基: 0
+
+an ji chu niao:
+  氨基硫脲: 0
+
+an ji dan:
+  氨基氮: 0
+
+an ji die ling:
+  氨基蝶呤: 0
+
+an ji ding suan:
+  氨基丁酸: 0
+
+an ji gong cheng:
+  安居工程: 0
+
+an ji gu:
+  氨基胍: 0
+
+an ji gua:
+  氨基胍: 0
+
+an ji gui hai:
+  按期归还: 0
+
+an ji gui huan:
+  按期归还: 0
+
+an ji gui xuan:
+  按期归还: 0
+
+an ji hu:
+  氨基胍: 0
+
+an ji hua:
+  按计划: 50
+  氨基化: 0
+
+an ji kui hai:
+  按期归还: 0
+
+an ji kui huan:
+  按期归还: 0
+
+an ji kui xuan:
+  按期归还: 0
+
+an ji lai si:
+  安吉莱斯: 0
+
+an ji le ye:
+  安居乐业: 52
+
+an ji liang yuan:
+  广结良缘: 1
+
+an ji liao ye:
+  安居乐业: 52
+
+an ji liu niao:
+  氨基硫脲: 0
+
+an ji luo ye:
+  安居乐业: 52
+
+an ji mi zuo:
+  氨基咪唑: 0
+
+an ji piao ling:
+  氨基嘌呤: 0
+
+an ji si:
+  安吉斯: 0
+
+an ji su liao:
+  氨基塑料: 0
+
+an ji suan:
+  氨基酸: 29
+
+an ji tie ling:
+  氨基蝶呤: 0
+
+an ji wan cheng:
+  按期完成: 3
+
+an ji xian:
+  安吉县: 0
+
+an ji xuan:
+  安吉县: 0
+
+an ji xun zong:
+  按迹循踪: 0
+
+an ji yao ye:
+  安居乐业: 52
+
+an ji yue ye:
+  安居乐业: 52
+
+an ji zheng suan:
+  氨基丁酸: 0
+
+an jia:
+  厂家: 150
+  安家: 115
+  俺家: 32
+
+an jia bi:
+  安家费: 9
+
+an jia die ling:
+  氨甲喋呤: 1
+  氨甲蝶呤: 0
+
+an jia fei:
+  安家费: 9
+
+an jia la hu:
+  安家落户: 14
+
+an jia lao hu:
+  安家落户: 14
+
+an jia li ye:
+  安家立业: 3
+
+an jia luo hu:
+  安家落户: 14
+
+an jia qin bing:
+  按甲寝兵: 0
+
+an jia tie ling:
+  氨甲蝶呤: 0
+
+an jia wei ye:
+  安家立业: 3
+
+an jia xi zhan:
+  广夏细旃: 0
+
+an jia xian hua:
+  氨甲酰化: 0
+
+an jia xian ji:
+  氨甲酰基: 0
+
+an jia zha ling:
+  氨甲喋呤: 1
+
+an jia zhi xiao:
+  厂家直销: 0
+
+an jian:
+  案件: 1035
+  按键: 143
+  阴间: 78
+  安检: 44
+  暗箭: 22
+  广见: 5
+  胺键: 0
+
+an jian cai liao:
+  案件材料: 1
+
+an jian er:
+  暗间儿: 0
+
+an jian ming cheng:
+  暗箭明枪: 0
+
+an jian ming qiang:
+  暗箭明枪: 0
+
+an jian nan fang:
+  暗箭难防: 3
+
+an jian nuo fang:
+  暗箭难防: 3
+
+an jian shang ren:
+  暗箭伤人: 0
+
+an jian xian suo:
+  案件线索: 1
+
+an jiao:
+  暗礁: 37
+  广角: 22
+  广交: 13
+  阴交: 0
+
+an jiao gua gou:
+  厂校挂钩: 0
+
+an jiao gui:
+  广交会: 1
+
+an jiao hui:
+  广交会: 1
+
+an jiao jing:
+  广角镜: 12
+
+an jiao kuai:
+  广交会: 1
+
+an jiao peng you:
+  广交朋友: 5
+
+an jiao shu jing:
+  广角透镜: 0
+
+an jiao tou jing:
+  广角透镜: 0
+
+an jiao xian tan:
+  暗礁险滩: 1
+
+an jiao yan tan:
+  暗礁险滩: 1
+
+an jie:
+  厂家: 150
+  安家: 115
+  俺家: 32
+  按揭: 10
+  厂籍: 1
+  氨解: 0
+
+an jie bi:
+  安家费: 9
+
+an jie fei:
+  安家费: 9
+
+an jie la hu:
+  安家落户: 14
+
+an jie lao hu:
+  安家落户: 14
+
+an jie li ye:
+  安家立业: 3
+
+an jie liang yuan:
+  广结良缘: 1
+
+an jie luo hu:
+  安家落户: 14
+
+an jie wei ye:
+  安家立业: 3
+
+an jie zhi xiao:
+  厂家直销: 0
+
+an jin:
+  按金: 7
+
+an jin jian cao:
+  广金钱草: 0
+
+an jin jian zao:
+  广金钱草: 0
+
+an jin qian cao:
+  广金钱草: 0
+
+an jin qian zao:
+  广金钱草: 0
+
+an jing:
+  安静: 2046
+  阴茎: 129
+
+an ju:
+  安居: 103
+
+an ju gong cheng:
+  安居工程: 0
+
+an ju le ye:
+  安居乐业: 52
+
+an ju liao ye:
+  安居乐业: 52
+
+an ju luo ye:
+  安居乐业: 52
+
+an ju yao ye:
+  安居乐业: 52
+
+an ju yue ye:
+  安居乐业: 52
+
+an juan:
+  安身: 133
+  案卷: 54
+
+an juan li ming:
+  安身立命: 40
+
+an juan wei le:
+  安身为乐: 0
+
+an juan wei liao:
+  安身为乐: 0
+
+an juan wei luo:
+  安身为乐: 0
+
+an juan wei ming:
+  安身立命: 40
+
+an juan wei yao:
+  安身为乐: 0
+
+an juan wei yue:
+  安身为乐: 0
+
+an jue:
+  广角: 22
+
+an jue jing:
+  广角镜: 12
+
+an jue shu jing:
+  广角透镜: 0
+
+an jue tou jing:
+  广角透镜: 0
+
+an ka la:
+  安卡拉: 10
+
+an ka la yang:
+  安卡拉羊: 0
+
+an kai cai lu:
+  广开才路: 0
+  广开财路: 0
+
+an kai cai luo:
+  广开才路: 0
+  广开财路: 0
+
+an kai cai yuan:
+  广开财源: 2
+
+an kai men lu:
+  广开门路: 1
+
+an kai men luo:
+  广开门路: 1
+
+an kai xian lu:
+  广开贤路: 0
+
+an kai xian luo:
+  广开贤路: 0
+
+an kai yan lu:
+  广开言路: 2
+
+an kai yan luo:
+  广开言路: 2
+
+an kai yin lu:
+  广开言路: 2
+
+an kai yin luo:
+  广开言路: 2
+
+an kang:
+  安康: 37
+
+an kang de ou:
+  安康地区: 0
+
+an kang de qu:
+  安康地区: 0
+
+an kang di ou:
+  安康地区: 0
+
+an kang di qu:
+  安康地区: 0
+
+an kang mi bao:
+  安康日报: 0
+
+an kang ri bao:
+  安康日报: 0
+
+an kang shi:
+  安康市: 0
+
+an kang yu:
+  安康鱼: 1
+
+an ken:
+  阴狠: 16
+
+an kuang:
+  厂矿: 24
+
+an kuang an:
+  氨磺胺: 0
+
+an kuang e:
+  氨磺胺: 0
+
+an kuang qi ye:
+  厂矿企业: 3
+
+an kui:
+  暗亏: 5
+
+an kuo:
+  广阔: 501
+  安适: 35
+
+an kuo tian de:
+  广阔天地: 22
+
+an kuo tian di:
+  广阔天地: 22
+
+an lai:
+  按俫: 0
+
+an lao fen pei:
+  按劳分配: 21
+
+an lao fu chou:
+  按劳付酬: 1
+
+an lao huai shao:
+  安老怀少: 1
+
+an lao qu chou:
+  按劳取酬: 1
+
+an le:
+  安乐: 219
+
+an le si:
+  安乐死: 27
+
+an le wo:
+  安乐窝: 14
+
+an le yi:
+  安乐椅: 50
+
+an leng:
+  阴冷: 127
+
+an li:
+  厂里: 417
+  案例: 171
+  按理: 109
+  阴霾: 90
+  阴历: 54
+  按例: 21
+  暗泣: 6
+
+an li bai:
+  厂礼拜: 0
+
+an li gui:
+  安理会: 489
+
+an li hui:
+  安理会: 489
+
+an li kuai:
+  安理会: 489
+
+an li nian:
+  阴历年: 3
+
+an li shui:
+  按理说: 81
+
+an li shuo:
+  按理说: 81
+
+an li tuo:
+  按理说: 81
+
+an li yue:
+  按理说: 81
+
+an li zi:
+  阴离子: 6
+
+an lian:
+  暗恋: 208
+  谙练: 1
+  阴廉: 0
+
+an liang:
+  阴凉: 70
+  按量: 4
+
+an liang chu bao:
+  安良除暴: 0
+
+an liang chu bo:
+  安良除暴: 0
+
+an liang chu pu:
+  安良除暴: 0
+
+an liang shu bao:
+  安良除暴: 0
+
+an liang shu bo:
+  安良除暴: 0
+
+an liang shu pu:
+  安良除暴: 0
+
+an liang zhu bao:
+  安良除暴: 0
+
+an liang zhu bo:
+  安良除暴: 0
+
+an liang zhu pu:
+  安良除暴: 0
+
+an liao:
+  安乐: 219
+
+an liao si:
+  安乐死: 27
+
+an liao wo:
+  安乐窝: 14
+
+an liao yi:
+  安乐椅: 50
+
+an ling:
+  广陵: 37
+  广灵: 4
+
+an ling quan:
+  阴陵泉: 0
+
+an ling xian:
+  广灵县: 1
+
+an ling xuan:
+  广灵县: 1
+
+an liu:
+  暗流: 53
+  安陆: 1
+
+an liu shi:
+  安陆市: 0
+
+an long:
+  安龙: 120
+
+an long xian:
+  安龙县: 0
+
+an long xuan:
+  安龙县: 0
+
+an lu:
+  广角: 22
+  安陆: 1
+  阴谷: 1
+  安戮: 0
+
+an lu jing:
+  广角镜: 12
+
+an lu shan:
+  安禄山: 11
+
+an lu shi:
+  安陆市: 0
+
+an lu shu jing:
+  广角透镜: 0
+
+an lu tou jing:
+  广角透镜: 0
+
+an lu wu lang:
+  岸谷五朗: 0
+
+an luo:
+  安乐: 219
+
+an luo ren cai:
+  广罗人才: 0
+
+an luo si:
+  安乐死: 27
+
+an luo wo:
+  安乐窝: 14
+
+an luo yi:
+  安乐椅: 50
+
+an ma:
+  按摩: 269
+  鞍马: 14
+  暗码: 4
+  按么: 0
+
+an ma lao du:
+  鞍马劳顿: 6
+
+an ma lao dun:
+  鞍马劳顿: 6
+
+an ma lao shen:
+  鞍马劳神: 0
+
+an ma lao zhun:
+  鞍马劳顿: 6
+
+an mai:
+  阴霾: 90
+  按脉: 5
+
+an man:
+  安曼: 7
+
+an mang:
+  安龙: 120
+
+an mang xian:
+  安龙县: 0
+
+an mang xuan:
+  安龙县: 0
+
+an mao:
+  广袤: 102
+  阴毛: 65
+
+an mao qian li:
+  广袤千里: 1
+
+an me:
+  按么: 0
+
+an mei:
+  胺酶: 0
+
+an mei dai wen:
+  安眉带眼: 2
+
+an mei dai yan:
+  安眉带眼: 2
+
+an mei shan:
+  广梅汕: 0
+
+an mei shuan:
+  广梅汕: 0
+
+an mei su:
+  胺霉素: 0
+
+an men:
+  俺们: 220
+  阴门: 3
+
+an mi:
+  安谧: 23
+  按日: 16
+
+an mi an yuan:
+  广辟案源: 0
+
+an mian:
+  安眠: 319
+  阴面: 10
+
+an mian yao:
+  安眠药: 256
+
+an mian yue:
+  安眠药: 256
+
+an min:
+  安眠: 319
+  安民: 42
+
+an min gao qi:
+  安民告示: 3
+
+an min gao shi:
+  安民告示: 3
+
+an min gao zhi:
+  安民告示: 3
+
+an min yao:
+  安眠药: 256
+
+an min yue:
+  安眠药: 256
+
+an ming:
+  厂名: 4
+
+an mo:
+  按摩: 269
+  广漠: 35
+  按脉: 5
+  按么: 0
+
+an mo liang zi:
+  广末凉子: 0
+
+an mo tian mi:
+  暗无天日: 23
+
+an mo tian ri:
+  暗无天日: 23
+
+an mou:
+  阴谋: 609
+  广袤: 102
+
+an mou bai lou:
+  阴谋败露: 4
+
+an mou bai lu:
+  阴谋败露: 4
+
+an mou gu:
+  阴谋家: 20
+
+an mou gui ji:
+  阴谋诡计: 29
+
+an mou guo dong:
+  阴谋活动: 12
+
+an mou huo dong:
+  阴谋活动: 12
+
+an mou ji hua:
+  阴谋计划: 2
+
+an mou jia:
+  阴谋家: 20
+
+an mou jie:
+  阴谋家: 20
+
+an mou qian li:
+  广袤千里: 1
+
+an mu:
+  案目: 23
+
+an na:
+  安娜: 762
+  安南: 250
+  按捺: 172
+  广南: 7
+  安捺: 0
+
+an na bu zhu:
+  按捺不住: 112
+
+an na fou zhu:
+  按捺不住: 112
+
+an na shan yan:
+  广纳善言: 0
+
+an na shan yin:
+  广纳善言: 0
+
+an na xian:
+  广南县: 0
+
+an na xuan:
+  广南县: 0
+
+an nai:
+  安能: 16
+
+an nan:
+  安南: 250
+  广南: 7
+
+an nan xian:
+  广南县: 0
+
+an nan xuan:
+  广南县: 0
+
+an nang:
+  阴囊: 12
+
+an neng:
+  安能: 16
+
+an neng gao zhi:
+  广而告之: 4
+
+an neng yan zhi:
+  广而言之: 1
+
+an neng yin zhi:
+  广而言之: 1
+
+an ni:
+  安妮: 134
+
+an nian:
+  按年: 17
+
+an ning:
+  安宁: 514
+  广宁: 3
+  安甯: 0
+
+an ning jiao:
+  胺凝胶: 0
+
+an ning xian:
+  安宁县: 0
+  广宁县: 0
+
+an ning xiao:
+  胺凝胶: 0
+
+an ning xuan:
+  安宁县: 0
+  广宁县: 0
+
+an niu:
+  按钮: 1225
+
+an nuo:
+  安娜: 762
+  按需: 22
+
+an nuo fen pei:
+  按需分配: 2
+
+an ou:
+  厂区: 24
+
+an pai:
+  安排: 3088
+
+an pai bu dang:
+  安排不当: 1
+
+an pai bu shu:
+  安排部署: 3
+
+an pai fou dang:
+  安排不当: 1
+
+an pai gong zuo:
+  安排工作: 23
+
+an pai pou shu:
+  安排部署: 3
+
+an pai ren shi:
+  安排人事: 1
+
+an pai ren suan:
+  安排人选: 0
+
+an pai ren xuan:
+  安排人选: 0
+
+an pai sheng chan:
+  安排生产: 1
+
+an pai sheng guo:
+  安排生活: 5
+
+an pai sheng huo:
+  安排生活: 5
+
+an pai tuo dang:
+  安排妥当: 13
+
+an pang:
+  厂房: 56
+  厂方: 22
+  暗房: 20
+
+an pang she bei:
+  厂房设备: 2
+
+an pang zhi xiao:
+  厂方直销: 0
+
+an pao shi:
+  腌泡汁: 0
+
+an pao xie:
+  腌泡汁: 0
+
+an pao zhi:
+  腌泡汁: 0
+
+an pei:
+  安培: 66
+
+an pei ji:
+  安培计: 4
+
+an pei xu hang:
+  按辔徐行: 0
+
+an pei xu heng:
+  按辔徐行: 0
+
+an pei xu xing:
+  按辔徐行: 0
+
+an pi an yuan:
+  广辟案源: 0
+
+an pi li:
+  按比例: 23
+
+an pin le dao:
+  安贫乐道: 9
+
+an pin le jian:
+  安贫乐贱: 0
+
+an pin liao dao:
+  安贫乐道: 9
+
+an pin liao jian:
+  安贫乐贱: 0
+
+an pin luo dao:
+  安贫乐道: 9
+
+an pin luo jian:
+  安贫乐贱: 0
+
+an pin yao dao:
+  安贫乐道: 9
+
+an pin yao jian:
+  安贫乐贱: 0
+
+an pin yue dao:
+  安贫乐道: 9
+
+an pin yue jian:
+  安贫乐贱: 0
+
+an ping:
+  广平: 259
+  安平: 32
+  阴平: 9
+
+an ping xian:
+  安平县: 3
+  广平县: 0
+
+an ping xuan:
+  安平县: 3
+  广平县: 0
+
+an pou:
+  阴部: 74
+  安培: 66
+  厂部: 4
+  安瓿: 3
+
+an pou ji:
+  安培计: 4
+
+an pou jiu ban:
+  按部就班: 57
+
+an pou ping:
+  安瓿瓶: 0
+
+an pu:
+  暗堡: 15
+  广谱: 3
+
+an qi:
+  暗示: 1111
+  暗器: 67
+  阴湿: 33
+  按期: 27
+  阴气: 24
+  暗泣: 6
+  安溪: 3
+
+an qi an nao:
+  暗气暗恼: 2
+
+an qi er:
+  安琪儿: 72
+
+an qi gui hai:
+  按期归还: 0
+
+an qi gui huan:
+  按期归还: 0
+
+an qi gui xuan:
+  按期归还: 0
+
+an qi kui hai:
+  按期归还: 0
+
+an qi kui huan:
+  按期归还: 0
+
+an qi kui xuan:
+  按期归还: 0
+
+an qi wan cheng:
+  按期完成: 3
+
+an qi xian:
+  安溪县: 0
+
+an qi xuan:
+  安七炫: 0
+  安溪县: 0
+
+an qi yuan:
+  安启元: 0
+
+an qia la:
+  安卡拉: 10
+
+an qia la yang:
+  安卡拉羊: 0
+
+an qian:
+  广柑: 5
+
+an qian ma hou:
+  鞍前马后: 16
+
+an qiao:
+  安桥: 12
+
+an qiao mai:
+  阴跷脉: 0
+
+an qiao mo:
+  阴跷脉: 0
+
+an qin:
+  安寝: 3
+
+an qing:
+  案情: 297
+  安庆: 54
+  阴晴: 52
+
+an qing shi:
+  安庆市: 0
+
+an qiu:
+  安丘: 0
+
+an qiu xian:
+  安丘县: 0
+
+an qiu xuan:
+  安丘县: 0
+
+an qu:
+  厂区: 24
+
+an quan:
+  安全: 7115
+  案卷: 54
+
+an quan bao mi:
+  安全保密: 0
+
+an quan bao wei:
+  安全保卫: 38
+
+an quan bao zheng:
+  安全保证: 4
+
+an quan bu:
+  安全部: 104
+
+an quan bu dui:
+  安全部队: 45
+
+an quan bu men:
+  安全部门: 27
+
+an quan bu sui:
+  安全部队: 45
+
+an quan bu zhui:
+  安全部队: 45
+
+an quan cao zuo:
+  安全操作: 2
+
+an quan cuo shi:
+  安全措施: 25
+
+an quan cuo yi:
+  安全措施: 25
+
+an quan dai:
+  安全带: 53
+
+an quan dao:
+  安全岛: 7
+
+an quan de:
+  安全地: 98
+
+an quan de dai:
+  安全地带: 34
+
+an quan deng:
+  安全灯: 0
+
+an quan di:
+  安全地: 98
+
+an quan di dai:
+  安全地带: 34
+
+an quan di yi:
+  安全第一: 20
+
+an quan fa:
+  安全阀: 2
+
+an quan gan:
+  安全感: 236
+
+an quan hang che:
+  安全行车: 1
+
+an quan hang ju:
+  安全行车: 1
+
+an quan heng che:
+  安全行车: 1
+
+an quan heng ju:
+  安全行车: 1
+
+an quan ji:
+  安全期: 7
+
+an quan ji cu:
+  安全系数: 25
+
+an quan ji guan:
+  安全机关: 3
+
+an quan ji shu:
+  安全系数: 25
+  安全技术: 5
+
+an quan ji shuo:
+  安全系数: 25
+
+an quan ji tong:
+  安全系统: 12
+
+an quan ji wan:
+  安全机关: 3
+
+an quan ji zhu:
+  安全技术: 5
+
+an quan jian cha:
+  安全检查: 39
+
+an quan jian zha:
+  安全检查: 39
+
+an quan jiang la:
+  安全降落: 8
+
+an quan jiang lao:
+  安全降落: 8
+
+an quan jiang luo:
+  安全降落: 8
+
+an quan jiao yo:
+  安全教育: 5
+
+an quan jiao yu:
+  安全教育: 5
+
+an quan ju:
+  安全局: 23
+
+an quan ke kao:
+  安全可靠: 16
+
+an quan mao:
+  安全帽: 61
+
+an quan mo hai:
+  安全无害: 0
+
+an quan mo he:
+  安全无害: 0
+
+an quan mo shi:
+  安全模式: 12
+
+an quan mu shi:
+  安全模式: 12
+
+an quan ou:
+  安全区: 270
+
+an quan pou:
+  安全部: 104
+
+an quan pou dui:
+  安全部队: 45
+
+an quan pou men:
+  安全部门: 27
+
+an quan pou sui:
+  安全部队: 45
+
+an quan pou zhui:
+  安全部队: 45
+
+an quan qi:
+  安全期: 7
+
+an quan qu:
+  安全区: 270
+
+an quan she bei:
+  安全设备: 3
+
+an quan sheng chan:
+  安全生产: 188
+
+an quan shi gong:
+  安全施工: 0
+
+an quan shi yong:
+  安全使用: 1
+
+an quan tao:
+  安全套: 39
+
+an quan ting:
+  安全厅: 2
+
+an quan wang:
+  安全网: 12
+
+an quan wu hai:
+  安全无害: 0
+
+an quan wu he:
+  安全无害: 0
+
+an quan xi cu:
+  安全系数: 25
+
+an quan xi shu:
+  安全系数: 25
+
+an quan xi shuo:
+  安全系数: 25
+
+an quan xi tong:
+  安全系统: 12
+
+an quan xian:
+  安全线: 6
+
+an quan xiang la:
+  安全降落: 8
+
+an quan xiang lao:
+  安全降落: 8
+
+an quan xiang luo:
+  安全降落: 8
+
+an quan xing:
+  安全性: 283
+
+an quan xing che:
+  安全行车: 1
+
+an quan xing ju:
+  安全行车: 1
+
+an quan yi gong:
+  安全施工: 0
+
+an quan yuan:
+  安全员: 5
+
+an quan yun:
+  安全员: 5
+
+an quan yun shu:
+  安全运输: 0
+
+an quan ze shi:
+  安全措施: 25
+
+an quan ze yi:
+  安全措施: 25
+
+an quan zhuang zhi:
+  安全装置: 4
+
+an que:
+  阴郄: 0
+
+an ran:
+  安然: 981
+  黯然: 506
+  岸然: 87
+
+an ran dao mao:
+  岸然道貌: 0
+
+an ran gu:
+  黯然谷: 0
+
+an ran lei xia:
+  黯然泪下: 3
+
+an ran lu:
+  黯然谷: 0
+
+an ran mo shi:
+  安然无事: 6
+
+an ran mo yang:
+  安然无恙: 100
+
+an ran ru gu:
+  安然如故: 0
+
+an ran shen shan:
+  谙然神山: 0
+
+an ran shen shang:
+  黯然神伤: 89
+  暗然神伤: 0
+
+an ran shi se:
+  黯然失色: 72
+  暗然失色: 3
+
+an ran shi shai:
+  黯然失色: 72
+  暗然失色: 3
+
+an ran wu shi:
+  安然无事: 6
+
+an ran wu yang:
+  安然无恙: 100
+
+an ran xiao hun:
+  黯然销魂: 10
+  暗然销魂: 0
+
+an ran yu:
+  黯然谷: 0
+
+an rao:
+  广饶: 0
+
+an rao ou:
+  广饶区: 0
+
+an rao qu:
+  广饶区: 0
+
+an ren:
+  安人: 524
+  安仁: 0
+
+an ren xian:
+  安仁县: 0
+
+an ren xuan:
+  安仁县: 0
+
+an ren ze gang:
+  按人择岗: 0
+
+an ren zhai gang:
+  按人择岗: 0
+
+an ri:
+  按日: 16
+
+an rong sheng:
+  安荣生: 0
+
+an rou:
+  阴柔: 18
+  腌肉: 5
+
+an ru:
+  按需: 22
+  腌肉: 5
+
+an ru fen pei:
+  按需分配: 2
+
+an ru pan dan:
+  安如磐石: 0
+
+an ru pan shi:
+  安如磐石: 0
+
+an ru tai shan:
+  安如泰山: 2
+
+an ruan:
+  按需: 22
+
+an ruan fen pei:
+  按需分配: 2
+
+an ruo:
+  暗弱: 7
+
+an sa:
+  暗杀: 198
+
+an sai:
+  安塞: 23
+
+an sai er mi:
+  安塞尔米: 0
+
+an sai xian:
+  安塞县: 5
+
+an sai xuan:
+  安塞县: 5
+
+an se:
+  暗色: 48
+  安塞: 23
+  暗泣: 6
+
+an se er mi:
+  安塞尔米: 0
+
+an se xian:
+  安塞县: 5
+
+an se xuan:
+  安塞县: 5
+
+an sen:
+  阴森: 201
+
+an sen kong bu:
+  阴森恐怖: 13
+
+an sen sen:
+  阴森森: 67
+
+an sha:
+  暗杀: 198
+  广厦: 13
+
+an sha qian jian:
+  广厦千间: 1
+
+an shai:
+  暗杀: 198
+  暗色: 48
+
+an shan:
+  鞍山: 58
+  阴山: 19
+
+an shan bei hou:
+  阴山背后: 0
+
+an shan shi:
+  鞍山市: 7
+
+an shang:
+  岸上: 448
+  厂商: 395
+  安上: 73
+  暗伤: 3
+
+an she:
+  暗杀: 198
+  安设: 17
+
+an shen:
+  安身: 133
+  安神: 24
+
+an shen li ming:
+  安身立命: 40
+
+an shen wei le:
+  安身为乐: 0
+
+an shen wei liao:
+  安身为乐: 0
+
+an shen wei luo:
+  安身为乐: 0
+
+an shen wei ming:
+  安身立命: 40
+
+an shen wei yao:
+  安身为乐: 0
+
+an shen wei yue:
+  安身为乐: 0
+
+an sheng:
+  安生: 146
+
+an shi:
+  暗示: 1111
+  按时: 240
+  暗室: 37
+  安适: 35
+  阴湿: 33
+  盒式: 10
+  阴虱: 2
+  阴市: 1
+  安泽: 0
+
+an shi chang:
+  暗视场: 0
+
+an shi ci dai:
+  盒式磁带: 4
+
+an shi dan bai:
+  暗视蛋白: 0
+
+an shi dan bo:
+  暗视蛋白: 0
+
+an shi qiu yi:
+  广师求益: 0
+
+an shi shen:
+  广视信: 0
+
+an shi wan cheng:
+  按时完成: 7
+
+an shi xian:
+  安泽县: 0
+
+an shi xin:
+  广视信: 0
+
+an shi xuan:
+  安泽县: 0
+
+an shi ye:
+  暗视野: 0
+
+an shi you bian:
+  盒式诱变: 0
+
+an shi zhi luan:
+  安史之乱: 14
+
+an shi zuo xi:
+  按时作息: 0
+
+an shou:
+  案首: 41
+  谙熟: 17
+
+an shou bo lan:
+  广收博揽: 0
+
+an shu:
+  谙熟: 17
+  桉树: 7
+
+an shui:
+  按说: 112
+  安睡: 71
+  氨水: 17
+  广水: 8
+
+an shui shi:
+  广水市: 2
+
+an shun:
+  安顺: 24
+
+an shun shi:
+  安顺市: 0
+
+an shuo:
+  按说: 112
+
+an si:
+  阴司: 15
+  阴私: 11
+  庵寺: 0
+
+an song qiu bei:
+  暗送秋波: 5
+
+an song qiu bi:
+  暗送秋波: 5
+
+an song qiu bo:
+  暗送秋波: 5
+
+an suan:
+  暗算: 100
+  氨酸: 6
+
+an sun:
+  阴损: 1
+
+an suo:
+  暗锁: 1
+
+an ta:
+  安达: 856
+  谙达: 3
+
+an ta shen:
+  安达信: 784
+
+an ta shi:
+  安达市: 0
+
+an ta xin:
+  安达信: 784
+
+an tai:
+  广大: 1075
+  安泰: 23
+  安能: 16
+  安态: 0
+
+an tai dang yuan:
+  广大党员: 13
+
+an tai dang yun:
+  广大党员: 13
+
+an tai dou zhe:
+  广大读者: 14
+
+an tai dou zhu:
+  广大读者: 14
+
+an tai du zhe:
+  广大读者: 14
+
+an tai du zhu:
+  广大读者: 14
+
+an tai gan bu:
+  广大干部: 33
+
+an tai gan jing:
+  广大干警: 0
+
+an tai gan pou:
+  广大干部: 33
+
+an tai gan qun:
+  广大干群: 0
+
+an tai guan zhong:
+  广大观众: 1
+
+an tai han bu:
+  广大干部: 33
+
+an tai han jing:
+  广大干警: 0
+
+an tai han pou:
+  广大干部: 33
+
+an tai han qun:
+  广大干群: 0
+
+an tai jing nian:
+  广大青年: 6
+
+an tai lve hu:
+  安大略湖: 6
+
+an tai mei:
+  氨肽酶: 0
+
+an tai qing nian:
+  广大青年: 6
+
+an tai qun zhong:
+  广大群众: 55
+
+an tai ren min:
+  广大人民: 88
+
+an tai ting zhong:
+  广大听众: 0
+
+an tai yin zhong:
+  广大听众: 0
+
+an tai zhi gong:
+  广大职工: 7
+
+an tan:
+  黯淡: 446
+  暗淡: 334
+  暗探: 42
+  岸滩: 19
+  暗滩: 0
+
+an tan mo guang:
+  暗淡无光: 17
+
+an tan wu guang:
+  暗淡无光: 17
+
+an tang:
+  庵堂: 0
+
+an tao er:
+  安陶尔: 0
+
+an teng zheng shen:
+  安藤政信: 0
+
+an teng zheng xin:
+  安藤政信: 0
+
+an ti:
+  安达: 856
+  谙达: 3
+
+an ti bi lin:
+  安替比林: 1
+
+an ti pi lin:
+  安替比林: 1
+
+an ti shen:
+  安达信: 784
+
+an ti shi:
+  安达市: 0
+
+an ti xin:
+  安达信: 784
+
+an tian:
+  阴天: 98
+
+an tou:
+  案头: 139
+  岸头: 1
+
+an tou gong zuo:
+  案头工作: 2
+
+an tu:
+  安图: 0
+
+an tu chong gan:
+  安土重迁: 5
+
+an tu chong qian:
+  安土重迁: 5
+
+an tu sheng:
+  安徒生: 87
+
+an tu suo ji:
+  按图索骥: 10
+
+an tu tong gan:
+  安土重迁: 5
+
+an tu tong qian:
+  安土重迁: 5
+
+an tu xian:
+  安图县: 0
+
+an tu xuan:
+  安图县: 0
+
+an tu zhong gan:
+  安土重迁: 5
+
+an tu zhong min:
+  广土众民: 0
+
+an tu zhong qian:
+  安土重迁: 5
+
+an tuan:
+  鹌鹑: 41
+
+an tuo:
+  按说: 112
+
+an tuo qing mei:
+  胺脱氢酶: 0
+
+an wai ren:
+  案外人: 0
+
+an wang:
+  厂方: 22
+
+an wang zhi xiao:
+  厂方直销: 0
+
+an wei:
+  安慰: 2054
+  广为: 207
+  安危: 105
+  阴维: 0
+
+an wei ji:
+  安慰剂: 3
+
+an wei jiang:
+  安慰奖: 0
+
+an wei leng nuan:
+  安危冷暖: 0
+
+an wei leng xuan:
+  安危冷暖: 0
+
+an wei liu chuan:
+  广为留传: 0
+
+an wei liu zhuan:
+  广为留传: 0
+
+an wei mai:
+  阴维脉: 0
+
+an wei mo:
+  阴维脉: 0
+
+an wei sai:
+  安慰赛: 0
+
+an wei xing:
+  安慰性: 2
+
+an wei yu gong:
+  安危与共: 0
+
+an wen:
+  安稳: 276
+  阴文: 3
+  安雯: 0
+  广闻: 0
+  按蚊: 0
+
+an wu tian mi:
+  暗无天日: 23
+
+an wu tian ri:
+  暗无天日: 23
+
+an xi:
+  广西: 494
+  安息: 194
+  暗喜: 37
+  安溪: 3
+  阴郄: 0
+
+an xi jun:
+  暗细菌: 0
+
+an xi sheng:
+  广西省: 5
+
+an xi xian:
+  广西省: 5
+  安溪县: 0
+
+an xi xiang:
+  安息香: 14
+
+an xi xing:
+  广西省: 5
+
+an xi xuan:
+  安溪县: 0
+
+an xi zhuang cou:
+  广西壮族: 41
+
+an xi zhuang zou:
+  广西壮族: 41
+
+an xi zhuang zu:
+  广西壮族: 41
+
+an xia:
+  按下: 825
+  广厦: 13
+
+an xia jue xin:
+  暗下决心: 19
+
+an xia qian jian:
+  广厦千间: 1
+
+an xia xi zhan:
+  广夏细旃: 0
+
+an xia xin lai:
+  安下心来: 22
+
+an xian:
+  阴险: 205
+  安县: 84
+  安闲: 53
+  暗线: 14
+  广见: 5
+
+an xian de:
+  安闲地: 9
+
+an xian di:
+  安闲地: 9
+
+an xian ji:
+  氨酰基: 0
+
+an xian ji wei:
+  氨酰基位: 0
+
+an xian zi zai:
+  安闲自在: 9
+
+an xiang:
+  安详: 536
+  暗想: 168
+  安祥: 72
+  安享: 41
+  暗香: 38
+  暗箱: 11
+  安乡: 7
+
+an xiang shu ying:
+  暗香疏影: 0
+
+an xiang xian:
+  安乡县: 7
+
+an xiang xuan:
+  安乡县: 7
+
+an xiao:
+  暗笑: 121
+  阴爻: 0
+
+an xiao gua gou:
+  厂校挂钩: 0
+
+an xie:
+  安歇: 60
+  氨解: 0
+
+an xin:
+  安心: 2392
+  安新: 7
+
+an xin gong zuo:
+  安心工作: 4
+
+an xin la yi:
+  安心落意: 0
+
+an xin lao yi:
+  安心落意: 0
+
+an xin luo yi:
+  安心落意: 0
+
+an xin xian:
+  安新县: 0
+
+an xin xuan:
+  安新县: 0
+
+an xing:
+  阴性: 42
+
+an xing cao:
+  阴性草: 0
+
+an xing zao:
+  阴性草: 0
+
+an xing zi yi:
+  按行自抑: 0
+
+an xiong:
+  安能: 16
+
+an xiu:
+  厂休: 3
+
+an xiu fu:
+  暗修复: 0
+
+an xu:
+  安于: 115
+  按需: 22
+  按序: 11
+  暗许: 4
+
+an xu fen pei:
+  按需分配: 2
+
+an xu xian zhuang:
+  安于现状: 19
+
+an xu yi yu:
+  安于一隅: 0
+
+an xuan:
+  安县: 84
+
+an ya:
+  安歇: 60
+  按压: 7
+
+an ya ping:
+  安亚平: 0
+
+an yan:
+  黯淡: 446
+  暗淡: 334
+  阴险: 205
+  阴狠: 16
+  铵盐: 0
+
+an yan gong:
+  安妍红: 0
+  安颜红: 0
+
+an yan hong:
+  安妍红: 0
+  安颜红: 0
+
+an yan mo guang:
+  暗淡无光: 17
+
+an yan wu guang:
+  暗淡无光: 17
+
+an yang:
+  安详: 536
+  阴阳: 340
+  安阳: 8
+
+an yang gu:
+  阴阳家: 5
+
+an yang guai qi:
+  阴阳怪气: 42
+
+an yang jia:
+  阴阳家: 5
+
+an yang jie:
+  阴阳家: 5
+
+an yang li:
+  阴阳历: 0
+
+an yang ren:
+  阴阳人: 10
+
+an yang sheng:
+  阴阳生: 3
+
+an yang shi:
+  安阳市: 1
+
+an yang xing ma:
+  阴阳形码: 0
+
+an yang yi wei:
+  阴阳易位: 0
+
+an yao:
+  安乐: 219
+  案由: 35
+  按么: 0
+  阴爻: 0
+
+an yao er:
+  安陶尔: 0
+
+an yao si:
+  安乐死: 27
+
+an yao wo:
+  安乐窝: 14
+
+an yao yi:
+  安乐椅: 50
+
+an yi:
+  广义: 521
+  安逸: 168
+  阴翳: 16
+  广汉: 7
+  安义: 1
+  安泽: 0
+
+an yi de shui:
+  广义地说: 3
+
+an yi de shuo:
+  广义地说: 3
+
+an yi de tuo:
+  广义地说: 3
+
+an yi de yue:
+  广义地说: 3
+
+an yi di shui:
+  广义地说: 3
+
+an yi di shuo:
+  广义地说: 3
+
+an yi di tuo:
+  广义地说: 3
+
+an yi di yue:
+  广义地说: 3
+
+an yi ji:
+  氨乙基: 0
+
+an yi shi:
+  广汉市: 0
+
+an yi xian:
+  安泽县: 0
+
+an yi xuan:
+  安泽县: 0
+
+an yin:
+  阴狠: 16
+
+an ying:
+  阴影: 1087
+  暗影: 67
+  安营: 28
+
+an ying xia zhai:
+  安营下寨: 2
+
+an ying za zhai:
+  安营扎寨: 25
+
+an ying zha zhai:
+  安营扎寨: 25
+
+an yong dian:
+  厂用电: 0
+
+an you:
+  案由: 35
+  桉油: 0
+
+an yu:
+  阴郁: 262
+  阴雨: 120
+  安于: 115
+  暗语: 36
+  暗喻: 25
+  按语: 20
+  暗亏: 5
+  阴谷: 1
+  案语: 0
+
+an yu lian mian:
+  阴雨连绵: 17
+
+an yu tian:
+  阴雨天: 28
+
+an yu wang:
+  广域网: 8
+
+an yu wu lang:
+  岸谷五朗: 0
+
+an yu xian zhuang:
+  安于现状: 19
+
+an yu yi yu:
+  安于一隅: 0
+
+an yuan:
+  安身: 133
+  安源: 34
+  广远: 7
+  安远: 4
+  案源: 3
+  广元: 1
+
+an yuan ji hua:
+  按原计划: 27
+
+an yuan li ming:
+  安身立命: 40
+
+an yuan shi:
+  广元市: 0
+
+an yuan wei le:
+  安身为乐: 0
+
+an yuan wei liao:
+  安身为乐: 0
+
+an yuan wei luo:
+  安身为乐: 0
+
+an yuan wei ming:
+  安身立命: 40
+
+an yuan wei yao:
+  安身为乐: 0
+
+an yuan wei yue:
+  安身为乐: 0
+
+an yue:
+  安乐: 219
+  按说: 112
+  按月: 35
+  安岳: 3
+
+an yue si:
+  安乐死: 27
+
+an yue wo:
+  安乐窝: 14
+
+an yue xian:
+  安岳县: 1
+
+an yue xuan:
+  安岳县: 1
+
+an yue yi:
+  安乐椅: 50
+
+an yun:
+  阴云: 118
+  阴韵: 0
+
+an yun mi bu:
+  阴云密布: 26
+
+an za:
+  腌臜: 2
+
+an zai:
+  安在: 186
+
+an zai xu:
+  安在旭: 7
+
+an zan:
+  腌臜: 2
+
+an zang:
+  安葬: 115
+  暗藏: 89
+  腌臜: 2
+
+an zang sa ji:
+  暗藏杀机: 13
+
+an zang sha ji:
+  暗藏杀机: 13
+
+an zang shai ji:
+  暗藏杀机: 13
+
+an zang she ji:
+  暗藏杀机: 13
+
+an ze:
+  安泽: 0
+
+an ze xian:
+  安泽县: 0
+
+an ze xuan:
+  安泽县: 0
+
+an zhai:
+  阴宅: 4
+
+an zhang:
+  厂长: 367
+
+an zhao:
+  按照: 3169
+  按着: 290
+  暗抓: 0
+
+an zhao er:
+  阴着儿: 0
+
+an zhe:
+  按着: 290
+
+an zhe er:
+  阴着儿: 0
+
+an zhen huan:
+  安贞焕: 18
+
+an zhen mo you:
+  安枕无忧: 0
+
+an zhen wu you:
+  安枕无忧: 0
+
+an zhi:
+  暗示: 1111
+  安置: 657
+  安知: 45
+  暗指: 40
+  腌制: 20
+  阴鸷: 13
+  厂址: 3
+
+an zhi bi:
+  安置费: 3
+
+an zhi fei:
+  安置费: 3
+
+an zhi gong zuo:
+  安置工作: 6
+
+an zhi re ming:
+  安之若命: 1
+
+an zhi re su:
+  安之若素: 20
+  安置若素: 0
+
+an zhi re tai:
+  安之若泰: 0
+
+an zhi ren yuan:
+  安置人员: 21
+
+an zhi ren yun:
+  安置人员: 21
+
+an zhi ruo ming:
+  安之若命: 1
+
+an zhi ruo su:
+  安之若素: 20
+  安置若素: 0
+
+an zhi ruo tai:
+  安之若泰: 0
+
+an zhong:
+  暗中: 1734
+
+an zhong bang zhu:
+  暗中帮助: 6
+
+an zhong bao shou:
+  广种薄收: 2
+
+an zhong bo shou:
+  广种薄收: 2
+
+an zhong bu shou:
+  广种薄收: 2
+
+an zhong mo suo:
+  暗中摸索: 21
+
+an zhong xiang zhu:
+  暗中相助: 4
+
+an zhou:
+  广州: 1235
+
+an zhou da xue:
+  广州大学: 1
+
+an zhou dai xue:
+  广州大学: 1
+
+an zhou hua:
+  广州话: 6
+
+an zhou jun ou:
+  广州军区: 41
+
+an zhou jun qu:
+  广州军区: 41
+
+an zhou mi bao:
+  广州日报: 57
+
+an zhou ri bao:
+  广州日报: 57
+
+an zhou shi:
+  广州市: 51
+
+an zhou tai xue:
+  广州大学: 1
+
+an zhu:
+  安宁: 514
+  按住: 474
+  厂主: 18
+  广宁: 3
+
+an zhu xian:
+  安宁县: 0
+  广宁县: 0
+
+an zhu xuan:
+  安宁县: 0
+  广宁县: 0
+
+an zhua:
+  暗抓: 0
+
+an zhuan:
+  暗转: 25
+
+an zhuang:
+  安装: 4971
+  盒装: 34
+
+an zhuang ban:
+  安装版: 7
+
+an zhuang gong ren:
+  安装工人: 0
+
+an zhuang gong si:
+  安装公司: 1
+
+an zhuang wu:
+  鞍状物: 0
+
+an zhuang zhe:
+  安装者: 4
+
+an zhuang zhu:
+  安装者: 4
+
+an zhun:
+  安顿: 213
+
+an zhuo:
+  按着: 290
+  案桌: 4
+
+an zhuo er:
+  阴着儿: 0
+
+an zi:
+  案子: 985
+  盒子: 748
+  暗自: 550
+  厂子: 40
+  鞍子: 20
+  腌渍: 0
+  蝻子: 0
+
+an zi bei bei:
+  按资排辈: 1
+
+an zi cheng:
+  盒子枪: 2
+
+an zi pai bei:
+  按资排辈: 1
+
+an zi pin:
+  腌渍品: 0
+
+an zi qiang:
+  盒子枪: 2
+
+an zong:
+  广宗: 0
+  案宗: 0
+
+an zong xian:
+  广宗县: 0
+
+an zong xuan:
+  广宗县: 0
+
+an zuo dai bi:
+  安坐待毙: 0
+
+ang:
+  昂: 18600000
+
+ang ang:
+  昂昂: 36
+
+ang ba cha:
+  仰八叉: 17
+
+ang ba chai:
+  仰八叉: 17
+
+ang bu kui tian:
+  仰不愧天: 1
+
+ang cai:
+  腌菜: 24
+
+ang cheng:
+  仰承: 5
+
+ang fen:
+  昂奋: 15
+
+ang fou kui tian:
+  仰不愧天: 1
+
+ang ge lu:
+  盎格鲁: 17
+
+ang gei:
+  仰给: 2
+
+ang gu:
+  仰角: 9
+
+ang guan fu cha:
+  仰观俯察: 0
+
+ang guang:
+  仰光: 6
+
+ang gui:
+  昂贵: 291
+
+ang ji:
+  仰给: 2
+
+ang jiao:
+  仰角: 9
+
+ang jue:
+  仰角: 9
+
+ang lai:
+  仰赖: 24
+
+ang lu:
+  仰角: 9
+
+ang mian:
+  仰面: 211
+
+ang mian chao tian:
+  仰面朝天: 37
+
+ang mian zhao tian:
+  仰面朝天: 37
+
+ang mian zhu tian:
+  仰面朝天: 37
+
+ang mu:
+  仰慕: 182
+
+ang pao shi:
+  腌泡汁: 0
+
+ang pao xie:
+  腌泡汁: 0
+
+ang pao zhi:
+  腌泡汁: 0
+
+ang qi:
+  仰起: 327
+  昂起: 74
+
+ang qu fu jie:
+  仰取俯拾: 0
+
+ang qu fu she:
+  仰取俯拾: 0
+
+ang qu fu shi:
+  仰取俯拾: 0
+
+ang ran:
+  盎然: 136
+  昂然: 80
+
+ang ran ting li:
+  昂然挺立: 2
+
+ang ran ting wei:
+  昂然挺立: 2
+
+ang ren:
+  昂仁: 1
+
+ang ren bi xi:
+  仰人鼻息: 5
+
+ang ren mei jie:
+  仰人眉睫: 0
+
+ang ren mei she:
+  仰人眉睫: 0
+
+ang ren xian:
+  昂仁县: 1
+
+ang ren xuan:
+  昂仁县: 1
+
+ang rou:
+  腌肉: 5
+
+ang ru:
+  腌肉: 5
+
+ang shi:
+  仰视: 81
+
+ang shou:
+  昂首: 135
+  仰首: 28
+
+ang shou kuo bu:
+  昂首阔步: 30
+
+ang shou shen mei:
+  仰首伸眉: 0
+
+ang shou tian wai:
+  昂首天外: 0
+
+ang shou ting xiong:
+  昂首挺胸: 30
+
+ang shou wang tian:
+  昂首望天: 1
+
+ang shou yun tian:
+  昂首云天: 0
+
+ang si:
+  盎司: 10
+  盎斯: 5
+
+ang tian:
+  仰天: 279
+
+ang tian chang tan:
+  仰天长叹: 27
+
+ang tian zhang tan:
+  仰天长叹: 27
+
+ang tou:
+  仰头: 233
+  昂头: 17
+
+ang tou tian wai:
+  昂头天外: 0
+
+ang wang:
+  仰望: 397
+
+ang wo:
+  仰卧: 92
+
+ang wu chu shu:
+  仰屋著书: 0
+
+ang wu zhao shu:
+  仰屋著书: 0
+
+ang wu zhe shu:
+  仰屋著书: 0
+
+ang wu zhu shu:
+  仰屋著书: 0
+
+ang wu zhuo shu:
+  仰屋著书: 0
+
+ang yang:
+  昂扬: 85
+
+ang yong:
+  仰泳: 18
+
+ang yu xiang qiao:
+  盎盂相敲: 0
+
+ang za:
+  腌臜: 2
+
+ang zan:
+  腌臜: 2
+
+ang zang:
+  肮脏: 697
+  腌臜: 2
+
+ang zang de:
+  肮脏的: 370
+
+ang zang di:
+  肮脏的: 370
+
+ang zhang:
+  仰仗: 49
+
+ang zhao:
+  仰着: 265
+
+ang zhe:
+  仰着: 265
+
+ang zheng:
+  仰承: 5
+
+ang zhi:
+  腌制: 20
+  仰止: 19
+
+ang zhi mi gao:
+  仰之弥高: 4
+
+ang zhuo:
+  仰着: 265
+
+ang zi:
+  腌渍: 0
+
+ang zi pin:
+  腌渍品: 0
+
+ao:
+  奥: 161000000
+  澳: 63800000
+  傲: 61300000
+  熬: 28200000
+  奧: 19500000
+  敖: 15400000
+  凹: 13500000
+
+ao an:
+  傲岸: 10
+
+ao an bu qun:
+  傲岸不群: 0
+
+ao an fou qun:
+  傲岸不群: 0
+
+ao ao:
+  嗷嗷: 71
+
+ao ao dai bu:
+  嗷嗷待哺: 11
+
+ao bai:
+  鳌拜: 692
+
+ao ban:
+  凹版: 0
+
+ao bang:
+  棍棒: 91
+
+ao bang jiao yo:
+  棍棒教育: 0
+
+ao bang jiao yu:
+  棍棒教育: 0
+
+ao ben:
+  拗体: 0
+
+ao ben zhong xin:
+  奥体中心: 0
+
+ao bi:
+  奥秘: 221
+
+ao bie:
+  奥秘: 221
+
+ao bing:
+  鏖兵: 1
+
+ao bo pan:
+  凹玻片: 0
+
+ao bo pian:
+  凹玻片: 0
+
+ao bu guo:
+  拗不过: 47
+
+ao bu lai en:
+  奥布莱恩: 2
+
+ao chu:
+  凹处: 9
+
+ao cui:
+  浇洒: 3
+
+ao da li ya:
+  澳大利亚: 305
+
+ao dai li ya:
+  澳大利亚: 305
+
+ao dao:
+  熬到: 101
+  奥陶: 1
+
+ao de li:
+  奥地利: 191
+
+ao de li ren:
+  奥地利人: 11
+
+ao di:
+  奥迪: 70
+
+ao di gai che:
+  奥迪汽车: 0
+
+ao di gai ju:
+  奥迪汽车: 0
+
+ao di li:
+  奥地利: 191
+
+ao di li ren:
+  奥地利人: 11
+
+ao di qi che:
+  奥迪汽车: 0
+
+ao di qi ju:
+  奥迪汽车: 0
+
+ao di yi che:
+  奥迪汽车: 0
+
+ao di yi ju:
+  奥迪汽车: 0
+
+ao dou:
+  鏖斗: 0
+
+ao du:
+  凹度: 3
+
+ao duan:
+  拗断: 7
+
+ao duo:
+  凹度: 3
+
+ao fou guo:
+  拗不过: 47
+
+ao ge di ding:
+  螯合滴定: 0
+
+ao ge huan:
+  螯合环: 0
+
+ao ge ji:
+  螯合剂: 0
+
+ao ge ji tuan:
+  螯合基团: 0
+
+ao ge pei ben:
+  螯合配体: 0
+
+ao ge pei ti:
+  螯合配体: 0
+
+ao ge shi ji:
+  螯合试剂: 0
+
+ao ge shu zhi:
+  螯合树脂: 0
+
+ao ge xiao ying:
+  螯合效应: 0
+
+ao gen:
+  凹痕: 13
+
+ao gu:
+  傲骨: 24
+
+ao gu lin xun:
+  傲骨嶙峋: 2
+
+ao gu si ding:
+  奥古斯丁: 30
+
+ao gu si dou:
+  奥古斯都: 7
+
+ao gu si du:
+  奥古斯都: 7
+
+ao gu si zheng:
+  奥古斯丁: 30
+
+ao guan:
+  浇灌: 54
+
+ao guo:
+  熬过: 118
+
+ao han qi:
+  敖汉旗: 0
+
+ao he di ding:
+  螯合滴定: 0
+
+ao he huan:
+  螯合环: 0
+
+ao he ji:
+  螯合剂: 0
+
+ao he ji tuan:
+  螯合基团: 0
+
+ao he pei ben:
+  螯合配体: 0
+
+ao he pei ti:
+  螯合配体: 0
+
+ao he shi ji:
+  螯合试剂: 0
+
+ao he shu zhi:
+  螯合树脂: 0
+
+ao he xiao ying:
+  螯合效应: 0
+
+ao hen:
+  凹痕: 13
+
+ao hua:
+  浇花: 31
+
+ao huan:
+  浇灌: 54
+
+ao hui:
+  懊悔: 177
+
+ao hui bu yi:
+  懊悔不已: 7
+
+ao hui fou yi:
+  懊悔不已: 7
+
+ao jian:
+  熬煎: 54
+
+ao jin:
+  拗劲: 5
+
+ao jing:
+  拗劲: 5
+
+ao jing ben:
+  奥氏体: 0
+
+ao jing ti:
+  奥氏体: 0
+
+ao ka mu:
+  奥卡姆: 17
+
+ao kang:
+  澳抗: 0
+
+ao ke lan:
+  奥克兰: 29
+
+ao kou:
+  拗口: 13
+  凹口: 1
+  浇口: 0
+
+ao lan:
+  拗烂: 0
+
+ao lang:
+  奥朗: 1
+
+ao leng shui:
+  浇冷水: 3
+
+ao li nie:
+  奥里涅: 0
+
+ao li ya:
+  奥里雅: 0
+
+ao li ya yu:
+  奥里雅语: 0
+
+ao lin pi ke:
+  奥林匹克: 92
+
+ao lin pi si:
+  奥林匹斯: 20
+
+ao lin pi ya:
+  奥林匹亚: 4
+
+ao liu:
+  遨游: 80
+
+ao luo mo yu:
+  奥洛莫语: 0
+
+ao luo mu yu:
+  奥洛莫语: 0
+
+ao ma ha:
+  奥马哈: 9
+
+ao man:
+  傲慢: 866
+
+ao man bu xun:
+  傲慢不逊: 2
+
+ao man fou xun:
+  傲慢不逊: 2
+
+ao man mo li:
+  傲慢无礼: 7
+
+ao man wu li:
+  傲慢无礼: 7
+
+ao men:
+  澳门: 2210
+
+ao men mi bao:
+  澳门日报: 11
+
+ao men ri bao:
+  澳门日报: 11
+
+ao men yuan:
+  澳门元: 6
+
+ao mi:
+  奥秘: 221
+
+ao mian:
+  凹面: 41
+
+ao mian jing:
+  凹面镜: 8
+
+ao miao:
+  奥妙: 100
+  奥秒: 1
+
+ao miao mo qiong:
+  奥妙无穷: 3
+
+ao miao wu qiong:
+  奥妙无穷: 3
+
+ao nao:
+  懊恼: 182
+  嚣闹: 7
+
+ao ni de zhi:
+  傲睨得志: 0
+
+ao ni dei zhi:
+  傲睨得志: 0
+
+ao nie jin:
+  奥涅金: 3
+
+ao niu:
+  拗扭: 0
+
+ao qi:
+  傲气: 110
+
+ao qia mu:
+  奥卡姆: 17
+
+ao qu zuo zhi:
+  拗曲作直: 0
+
+ao ran:
+  傲然: 79
+  嚣然: 1
+
+ao ran ting li:
+  傲然挺立: 4
+
+ao ran ting wei:
+  傲然挺立: 4
+
+ao ran yi li:
+  傲然屹立: 3
+
+ao ran yi wei:
+  傲然屹立: 3
+
+ao sa:
+  浇洒: 3
+
+ao sai luo:
+  奥塞罗: 3
+
+ao sang:
+  懊丧: 74
+
+ao se luo:
+  奥塞罗: 3
+
+ao sen:
+  浇洒: 3
+
+ao shang:
+  熬汤: 8
+
+ao she:
+  拗折: 1
+
+ao shi:
+  傲视: 77
+  傲世: 14
+
+ao shi ben:
+  奥氏体: 0
+
+ao shi qun xiong:
+  傲视群雄: 1
+
+ao shi ti:
+  奥氏体: 0
+
+ao shu jing:
+  凹透镜: 8
+
+ao shuang ling xue:
+  傲霜凌雪: 0
+
+ao shui:
+  浇水: 63
+
+ao si ka:
+  奥斯卡: 56
+
+ao si ka jiang:
+  奥斯卡奖: 11
+
+ao si liu:
+  奥斯陆: 26
+
+ao si lu:
+  奥斯陆: 26
+
+ao si qia:
+  奥斯卡: 56
+
+ao si qia jiang:
+  奥斯卡奖: 11
+
+ao si te:
+  奥斯特: 27
+
+ao tai li ya:
+  澳大利亚: 305
+
+ao tang:
+  熬汤: 8
+
+ao tao:
+  奥陶: 1
+
+ao ti:
+  拗体: 0
+
+ao ti zhong xin:
+  奥体中心: 0
+
+ao tou:
+  鳌头: 18
+
+ao tou jing:
+  凹透镜: 8
+
+ao tu:
+  凹凸: 52
+
+ao tu bu ping:
+  凹凸不平: 25
+
+ao tu fou ping:
+  凹凸不平: 25
+
+ao tu gan:
+  凹凸感: 1
+
+ao wei gui:
+  奥委会: 294
+
+ao wei hui:
+  奥委会: 294
+
+ao wei kuai:
+  奥委会: 294
+
+ao wen ben du:
+  奥文本杜: 0
+
+ao xi:
+  浇洒: 3
+
+ao xia:
+  凹下: 17
+
+ao xian:
+  凹陷: 77
+  浇洒: 3
+
+ao xian man shi:
+  傲贤慢士: 0
+
+ao xiang:
+  翱翔: 86
+
+ao xue ling shuang:
+  傲雪凌霜: 0
+
+ao xue qi shuang:
+  傲雪欺霜: 0
+
+ao xun:
+  浇洒: 3
+
+ao yang:
+  熬汤: 8
+
+ao yao:
+  熬药: 9
+  奥陶: 1
+
+ao ye:
+  熬夜: 169
+
+ao yi:
+  奥义: 22
+
+ao yi qi:
+  敖汉旗: 0
+
+ao you:
+  遨游: 80
+
+ao yu:
+  熬粥: 15
+
+ao yuan:
+  澳元: 13
+
+ao yue:
+  熬药: 9
+
+ao yun:
+  奥运: 672
+
+ao yun cun:
+  奥运村: 6
+
+ao yun guan jun:
+  奥运冠军: 4
+
+ao yun gui:
+  奥运会: 389
+
+ao yun hui:
+  奥运会: 389
+
+ao yun kuai:
+  奥运会: 389
+
+ao za:
+  嚣杂: 1
+
+ao zhan:
+  鏖战: 25
+
+ao zhan you han:
+  鏖战犹酣: 0
+
+ao zhang:
+  嚣张: 207
+
+ao zhe:
+  拗折: 1
+
+ao zhi ben:
+  奥氏体: 0
+
+ao zhi ti:
+  奥氏体: 0
+
+ao zhou:
+  澳洲: 207
+  熬粥: 15
+  浇注: 7
+
+ao zhu:
+  熬粥: 15
+  浇铸: 12
+  浇筑: 10
+  浇注: 7
+
+ao zi:
+  棍子: 342
+  鏊子: 5
+  凹字: 2

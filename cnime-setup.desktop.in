@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=cnime 拼音设置
+Name[zh_CN]=cnime 拼音设置
+Comment=配置 cnime 拼音输入法
+Comment[zh_CN]=配置 cnime 拼音输入法
+Exec=@SETUP@
+Icon=ibus-keyboard
+Type=Application
+Categories=Settings;Accessibility;
+StartupNotify=true
