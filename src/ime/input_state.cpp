@@ -46,7 +46,15 @@ HandleResult InputState::handle(guint keyval, guint state, const KeyBindings& bi
             clear();
             return {KeyResult::Cleared, {}};
         }
-        // 其它字母/标点：结束标点模式，按键放行
+        // 字母键：先把标点候选首项上屏，再用该字母开始新的拼音输入
+        if (keys::isLetter(keyval)) {
+            const std::string punct = candidates_.empty() ? std::string() : candidates_.front();
+            clear();
+            appendLetter(keyval);
+            refresh();
+            return {KeyResult::PartialCommit, punct};  // 提交标点，同时显示新拼音
+        }
+        // 其它标点：结束标点模式，按键放行
         clear();
         return {};
     }
