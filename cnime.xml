@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component>
   <name>org.freedesktop.IBus.cnime</name>
-  <description>cnime 拼音输入法</description>
+  <description>搨字输入法（cnime）</description>
   <exec>@EXEC@</exec>
   <version>0.3.0</version>
   <author>cnime</author>
@@ -10,12 +10,13 @@
   <engines>
     <engine>
       <name>cnime-pinyin</name>
-      <longname>cnime 拼音</longname>
-      <description>轻量、可定制的中文拼音输入法（C++ / IBus）</description>
+      <longname>搨字输入法</longname>
+      <description>轻量、可定制的中文拼音输入法（C++ / IBus），代号 cnime</description>
       <language>zh_CN</language>
       <license>GPL-3.0+</license>
       <author>cnime</author>
       <icon>ibus-keyboard</icon>
+      <symbol>搨</symbol>
       <layout>us</layout>
       <setup>@SETUP@</setup>
     </engine>

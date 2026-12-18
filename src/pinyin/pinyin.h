@@ -13,6 +13,9 @@ public:
     static int pageSize();
     static bool horizontalLayout();
 
+    // 后台预热词库：引擎启动时调用，避免首次打字时阻塞加载
+    static void warmup();
+
     // 选词后学习：更新词频 + 记录与上一次输入的联想关系
     static void learn(const std::string& pinyin, const std::string& word);
     // 联想候选：给定上一个提交词，返回可能的后续词

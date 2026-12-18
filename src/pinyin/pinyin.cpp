@@ -24,6 +24,13 @@ void ensureEngine() {
 
 }  // namespace
 
+void Pinyin::warmup() {
+    // 引擎进程启动阶段同步加载词库（约 0.8 秒），
+    // 此时用户刚切换输入法还没开始打字，延迟发生在切换过程而非首次按键。
+    Lexicon::instance().warmup();  // 加载 31 万词条到内存
+    ensureEngine();                // 构建候选引擎外壳
+}
+
 std::vector<std::string> Pinyin::candidates(const std::string& input,
                                             const std::string& context) {
     ensureEngine();

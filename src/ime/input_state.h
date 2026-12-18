@@ -32,11 +32,17 @@ public:
     bool composing() const;
     std::string displayBuffer() const;  // 造词时显示"已选字|剩余拼音"
 
+    // 标点候选模式（标点键触发）：候选列表为一组标点
+    bool startPunctuation(const std::vector<std::string>& candidates, const std::string& key);
+    bool punctuationMode() const;
+
     void pageNext(unsigned pageSize);
     void pagePrev();
     void clear();
 
     bool empty() const;
+    bool englishMode() const;
+    void setEnglishMode(bool enabled);  // 切换时清空当前输入
     const std::string& buffer() const;
     const std::vector<std::string>& candidates() const;
     unsigned page() const;
@@ -54,6 +60,11 @@ private:
     std::vector<std::string> candidates_;
     unsigned page_ = 0;
     std::string lastCommit_;
+    bool englishMode_ = false;
+
+    // 标点候选状态
+    bool punctuationMode_ = false;
+    std::string punctuationKey_;
 
     // 造词状态
     bool composing_ = false;

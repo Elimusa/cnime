@@ -1,10 +1,10 @@
 [Desktop Entry]
-Name=cnime 拼音设置
-Name[zh_CN]=cnime 拼音设置
-Comment=配置 cnime 拼音输入法
-Comment[zh_CN]=配置 cnime 拼音输入法
+Type=Application
+Name=搨字输入法 设置
+Name[zh_CN]=搨字输入法 设置
+Comment=配置搨字输入法（cnime）
+Comment[zh_CN]=配置搨字输入法（cnime）
 Exec=@SETUP@
 Icon=ibus-keyboard
-Type=Application
-Categories=Settings;Accessibility;
-StartupNotify=true
+Terminal=false
+Categories=Settings;

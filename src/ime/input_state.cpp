@@ -16,6 +16,41 @@ HandleResult InputState::handle(guint keyval, guint state, const KeyBindings& bi
         return {};
     }
 
+    // 英文模式：所有按键放行给应用，不进入拼音逻辑
+    if (englishMode_) {
+        return {};
+    }
+
+    // 标点候选模式：数字选候选上屏，空格提交首个，Esc 取消
+    if (punctuationMode_) {
+        if (keys::isDigit(keyval)) {
+            const unsigned index = pageStart(static_cast<unsigned>(Pinyin::pageSize()))
+                                   + (keyval - IBUS_KEY_1);
+            if (index < candidates_.size()) {
+                const std::string chosen = candidates_[index];
+                clear();
+                return {KeyResult::Committed, chosen};
+            }
+            return {};
+        }
+        if (bindings.matches(KeyAction::Commit, keyval)) {
+            if (!candidates_.empty()) {
+                const std::string chosen = candidates_.front();
+                clear();
+                return {KeyResult::Committed, chosen};
+            }
+            return {};
+        }
+        if (bindings.matches(KeyAction::Clear, keyval)
+            || bindings.matches(KeyAction::Backspace, keyval)) {
+            clear();
+            return {KeyResult::Cleared, {}};
+        }
+        // 其它字母/标点：结束标点模式，按键放行
+        clear();
+        return {};
+    }
+
     // 造词模式：数字逐字选字，清空键取消，提交键吞掉避免误上屏
     if (composing_) {
         if (keys::isDigit(keyval)) {
@@ -66,6 +101,21 @@ HandleResult InputState::handle(guint keyval, guint state, const KeyBindings& bi
     return {};
 }
 
+bool InputState::startPunctuation(const std::vector<std::string>& candidates,
+                                  const std::string& key) {
+    if (candidates.empty()) return false;
+    clear();
+    candidates_ = candidates;
+    page_ = 0;
+    punctuationKey_ = key;
+    punctuationMode_ = true;
+    return true;
+}
+
+bool InputState::punctuationMode() const {
+    return punctuationMode_;
+}
+
 bool InputState::startComposition() {
     if (buffer_.empty() || composing_) return false;
     auto splits = SyllableSplitter::split(buffer_);
@@ -92,6 +142,7 @@ bool InputState::composing() const {
 }
 
 std::string InputState::displayBuffer() const {
+    if (punctuationMode_) return punctuationKey_;
     if (!composing_) return buffer_;
     std::string result = composeWords_;
     result += "|";
@@ -137,7 +188,9 @@ HandleResult InputState::commitAt(unsigned index) {
         return {};
     }
 
-    const std::string& chosen = candidates_[index];
+    // 必须先拷贝：tryPartialCommit 内部会 refresh() 重建 candidates_，
+    // 直接持有 candidates_[index] 的引用会悬空并导致崩溃。
+    const std::string chosen = candidates_[index];
     // 逐字上屏：若选的是首音节单字，只提交该字并吃掉首音节，剩余拼音继续
     if (tryPartialCommit(chosen)) {
         return {KeyResult::PartialCommit, chosen};
@@ -207,10 +260,22 @@ void InputState::clear() {
     buffer_.clear();
     candidates_.clear();
     page_ = 0;
+    punctuationMode_ = false;
+    punctuationKey_.clear();
 }
 
 bool InputState::empty() const {
-    return buffer_.empty() && !composing_;
+    return buffer_.empty() && !composing_ && !punctuationMode_;
+}
+
+bool InputState::englishMode() const {
+    return englishMode_;
+}
+
+void InputState::setEnglishMode(bool enabled) {
+    if (englishMode_ == enabled) return;
+    englishMode_ = enabled;
+    clear();
 }
 
 const std::string& InputState::buffer() const {

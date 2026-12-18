@@ -1,6 +1,12 @@
 #pragma once
 
+#include <condition_variable>
+#include <cstddef>
+#include <cstdint>
+#include <mutex>
 #include <string>
+#include <thread>
+#include <unordered_map>
 #include <unordered_set>
 #include <vector>
 
@@ -15,6 +21,8 @@ struct LexiconEntry {
     int lang = 0;
 };
 
+// 词库全量常驻内存；SQLite 仅作持久化与写入后端。
+// 公共查询接口保持原有语义不变。
 class Lexicon {
 public:
     static Lexicon& instance();
@@ -55,6 +63,9 @@ public:
     // 搜索词条（按拼音或词，返回 100 条）
     std::vector<LexiconEntry> search(const std::string& query) const;
 
+    // 外部写入数据库后刷新内存视图
+    void refresh();
+    void warmup();  // 预加载全表到内存（引擎启动时调用）
     std::string path() const;
 
     Lexicon(const Lexicon&) = delete;
@@ -63,11 +74,62 @@ public:
 private:
     Lexicon();
     ~Lexicon();
-    void loadSyllables();
+
+    struct Entry {
+        std::string pinyin;
+        std::string syllables;
+        std::string abbr;
+        std::string text;
+        long long base = 0;
+        long long user = 0;
+        int source = 0;
+        int lang = 0;
+
+        long long frequency() const { return base + user; }
+    };
+
+    static LexiconEntry toPublic(const Entry& entry) {
+        return {entry.text, entry.frequency(), entry.source, entry.lang};
+    }
+    static void sortByFrequency(std::vector<const Entry*>& entries);
+    void collectByPrefix(const std::string& pinyin, std::vector<std::size_t>& indices) const;
+
+    void load();
+    void markDbChanged();
+    void checkExternalChange() const;
+    std::int64_t fileStamp() const;
+
+    // 异步写回：选字只更新内存并入队，后台线程批量落盘
+    struct PendingWrite {
+        bool associate = false;  // false=learn, true=associate
+        std::string pinyin;
+        std::string text;
+    };
+    void enqueue(PendingWrite write);
+    void flushLoop();
+    void flushPending();
+
+    std::size_t findIndex(const std::string& pinyin, const std::string& text) const;
 
     sqlite3* db_ = nullptr;
+    mutable std::mutex dbMutex_;  // 保护所有对 db_ 的并发访问
+    std::mutex writeMutex_;
+    std::condition_variable writeCv_;
+    std::vector<PendingWrite> pending_;
+    bool writerStop_ = false;
+    std::thread writer_;
+    std::string path_;
+    std::int64_t dbStamp_ = 0;
+
+    std::vector<Entry> entries_;
+    std::unordered_map<std::string, std::vector<std::size_t>> byPinyin_;
+    std::unordered_map<std::string, std::vector<std::size_t>> byAbbr_;
+    std::unordered_map<std::string, std::vector<std::size_t>> byText_;
+    std::unordered_map<std::string, long long> englishFreq_;
+    std::vector<std::string> sortedPinyins_;
     std::unordered_set<std::string> syllables_;
     std::unordered_set<std::string> prefixes_;
+    std::unordered_set<std::size_t> removed_;
 };
 
 }  // namespace cnime

@@ -129,13 +129,12 @@ void scoreComposition(Scored& scored, const std::vector<std::string>& parts,
             auto entries = Lexicon::instance().byPinyin(key);
             if (entries.empty()) continue;
             const auto& word = entries.front();  // 词频最高
-            // 最大匹配优先：单字词基础分低，多字词按音节数大幅奖励。
-            // 词频只做次要微调，避免超高词频单字（是/的）堆砌压过词组。
-            // 单字给中等基础分 + 完整词频权重（让「是/的」等超高频字胜出）；
-            // 多字词按音节数给最大匹配奖励，词频只作次要微调。
-            // 单字惩罚，抑制超高词频单字（是/的）堆砌压过词组
-            const long long wordScore = freqScore(word.frequency)
-                                        - (len == 1 ? 40000 : 0);
+            // 最长匹配优先：音节数主导，词频只做小幅微调。
+            // 词库里单字字频(1e9)远高于词组(1e4)，若直接比词频会让
+            // "我+不+是"压过"我+不是"。所以给每个词按音节数发基础分，
+            // 词频仅 /100 微调(0~80)，既保证最长匹配，又能在同长度词里择优。
+            const long long wordScore = 1000 + static_cast<long long>(len - 1) * 6000
+                                        + freqScore(word.frequency) / 100;
             const long long total = wordScore + best[i + len].first;
             if (total > topScore) {
                 topScore = total;

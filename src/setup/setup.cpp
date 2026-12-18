@@ -269,8 +269,11 @@ GtkWidget* buildKeysTab(Dialog* d) {
         "常用按键名：space(空格) Return(回车) Escape Tab BackSpace Up Down "
         "Page_Up Page_Down bracketleft([) bracketright(]) minus(-) equal(=) "
         "KP_Enter KP_Space；字母与数字直接写名字。\n"
+        "「中英切换」支持组合键，写成 Control+space / Shift+space / Alt+space 等。"
+        "默认 Control+space 已从 IBus 全局热键移除，由本输入法接管；"
+        "若改成其它键，可按需在 IBus 设置里恢复全局热键。\n"
         "字母输入与数字 1-9 选词属于核心机制不可修改；"
-        "Ctrl / Alt / Super 组合键始终放行给应用。");
+        "其余 Ctrl / Alt / Super 组合键始终放行给应用。");
     gtk_label_set_line_wrap(GTK_LABEL(hint), TRUE);
     gtk_label_set_xalign(GTK_LABEL(hint), 0.0);
     gtk_box_pack_start(GTK_BOX(page), hint, FALSE, FALSE, 0);
@@ -322,7 +325,7 @@ int main(int argc, char** argv) {
     d.settings = g_settings_new(kSchema);
 
     d.window = gtk_window_new(GTK_WINDOW_TOPLEVEL);
-    gtk_window_set_title(GTK_WINDOW(d.window), "cnime 拼音设置");
+    gtk_window_set_title(GTK_WINDOW(d.window), "搨字输入法 设置");
     gtk_window_set_default_size(GTK_WINDOW(d.window), 560, 460);
     gtk_window_set_position(GTK_WINDOW(d.window), GTK_WIN_POS_CENTER);
     g_signal_connect(d.window, "destroy", G_CALLBACK(gtk_main_quit), nullptr);

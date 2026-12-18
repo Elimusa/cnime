@@ -3,9 +3,11 @@
 #include "core/key_bindings.h"
 #include "input_state.h"
 #include "key_codes.h"
+#include "punctuation.h"
 #include "properties.h"
 #include "pinyin/pinyin.h"
 
+#include <cstring>
 #include <string>
 
 #ifndef CNIME_SETUP_BIN
@@ -16,14 +18,30 @@ namespace {
 
 struct EngineState {
     cnime::InputState input;
+    cnime::Punctuation punctuation;
     IBusLookupTable* table = nullptr;
     int pageSize = 9;
+    IBusPropList* props = nullptr;          // 属性列表，长期持有
+    IBusProperty* modeProperty = nullptr;   // InputMode 项，由 props 持有
 };
 
-void setPreedit(IBusEngine* engine, const std::string& text) {
-    IBusText* preedit = ibus_text_new_from_string(text.c_str());
-    ibus_engine_update_preedit_text(
-        engine, preedit, static_cast<guint>(text.size()), !text.empty());
+void refreshMode(IBusEngine* engine, EngineState* state) {
+    // 完全仿 libpinyin：对长期持有的 InputMode 对象做更新并通知 IBus
+    cnime::properties::setMode(state->modeProperty, state->input.englishMode());
+    if (state->modeProperty) {
+        ibus_engine_update_property(engine, state->modeProperty);
+    }
+}
+
+// 拼音显示在输入法面板顶部（auxiliary text），不再显示在应用输入框内，
+// 让"输入中"和"候选"都集中在输入法面板，符合传统输入法的观感。
+void setAuxText(IBusEngine* engine, const std::string& text) {
+    IBusText* aux = ibus_text_new_from_string(text.c_str());
+    ibus_engine_update_auxiliary_text(engine, aux, !text.empty());
+}
+
+void clearPreedit(IBusEngine* engine) {
+    ibus_engine_update_preedit_text(engine, ibus_text_new_from_string(""), 0, FALSE);
 }
 
 void rebuildTable(EngineState* state) {
@@ -42,7 +60,8 @@ void rebuildTable(EngineState* state) {
 }
 
 void syncUi(IBusEngine* engine, EngineState* state) {
-    setPreedit(engine, state->input.displayBuffer());
+    clearPreedit(engine);  // 输入框内不显示拼音
+    setAuxText(engine, state->input.displayBuffer());
     rebuildTable(state);
     ibus_engine_update_lookup_table(
         engine, state->table, !state->input.candidates().empty());
@@ -67,13 +86,27 @@ static gboolean cnime_engine_process_key_event(
     EngineState* session = self->state;
     (void)keycode;
 
-    // 释放事件与快捷键修饰键统一在最前面过滤，避免 press/release 各触发一次翻页
-    if (cnime::keys::isRelease(state) || cnime::keys::isIgnoredModifier(state)) {
+    // 释放事件直接放行
+    if (cnime::keys::isRelease(state)) {
         return FALSE;
     }
 
     const cnime::KeyBindings bindings;
-    if (!session->input.empty()) {
+
+    // 中英切换键需在修饰键过滤之前检测（它本身带 Control/Alt 等修饰键）
+    if (bindings.matchesCombo(cnime::KeyAction::ToggleEnglish, keyval, state)) {
+        session->input.setEnglishMode(!session->input.englishMode());
+        refreshMode(engine, session);
+        syncUi(engine, session);
+        return TRUE;
+    }
+
+    // 其余快捷键修饰键放行给应用
+    if (cnime::keys::isIgnoredModifier(state)) {
+        return FALSE;
+    }
+
+    if (!session->input.empty() && !session->input.punctuationMode()) {
         if (bindings.matches(cnime::KeyAction::Compose, keyval)) {
             if (session->input.startComposition()) {
                 syncUi(engine, session);
@@ -120,7 +153,60 @@ static gboolean cnime_engine_process_key_event(
             ibus_engine_update_lookup_table(engine, session->table, TRUE);
             return TRUE;
         }
-        if (keyval == IBUS_KEY_apostrophe) {
+        if (cnime::Punctuation::isSeparator(keyval)) {
+            return TRUE;  // 拼音分隔符
+        }
+    }
+
+    // 标点候选模式：翻页/候选导航与拼音候选一致
+    if (session->input.punctuationMode()) {
+        if (bindings.matches(cnime::KeyAction::NextPage, keyval)) {
+            if (ibus_lookup_table_page_down(session->table)) {
+                session->input.pageNext(session->pageSize);
+                ibus_engine_update_lookup_table(engine, session->table, TRUE);
+            }
+            return TRUE;
+        }
+        if (bindings.matches(cnime::KeyAction::PrevPage, keyval)) {
+            if (ibus_lookup_table_page_up(session->table)) {
+                session->input.pagePrev();
+                ibus_engine_update_lookup_table(engine, session->table, TRUE);
+            }
+            return TRUE;
+        }
+        if (bindings.matches(cnime::KeyAction::NextCandidate, keyval)) {
+            ibus_lookup_table_cursor_down(session->table);
+            ibus_engine_update_lookup_table(engine, session->table, TRUE);
+            return TRUE;
+        }
+        if (bindings.matches(cnime::KeyAction::PrevCandidate, keyval)) {
+            ibus_lookup_table_cursor_up(session->table);
+            ibus_engine_update_lookup_table(engine, session->table, TRUE);
+            return TRUE;
+        }
+    }
+
+    // 中文模式：按标点键弹出候选窗（复用拼音选字流程）。
+    // 有拼音缓冲时先提交当前候选，再弹标点候选；翻页键已在上面对冲。
+    if (!session->input.englishMode()) {
+        const auto puncts = session->punctuation.candidates(keyval);
+        if (!puncts.empty()) {
+            // 标点模式下切换候选组不提交当前候选；只有拼音缓冲才先上屏
+            if (!session->input.empty() && !session->input.punctuationMode()) {
+                const unsigned index = session->input.pageStart(session->pageSize)
+                                       + ibus_lookup_table_get_cursor_in_page(session->table);
+                const auto chosen = session->input.commitAt(index);
+                if (!chosen.commitText.empty()) {
+                    IBusText* commit = ibus_text_new_from_string(chosen.commitText.c_str());
+                    ibus_engine_commit_text(engine, commit);
+                }
+            }
+            // preedit 显示按键符号本身
+            const gchar* keyName = ibus_keyval_name(keyval);
+            std::string key = (keyName && std::strlen(keyName) == 1)
+                              ? keyName : std::string(1, static_cast<char>(keyval));
+            session->input.startPunctuation(puncts, key);
+            syncUi(engine, session);
             return TRUE;
         }
     }
@@ -131,7 +217,8 @@ static gboolean cnime_engine_process_key_event(
             syncUi(engine, session);
             return TRUE;
         case cnime::KeyResult::Cleared:
-            setPreedit(engine, "");
+            clearPreedit(engine);
+            setAuxText(engine, "");
             ibus_lookup_table_clear(session->table);
             ibus_engine_update_lookup_table(engine, session->table, FALSE);
             return TRUE;
@@ -140,7 +227,8 @@ static gboolean cnime_engine_process_key_event(
                 IBusText* commit = ibus_text_new_from_string(result.commitText.c_str());
                 ibus_engine_commit_text(engine, commit);
             }
-            setPreedit(engine, "");
+            clearPreedit(engine);
+            setAuxText(engine, "");
             ibus_lookup_table_clear(session->table);
             ibus_engine_update_lookup_table(engine, session->table, FALSE);
             return TRUE;
@@ -163,12 +251,20 @@ static gboolean cnime_engine_process_key_event(
 static void cnime_engine_reset_session(IBusEngine* engine) {
     EngineState* session = CNIME_ENGINE(engine)->state;
     session->input.clear();
-    setPreedit(engine, "");
+    clearPreedit(engine);
+    setAuxText(engine, "");
     ibus_lookup_table_clear(session->table);
     ibus_engine_update_lookup_table(engine, session->table, FALSE);
 }
 
-static void cnime_engine_property_activate(IBusEngine*, const gchar* name, guint) {
+static void cnime_engine_property_activate(IBusEngine* engine, const gchar* name, guint) {
+    EngineState* session = CNIME_ENGINE(engine)->state;
+    if (g_strcmp0(name, "InputMode") == 0) {
+        session->input.setEnglishMode(!session->input.englishMode());
+        refreshMode(engine, session);
+        syncUi(engine, session);
+        return;
+    }
     if (g_strcmp0(name, "Preferences") != 0) {
         return;
     }
@@ -181,12 +277,18 @@ static void cnime_engine_property_activate(IBusEngine*, const gchar* name, guint
     }
 }
 
+static void registerUi(IBusEngine* engine, EngineState* session) {
+    if (session->props) {
+        ibus_engine_register_properties(engine, session->props);
+    }
+}
+
 static void cnime_engine_enable(IBusEngine* engine) {
-    ibus_engine_register_properties(engine, cnime::properties::build());
+    registerUi(engine, CNIME_ENGINE(engine)->state);
 }
 
 static void cnime_engine_focus_in(IBusEngine* engine) {
-    ibus_engine_register_properties(engine, cnime::properties::build());
+    registerUi(engine, CNIME_ENGINE(engine)->state);
 }
 
 static void cnime_engine_focus_out(IBusEngine* engine) {
@@ -201,6 +303,7 @@ static void cnime_engine_finalize(GObject* object) {
     CnimeEngine* self = CNIME_ENGINE(object);
     if (self->state) {
         g_clear_object(&self->state->table);
+        g_clear_object(&self->state->props);
         delete self->state;
         self->state = nullptr;
     }
@@ -217,6 +320,9 @@ static void cnime_engine_init(CnimeEngine* self) {
         self->state->table,
         cnime::Pinyin::horizontalLayout() ? IBUS_ORIENTATION_HORIZONTAL
                                           : IBUS_ORIENTATION_VERTICAL);
+
+    self->state->props = cnime::properties::build(&self->state->modeProperty);
+    g_object_ref_sink(self->state->props);  // 长期持有，register 只加引用不接管
 }
 
 static void cnime_engine_class_init(CnimeEngineClass* klass) {

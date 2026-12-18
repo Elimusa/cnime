@@ -72,5 +72,10 @@
       <summary>删除拼音按键</summary>
       <description>删除拼音缓冲的最后一个字母。</description>
     </key>
+    <key name="key-toggle-english" type="s">
+      <default>'Control+space'</default>
+      <summary>中英文模式切换按键</summary>
+      <description>切换中文拼音输入与英文直接输入。支持修饰键组合，如 Control+space、Shift+space。注意 Control+space 可能与 IBus 全局热键冲突。</description>
+    </key>
   </schema>
 </schemalist>

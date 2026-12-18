@@ -7,7 +7,7 @@ BZ2_LIBS := -lbz2
 SQLITE_LIBS := -lsqlite3
 
 CXXFLAGS += -std=c++17 -O2 -Wall -Wextra -Isrc $(PKG_CFLAGS)
-CPPFLAGS += -DCNIME_SETUP_BIN='"$(CURDIR)/build/cnime-setup"'
+CPPFLAGS += -DCNIME_SETUP_BIN='"$(CURDIR)/build/cnime-setup"' -DCNIME_ICON_DIR='"$(CURDIR)/icons"'
 LDLIBS += $(PKG_LIBS) $(SQLITE_LIBS)
 
 ENGINE_SOURCES := $(filter-out src/setup/% src/tools/%,$(wildcard src/*.cpp src/*/*.cpp))

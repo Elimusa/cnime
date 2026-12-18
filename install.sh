@@ -16,6 +16,18 @@ mkdir -p "$USER_COMPONENT_DIR" "$SCHEMA_DIR" "$APPLICATIONS_DIR" "$LEXICON_DIR"
 cp "$ROOT"/schemas/*.gschema.xml "$SCHEMA_DIR/"
 glib-compile-schemas "$SCHEMA_DIR"
 
+# 从 IBus 全局 trigger 移除 Control+space，让引擎接管中英切换。
+# 否则 IBus 会抢先拦截该组合键，引擎收不到，cnime 的中英切换失效。
+TOGGLE_KEY="$(gsettings get org.freedesktop.IBus.cnime key-toggle-english 2>/dev/null || echo "'Control+space'")"
+if [[ "$TOGGLE_KEY" == *"Control+space"* ]]; then
+    TRIGGER="$(gsettings get org.freedesktop.ibus.general.hotkey trigger 2>/dev/null || true)"
+    if [[ "$TRIGGER" == *"Control+space"* ]]; then
+        NEW_TRIGGER="$(echo "$TRIGGER" | sed "s/'Control+space', *//; s/, *'Control+space'//")"
+        gsettings set org.freedesktop.ibus.general.hotkey trigger "$NEW_TRIGGER"
+        echo "已从 IBus 全局热键移除 Control+space（交由 cnime 处理中英切换）"
+    fi
+fi
+
 if [[ ! -f "$LEXICON" ]]; then
     echo "首次安装：从纯文本词库编译数据库（约需 2 秒）..."
     make -C "$ROOT" lexicon

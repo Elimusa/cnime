@@ -46,6 +46,9 @@ bool Application::handleCli(int argc, char** argv, int& exitCode) {
 int Application::runIbus() {
     ibus_init();
 
+    // 后台预热词库：引擎进程一启动就加载，避免首次打字阻塞
+    cnime::Pinyin::warmup();
+
     IBusBus* bus = ibus_bus_new();
     GMainLoop* loop = g_main_loop_new(nullptr, FALSE);
     g_signal_connect(bus, "disconnected", G_CALLBACK(onDisconnected), loop);
