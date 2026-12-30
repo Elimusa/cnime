@@ -2,7 +2,7 @@
 
 namespace cnime {
 
-std::vector<std::string> Punctuation::candidates(guint keyval) const {
+std::vector<std::string> Punctuation::candidates(guint keyval) {
     switch (keyval) {
         case IBUS_KEY_comma: return {"，", "、", "‚", ","};
         case IBUS_KEY_period: return {"。", "．", ".", "·", "…"};

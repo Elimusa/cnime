@@ -19,9 +19,18 @@ time "$ROOT/build/compile_lexicon" "$TMP" "$ROOT"
 
 mkdir -p "$LEXICON_DIR"
 
+# 引擎以 WAL 模式持有旧库，直接覆盖主库会与残留 WAL 错配导致数据库损坏。
+# 先停引擎，再用 SQLite 在线备份 API 带 WAL 一起备份。
+ENGINE_RUNNING=0
+if pgrep -x cnime-engine >/dev/null; then
+    ENGINE_RUNNING=1
+    pkill -x cnime-engine
+    sleep 0.3
+fi
+
 if [[ -f "$DEST" ]]; then
     echo "==> 保留已有学习数据..."
-    cp "$DEST" "$BACKUP"
+    sqlite3 "$DEST" ".backup '$BACKUP'"
     # 把旧库里的用户词频/来源/联想合并回新库
     sqlite3 "$TMP" <<SQL
 ATTACH DATABASE '$BACKUP' AS olddb;
@@ -46,6 +55,10 @@ fi
 
 echo "==> 安装词库到 $DEST"
 cp "$TMP" "$DEST"
+rm -f "$DEST-wal" "$DEST-shm"
+if [[ "$ENGINE_RUNNING" -eq 1 ]] && command -v ibus >/dev/null; then
+    ibus engine cnime-pinyin
+fi
 
 echo "==> 完成。统计:"
 sqlite3 "$DEST" "select '中文词条: ' || count(*) from word where lang=0;"

@@ -274,18 +274,45 @@ std::vector<std::string> CandidateEngine::query(const std::string& input,
         }
     }
 
-    addOnce(scored, raw, 0);
+    // 音近容错（平翘舌、前后鼻音、n/l、f/h）单独成层：
+    // 不越过前几条精确候选，也不会被精确长尾挤出候选列表。
+    // byFuzzyPinyin 已按长词优先、词频微调排好序，这里保留其顺序。
+    std::vector<std::string> fuzzy;
+    if (raw.size() >= 2) {
+        for (const auto& entry : lexicon.byFuzzyPinyin(raw)) {
+            fuzzy.push_back(entry.text);
+        }
+    }
 
-    std::sort(scored.begin(), scored.end(), [](const auto& l, const auto& r) {
+    auto byScore = [](const auto& l, const auto& r) {
         if (l.second != r.second) return l.second > r.second;
         return l.first < r.first;
-    });
+    };
+    std::sort(scored.begin(), scored.end(), byScore);
 
     std::vector<std::string> result;
     // 返回足够多的候选以支持翻页；每页显示多少由 pageSize 决定。
     constexpr std::size_t kMaxResults = 300;
-    for (std::size_t i = 0; i < scored.size() && i < kMaxResults; ++i) {
-        result.push_back(scored[i].first);
+    constexpr std::size_t kExactHead = 6;
+    constexpr std::size_t kFuzzyLimit = 8;
+    std::size_t fuzzyAdded = 0;
+    for (const auto& entry : scored) {
+        if (result.size() >= kMaxResults) break;
+        if (entry.first == raw) continue;  // 原文兜底放最后
+        result.push_back(entry.first);
+        if (result.size() == kExactHead) {
+            for (const auto& item : fuzzy) {
+                if (fuzzyAdded >= kFuzzyLimit) break;
+                if (std::find(result.begin(), result.end(), item) != result.end()) continue;
+                result.push_back(item);
+                ++fuzzyAdded;
+            }
+        }
+    }
+    if (result.empty()) result.push_back(raw);
+    else if (std::find(result.begin(), result.end(), raw) == result.end()
+             && result.size() < kMaxResults) {
+        result.push_back(raw);
     }
     return result;
 }

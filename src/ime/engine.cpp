@@ -3,11 +3,9 @@
 #include "core/key_bindings.h"
 #include "input_state.h"
 #include "key_codes.h"
-#include "punctuation.h"
 #include "properties.h"
 #include "pinyin/pinyin.h"
 
-#include <cstring>
 #include <string>
 
 #ifndef CNIME_SETUP_BIN
@@ -18,7 +16,6 @@ namespace {
 
 struct EngineState {
     cnime::InputState input;
-    cnime::Punctuation punctuation;
     IBusLookupTable* table = nullptr;
     int pageSize = 9;
     IBusPropList* props = nullptr;          // 属性列表，长期持有
@@ -52,11 +49,12 @@ void rebuildTable(EngineState* state) {
         cnime::Pinyin::horizontalLayout() ? IBUS_ORIENTATION_HORIZONTAL
                                           : IBUS_ORIENTATION_VERTICAL);
     ibus_lookup_table_clear(state->table);
-    ibus_lookup_table_set_cursor_pos(state->table, 0);
     for (const auto& word : state->input.candidates()) {
         IBusText* item = ibus_text_new_from_string(word.c_str());
         ibus_lookup_table_append_candidate(state->table, item);
     }
+    // InputState 是候选光标的唯一来源，IBus 表只负责显示
+    ibus_lookup_table_set_cursor_pos(state->table, state->input.cursor());
 }
 
 void syncUi(IBusEngine* engine, EngineState* state) {
@@ -65,6 +63,14 @@ void syncUi(IBusEngine* engine, EngineState* state) {
     rebuildTable(state);
     ibus_engine_update_lookup_table(
         engine, state->table, !state->input.candidates().empty());
+}
+
+void clearUi(IBusEngine* engine, EngineState* state) {
+    clearPreedit(engine);
+    setAuxText(engine, "");
+    ibus_lookup_table_clear(state->table);
+    ibus_lookup_table_set_cursor_pos(state->table, 0);
+    ibus_engine_update_lookup_table(engine, state->table, FALSE);
 }
 
 }  // namespace
@@ -106,142 +112,34 @@ static gboolean cnime_engine_process_key_event(
         return FALSE;
     }
 
-    if (!session->input.empty() && !session->input.punctuationMode()) {
-        if (bindings.matches(cnime::KeyAction::Compose, keyval)) {
-            if (session->input.startComposition()) {
-                syncUi(engine, session);
-                return TRUE;
-            }
-            return FALSE;
+    auto commit = [engine](const std::string& text) {
+        if (!text.empty()) {
+            ibus_engine_commit_text(engine, ibus_text_new_from_string(text.c_str()));
         }
-        if (bindings.matches(cnime::KeyAction::Commit, keyval)) {
-            if (session->input.composing()) {
-                // 造词模式下提交键不选字（用数字键逐字选）
-                return TRUE;
-            }
-            const unsigned index = session->input.pageStart(session->pageSize)
-                                   + ibus_lookup_table_get_cursor_in_page(session->table);
-            const auto result = session->input.commitAt(index);
-            if (!result.commitText.empty()) {
-                IBusText* commit = ibus_text_new_from_string(result.commitText.c_str());
-                ibus_engine_commit_text(engine, commit);
-            }
-            syncUi(engine, session);
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::NextPage, keyval)) {
-            if (ibus_lookup_table_page_down(session->table)) {
-                session->input.pageNext(session->pageSize);
-                ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            }
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::PrevPage, keyval)) {
-            if (ibus_lookup_table_page_up(session->table)) {
-                session->input.pagePrev();
-                ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            }
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::NextCandidate, keyval)) {
-            ibus_lookup_table_cursor_down(session->table);
-            ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::PrevCandidate, keyval)) {
-            ibus_lookup_table_cursor_up(session->table);
-            ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            return TRUE;
-        }
-        if (cnime::Punctuation::isSeparator(keyval)) {
-            return TRUE;  // 拼音分隔符
-        }
-    }
+    };
 
-    // 标点候选模式：翻页/候选导航与拼音候选一致
-    if (session->input.punctuationMode()) {
-        if (bindings.matches(cnime::KeyAction::NextPage, keyval)) {
-            if (ibus_lookup_table_page_down(session->table)) {
-                session->input.pageNext(session->pageSize);
-                ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            }
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::PrevPage, keyval)) {
-            if (ibus_lookup_table_page_up(session->table)) {
-                session->input.pagePrev();
-                ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            }
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::NextCandidate, keyval)) {
-            ibus_lookup_table_cursor_down(session->table);
-            ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            return TRUE;
-        }
-        if (bindings.matches(cnime::KeyAction::PrevCandidate, keyval)) {
-            ibus_lookup_table_cursor_up(session->table);
-            ibus_engine_update_lookup_table(engine, session->table, TRUE);
-            return TRUE;
-        }
-    }
-
-    // 中文模式：按标点键弹出候选窗（复用拼音选字流程）。
-    // 有拼音缓冲时先提交当前候选，再弹标点候选；翻页键已在上面对冲。
-    if (!session->input.englishMode()) {
-        const auto puncts = session->punctuation.candidates(keyval);
-        if (!puncts.empty()) {
-            // 标点模式下切换候选组不提交当前候选；只有拼音缓冲才先上屏
-            if (!session->input.empty() && !session->input.punctuationMode()) {
-                const unsigned index = session->input.pageStart(session->pageSize)
-                                       + ibus_lookup_table_get_cursor_in_page(session->table);
-                const auto chosen = session->input.commitAt(index);
-                if (!chosen.commitText.empty()) {
-                    IBusText* commit = ibus_text_new_from_string(chosen.commitText.c_str());
-                    ibus_engine_commit_text(engine, commit);
-                }
-            }
-            // preedit 显示按键符号本身
-            const gchar* keyName = ibus_keyval_name(keyval);
-            std::string key = (keyName && std::strlen(keyName) == 1)
-                              ? keyName : std::string(1, static_cast<char>(keyval));
-            session->input.startPunctuation(puncts, key);
-            syncUi(engine, session);
-            return TRUE;
-        }
-    }
-
+    // 按键语义统一由 InputState 解释，engine 只负责上屏与 UI 同步
     const auto result = session->input.handle(keyval, state, bindings);
     switch (result.action) {
         case cnime::KeyResult::Updated:
             syncUi(engine, session);
             return TRUE;
+        case cnime::KeyResult::Swallowed:
+            return TRUE;
         case cnime::KeyResult::Cleared:
-            clearPreedit(engine);
-            setAuxText(engine, "");
-            ibus_lookup_table_clear(session->table);
-            ibus_engine_update_lookup_table(engine, session->table, FALSE);
+            clearUi(engine, session);
             return TRUE;
-        case cnime::KeyResult::Committed: {
-            if (!result.commitText.empty()) {
-                IBusText* commit = ibus_text_new_from_string(result.commitText.c_str());
-                ibus_engine_commit_text(engine, commit);
-            }
-            clearPreedit(engine);
-            setAuxText(engine, "");
-            ibus_lookup_table_clear(session->table);
-            ibus_engine_update_lookup_table(engine, session->table, FALSE);
+        case cnime::KeyResult::Committed:
+            commit(result.commitText);
+            clearUi(engine, session);
             return TRUE;
-        }
-        case cnime::KeyResult::PartialCommit: {
-            // 逐字上屏：提交一个字，剩余拼音继续显示候选
-            if (!result.commitText.empty()) {
-                IBusText* commit = ibus_text_new_from_string(result.commitText.c_str());
-                ibus_engine_commit_text(engine, commit);
-            }
+        case cnime::KeyResult::PartialCommit:
+            commit(result.commitText);
             syncUi(engine, session);
             return TRUE;
-        }
+        case cnime::KeyResult::Dismissed:
+            clearUi(engine, session);
+            return FALSE;
         case cnime::KeyResult::Ignored:
         default:
             return FALSE;
@@ -251,10 +149,7 @@ static gboolean cnime_engine_process_key_event(
 static void cnime_engine_reset_session(IBusEngine* engine) {
     EngineState* session = CNIME_ENGINE(engine)->state;
     session->input.clear();
-    clearPreedit(engine);
-    setAuxText(engine, "");
-    ibus_lookup_table_clear(session->table);
-    ibus_engine_update_lookup_table(engine, session->table, FALSE);
+    clearUi(engine, session);
 }
 
 static void cnime_engine_property_activate(IBusEngine* engine, const gchar* name, guint) {

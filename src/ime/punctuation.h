@@ -12,7 +12,7 @@ class Punctuation {
 public:
     // 返回该键对应的标点候选组；空表示不是标点键。
     // 候选按常用程度排序，第一个为默认项。
-    std::vector<std::string> candidates(guint keyval) const;
+    static std::vector<std::string> candidates(guint keyval);
 
     // 该键是否是"翻页键"被借用的标点（有拼音缓冲时优先作翻页）
     static bool isPageKey(guint keyval);

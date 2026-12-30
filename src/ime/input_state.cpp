@@ -2,93 +2,101 @@
 
 #include "core/key_bindings.h"
 #include "key_codes.h"
+#include "punctuation.h"
 #include "pinyin/lexicon.h"
 #include "pinyin/pinyin.h"
 #include "pinyin/syllable_splitter.h"
 
+#include <algorithm>
 #include <cctype>
+#include <cstring>
 #include <ibus.h>
 
 namespace cnime {
 
 HandleResult InputState::handle(guint keyval, guint state, const KeyBindings& bindings) {
-    if (keys::isRelease(state) || keys::isIgnoredModifier(state)) {
+    if (keys::isRelease(state) || keys::isIgnoredModifier(state) || englishMode_) {
         return {};
     }
 
-    // 英文模式：所有按键放行给应用，不进入拼音逻辑
-    if (englishMode_) {
-        return {};
-    }
-
-    // 标点候选模式：数字选候选上屏，空格提交首个，Esc 取消
-    if (punctuationMode_) {
-        if (keys::isDigit(keyval)) {
-            const unsigned index = pageStart(static_cast<unsigned>(Pinyin::pageSize()))
-                                   + (keyval - IBUS_KEY_1);
-            if (index < candidates_.size()) {
-                const std::string chosen = candidates_[index];
-                clear();
-                return {KeyResult::Committed, chosen};
-            }
-            return {};
-        }
-        if (bindings.matches(KeyAction::Commit, keyval)) {
-            if (!candidates_.empty()) {
-                const std::string chosen = candidates_.front();
-                clear();
-                return {KeyResult::Committed, chosen};
-            }
-            return {};
-        }
-        if (bindings.matches(KeyAction::Clear, keyval)
-            || bindings.matches(KeyAction::Backspace, keyval)) {
-            clear();
-            return {KeyResult::Cleared, {}};
-        }
-        // 字母键：先把标点候选首项上屏，再用该字母开始新的拼音输入
-        if (keys::isLetter(keyval)) {
-            const std::string punct = candidates_.empty() ? std::string() : candidates_.front();
-            clear();
-            appendLetter(keyval);
-            refresh();
-            return {KeyResult::PartialCommit, punct};  // 提交标点，同时显示新拼音
-        }
-        // 其它标点：结束标点模式，按键放行
-        clear();
-        return {};
-    }
-
-    // 造词模式：数字逐字选字，清空键取消，提交键吞掉避免误上屏
-    if (composing_) {
-        if (keys::isDigit(keyval)) {
-            return selectComposeCandidate(pageStart(static_cast<unsigned>(Pinyin::pageSize()))
-                                          + (keyval - IBUS_KEY_1));
-        }
-        if (bindings.matches(KeyAction::Commit, keyval)) {
-            return {};
-        }
-        if (bindings.matches(KeyAction::Clear, keyval)) {
-            composing_ = false;
-            clear();
-            return {KeyResult::Cleared, {}};
-        }
-        return {};
-    }
-
-    if (buffer_.empty()) {
-        if (keys::isLetter(keyval)) {
-            appendLetter(keyval);
-            refresh();
-            return {KeyResult::Updated, {}};
-        }
-        return {};
-    }
-
+    // 清空/取消键在所有模式下一致
     if (bindings.matches(KeyAction::Clear, keyval)) {
         clear();
         return {KeyResult::Cleared, {}};
     }
+
+    // 候选导航与翻页：拼音、标点、造词共用同一套光标语义
+    if (!empty()) {
+        if (bindings.matches(KeyAction::NextPage, keyval)) {
+            return movePage(1, static_cast<unsigned>(Pinyin::pageSize()));
+        }
+        if (bindings.matches(KeyAction::PrevPage, keyval)) {
+            return movePage(-1, static_cast<unsigned>(Pinyin::pageSize()));
+        }
+        if (bindings.matches(KeyAction::NextCandidate, keyval)) {
+            return moveCursor(1);
+        }
+        if (bindings.matches(KeyAction::PrevCandidate, keyval)) {
+            return moveCursor(-1);
+        }
+    }
+
+    if (punctuationMode_) {
+        return handlePunctuationMode(keyval, bindings);
+    }
+    if (composing_) {
+        return handleComposingMode(keyval);
+    }
+    if (!buffer_.empty()) {
+        return handlePinyinMode(keyval, bindings);
+    }
+    return handleIdleMode(keyval);
+}
+
+HandleResult InputState::handlePunctuationMode(guint keyval, const KeyBindings& bindings) {
+    // 标点模式没有拼音原文缓冲：Commit 与 RawCommit 语义一致，
+    // 都提交当前高亮标点（默认项为第一个）。
+    if (bindings.matches(KeyAction::Commit, keyval)
+        || bindings.matches(KeyAction::RawCommit, keyval)) {
+        return commitCandidate(cursor_);
+    }
+    if (keys::isDigit(keyval)) {
+        const unsigned index = pageStart(static_cast<unsigned>(Pinyin::pageSize()))
+                               + (keyval - IBUS_KEY_1);
+        return commitCandidate(index);
+    }
+    if (bindings.matches(KeyAction::Backspace, keyval)) {
+        clear();
+        return {KeyResult::Cleared, {}};
+    }
+    // 字母键：先上屏当前高亮标点，再用该字母开始新的拼音输入
+    if (keys::isLetter(keyval)) {
+        const std::string punct = cursor_ < candidates_.size() ? candidates_[cursor_] : std::string();
+        clear();
+        appendLetter(keyval);
+        refresh();
+        return {KeyResult::PartialCommit, punct};
+    }
+    // 标点键：直接切换候选组，不提交当前候选
+    const auto switched = handlePunctuationKey(keyval, false);
+    if (switched.action != KeyResult::Ignored) {
+        return switched;
+    }
+    // 其它按键：结束标点候选并放行给应用
+    clear();
+    return {KeyResult::Dismissed, {}};
+}
+
+HandleResult InputState::handleComposingMode(guint keyval) {
+    if (keys::isDigit(keyval)) {
+        return selectComposeCandidate(pageStart(static_cast<unsigned>(Pinyin::pageSize()))
+                                      + (keyval - IBUS_KEY_1));
+    }
+    // 造词期间吞掉其它按键，避免误上屏或破坏造词状态
+    return {KeyResult::Swallowed, {}};
+}
+
+HandleResult InputState::handlePinyinMode(guint keyval, const KeyBindings& bindings) {
     if (bindings.matches(KeyAction::Backspace, keyval)) {
         buffer_.pop_back();
         refresh();
@@ -96,6 +104,15 @@ HandleResult InputState::handle(guint keyval, guint state, const KeyBindings& bi
     }
     if (bindings.matches(KeyAction::RawCommit, keyval)) {
         return commit(buffer_, false);
+    }
+    if (bindings.matches(KeyAction::Commit, keyval)) {
+        return commitAt(cursor_);
+    }
+    if (bindings.matches(KeyAction::Compose, keyval)) {
+        if (startComposition()) {
+            return {KeyResult::Updated, {}};
+        }
+        return {};
     }
     if (keys::isDigit(keyval)) {
         return commitAt(pageStart(static_cast<unsigned>(Pinyin::pageSize()))
@@ -106,22 +123,36 @@ HandleResult InputState::handle(guint keyval, guint state, const KeyBindings& bi
         refresh();
         return {KeyResult::Updated, {}};
     }
-    return {};
+    if (Punctuation::isSeparator(keyval)) {
+        return {KeyResult::Swallowed, {}};  // 拼音分隔符
+    }
+    // 有拼音缓冲时先提交当前候选，再弹标点候选
+    return handlePunctuationKey(keyval, true);
 }
 
-bool InputState::startPunctuation(const std::vector<std::string>& candidates,
-                                  const std::string& key) {
-    if (candidates.empty()) return false;
-    clear();
-    candidates_ = candidates;
-    page_ = 0;
-    punctuationKey_ = key;
-    punctuationMode_ = true;
-    return true;
+HandleResult InputState::handleIdleMode(guint keyval) {
+    if (keys::isLetter(keyval)) {
+        appendLetter(keyval);
+        refresh();
+        return {KeyResult::Updated, {}};
+    }
+    return handlePunctuationKey(keyval, false);
 }
 
-bool InputState::punctuationMode() const {
-    return punctuationMode_;
+HandleResult InputState::handlePunctuationKey(guint keyval, bool commitBefore) {
+    const auto puncts = Punctuation::candidates(keyval);
+    if (puncts.empty()) return {};
+
+    std::string prefix;
+    if (commitBefore) {
+        prefix = commitAt(cursor_).commitText;
+    }
+    // auxiliary text 显示按键符号本身
+    const gchar* keyName = ibus_keyval_name(keyval);
+    const std::string key = (keyName && std::strlen(keyName) == 1)
+                            ? keyName : std::string(1, static_cast<char>(keyval));
+    startPunctuation(puncts, key);
+    return {prefix.empty() ? KeyResult::Updated : KeyResult::PartialCommit, prefix};
 }
 
 bool InputState::startComposition() {
@@ -161,7 +192,7 @@ std::string InputState::displayBuffer() const {
 }
 
 void InputState::refreshComposition() {
-    page_ = 0;
+    cursor_ = 0;
     if (composeIndex_ >= composeSyllables_.size()) {
         candidates_.clear();
         return;
@@ -183,11 +214,15 @@ HandleResult InputState::selectComposeCandidate(unsigned index) {
     std::string pinyin = composePinyin_;
     Lexicon::instance().addWord(pinyin, word);
     Lexicon::instance().learn(word, pinyin);
-    composing_ = false;
-    composeSyllables_.clear();
-    composeWords_.clear();
     clear();
     return {KeyResult::Committed, std::move(word)};
+}
+
+HandleResult InputState::commitCandidate(unsigned index) {
+    if (index >= candidates_.size()) return {};
+    const std::string chosen = candidates_[index];
+    clear();
+    return {KeyResult::Committed, chosen};
 }
 
 HandleResult InputState::commitAt(unsigned index) {
@@ -204,6 +239,28 @@ HandleResult InputState::commitAt(unsigned index) {
         return {KeyResult::PartialCommit, chosen};
     }
     return commit(chosen, true);
+}
+
+HandleResult InputState::moveCursor(int delta) {
+    if (candidates_.empty()) return {};
+    const int next = static_cast<int>(cursor_) + delta;
+    if (next < 0 || next >= static_cast<int>(candidates_.size())) {
+        return {KeyResult::Swallowed, {}};
+    }
+    cursor_ = static_cast<unsigned>(next);
+    return {KeyResult::Updated, {}};
+}
+
+HandleResult InputState::movePage(int delta, unsigned pageSize) {
+    if (candidates_.empty()) return {};
+    const unsigned page = cursor_ / pageSize;
+    const unsigned pages = (candidates_.size() + pageSize - 1) / pageSize;
+    const int next = std::clamp(static_cast<int>(page) + delta, 0,
+                                static_cast<int>(pages) - 1);
+    const unsigned index = static_cast<unsigned>(next) * pageSize;
+    if (index >= candidates_.size()) return {KeyResult::Swallowed, {}};
+    cursor_ = index;
+    return {KeyResult::Updated, {}};
 }
 
 bool InputState::tryPartialCommit(const std::string& text) {
@@ -243,16 +300,12 @@ HandleResult InputState::commit(std::string text, bool selected) {
     return {KeyResult::Committed, std::move(text)};
 }
 
-void InputState::pageNext(unsigned pageSize) {
-    if (!candidates_.empty() && pageStart(pageSize) + pageSize < candidates_.size()) {
-        ++page_;
-    }
-}
-
-void InputState::pagePrev() {
-    if (page_ > 0) {
-        --page_;
-    }
+void InputState::startPunctuation(const std::vector<std::string>& candidates,
+                                  const std::string& key) {
+    clear();
+    candidates_ = candidates;
+    punctuationKey_ = key;
+    punctuationMode_ = true;
 }
 
 void InputState::appendLetter(guint keyval) {
@@ -261,15 +314,20 @@ void InputState::appendLetter(guint keyval) {
 
 void InputState::refresh() {
     candidates_ = Pinyin::candidates(buffer_, lastCommit_);
-    page_ = 0;
+    cursor_ = 0;
 }
 
 void InputState::clear() {
     buffer_.clear();
     candidates_.clear();
-    page_ = 0;
+    cursor_ = 0;
     punctuationMode_ = false;
     punctuationKey_.clear();
+    composing_ = false;
+    composeSyllables_.clear();
+    composeIndex_ = 0;
+    composePinyin_.clear();
+    composeWords_.clear();
 }
 
 bool InputState::empty() const {
@@ -286,20 +344,16 @@ void InputState::setEnglishMode(bool enabled) {
     clear();
 }
 
-const std::string& InputState::buffer() const {
-    return buffer_;
-}
-
 const std::vector<std::string>& InputState::candidates() const {
     return candidates_;
 }
 
-unsigned InputState::page() const {
-    return page_;
+unsigned InputState::cursor() const {
+    return cursor_;
 }
 
 unsigned InputState::pageStart(unsigned pageSize) const {
-    return page_ * pageSize;
+    return (cursor_ / pageSize) * pageSize;
 }
 
 }  // namespace cnime

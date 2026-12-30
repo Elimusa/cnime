@@ -1,9 +1,7 @@
 # cnime 中文词库 - 拼音首字母 e
 # 格式：音节(空格分隔):
 #         词: 系统词频
-# 本文件由 scripts/export_yaml.sh 生成，可直接编辑。
-# 编辑后运行 bash scripts/build_lexicon.sh 重建数据库。
-
+# 词组注音来自 open-phrase (PyZY)，单字多音与生僻字来自 ibus-table 拼音码表。
 
 e:
   哦: 383000000
@@ -11,2249 +9,1359 @@ e:
   額: 81000000
   恶: 66200000
   俄: 47200000
+  阿: 39875000
   饿: 31800000
   鄂: 30000000
   惡: 19600000
   胺: 19100000
   悪: 17400000
-
-e ao:
-  恶棍: 124
-
+  呃: 9760000
+  厄: 9070000
+  蛾: 9020000
+  娥: 8840000
+  鹅: 8700000
+  餓: 6420000
+  鳄: 3780000
+  硪: 3670000
+  鍔: 3470000
+  遏: 3410000
+  顎: 3390000
+  噁: 3270000
+  鵝: 3260000
+  愕: 3210000
+  扼: 2790000
+  峨: 2140000
+  莪: 2080000
+  讹: 1750000
+  哑: 1512500
+  邑: 1450000
+  閼: 1410000
+  噩: 1320000
+  痾: 1310000
+  婀: 1300000
+  萼: 1230000
+  鱷: 972000
+  屙: 936000
+  囮: 934000
+  锷: 929000
+  歹: 902500
+  垩: 837000
+  颚: 776000
+  岋: 700000
+  枙: 639000
+  阨: 636000
+  鹗: 568000
+  谔: 545000
+  轭: 538000
+  妸: 535000
+  訛: 517000
+  峩: 475000
+  腭: 467000
+  誐: 449000
+  搹: 443000
+  皒: 403000
+  阏: 369000
+  娿: 339000
+  啞: 326250
+  鰐: 309000
+  咹: 306000
+  譌: 267000
+  妿: 257000
+  誒: 254000
+  婐: 248000
+  砐: 225000
+  隘: 213750
+  睋: 196000
+  堨: 191000
+  軛: 190000
+  諤: 187000
+  堊: 181000
+  钶: 178000
+  猗: 176250
+  涐: 165000
+  鵞: 152000
+  珴: 148000
+  鶚: 147000
+  偔: 119000
+  苊: 116000
+  咢: 110000
+  僫: 103000
+  頞: 99000
+  迗: 88300
+  詻: 73200
+  吪: 68300
+  搤: 64000
+  隲: 62800
+  崿: 62300
+  儑: 62250
+  峉: 59900
+  齶: 59600
+  蛤: 56406
+  蚅: 52400
+  蕚: 51300
+  軶: 51200
+  鬲: 50468
+  堮: 46900
+  卾: 44800
+  磀: 43200
+  魤: 39800
+  呝: 39100
+  頟: 36400
+  鈋: 33800
+  餩: 32400
+  鈳: 31750
+  騀: 30800
+  嶭: 30000
+  琧: 29700
+  锇: 29375
+  魥: 27700
+  疴: 27125
+  圔: 27100
+  戹: 26700
+  阸: 26400
+  櫮: 25400
+  蝁: 24600
+  鑩: 24400
+  湂: 23000
+  遌: 23000
+  讍: 21600
+  覨: 20900
+  硆: 20100
+  豟: 19600
+  貖: 18500
+  鋨: 15125
+  㼰: 6850
+  㼂: 6220
+  䄉: 5600
+  䑥: 5530
+  䱮: 5340
+  㼢: 5150
+  㠋: 4860
+  㱦: 4830
+  䝈: 4410
+  玀: 4387
+  㔩: 4340
+  䔾: 4340
+  㟧: 4300
+  䖸: 4250
+  㦍: 4200
+  㩵: 4190
+  䳬: 4190
+  㷈: 4150
+  蘁: 4125
+  㕎: 4110
+  䙳: 4090
+  㡋: 4040
+  㓵: 4030
+  㮙: 4020
+  䕏: 4020
+  㖾: 3980
+  䆓: 3930
+  㧖: 3920
+  䩹: 3900
+  㗁: 3870
+  䑪: 3860
+  䓊: 3840
+  䳘: 3770
+  䛖: 3540
+  䳗: 3500
+  遻: 3475
+  䞩: 3380
+  䫷: 3340
+  䣞: 3280
+  齃: 2737
+  椏: 977
+  歺: 977
+  㗉: 478
+  唖: 0
+  埡: 0
+  屵: 0
+  砨: 0
+e a:
+  饿啊: 3444
 e ba:
-  哑巴: 266
-  阿爸: 79
-  恶霸: 58
-  阿伯: 28
-  哑吧: 14
-  阿坝: 7
-
-e ba de zhu:
-  恶霸地主: 7
-
-e ba di zhu:
-  恶霸地主: 7
-
-e ba er hu:
-  阿巴尔虎: 0
-
-e ba ga qi:
-  阿巴嘎旗: 0
-
-e ba kui:
-  哑巴亏: 8
-
-e ba la:
-  阿伯拉: 5
-
-e ba la er:
-  阿伯拉尔: 4
-
-e ba xian:
-  阿坝县: 0
-
-e ba xuan:
-  阿坝县: 0
-
-e ba yu:
-  哑巴亏: 8
-
+  阿爸: 4285
+  恶霸: 4225
+e ba si:
+  阿巴斯: 4243
+e ba zhou:
+  阿坝州: 3780
 e bai:
-  阿伯: 28
-
-e bai la:
-  阿伯拉: 5
-
-e bai la er:
-  阿伯拉尔: 4
-
-e bang dai su:
-  蛤蚌毒素: 0
-
-e bang du su:
-  蛤蚌毒素: 0
-
+  阿伯: 4679
 e bao:
-  恶报: 36
-  阿宝: 19
-  哑炮: 1
-
-e bei luo:
-  阿波罗: 95
-
-e beng dai su:
-  蛤蚌毒素: 0
-
-e beng du su:
-  蛤蚌毒素: 0
-
+  恶报: 3963
+e bei:
+  阿贝: 3443
 e bi:
-  饿殍: 12
-  阿鼻: 8
-
-e bi bian ye:
-  饿殍遍野: 3
-
-e bi ke tang:
-  阿比可糖: 0
-
-e bi luo:
-  阿波罗: 95
-
-e bi rang:
-  阿比让: 0
-
-e bi zai dao:
-  饿殍载道: 0
-
-e bi zhen ji:
-  饿殍枕藉: 0
-
-e bi zhen jie:
-  饿殍枕藉: 0
-
+  阿比: 4294
 e bian:
-  恶变: 3
-  蛾蝙: 0
-
+  阿扁: 5340
+  恶变: 3193
 e bin:
-  阿斌: 0
-
+  阿宾: 3048
+e bing:
+  阿炳: 3125
 e bo:
-  阿伯: 28
-
-e bo la:
-  阿伯拉: 5
-
-e bo la er:
-  阿伯拉尔: 4
-
+  阿波: 5835
+  阿伯: 4679
 e bo luo:
-  阿波罗: 95
-
+  阿波罗: 5085
 e bu:
-  阿附: 1
-
-e bu lai di:
-  阿不来提: 4
-
-e bu lai shi:
-  阿不来提: 4
-
-e bu lai ti:
-  阿不来提: 4
-
-e bu shi cao:
-  鹅不食草: 0
-
-e bu shi zao:
-  鹅不食草: 0
-
+  恶不: 3867
+  恶补: 3798
+  饿不: 3297
+  额部: 3129
+e bu la:
+  阿布拉: 3096
 e bu si:
-  鄂布斯: 0
-
-e bu si cao:
-  鹅不食草: 0
-
-e bu si zao:
-  鹅不食草: 0
-
-e bu yi cao:
-  鹅不食草: 0
-
-e bu yi zao:
-  鹅不食草: 0
-
-e bu za bi:
-  阿布扎比: 14
-
-e bu za pi:
-  阿布扎比: 14
-
+  饿不死: 3341
 e bu zha bi:
-  阿布扎比: 14
-
-e bu zha pi:
-  阿布扎比: 14
-
+  阿布扎比: 3121
 e cha bai lai:
-  恶叉白赖: 0
-
-e cha bo lai:
-  恶叉白赖: 0
-
-e chai bai lai:
-  恶叉白赖: 0
-
-e chai bo lai:
-  恶叉白赖: 0
-
-e chan fang yin:
-  遏渐防荫: 0
-
+  恶叉白赖: 1046
 e chang:
-  阿昌: 18
-  哑场: 0
-
-e chang cou:
-  阿昌族: 1
-
-e chang zou:
-  阿昌族: 1
-
-e chang zu:
-  阿昌族: 1
-
-e cheng:
-  阿城: 40
-
-e cheng xian:
-  阿城县: 0
-
-e cheng xuan:
-  阿城县: 0
-
-e chong:
-  蛾虫: 1
-
+  阿昌: 3485
 e chou:
-  恶臭: 79
-
-e chou wu:
-  恶臭物: 0
-
+  恶臭: 4992
+e chou de:
+  恶臭的: 3272
 e chuan:
-  讹传: 34
-  讹舛: 0
-
+  讹传: 3063
 e chuang:
-  恶疮: 4
-
-e ci te ke:
-  阿兹特克: 6
-
-e cou wei:
-  恶趣味: 1
-
-e cu:
-  额数: 4
-
-e cu wei:
-  恶趣味: 1
-
+  恶疮: 2761
+e da:
+  额达: 4873
+  阿达: 4572
+e da lian lian kan:
+  阿达连连看: 3800
 e dai:
-  恶毒: 282
-  歹毒: 23
-
-e dai de:
-  恶毒地: 39
-
-e dai di:
-  恶毒地: 39
-
-e dai gong ji:
-  恶毒攻击: 5
-
+  阿呆: 5340
 e dan:
-  鹅蛋: 32
-
+  阿丹: 3458
+  鹅蛋: 3094
+e dan lian:
+  鹅蛋脸: 3047
+e dao fu:
+  阿道夫: 3415
 e de:
-  恶的: 1052
-
-e de ping:
-  阿的平: 0
-
-e de xiu si:
-  俄底修斯: 4
-
+  额的: 6322
+  阿德: 5562
+  恶的: 4685
+  饿得: 4619
+  饿的: 4606
+  鹅的: 3461
+  俄的: 3338
+e de li:
+  阿德里: 4095
+e de li an:
+  阿德里安: 3136
+e deng:
+  阿登: 3123
 e di:
-  恶的: 1052
-
-e di ping:
-  阿的平: 0
-
+  阿迪: 5770
+  额滴: 3248
+e di da si:
+  阿迪达斯: 5082
 e di pu si:
-  俄狄浦斯: 18
-
+  俄狄浦斯: 2783
 e di xiu si:
-  俄底修斯: 4
-
-e diao:
-  哑调: 0
-
+  俄底修斯: 1980
 e die:
-  阿爹: 6
-
+  阿爹: 2984
 e ding:
-  额定: 4
-
+  额定: 5646
+  阿丁: 3720
+e ding dian liu:
+  额定电流: 3508
+e ding dian ya:
+  额定电压: 4322
+e ding gong lv:
+  额定功率: 4300
+e ding pin lv:
+  额定频率: 3037
+e ding shu chu:
+  额定输出: 3336
 e ding zhi:
-  额定值: 0
-
+  额定值: 3251
 e dou:
-  恶斗: 24
-  阿斗: 20
-
+  阿斗: 4040
+  恶斗: 3965
 e du:
-  恶毒: 282
-  饿肚: 49
-  歹毒: 23
-  额度: 12
-  阿杜: 1
-
+  额度: 6034
+  恶毒: 5515
 e du de:
-  恶毒地: 39
-
+  恶毒的: 4576
 e du di:
-  恶毒地: 39
-
+  恶毒地: 2834
 e du gong ji:
-  恶毒攻击: 5
-
-e duo:
-  额度: 12
-  扼夺: 0
-  讹夺: 0
-
-e duo er nuo:
-  阿多尔诺: 25
-
-e duo fen:
-  胺多酚: 0
-
-e duo nuo:
-  阿多诺: 5
-
+  恶毒攻击: 2779
+e du zi:
+  饿肚子: 3665
+e e:
+  呃呃: 3293
+  恶恶: 3224
 e e yang shan:
-  遏恶扬善: 0
-
-e en hai mu:
-  阿恩海姆: 0
-
+  遏恶扬善: 1715
 e er:
-  俄而: 13
-
-e er ba te:
-  阿尔伯特: 106
-
-e er bai te:
-  阿尔伯特: 106
-
-e er bo te:
-  阿尔伯特: 106
-
-e er dou sai:
-  阿尔都塞: 0
-
-e er dou se:
-  阿尔都塞: 0
-
-e er du sai:
-  阿尔都塞: 0
-
-e er du se:
-  阿尔都塞: 0
-
-e er fa:
-  阿尔法: 27
-
+  厄尔: 3377
+  俄而: 3321
+e er duo si:
+  鄂尔多斯: 5008
+e er duo si shi:
+  鄂尔多斯市: 4131
 e er gu na:
-  额尔古纳: 0
-
-e er ji er:
-  阿尔及尔: 10
-
-e er ka te:
-  阿尔卡特: 0
-
+  额尔古纳: 3107
 e er ni nuo:
-  厄尔尼诺: 278
-
-e er qia te:
-  阿尔卡特: 0
-
-e er sa si:
-  阿尔萨斯: 8
-
-e er tai shan:
-  阿尔泰山: 6
-
-e er tu luo:
-  阿尔图罗: 0
-
-e fa er yu:
-  阿法尔语: 0
-
+  厄尔尼诺: 3265
 e fan:
-  饿饭: 7
-
+  阿凡: 4294
+  饿饭: 2699
 e fan di:
-  阿凡提: 3
-
-e fan shi:
-  阿凡提: 3
-
+  阿凡提: 4322
 e fan ti:
-  阿凡提: 3
-
+  阿凡提: 4322
 e fang:
-  阿房: 19
-
-e fang gong:
-  阿房宫: 17
-
+  俄方: 4218
 e fei:
-  阿飞: 687
-
-e feng dai su:
-  蛤蚌毒素: 0
-
-e feng du su:
-  蛤蚌毒素: 0
-
-e fou lai di:
-  阿不来提: 4
-
-e fou lai shi:
-  阿不来提: 4
-
-e fou lai ti:
-  阿不来提: 4
-
-e fou shi cao:
-  鹅不食草: 0
-
-e fou shi zao:
-  鹅不食草: 0
-
-e fou si cao:
-  鹅不食草: 0
-
-e fou si zao:
-  鹅不食草: 0
-
-e fou yi cao:
-  鹅不食草: 0
-
-e fou yi zao:
-  鹅不食草: 0
-
+  阿飞: 4657
 e fu:
-  阿附: 1
-
-e fu gan:
-  阿富汗: 1902
-
-e fu gan ni:
-  阿富汗尼: 1
-
-e fu gan ren:
-  阿富汗人: 81
-
+  阿福: 4568
 e fu han:
-  阿富汗: 1902
-
-e fu han ni:
-  阿富汗尼: 1
-
+  阿富汗: 6208
 e fu han ren:
-  阿富汗人: 81
-
+  阿富汗人: 2944
+e fu han zhan zheng:
+  阿富汗战争: 3321
+e fu lai ke:
+  阿弗莱克: 3035
 e gan:
-  恶感: 126
-  阿甘: 41
-
-e gan zheng chuan:
-  阿甘正传: 7
-
-e gan zheng zhuan:
-  阿甘正传: 7
-
+  阿甘: 4758
+  恶感: 3290
+  鹅肝: 3172
+e gao:
+  恶搞: 6639
+e gao de:
+  恶搞的: 3192
 e ge:
-  阿哥: 319
-
-e ge cheng mei:
-  胺合成酶: 0
-
-e ge ji:
-  阿合奇: 0
-
-e ge ji xian:
-  阿合奇县: 0
-
-e ge ji xuan:
-  阿合奇县: 0
-
-e ge qi:
-  阿合奇: 0
-
-e ge qi xian:
-  阿合奇县: 0
-
-e ge qi xuan:
-  阿合奇县: 0
-
+  阿哥: 4364
 e gen ting:
-  阿根廷: 313
-
+  阿根廷: 6867
+e gen ting dui:
+  阿根廷队: 3873
 e gen ting ren:
-  阿根廷人: 17
-
+  阿根廷人: 3516
 e gong:
-  阿公: 17
-
+  阿公: 4563
+e gou:
+  恶狗: 3437
+  阿狗: 3419
 e gou a mao:
-  阿狗阿猫: 8
-
-e gou a miao:
-  阿狗阿猫: 8
-
-e gou e mao:
-  阿狗阿猫: 8
-
-e gou e miao:
-  阿狗阿猫: 8
-
+  阿狗阿猫: 2252
 e gu:
-  额角: 139
-  颚骨: 6
-
+  颚骨: 2277
 e gua duo er:
-  厄瓜多尔: 73
-
+  厄瓜多尔: 4762
 e guan bo dai:
-  峨冠博带: 9
-  蛾冠博带: 0
-
-e guan guang ying:
-  恶贯潢盈: 0
-
-e guan huang ying:
-  恶贯潢盈: 0
-
+  峨冠博带: 2263
 e guan man ying:
-  恶贯满盈: 17
-
-e guan men ying:
-  恶贯满盈: 17
-
+  恶贯满盈: 3226
+e guan xi:
+  俄关系: 3292
 e gui:
-  恶鬼: 61
-  饿鬼: 18
-  阿贵: 7
-
+  恶鬼: 4154
+  饿鬼: 3341
 e gun:
-  恶棍: 124
-  阿混: 0
-
+  恶棍: 4424
 e guo:
-  俄国: 1062
-  恶果: 86
-
-e hai:
-  蛾害: 0
-
+  俄国: 5544
+  恶果: 4898
+  阿国: 3246
+e guo de:
+  俄国的: 3089
+e guo jia:
+  俄国家: 3107
+e guo ren:
+  俄国人: 3664
 e hai e:
-  俄亥俄: 41
-
+  俄亥俄: 4279
 e hai e zhou:
-  俄亥俄州: 22
-
+  俄亥俄州: 3672
+e hai e zhou de:
+  俄亥俄州的: 3229
 e han:
-  饿汉: 10
-
-e hang:
-  恶行: 81
-  饿狼: 31
-  恶狼: 20
-
+  恶寒: 3302
+  饿汉: 2762
 e hang duo shi:
-  扼吭夺食: 0
-
-e hang duo si:
-  扼吭夺食: 0
-
-e hang duo yi:
-  扼吭夺食: 0
-
+  扼吭夺食: 957
 e hang fu bei:
-  扼吭拊背: 0
-
-e hang hang:
-  恶狠狠: 298
-
-e hang hen:
-  恶狠狠: 298
-
-e hang ken:
-  恶狠狠: 298
-
+  扼吭拊背: 1204
 e hang ya bu:
-  鹅行鸭步: 0
-
-e hang yan:
-  恶狠狠: 298
-
-e hang yin:
-  恶狠狠: 298
-
+  鹅行鸭步: 1312
 e hao:
-  阿豪: 101
-  噩耗: 84
-
-e he:
-  蛾害: 0
-
-e he cheng mei:
-  胺合成酶: 0
-
-e he ji:
-  阿合奇: 0
-
-e he ji xian:
-  阿合奇县: 0
-
-e he ji xuan:
-  阿合奇县: 0
-
-e he qi:
-  阿合奇: 0
-
-e he qi xian:
-  阿合奇县: 0
-
-e he qi xuan:
-  阿合奇县: 0
-
-e hen hang:
-  恶狠狠: 298
-
+  噩耗: 3960
 e hen hen:
-  恶狠狠: 298
-
-e hen ken:
-  恶狠狠: 298
-
-e hen yan:
-  恶狠狠: 298
-
-e hen yin:
-  恶狠狠: 298
-
-e heng:
-  恶行: 81
-  阿訇: 17
-
-e heng ya bu:
-  鹅行鸭步: 0
-
+  恶狠狠: 5232
+e hen hen de:
+  恶狠狠的: 4413
+e hen hen de shuo:
+  恶狠狠地说: 4880
+e hen hen di:
+  恶狠狠地: 4699
+e hen hen di shuo:
+  恶狠狠地说: 4880
 e hong:
-  阿訇: 17
-
-e hu bu shi:
-  饿虎扑食: 5
-  恶虎扑食: 0
-
-e hu bu si:
-  饿虎扑食: 5
-  恶虎扑食: 0
-
-e hu bu yang:
-  饿虎扑羊: 5
-
-e hu bu yi:
-  饿虎扑食: 5
-  恶虎扑食: 0
-
+  阿訇: 3083
+e hu:
+  阿虎: 3938
 e hu ji ying:
-  饿虎饥鹰: 0
-
+  饿虎饥鹰: 1036
 e hu pu shi:
-  饿虎扑食: 5
-  恶虎扑食: 0
-
-e hu pu si:
-  饿虎扑食: 5
-  恶虎扑食: 0
-
+  饿虎扑食: 2835
 e hu pu yang:
-  饿虎扑羊: 5
-
-e hu pu yi:
-  饿虎扑食: 5
-  恶虎扑食: 0
-
+  饿虎扑羊: 1883
 e hu qin yang:
-  饿虎擒羊: 1
-
+  饿虎擒羊: 1446
 e hu tun yang:
-  饿虎吞羊: 0
-
+  饿虎吞羊: 1066
 e hu zhi qi:
-  饿虎之蹊: 0
-
+  饿虎之蹊: 1036
 e hu zhi xi:
-  饿虎之蹊: 0
-
+  饿虎之蹊: 1036
 e hua:
-  恶化: 482
-
+  恶化: 6085
+  阿华: 3802
+e hua de:
+  恶化的: 4440
+e hua le:
+  恶化了: 3516
+e hua qu shi:
+  恶化趋势: 3089
 e huang:
-  鹅黄: 71
-
-e hui:
-  蛾虫: 1
-
-e hun:
-  恶棍: 124
-  阿混: 0
-
-e huo:
-  哑火: 1
-
+  鹅黄: 3228
+e huang se:
+  鹅黄色: 3149
 e ji:
-  恶疾: 10
-  恶迹: 1
-
+  阿基: 4572
+  阿奇: 4121
+  恶疾: 3189
+  恶迹: 2795
 e ji huo ying:
-  恶积祸盈: 0
-
-e ji mi de:
-  阿基米德: 74
-
+  恶积祸盈: 1209
+e ji na:
+  额济纳: 3397
 e ji na qi:
-  额济纳旗: 3
-
-e ji suo hao:
-  阿其所好: 0
-
-e ji tai:
-  鹅肌肽: 0
-
+  额济纳旗: 3043
+e jia:
+  阿佳: 3209
+  阿甲: 3055
+e jia sha:
+  阿加莎: 3412
+e jia suo:
+  阿加莎: 3412
 e jian:
-  胺键: 0
-
-e jian fang yin:
-  遏渐防荫: 0
-
+  阿健: 3222
 e jiao:
-  额角: 139
-  阿胶: 17
-
+  阿娇: 4511
+  额角: 4085
+  阿胶: 4054
 e jie:
-  阿姐: 34
-  蛤蚧: 4
-
+  阿杰: 4351
+  阿姐: 4230
 e jie gu:
-  阿姐鼓: 1
-
+  阿姐鼓: 2755
 e jin:
-  扼紧: 1
-
-e jing:
-  阿静: 1
-  厄境: 0
-
-e ju:
-  哑剧: 41
-  颚足: 0
-
-e jue:
-  额角: 139
-
+  扼紧: 2019
+e jiu:
+  饿就: 3030
 e jun:
-  俄军: 106
-  阿訇: 17
-
-e kai ji ke:
-  哦开机可: 0
-
+  俄军: 4400
+e jun fang:
+  俄军方: 3133
+e jun yan:
+  俄军演: 3356
+e ka:
+  阿卡: 4867
 e ke:
-  恶果: 86
-  蛤壳: 2
-
-e ke dao:
-  阿克陶: 1
-
-e ke dao xian:
-  阿克陶县: 0
-
-e ke dao xuan:
-  阿克陶县: 0
-
+  阿克: 4765
+  阿珂: 3135
 e ke la:
-  阿克拉: 2
-
-e ke su:
-  阿克苏: 1
-
-e ke su shi:
-  阿克苏市: 0
-
-e ke tao:
-  阿克陶: 1
-
-e ke tao xian:
-  阿克陶县: 0
-
-e ke tao xuan:
-  阿克陶县: 0
-
-e ke yao:
-  阿克陶: 1
-
-e ke yao xian:
-  阿克陶县: 0
-
-e ke yao xuan:
-  阿克陶县: 0
-
+  阿克拉: 3133
+  俄克拉: 3127
 e ken:
-  阿肯: 40
-
-e ken hang:
-  恶狠狠: 298
-
-e ken hen:
-  恶狠狠: 298
-
-e ken ken:
-  恶狠狠: 298
-
-e ken se:
-  阿肯色: 27
-
-e ken se zhou:
-  阿肯色州: 25
-
-e ken shai:
-  阿肯色: 27
-
-e ken shai zhou:
-  阿肯色州: 25
-
-e ken yan:
-  恶狠狠: 298
-
-e ken yin:
-  恶狠狠: 298
-
+  阿肯: 3033
 e keng duo shi:
-  扼吭夺食: 0
-
-e keng duo si:
-  扼吭夺食: 0
-
-e keng duo yi:
-  扼吭夺食: 0
-
+  扼吭夺食: 957
 e keng fu bei:
-  扼吭拊背: 0
-  扼坑拊背: 0
-
-e kou:
-  隘口: 16
-
+  扼吭拊背: 1204
 e kou chuang:
-  鹅口疮: 0
-
-e kou mo yan:
-  哑口无言: 71
-
-e kou mo yin:
-  哑口无言: 71
-
-e kou shang ren:
-  恶口伤人: 0
-
-e kou wu yan:
-  哑口无言: 71
-
-e kou wu yin:
-  哑口无言: 71
-
-e kui:
-  俄顷: 16
-
-e kui na:
-  阿奎那: 48
-
-e kui ne:
-  阿奎那: 48
-
-e kui nei:
-  阿奎那: 48
-
-e kui nuo:
-  阿奎那: 48
-
-e kun:
-  阿混: 0
-
+  鹅口疮: 2922
+e ku:
+  阿酷: 3493
+e ku la:
+  阿库拉: 3037
 e la:
-  阿拉: 4166
-  阿啦: 0
-
-e la ba:
-  阿拉伯: 1468
-
-e la ba ren:
-  阿拉伯人: 226
-
-e la ba tang:
-  阿拉伯糖: 0
-
-e la ba yu:
-  阿拉伯语: 50
-
+  阿拉: 7056
 e la bai:
-  阿拉伯: 1468
-
+  阿拉伯: 7366
+e la bai ban dao:
+  阿拉伯半岛: 3121
+e la bai lian he qiu zhang guo:
+  阿拉伯联合酋长国: 4371
 e la bai ren:
-  阿拉伯人: 226
-
-e la bai tang:
-  阿拉伯糖: 0
-
+  阿拉伯人: 4303
+e la bai shu zi:
+  阿拉伯数字: 4389
 e la bai yu:
-  阿拉伯语: 50
-
+  阿拉伯语: 4576
 e la bo:
-  阿拉伯: 1468
-
+  阿拉伯: 7366
+e la bo ban dao:
+  阿拉伯半岛: 3121
+e la bo lian he qiu zhang guo:
+  阿拉伯联合酋长国: 4371
 e la bo ren:
-  阿拉伯人: 226
-
-e la bo tang:
-  阿拉伯糖: 0
-
+  阿拉伯人: 4303
+e la bo shu zi:
+  阿拉伯数字: 4389
 e la bo yu:
-  阿拉伯语: 50
-
+  阿拉伯语: 4576
 e la ding:
-  阿拉丁: 19
-
+  阿拉丁: 4606
+e la er:
+  阿拉尔: 3191
 e la fa te:
-  阿拉法特: 1894
-
-e la jia er:
-  阿拉加尔: 0
-
-e la mu tu:
-  阿拉木图: 45
-
+  阿拉法特: 4413
+e la lei:
+  阿拉蕾: 3637
 e la shan:
-  阿拉善: 19
-
-e la shan meng:
-  阿拉善盟: 9
-
-e la shan ming:
-  阿拉善盟: 9
-
+  阿拉善: 4367
 e la si jia:
-  阿拉斯加: 38
-
-e la zheng:
-  阿拉丁: 19
-
-e lai:
-  讹赖: 0
-
+  阿拉斯加: 4981
+e la wei:
+  阿拉维: 3229
+e lan:
+  阿兰: 4516
 e lang:
-  饿狼: 31
-  恶狼: 20
-  恶浪: 17
-
+  饿狼: 4205
+  恶狼: 4089
+  恶浪: 3156
+e lang chuan shuo:
+  饿狼传说: 3185
 e le:
-  饿了: 477
-
+  饿了: 5955
+  阿勒: 3607
 e le gang:
-  俄勒冈: 19
-
+  俄勒冈: 3270
 e le gang zhou:
-  俄勒冈州: 10
-
-e le tai:
-  阿勒泰: 21
-
-e le tai shi:
-  阿勒泰市: 0
-
-e lei gang:
-  俄勒冈: 19
-
-e lei gang zhou:
-  俄勒冈州: 10
-
-e lei tai:
-  阿勒泰: 21
-
-e lei tai shi:
-  阿勒泰市: 0
-
+  俄勒冈州: 3320
+e le jiu:
+  饿了就: 3586
+e le ma:
+  饿了吗: 3150
+e lei:
+  阿勒: 3607
 e li:
-  阿里: 268
-  蛤蜊: 22
-  屙痢: 0
-  鳄梨: 0
-
+  阿丽: 3345
+  鳄梨: 2905
 e li ba ba:
-  阿里巴巴: 25
-
-e li tang chun:
-  鳄梨糖醇: 0
-
+  阿里巴巴: 8157
+e li han:
+  阿里汉: 3131
+e li shan:
+  阿里山: 5038
+e li te li ya:
+  厄立特里亚: 3520
+e lian:
+  阿莲: 3250
+e lian bang:
+  俄联邦: 3388
 e lian qiu:
-  阿联酋: 47
-
-e liao:
-  饿了: 477
-
+  阿联酋: 4944
+e liang:
+  俄两: 3718
 e lie:
-  恶劣: 485
-  腭裂: 0
-
-e lie biao xian:
-  恶劣表现: 1
-
-e lie hang jing:
-  恶劣行径: 2
-
-e lie heng jing:
-  恶劣行径: 2
-
-e lie shou duan:
-  恶劣手段: 2
-
+  恶劣: 7267
+  腭裂: 3030
+e lie de:
+  恶劣的: 5658
+e lie de huan jing:
+  恶劣的环境: 3081
+e lie huan jing:
+  恶劣环境: 4528
+e lie ke:
+  阿列克: 3087
+e lie qi hou:
+  恶劣气候: 3098
+e lie tian qi:
+  恶劣天气: 4198
 e lie xing jing:
-  恶劣行径: 2
-
+  恶劣行径: 2937
+e lie xing wei:
+  恶劣行为: 3091
 e lie ying xiang:
-  恶劣影响: 12
-
-e lie zhuang tai:
-  恶劣状态: 0
-
+  恶劣影响: 3605
+e lie ying xiang de:
+  恶劣影响的: 3341
 e ling:
-  哑铃: 31
-
-e liu juan:
-  扼流圈: 0
-
+  恶灵: 3675
 e liu quan:
-  扼流圈: 0
-
+  扼流圈: 2707
 e long:
-  恶龙: 8
-
-e lou:
-  恶露: 1
-
+  阿龙: 4364
+  恶龙: 4351
 e lu:
-  额角: 139
-  隘路: 3
-  恶露: 1
-
-e lu ba:
-  阿鲁巴: 4
-
-e lu ba dao:
-  阿鲁巴岛: 0
-
-e luan dan:
-  鹅卵石: 75
-
+  阿鲁: 4496
+  恶露: 3282
 e luan shi:
-  鹅卵石: 75
-
+  鹅卵石: 4325
+e lun:
+  阿伦: 4660
 e lun chun:
-  鄂伦春: 10
-
-e lun chun cou:
-  鄂伦春族: 4
-
-e lun chun zou:
-  鄂伦春族: 4
-
+  鄂伦春: 3788
 e lun chun zu:
-  鄂伦春族: 4
-
-e luo:
-  俄罗: 2582
-  恶果: 86
-  隘路: 3
-
-e luo chong tang:
-  阿洛酮糖: 0
-
-e luo dong tang:
-  阿洛酮糖: 0
-
+  鄂伦春族: 2930
 e luo han:
-  阿罗汉: 6
-
+  阿罗汉: 2595
 e luo si:
-  俄罗斯: 2505
-
-e luo si cou:
-  俄罗斯族: 2
-
-e luo si wa:
-  俄罗斯娃: 0
-
-e luo si zou:
-  俄罗斯族: 2
-
+  俄罗斯: 7557
+e luo si de:
+  俄罗斯的: 5294
+e luo si de guan xi:
+  俄罗斯的关系: 4371
+e luo si deng guo:
+  俄罗斯等国: 3324
+e luo si dui:
+  俄罗斯队: 3273
+e luo si fang kuai:
+  俄罗斯方块: 4660
+e luo si guo ji:
+  俄罗斯国际: 3109
+e luo si guo jia:
+  俄罗斯国家: 3809
+e luo si he:
+  俄罗斯和: 4243
+e luo si jin kou:
+  俄罗斯进口: 3133
+e luo si jing ji:
+  俄罗斯经济: 3446
+e luo si ke xue yuan:
+  俄罗斯科学院: 3013
+e luo si lian bang:
+  俄罗斯联邦: 4300
+e luo si mei ti:
+  俄罗斯媒体: 3336
+e luo si mo si ke:
+  俄罗斯莫斯科: 3229
+e luo si neng yuan:
+  俄罗斯能源: 3154
+e luo si nian:
+  俄罗斯年: 3206
+e luo si ren:
+  俄罗斯人: 4289
+e luo si sheng bi de bao:
+  俄罗斯圣彼得堡: 3290
+e luo si shi chang:
+  俄罗斯市场: 3191
+e luo si shi you:
+  俄罗斯石油: 3107
+e luo si yuan dong:
+  俄罗斯远东: 3399
+e luo si zheng fu:
+  俄罗斯政府: 3390
+e luo si zhu ming:
+  俄罗斯著名: 3139
+e luo si zong tong:
+  俄罗斯总统: 4376
 e luo si zu:
-  俄罗斯族: 2
-
-e luo tang:
-  阿洛糖: 0
-
-e luo tong tang:
-  阿洛酮糖: 0
-
-e luo yi:
-  阿罗汉: 6
-
+  俄罗斯族: 3091
 e ma:
-  蛤蟆: 272
-  阿妈: 90
-  恶骂: 15
-  饿么: 1
-
-e ma jing:
-  蛤蟆镜: 9
-
-e ma ni ya:
-  阿摩尼亚: 2
-
+  阿玛: 4836
+  阿妈: 3764
+  饿吗: 3250
+  阿嬷: 3200
+  恶骂: 2773
+e ma ni:
+  阿玛尼: 4329
 e man:
-  阿曼: 65
-
-e mang:
-  恶龙: 8
-
+  阿曼: 5424
+  额满: 3226
+e man da:
+  阿曼达: 3297
+e man ni:
+  阿曼尼: 3133
 e mao:
-  噩耗: 84
-  鹅毛: 49
-
-e mao a gou:
-  阿猫阿狗: 9
-
+  鹅毛: 4435
+  阿毛: 4218
 e mao da xue:
-  鹅毛大雪: 10
-
-e mao dai xue:
-  鹅毛大雪: 10
-
-e mao e gou:
-  阿猫阿狗: 9
-
-e mao tai xue:
-  鹅毛大雪: 10
-
-e me:
-  饿么: 1
-
+  鹅毛大雪: 3304
+e mao yi:
+  俄贸易: 3057
 e mei:
-  峨嵋: 42
-  峨眉: 32
-  蛾眉: 23
-  哑谜: 19
-  娥眉: 16
-  阿妹: 9
-  哑迷: 2
-  胺酶: 0
-
+  峨嵋: 5339
+  阿妹: 4886
+  峨眉: 4762
+  娥眉: 4198
+  阿梅: 4044
+  俄美: 3890
+  蛾眉: 3468
 e mei hao chi:
-  蛾眉皓齿: 0
-
-e mei hui chi:
-  蛾眉皓齿: 0
-
-e mei ling:
-  阿美玲: 0
-
+  蛾眉皓齿: 1737
+e mei pai:
+  峨嵋派: 3273
 e mei qin shou:
-  蛾眉螓首: 0
-
+  蛾眉螓首: 1104
 e mei shan:
-  峨眉山: 15
-  峨嵋山: 14
-
-e mei shan shi:
-  峨嵋山市: 0
-
+  峨眉山: 5727
+  峨嵋山: 3275
 e mei su:
-  胺霉素: 0
-  阿霉素: 0
-
+  阿霉素: 2959
+e mei ti:
+  俄媒体: 3089
 e men:
-  阿门: 23
-  哑门: 0
-
+  阿门: 5005
 e meng:
-  噩梦: 370
-  恶梦: 353
-
-e meng chu cheng:
-  恶梦初醒: 0
-
-e meng chu jing:
-  恶梦初醒: 0
-
-e meng chu xing:
-  恶梦初醒: 0
-
+  噩梦: 5985
+  恶梦: 5229
+  阿盟: 3148
+e meng ban:
+  噩梦般: 3314
+e meng de:
+  噩梦的: 3236
+e meng de kai shi:
+  噩梦的开始: 3149
+e meng zhong:
+  恶梦中: 4479
+  噩梦中: 3286
 e mi:
-  哑谜: 19
-  哑迷: 2
-
+  阿米: 4584
+  阿弥: 4300
 e mi ba:
-  阿米巴: 12
-
-e mi duo fo:
-  阿弥陀佛: 176
-
-e mi duo fu:
-  阿弥陀佛: 176
-
+  阿米巴: 3451
+e mi er:
+  阿米尔: 3897
 e mi tuo fo:
-  阿弥陀佛: 176
-  阿弥佗佛: 0
-
-e mi tuo fu:
-  阿弥陀佛: 176
-  阿弥佗佛: 0
-
-e mi yi fo:
-  阿弥佗佛: 0
-
-e mi yi fu:
-  阿弥佗佛: 0
-
-e miao a gou:
-  阿猫阿狗: 9
-
-e miao e gou:
-  阿猫阿狗: 9
-
+  阿弥陀佛: 5294
 e min:
-  额敏: 3
-
+  阿敏: 4192
 e min xian:
-  额敏县: 0
-
-e min xuan:
-  额敏县: 0
-
+  额敏县: 2675
 e ming:
-  阿明: 186
-  恶名: 54
-
-e miu:
-  讹谬: 0
-
+  阿明: 5188
+  恶名: 4645
 e mo:
-  蛤蟆: 272
-  恶魔: 254
-  饿么: 1
-
+  恶魔: 7155
 e mo cheng:
-  恶魔城: 0
-
-e mo ji:
-  阿帕奇: 77
-
-e mo jing:
-  蛤蟆镜: 9
-
-e mo ni ya:
-  阿摩尼亚: 2
-
-e mo qi:
-  阿帕奇: 77
-
-e mo qiao sheng:
-  哑默悄声: 0
-
+  恶魔城: 4567
+e mo dao:
+  恶魔岛: 3197
+e mo de:
+  恶魔的: 5000
+e mo lie shou:
+  恶魔猎手: 3106
 e mo xi lin:
-  阿莫西林: 0
-
-e mu dong:
-  阿木冬: 1
-
-e mu lin:
-  阿木林: 1
-
-e mu xi lin:
-  阿莫西林: 0
-
-e na:
-  婀娜: 81
-
-e na duo zi:
-  婀娜多姿: 23
-
+  阿莫西林: 3684
+e mo zai:
+  恶魔在: 4057
+e mo zai shen bian:
+  恶魔在身边: 4559
+e mo zhi:
+  恶魔之: 3873
+e mu:
+  厄姆: 3513
+e mu si te dan:
+  阿姆斯特丹: 4895
 e nan:
-  厄难: 0
-  阿囡: 0
-
-e neng:
-  俄而: 13
-
+  恶男: 4122
+  阿难: 3141
+  厄难: 2599
 e ni:
-  呃逆: 1
-
+  呃逆: 3226
 e nian:
-  恶念: 15
-
-e ning jiao:
-  胺凝胶: 0
-
-e ning xiao:
-  胺凝胶: 0
-
-e niu:
-  阿牛: 108
-
+  恶念: 3360
 e nuo:
-  婀娜: 81
-  厄难: 0
-
+  婀娜: 5827
+  阿诺: 4915
+e nuo de:
+  阿诺德: 3523
+  婀娜的: 3412
 e nuo duo zi:
-  婀娜多姿: 23
-
+  婀娜多姿: 4230
 e nv:
-  哑女: 10
-
+  恶女: 3722
 e pa ji:
-  阿帕奇: 77
-
+  阿帕奇: 4364
 e pa qi:
-  阿帕奇: 77
-
-e pan:
-  萼片: 2
-  阿片: 0
-
-e pang:
-  阿房: 19
-
-e pang gong:
-  阿房宫: 17
-
-e pao:
-  哑炮: 1
-
-e pei:
-  阿沛: 5
-
-e pi dai su:
-  蛤蚌毒素: 0
-
-e pi du su:
-  蛤蚌毒素: 0
-
-e pi ke tang:
-  阿比可糖: 0
-
-e pi rang:
-  阿比让: 0
-
+  阿帕奇: 4364
+e pei lan:
+  娥佩兰: 3114
 e pi ya:
-  阿皮亚: 0
-
+  阿皮亚: 2854
 e pian:
-  萼片: 2
-  蛾蝙: 0
-  阿片: 0
-
+  阿扁: 5340
+  阿片: 3371
+  萼片: 2952
 e piao:
-  饿殍: 12
-
+  饿殍: 3113
 e piao bian ye:
-  饿殍遍野: 3
-
+  饿殍遍野: 2657
 e piao zai dao:
-  饿殍载道: 0
-
+  饿殍载道: 1673
 e piao zhen ji:
-  饿殍枕藉: 0
-
+  饿殍枕藉: 982
 e piao zhen jie:
-  饿殍枕藉: 0
-
+  饿殍枕藉: 982
+e ping:
+  恶评: 3499
 e po:
-  恶霸: 58
-  阿婆: 49
-
-e po de zhu:
-  恶霸地主: 7
-
-e po di zhu:
-  恶霸地主: 7
-
-e pou:
-  阿附: 1
-
+  阿婆: 4708
 e qi:
-  恶气: 101
-
-e qi ji xia:
-  恶湿居下: 0
-
-e qi ju xia:
-  恶湿居下: 0
-
+  恶气: 4364
+  阿奇: 4121
+e qi ci:
+  阿齐兹: 3083
 e qi suo hao:
-  阿其所好: 0
-
-e qian fang yin:
-  遏渐防荫: 0
-
-e qiao:
-  蛤壳: 2
-
+  阿其所好: 1865
+e qi ti fu:
+  饿其体肤: 3163
+e qi zi:
+  阿齐兹: 3083
+e qia:
+  阿卡: 4867
+e qian:
+  额前: 4218
+  俄前: 3089
+e qian de:
+  额前的: 4424
 e qing:
-  俄顷: 16
-
+  俄顷: 2158
 e qu wei:
-  恶趣味: 1
-
+  恶趣味: 2955
 e quan:
-  恶犬: 6
-
+  恶犬: 3085
 e qun:
-  鹅群: 10
-
+  鹅群: 2755
 e ran:
-  愕然: 232
-  哑然: 96
-
-e ran shi xiao:
-  哑然失笑: 59
-
+  愕然: 6017
+e ran de:
+  愕然的: 3842
+e ran di:
+  愕然地: 3270
 e ren:
-  恶人: 127
-  歹人: 20
-
-e ren zheng chi:
-  恶人政治: 0
-
-e ren zheng yi:
-  恶人政治: 0
-
-e ren zheng zhi:
-  恶人政治: 0
-
+  恶人: 5601
+e ren gu:
+  恶人谷: 4218
+e ren xian:
+  恶人先: 3127
+e ri:
+  俄日: 3219
 e rong:
-  鹅绒: 64
-
-e rong qi:
-  阿荣旗: 1
-
-e ru:
-  哑女: 10
-
-e sa:
-  扼杀: 192
-
+  阿荣: 3674
+  鹅绒: 3065
+e rou:
+  鹅肉: 3479
+e rui si:
+  阿瑞斯: 3202
 e sa mu:
-  阿萨姆: 3
-
-e sa mu yu:
-  阿萨姆语: 0
-
-e sa zhe:
-  扼杀者: 0
-
-e sa zhu:
-  扼杀者: 0
-
+  阿萨姆: 2832
 e sai bai jiang:
-  阿塞拜疆: 9
-  阿赛拜疆: 0
-
-e sai bai qiang:
-  阿塞拜疆: 9
-  阿赛拜疆: 0
-
-e sang:
-  哑嗓: 7
-
+  阿塞拜疆: 4660
+e san:
+  阿三: 4325
+e sao:
+  阿嫂: 3589
+e se:
+  阿瑟: 4133
 e se bai jiang:
-  阿塞拜疆: 9
-
-e se bai qiang:
-  阿塞拜疆: 9
-
+  阿塞拜疆: 4660
+e sen:
+  阿森: 5774
 e sha:
-  扼杀: 192
-  恶煞: 57
-
+  扼杀: 5191
+  恶煞: 4559
+e sha le:
+  扼杀了: 3805
+e sha zai:
+  扼杀在: 3292
 e sha zhe:
-  扼杀者: 0
-
-e sha zhu:
-  扼杀者: 0
-
-e shai:
-  扼杀: 192
-
-e shai zhe:
-  扼杀者: 0
-
-e shai zhu:
-  扼杀者: 0
-
+  扼杀者: 2046
+e shang:
+  额上: 4813
 e shao:
-  恶少: 17
-
-e she:
-  扼杀: 192
-
-e she zhe:
-  扼杀者: 0
-
-e she zhu:
-  扼杀者: 0
-
-e shen:
-  阿信: 21
-
+  恶少: 3146
+e shen li:
+  阿什利: 3189
 e sheng e qi:
-  恶声恶气: 28
-
-e sheng wu qi:
-  恶声恶气: 28
-
-e shi ji xia:
-  恶湿居下: 0
-
+  恶声恶气: 2828
+e shi:
+  恶事: 3432
+  俄式: 3111
 e shi ju xia:
-  恶湿居下: 0
-
-e shi jue:
-  阿是穴: 0
-
+  恶湿居下: 1026
 e shi li:
-  恶势力: 73
-
-e shi xue:
-  阿是穴: 0
-
+  恶势力: 4507
+  阿什利: 3189
+e shi po sui ji:
+  鄂式破碎机: 3213
+e shi you:
+  俄石油: 3092
 e shou:
-  扼守: 11
-
-e shou chen qing:
-  额手称庆: 5
-
+  扼守: 3195
 e shou cheng qing:
-  额手称庆: 5
-
+  额手称庆: 2768
 e shu:
-  阿叔: 13
-  额数: 4
-  莪术: 0
-  蛾术: 0
-
-e shu you:
-  莪术油: 0
-
-e shuo:
-  额数: 4
-
+  额数: 2845
+e shui:
+  阿水: 3622
 e si:
-  饿死: 505
-  扼死: 19
-
-e si gu:
-  阿斯菇: 0
-
+  阿斯: 6127
+  饿死: 5714
+  扼死: 2933
+e si de:
+  饿死的: 3156
+e si dun:
+  阿斯顿: 4279
+e si le:
+  饿死了: 3050
 e si pi lin:
-  阿司匹林: 14
-
-e si te:
-  阿斯特: 14
-
+  阿斯匹林: 3306
+e si ta:
+  阿斯塔: 3111
 e su:
-  恶俗: 78
-
-e suan:
-  锇酸: 0
-
-e tai:
-  阿太: 2
-
-e tang bao gan:
-  阿糖胞苷: 0
-
-e tang pao gan:
-  阿糖胞苷: 0
-
+  恶俗: 4886
+e su de:
+  恶俗的: 3561
+e tai si te:
+  阿泰斯特: 3011
+e te:
+  阿特: 4778
+e te jin si:
+  阿特金斯: 3065
+e te la si:
+  阿特拉斯: 3742
 e ti:
-  阿嚏: 4
-
-e ti pu si:
-  俄狄浦斯: 18
-
-e tiao:
-  哑调: 0
-
+  阿嚏: 2995
+e tong mu:
+  阿童木: 4212
 e tou:
-  额头: 941
-
+  额头: 6723
+e tou de:
+  额头的: 3824
+e tou he:
+  额头和: 3179
+e tou shang:
+  额头上: 5229
+e tou shang de:
+  额头上的: 5935
 e tu:
-  歹徒: 160
-  恶徒: 10
-
-e tu shen:
-  阿图什: 0
-
-e tu shen shi:
-  阿图什市: 0
-
-e tu shi:
-  阿图什: 0
-
-e tu shi shi:
-  阿图什市: 0
-
-e tuo:
-  讹脱: 1
-
-e tuo ke:
-  鄂托克: 0
-
+  恶徒: 4027
 e tuo ke qi:
-  鄂托克旗: 0
-
+  鄂托克旗: 2865
 e tuo pin:
-  阿托品: 1
-
-e tuo qing mei:
-  胺脱氢酶: 0
-
-e wa di:
-  阿瓦提: 0
-
-e wa di xian:
-  阿瓦提县: 0
-
-e wa di xuan:
-  阿瓦提县: 0
-
-e wa shi:
-  阿瓦提: 0
-
-e wa shi xian:
-  阿瓦提县: 0
-
-e wa shi xuan:
-  阿瓦提县: 0
-
-e wa ti:
-  阿瓦提: 0
-
-e wa ti xian:
-  阿瓦提县: 0
-
-e wa ti xuan:
-  阿瓦提县: 0
-
+  阿托品: 3228
 e wai:
-  额外: 379
-
+  额外: 7216
+e wai de:
+  额外的: 6015
+e wai fei yong:
+  额外费用: 3273
 e wai fu dan:
-  额外负担: 3
-
-e wai fu qie:
-  额外负担: 3
-
-e wai huan:
-  额外环: 0
-
-e wai ji:
-  额外其: 0
-
+  额外负担: 3043
+e wai huo de:
+  额外获得: 3048
+e wai jiang li:
+  额外奖励: 3094
 e wai kai zhi:
-  额外开支: 2
-
-e wai qi:
-  额外其: 0
-
-e wai shou bi:
-  额外收费: 0
-
+  额外开支: 2499
 e wai shou fei:
-  额外收费: 0
-
-e wai xiao bi:
-  额外小费: 0
-
-e wai xiao fei:
-  额外小费: 0
-
+  额外收费: 2413
+e wai shou ru:
+  额外收入: 3502
+e wai zhang:
+  俄外长: 3010
 e wan:
-  扼腕: 36
-
-e wan guang ying:
-  恶贯潢盈: 0
-
-e wan huang ying:
-  恶贯潢盈: 0
-
-e wan man ying:
-  恶贯满盈: 17
-
-e wan men ying:
-  恶贯满盈: 17
-
+  扼腕: 4405
 e wan tan xi:
-  扼腕叹息: 11
-
+  扼腕叹息: 3136
+e wang xin zhuan:
+  阿旺新传: 3257
 e wei:
-  阿魏: 0
-
+  额为: 5413
+  阿魏: 3278
+e wei jun su:
+  阿维菌素: 3107
 e wei suan:
-  阿魏酸: 0
-
+  阿魏酸: 2959
 e wen:
-  俄文: 90
-
+  俄文: 5359
 e wen ke:
-  鄂温克: 4
-
-e wen ke cou:
-  鄂温克族: 4
-
+  鄂温克: 3415
 e wen ke qi:
-  鄂温克旗: 0
-
-e wen ke zou:
-  鄂温克族: 4
-
+  鄂温克旗: 2137
 e wen ke zu:
-  鄂温克族: 4
-
+  鄂温克族: 3008
 e wo:
-  恶果: 86
-
+  呃我: 3377
 e wu:
-  讹误: 1
-
+  俄乌: 3568
+  讹误: 2797
 e wu yang shan:
-  遏恶扬善: 0
-
+  遏恶扬善: 1715
 e xi:
-  恶习: 134
-  鄂西: 37
-
+  恶习: 4850
+  阿西: 3879
+  鄂西: 2999
 e xiang:
-  阿翔: 1
-
-e xiao:
-  阿胶: 17
-
+  阿祥: 3537
 e xin:
-  恶心: 876
-  阿信: 21
-  歹心: 6
-
+  恶心: 7159
+  阿信: 4898
+  俄新: 3620
+e xin a:
+  恶心啊: 4140
+e xin de:
+  恶心的: 3510
+e xin de dong xi:
+  恶心的东西: 3182
+e xin de gan jue:
+  恶心的感觉: 3512
+e xin le:
+  恶心了: 3138
+e xin ou tu:
+  恶心呕吐: 4100
+e xin ren:
+  恶心人: 3114
+e xin she:
+  俄新社: 3168
+e xin si:
+  恶心死: 3382
+e xin wo:
+  恶心我: 3373
 e xing:
-  恶性: 200
-  恶行: 81
-
+  恶性: 6840
+  恶行: 4699
 e xing an jian:
-  恶性案件: 7
-
+  恶性案件: 3228
+e xing bing du:
+  恶性病毒: 3092
 e xing jing zheng:
-  恶性竞争: 7
-
+  恶性竞争: 4627
+e xing lin ba liu:
+  恶性淋巴瘤: 3287
 e xing peng zhang:
-  恶性膨胀: 7
-
-e xing shang han:
-  恶性伤寒: 0
-
+  恶性膨胀: 2905
 e xing shi gu:
-  恶性事故: 19
-
+  恶性事故: 3025
 e xing shi jian:
-  恶性事件: 21
-
+  恶性事件: 3620
 e xing xun huan:
-  恶性循环: 62
-
+  恶性循环: 5073
 e xing ya bu:
-  鹅行鸭步: 0
-
+  鹅行鸭步: 1312
 e xing zhong liu:
-  恶性肿瘤: 3
-
+  恶性肿瘤: 4719
 e xiu:
-  恶臭: 79
-
-e xiu wu:
-  恶臭物: 0
-
-e ya:
-  阿雅: 2
-
+  阿修: 4803
+e ya la:
+  阿亚拉: 3039
 e yan:
-  恶言: 23
-
-e yan hang:
-  恶狠狠: 298
-
-e yan hen:
-  恶狠狠: 298
-
-e yan ken:
-  恶狠狠: 298
-
-e yan shi xiao:
-  哑言失笑: 0
-
-e yan yan:
-  恶狠狠: 298
-
-e yan yin:
-  恶狠狠: 298
-
+  恶言: 3747
 e yao:
-  扼要: 66
-  饿么: 1
-
+  扼要: 5314
+e ye:
+  恶业: 3236
 e yi:
-  阿姨: 1193
-  恶意: 383
-  饿汉: 10
-  歹意: 8
-  遏抑: 3
-
-e yi shu zhi:
-  恶意透支: 0
-
+  恶意: 7542
+  阿姨: 7073
+  遏抑: 2864
+e yi chao zuo:
+  恶意炒作: 3202
+e yi cheng xu:
+  恶意程序: 3745
+e yi chuan tong:
+  恶意串通: 3187
+e yi dai ma:
+  恶意代码: 4549
+e yi de:
+  恶意的: 4890
+e yi di:
+  恶意地: 3114
+e yi gong ji:
+  恶意攻击: 6443
+e yi po huai:
+  恶意破坏: 3001
+e yi ruan jian:
+  恶意软件: 4309
 e yi tou zhi:
-  恶意透支: 0
-
+  恶意透支: 2764
+e yi tuo qian:
+  恶意拖欠: 3098
+e yi wang ye:
+  恶意网页: 3439
+e yi wang zhan:
+  恶意网站: 4218
 e yi zhong shang:
-  恶意中伤: 3
-
+  恶意中伤: 3150
 e yin:
-  恶言: 23
-  恶因: 1
-
-e yin hang:
-  恶狠狠: 298
-
-e yin hen:
-  恶狠狠: 298
-
-e yin huang yu:
-  讹音谎语: 0
-
-e yin huo zhong:
-  讹音惑众: 0
-
-e yin ken:
-  恶狠狠: 298
-
-e yin shi xiao:
-  哑言失笑: 0
-
-e yin yan:
-  恶狠狠: 298
-
-e yin yin:
-  恶狠狠: 298
-
+  恶因: 2808
+e you:
+  饿又: 3149
 e you e bao:
-  恶有恶报: 22
-
-e you wu bao:
-  恶有恶报: 22
-
+  恶有恶报: 3494
 e yu:
-  鳄鱼: 234
-  俄语: 68
-  阿谀: 43
-  恶语: 30
-  哑语: 6
-
+  俄语: 6723
+  鳄鱼: 5631
+  阿谀: 3681
+  恶语: 3630
 e yu chan mei:
-  阿谀谄媚: 2
-
+  阿谀谄媚: 1982
+e yu de:
+  鳄鱼的: 3159
+e yu fan yi:
+  俄语翻译: 3293
 e yu feng cheng:
-  阿谀奉承: 16
-
+  阿谀奉承: 3213
 e yu feng ying:
-  阿谀逢迎: 3
-
-e yu feng zheng:
-  阿谀奉承: 16
-
-e yu pang ying:
-  阿谀逢迎: 3
-
-e yu peng ying:
-  阿谀逢迎: 3
-
-e yu qu cong:
-  阿谀曲从: 0
-
-e yu qu zong:
-  阿谀曲从: 0
-
+  阿谀逢迎: 2267
+e yu pi:
+  鳄鱼皮: 3174
 e yu shang ren:
-  恶语伤人: 3
-
-e yu wen lei:
-  鳄鱼眼泪: 0
-
+  恶语伤人: 2289
 e yu yan lei:
-  鳄鱼眼泪: 0
-
+  鳄鱼眼泪: 2781
 e yu zhong shang:
-  恶语中伤: 1
-
-e yue gun zi:
-  阿月浑子: 3
-
-e yue hun zi:
-  阿月浑子: 3
-
+  恶语中伤: 2382
+e yuan dong:
+  俄远东: 3037
 e yun:
-  厄运: 155
-  噩运: 3
-
-e yun ke:
-  鄂温克: 4
-
-e yun ke cou:
-  鄂温克族: 4
-
-e yun ke qi:
-  鄂温克旗: 0
-
-e yun ke zou:
-  鄂温克族: 4
-
-e yun ke zu:
-  鄂温克族: 4
-
-e zai:
-  蛾灾: 0
-
-e zan de:
-  阿赞德: 0
-
+  厄运: 5134
+  噩运: 3265
+  恶运: 3181
+e zei:
+  恶贼: 3289
 e zha:
-  讹诈: 46
-  讹榨: 0
-
+  讹诈: 3278
 e zhan:
-  恶战: 57
-
+  恶战: 4396
+e zhan lve:
+  俄战略: 3039
 e zhang:
-  鹅掌: 6
-
-e zhao:
-  恶兆: 3
-  噩兆: 0
-
+  鹅掌: 3204
+e zhe:
+  饿着: 4272
+  恶者: 3171
+e zheng:
+  阿丁: 3720
+e zheng fu:
+  俄政府: 3236
 e zhi:
-  遏制: 313
-  遏止: 88
-  扼制: 18
-
+  遏制: 6771
+  遏止: 4895
+  恶之: 4285
+  扼制: 3559
+  俄制: 3506
+e zhi de:
+  遏制的: 3251
+e zhi fu bai:
+  遏制腐败: 3065
+e zhi hua:
+  恶之花: 3114
+e zhi zhong guo:
+  遏制中国: 3582
+e zhi zhu:
+  遏制住: 3149
+e zhong:
+  俄中: 3422
 e zhou:
-  鄂州: 1
-  哑调: 0
-
+  鄂州: 5900
 e zhou shi:
-  鄂州市: 0
-
+  鄂州市: 4164
 e zhu:
-  扼住: 40
-  遏阻: 4
-  扼阻: 0
-  莪术: 0
-  蛾术: 0
-
-e zhu you:
-  莪术油: 0
-
-e zhuan:
-  讹传: 34
-
-e zhuo:
-  恶浊: 9
-
-e zhuo tang:
-  阿卓糖: 0
-
+  阿朱: 4149
+  扼住: 3443
+  莪术: 3079
 e zi:
-  蛾子: 32
-  哑子: 18
-  讹字: 0
-
-e zi de meng:
-  哑子得梦: 0
-
-e zi dei meng:
-  哑子得梦: 0
-
-e zi te ke:
-  阿兹特克: 6
-
-e zou wei:
-  恶趣味: 1
-
+  蛾子: 3612
+e zong tong:
+  俄总统: 3222
 e zu:
-  遏阻: 4
-  扼阻: 0
-  颚足: 0
-
+  遏阻: 2967
 e zui jiang jiu:
-  恶醉强酒: 0
-
+  恶醉强酒: 1381
 e zui qiang jiu:
-  恶醉强酒: 0
-
+  恶醉强酒: 1381
 e zuo ju:
-  恶作剧: 257
-
+  恶作剧: 5290
+e zuo ju de:
+  恶作剧的: 3835
+e zuo ju zhi wen:
+  恶作剧之吻: 4627
+ei:
+  诶: 1075000
+  欸: 168750
+  誒: 3968
 en:
   恩: 121000000
-
+  摁: 2980000
+  奀: 890000
+  蒽: 733000
+  煾: 37300
+  䅰: 6930
+  嗯: 5683
+  䊐: 4600
+  䭓: 4420
+  䭡: 4140
+  䬶: 4100
+  㐻: 0
+  㕶: 0
+  糦: 0
+  饎: 0
+en a:
+  嗯啊: 3371
+  恩啊: 3322
 en ai:
-  恩爱: 142
-
+  恩爱: 5714
+en ai de:
+  恩爱的: 3832
 en ai fu qi:
-  恩爱夫妻: 19
-
+  恩爱夫妻: 3686
+en bo:
+  恩波: 4405
+en bo li:
+  恩波利: 3282
 en chong:
-  恩宠: 48
-
-en chong ru shan:
-  恩重如山: 10
-
+  恩宠: 3025
 en chou:
-  恩仇: 29
-
+  恩仇: 5316
+en chou lu:
+  恩仇录: 3523
 en ci:
-  恩赐: 91
-
+  恩赐: 4780
+  恩慈: 3596
+en ci de:
+  恩赐的: 3017
 en de:
-  恩德: 43
-
+  恩的: 5333
+  恩德: 4591
 en dian:
-  恩典: 112
-
-en ding:
-  摁钉: 0
-
-en ding er:
-  摁钉儿: 0
-
-en dou ci mu:
-  恩逾慈母: 0
-
-en dou ci wu:
-  恩逾慈母: 0
-
+  恩典: 5178
 en duan yi jue:
-  恩断义绝: 5
-
-en duo:
-  恩泽: 25
-
+  恩断义绝: 2896
+en en:
+  恩恩: 5582
+  嗯嗯: 4749
 en en ai ai:
-  恩恩爱爱: 17
-
-en en bu:
-  恩恩不: 0
-
-en en fou:
-  恩恩不: 0
-
+  恩恩爱爱: 3443
+en en en:
+  嗯嗯嗯: 3582
+en en yuan yuan:
+  恩恩怨怨: 4079
+en ge er:
+  恩格尔: 3432
+en ge er xi shu:
+  恩格尔系数: 3358
 en ge si:
-  恩格斯: 85
-
+  恩格斯: 4665
 en gong:
-  恩公: 21
-
-en gu mei na:
-  恩贾梅纳: 0
-
+  恩公: 3228
+en ha:
+  恩哈: 3286
+en hao:
+  恩好: 3630
+en he:
+  恩和: 4249
+  恩赫: 3148
+en heng:
+  嗯哼: 3826
+  恩哼: 3011
 en hui:
-  恩惠: 95
-
-en jia la:
-  恩加拉: 0
-
-en jia mei na:
-  恩贾梅纳: 0
-
+  恩惠: 5340
+en hui de:
+  恩惠的: 3063
 en jiang chou bao:
-  恩将仇报: 29
-
-en jiang qiu bao:
-  恩将仇报: 29
-
-en ke lu ma:
-  恩克鲁玛: 0
-
+  恩将仇报: 3192
+en jiu:
+  恩就: 3061
+en ke:
+  恩科: 3045
 en kou:
-  摁扣: 0
-
-en kou er:
-  摁扣儿: 0
-
-en na ge:
-  恩哪个: 0
-
-en ne ge:
-  恩哪个: 0
-
-en nei ge:
-  恩哪个: 0
-
+  摁扣: 2027
+en kun:
+  蒽醌: 3123
+en lai:
+  恩来: 5955
+en le:
+  恩了: 3129
+en na:
+  恩那: 3494
+  嗯那: 3070
+en ne:
+  恩呢: 3017
+en ni:
+  恩你: 3688
 en ping:
-  恩平: 2
-
+  恩平: 3860
+en ping shi:
+  恩平市: 3326
 en ping xian:
-  恩平县: 0
-
-en ping xuan:
-  恩平县: 0
-
-en qiang chou bao:
-  恩将仇报: 29
-
-en qiang qiu bao:
-  恩将仇报: 29
-
+  恩平县: 2132
 en qing:
-  恩情: 73
-
-en qiu:
-  恩仇: 29
-
+  恩情: 5056
 en ren:
-  恩人: 121
-
+  恩人: 5090
 en rong bing ji:
-  恩荣并济: 0
-
+  恩荣并济: 1220
 en shen yi chong:
-  恩深义重: 3
-
-en shen yi tong:
-  恩深义重: 3
-
+  恩深义重: 1904
 en shen yi zhong:
-  恩深义重: 3
-
+  恩深义重: 1904
 en shen yuan sheng:
-  恩甚怨生: 0
-
+  恩甚怨生: 990
 en shi:
-  恩师: 40
-  恩泽: 25
-  恩施: 21
-
+  恩施: 5418
+  恩是: 4285
+  恩师: 3863
 en shi shi:
-  恩施市: 0
-
-en shi yuan sheng:
-  恩甚怨生: 0
-
+  恩施市: 3444
+en shi zhou:
+  恩施州: 3368
 en si:
-  恩赐: 91
-
+  恩斯: 4798
 en si te:
-  恩斯特: 10
-
+  恩斯特: 3047
 en tong fu mu:
-  恩同父母: 1
-
-en tong fu wu:
-  恩同父母: 1
-
-en tong ru shan:
-  恩重如山: 10
-
-en tong zai cao:
-  恩同再造: 0
-
-en tong zai zao:
-  恩同再造: 0
-
-en wei bing chu:
-  恩威并著: 0
-
-en wei bing hang:
-  恩威并行: 0
-
-en wei bing heng:
-  恩威并行: 0
-
+  恩同父母: 1361
+en wei:
+  恩威: 3855
 en wei bing xing:
-  恩威并行: 0
-
+  恩威并行: 1362
 en wei bing yong:
-  恩威并用: 3
-
-en wei bing zhao:
-  恩威并著: 0
-
-en wei bing zhe:
-  恩威并著: 0
-
-en wei bing zhu:
-  恩威并著: 0
-
-en wei bing zhuo:
-  恩威并著: 0
-
+  恩威并用: 2468
+en xi:
+  恩熙: 3006
+en ya:
+  恩雅: 4007
 en yi:
-  恩泽: 25
-  恩施: 21
-  恩义: 16
-
-en yi shi:
-  恩施市: 0
-
+  恩义: 2981
 en yu:
-  恩遇: 6
-
+  恩遇: 2751
 en yu ci mu:
-  恩逾慈母: 0
-
-en yu ci wu:
-  恩逾慈母: 0
-
+  恩逾慈母: 977
 en yuan:
-  恩怨: 120
-
+  恩怨: 6654
 en yuan fen ming:
-  恩怨分明: 1
-
+  恩怨分明: 3041
 en ze:
-  恩泽: 25
-
+  恩泽: 3616
 en zhong ru shan:
-  恩重如山: 10
-
+  恩重如山: 2995
+en zhu:
+  摁住: 3015
 en zhun:
-  恩准: 36
-
+  恩准: 3222
+en zuo:
+  恩佐: 3157
+eng:
+  鞥: 6525
 er:
   二: 1180000000
   而: 763000000
@@ -2263,1945 +1371,4853 @@ er:
   兒: 48400000
   爾: 39000000
   児: 12100000
-
+  餌: 6110000
+  饵: 4010000
+  贰: 3950000
+  弐: 3700000
+  貳: 2860000
+  唲: 1800000
+  栭: 1540000
+  迩: 1490000
+  珥: 1430000
+  尓: 1350000
+  洱: 1240000
+  佴: 834000
+  鉺: 781000
+  洏: 681000
+  咡: 614000
+  尒: 463000
+  铒: 390000
+  邇: 381000
+  陑: 242000
+  鸸: 233000
+  檽: 169000
+  弍: 148000
+  侕: 145000
+  毦: 113000
+  薾: 94800
+  鲕: 89200
+  貮: 88700
+  峏: 75500
+  荋: 73600
+  鮞: 58500
+  眲: 53700
+  樲: 50300
+  栮: 47700
+  鴯: 44200
+  胹: 41500
+  耏: 40800
+  轜: 38500
+  輀: 37400
+  聏: 37100
+  袻: 30800
+  駬: 30600
+  衈: 27300
+  隭: 26800
+  刵: 26600
+  髵: 21800
+  誀: 21600
+  臑: 14750
+  濡: 13281
+  儞: 12200
+  㜨: 5450
+  䌺: 5260
+  䎠: 4690
+  㒃: 4520
+  㖇: 4080
+  㮕: 4030
+  㧫: 3970
+  㚷: 3940
+  腝: 3825
+  㛅: 3770
+  䋙: 3760
+  渳: 3712
+  䋩: 3680
+  㢽: 3580
+  䎟: 3540
+  䎶: 3470
+  䏪: 3430
+  䮘: 3420
+  䣵: 3340
+er a:
+  儿啊: 4886
+  而阿: 4300
+er ai:
+  而爱: 4337
+  儿爱: 3567
+er ai qing:
+  而爱情: 3148
+er ai yi ge ren:
+  而爱一个人: 3023
+er an:
+  二胺: 4009
+  而安: 3910
 er ba:
-  二八: 168
-
-er ba dao:
-  二把刀: 3
-
+  二八: 6156
+  而把: 5511
+  儿吧: 4645
+  二把: 4087
+  而八: 3228
 er ba jia ren:
-  二八佳人: 2
-
+  二八佳人: 2547
 er ba nian hua:
-  二八年华: 0
-
+  二八年华: 2626
 er ba shou:
-  二把手: 25
-
+  二把手: 3185
+er ba xian xiang:
+  二八现象: 3373
 er bai:
-  二百: 1057
-
-er bai er:
-  二百二: 21
-
-er bai mo:
-  二百万: 64
-
+  二百: 6804
+  而白: 3930
+er bai nian:
+  二百年: 4279
+er bai ren:
+  二百人: 3480
 er bai wan:
-  二百万: 64
-
+  二百万: 4243
 er bai wu:
-  二百五: 104
-
-er ban gu piao:
-  二板股票: 0
-
-er bang feng:
-  耳旁风: 10
-
+  二百五: 4772
+er bai yi shi:
+  二百一十: 3705
+er bai yuan:
+  二百元: 4030
+er ban:
+  二版: 6743
+  二班: 4933
+  二板: 4101
+er ban de:
+  二班的: 4542
+er ban shi chang:
+  二板市场: 3089
 er bao:
-  二炮: 112
-
+  二宝: 3261
+  二包: 3164
+er bao chi:
+  而保持: 4444
+er bao yuan:
+  而抱怨: 3011
 er bei:
-  二倍: 25
-  耳背: 14
-  尔辈: 0
-
-er bei ben:
-  二倍体: 3
-
+  而被: 6945
+  二倍: 4638
+  耳背: 3630
+er bei ai:
+  而悲哀: 3069
+er bei cheng wei:
+  而被称为: 3179
+er bei dai bu:
+  而被逮捕: 3286
+er bei de:
+  二倍的: 3166
+er bei gao:
+  二被告: 3091
+er bei ju jue:
+  而被拒绝: 3527
+er bei po:
+  而被迫: 3343
+er bei shang:
+  而悲伤: 3373
 er bei ti:
-  二倍体: 3
-
-er bei xing:
-  二倍性: 0
-
-er ben an la:
-  二苯胺蓝: 0
-
-er ben an lan:
-  二苯胺蓝: 0
-
-er ben e la:
-  二苯胺蓝: 0
-
-er ben e lan:
-  二苯胺蓝: 0
-
-er ben ji zuo:
-  二苯基唑: 0
-
+  二倍体: 2867
+er ben:
+  二本: 5393
+er ben bo:
+  而奔波: 3390
 er bi:
-  二笔: 7
-  二秘: 4
-  濡笔: 4
-
+  耳鼻: 7078
+  二笔: 3545
+  而比: 3512
+  二比: 3465
+  而必: 3116
 er bi hou:
-  耳鼻喉: 1
-
+  耳鼻喉: 5597
 er bi hou ke:
-  耳鼻喉科: 0
-
+  耳鼻喉科: 5080
+er bi xu:
+  而必须: 4294
+er bi yi:
+  二比一: 3311
 er bian:
-  耳边: 1329
-
+  耳边: 6991
+  而变: 5892
+  二遍: 4418
+  二边: 3026
+er bian cheng:
+  而变成: 3273
+er bian cheng le:
+  而变成了: 3142
+er bian chuan lai:
+  耳边传来: 4789
+er bian de:
+  而变得: 3421
+  耳边的: 3362
+er bian de geng:
+  而变得更: 3043
 er bian feng:
-  耳边风: 18
-
-er bian liang:
-  二变量: 0
-
+  耳边风: 3293
+er bian hai:
+  耳边还: 4025
+er bian hua:
+  而变化: 4817
+er bian qing:
+  耳边轻: 4598
+er bian qing qing:
+  耳边轻轻: 4778
+er bian qing sheng:
+  耳边轻声: 4469
+er bian shi:
+  耳边是: 4249
+er bian shuo:
+  耳边说: 4454
+er bian xiang qi:
+  耳边响起: 5403
+er bian xiao sheng:
+  耳边小声: 3859
+er bian you:
+  耳边又: 4225
+er biao xian:
+  而表现: 3485
 er bie:
-  而别: 141
-  二秘: 4
-
+  而别: 4619
+er bie ren:
+  而别人: 3211
 er bin si mo:
-  耳鬓厮磨: 18
-  耳鬓斯磨: 3
-
+  耳鬓厮磨: 3521
+  耳鬓斯磨: 1934
+er bing:
+  而并: 5188
+  耳病: 3222
+er bing fei:
+  而并非: 5336
 er bo:
-  二百: 1057
-
-er bo er:
-  二百二: 21
-
-er bo mo:
-  二百万: 64
-
-er bo wan:
-  二百万: 64
-
-er bo wu:
-  二百五: 104
-
+  二波: 4568
+  而薄: 3287
 er bu:
-  而不: 7423
-  耳部: 3
-
-er bu bang ting:
-  耳不旁听: 1
-
-er bu bang yin:
-  耳不旁听: 1
-
-er bu pang ting:
-  耳不旁听: 1
-
-er bu pang yin:
-  耳不旁听: 1
-
-er bu qu shi:
-  二部曲式: 0
-
+  而不: 7926
+  二部: 6654
+  二步: 6373
+  儿不: 5863
+  二不: 4329
+  耳不: 4132
+  耳部: 3598
+er bu an:
+  而不安: 3026
+er bu bei:
+  而不被: 4093
+er bu bi:
+  而不必: 5300
+er bu de:
+  而不得: 4798
+er bu de bu:
+  而不得不: 5232
+er bu duan:
+  而不断: 4584
+er bu gan:
+  而不敢: 4502
+er bu gu:
+  而不顾: 3830
+er bu guan:
+  而不管: 4261
+er bu hui:
+  而不会: 5389
+er bu jian:
+  而不见: 3802
+er bu jin jin:
+  而不仅仅: 4556
+er bu jin jin shi:
+  而不仅仅是: 3607
+er bu kao lv:
+  而不考虑: 3244
+er bu ke:
+  而不可: 5249
+er bu ke de:
+  而不可得: 3855
+er bu ken:
+  而不肯: 3434
+er bu luan:
+  而不乱: 3826
+er bu neng:
+  而不能: 6316
+er bu neng zi ba:
+  而不能自拔: 4367
+er bu qu:
+  二部曲: 4205
+er bu she:
+  而不舍: 3176
 er bu shi:
-  而不是: 2726
-
+  而不是: 7821
+  而不失: 4440
+er bu shi ai:
+  而不是爱: 4511
+er bu shi ba:
+  而不是把: 5277
+er bu shi cong:
+  而不是从: 5215
+er bu shi jian dan:
+  而不是简单: 5199
+er bu shi jin jin:
+  而不是仅仅: 4576
+er bu shi kao:
+  而不是靠: 5136
+er bu shi kong su:
+  而不是控诉: 3356
+er bu shi mang mu:
+  而不是盲目: 3451
+er bu shi na xie:
+  而不是那些: 4249
+er bu shi qi ta:
+  而不是其他: 4023
+er bu shi quan bu:
+  而不是全部: 3472
+er bu shi rang:
+  而不是让: 5340
+er bu shi ren shou:
+  而不是忍受: 3720
+er bu shi shen me:
+  而不是什么: 3299
+er bu shi ta:
+  而不是他: 3214
+er bu shi tong guo:
+  而不是通过: 4449
+er bu shi wei le:
+  而不是为了: 3236
+er bu shi wei liao:
+  而不是为了: 3236
+er bu shi wo:
+  而不是我: 3368
+er bu shi wo de:
+  而不是我的: 3300
+er bu shi wo men:
+  而不是我们: 3170
+er bu shi xian zai de:
+  而不是现在的: 4225
+er bu shi xiang:
+  而不是像: 5408
+  而不是向: 4449
+  而不是象: 3965
+er bu shi xiang fan:
+  而不是相反: 3382
+er bu shi yao:
+  而不是要: 3136
+er bu shi yi:
+  而不是以: 3163
+er bu shi yi ge:
+  而不是一个: 3400
+er bu shi yi wang:
+  而不是遗忘: 4205
+er bu shi yi wei:
+  而不是一味: 4285
+er bu shi yi zhong:
+  而不是一种: 4485
+er bu shi yin wei:
+  而不是因为: 3229
+er bu shi yong:
+  而不是用: 3313
+er bu shi yong lai:
+  而不是用来: 3041
+er bu shi you:
+  而不是由: 5004
+er bu shi zai:
+  而不是在: 3499
+er bu shi zhi:
+  而不是只: 5221
+er bu shi zhi jie:
+  而不是直接: 4431
+er bu shi zhi pei:
+  而不是支配: 3833
+er bu shi zhi wen:
+  而不是质问: 3316
+er bu shi zi ji:
+  而不是自己: 3217
+er bu tong:
+  而不同: 4813
+er bu xi:
+  而不惜: 3336
+er bu xiang:
+  而不像: 3830
+  而不想: 3189
+  而不象: 3094
 er bu xiu:
-  二不休: 43
-
+  二不休: 3986
+er bu xu:
+  而不需: 4134
+er bu xu yao:
+  而不需要: 4376
+er bu xue:
+  而不学: 3013
+er bu yao:
+  而不要: 5080
+er bu yi:
+  而不易: 3355
+er bu ying:
+  而不应: 4059
+er bu ying gai:
+  而不应该: 3744
+er bu ying xiang:
+  而不影响: 3195
+er bu yong:
+  而不用: 5005
+er bu yong dan xin:
+  而不用担心: 3675
+er bu yu:
+  而不语: 3219
+er bu yuan yi:
+  而不愿意: 3258
+er bu zai:
+  而不在: 3594
+er bu ze shou duan:
+  而不择手段: 3647
+er bu zhang yang:
+  而不张扬: 3179
+er bu zheng:
+  而不争: 3136
 er bu zhi:
-  二部制: 0
-
+  而不知: 4413
+er bu zhi shi:
+  而不只是: 4018
+er bu zhi yu:
+  而不至于: 3202
+er bu zi zhi:
+  而不自知: 4491
+er cai qu:
+  而采取: 4778
+er cai qu de:
+  而采取的: 4728
+er cai yong:
+  而采用: 4579
+er can lan:
+  而灿烂: 3054
 er cao:
-  尔曹: 3
-
+  尔曹: 2651
+er ce:
+  二册: 5027
+  二测: 3111
 er ceng:
-  二层: 218
-
+  二层: 6544
+er ceng de:
+  二层的: 3623
+er ceng jing:
+  而曾经: 3200
+er ceng lou:
+  二层楼: 3035
 er cha:
-  儿茶: 32
-
+  儿茶: 3859
+  二叉: 3084
 er cha fen:
-  儿茶酚: 10
-
+  儿茶酚: 3217
 er cha fen an:
-  儿茶酚胺: 9
-
-er cha fen e:
-  儿茶酚胺: 9
-
+  儿茶酚胺: 3085
+er cha shu:
+  二叉树: 3268
 er cha su:
-  儿茶素: 0
-
-er chen:
-  贰臣: 9
-  耳沉: 0
-
-er chen shang:
-  二陈汤: 1
-
-er chen tang:
-  二陈汤: 1
-
-er chen yang:
-  二陈汤: 1
-
+  儿茶素: 3217
+er chan dou:
+  而颤抖: 3159
+er chan sheng:
+  而产生: 6426
+er chan sheng de:
+  而产生的: 3812
+er chang:
+  二厂: 4413
+  而唱: 3364
+er chang chang:
+  而常常: 3069
+er chang qi:
+  而长期: 3634
+er chen zhong:
+  而沉重: 3255
 er cheng:
-  而成: 796
-
+  而成: 7443
+  二成: 4474
+er cheng de:
+  而成的: 6682
+er cheng gong:
+  而成功: 3914
+er cheng gong de:
+  而成功的: 4032
+er cheng le:
+  而成了: 3406
+er cheng li de:
+  而成立的: 4131
+er cheng li le:
+  而成立了: 3181
+er cheng shou:
+  而成熟: 3386
+er cheng shu:
+  而成熟: 3386
+er cheng wei:
+  而成为: 5466
+er cheng wei le:
+  而成为了: 3048
+er cheng wei liao:
+  而成为了: 3048
+er cheng xian:
+  而呈现: 3393
+er cheng zhang:
+  而成长: 3272
 er chi:
-  耳治: 0
-
+  而吃: 4122
+  二尺: 4089
+er chi chi:
+  而迟迟: 3525
+er chi jiu:
+  而持久: 3349
+er chong:
+  二重: 6166
 er chong chang:
-  二重唱: 19
-
-er chong ren ge:
-  二重人格: 1
-
+  二重唱: 3918
+er chong man:
+  而充满: 4413
+er chong shi:
+  而充实: 3079
+er chong xin:
+  而重新: 3756
 er chong xing:
-  二重性: 9
-
+  二重性: 3384
 er chong zou:
-  二重奏: 3
-
+  二重奏: 3468
 er chu:
-  而出: 1300
-
-er chu hua mu:
-  二硫化钼: 0
-
-er chu hua tan:
-  二硫化碳: 0
-
-er chu hua tie:
-  二硫化铁: 0
-
-er chu hua wu:
-  二硫化物: 0
-
-er chu jian:
-  二硫键: 0
-
+  而出: 7129
+er chu de:
+  而出的: 4116
+er chu le:
+  而除了: 3314
+er chu ming:
+  而出名: 3336
+er chu xian:
+  而出现: 5330
+er chu xian de:
+  而出现的: 3500
+er chu yu:
+  而处于: 3482
+er chuan:
+  二传: 3363
 er chuan shou:
-  二传手: 1
-
+  二传手: 2808
+er chuang zao de:
+  而创造的: 3233
 er chui:
-  耳垂: 79
-
+  耳垂: 4364
+er chun:
+  二醇: 4949
 er ci:
-  二次: 1772
-
+  二次: 8010
+  而此: 6289
+er ci chuang ye:
+  二次创业: 4344
+er ci ci:
+  而此次: 4289
 er ci da zhan:
-  二次大战: 75
-
-er ci dai zhan:
-  二次大战: 75
-
-er ci dian zi:
-  二次电子: 0
-
+  二次大战: 4268
 er ci fang cheng:
-  二次方程: 13
-
-er ci feng cheng:
-  二次方程: 13
-
+  二次方程: 3336
+er ci fen pei:
+  二次分配: 3065
 er ci ge ming:
-  二次革命: 17
-
-er ci ji ming:
-  二次革命: 17
-
-er ci kai bo:
-  二次开发: 14
-
+  二次革命: 4396
+er ci gong shui:
+  二次供水: 3013
+er ci han shu:
+  二次函数: 3231
+er ci hui yi:
+  二次会议: 5078
+er ci jin gong:
+  二次进攻: 3399
 er ci kai fa:
-  二次开发: 14
-
-er ci pang cheng:
-  二次方程: 13
-
-er ci po sui:
-  二次破碎: 0
-
-er ci qu mian:
-  二次曲面: 2
-
-er ci shou bi:
-  二次收费: 0
-
-er ci shou fei:
-  二次收费: 0
-
-er ci tai zhan:
-  二次大战: 75
-
-er ci wang cheng:
-  二次方程: 13
-
+  二次开发: 5267
+er ci ke:
+  而此刻: 4149
+er ci ke de:
+  而此刻的: 3168
+er ci nei:
+  二次内: 3011
+er ci shi:
+  而此时: 5504
+er ci shi de:
+  而此时的: 3061
+er ci shi jie da zhan:
+  二次世界大战: 6375
+er ci shi yong:
+  二次使用: 3543
+er ci wu ran:
+  二次污染: 4289
+er ci yuan:
+  二次元: 4606
 er cong:
-  耳聪: 13
-
+  而从: 6191
+er cong bu:
+  而从不: 3065
 er cong mu ming:
-  耳聪目明: 5
-
+  耳聪目明: 3085
+er cong mu qian:
+  而从目前: 3081
+er cong rong:
+  而从容: 3043
+er cui ruo:
+  而脆弱: 3142
+er cun:
+  二村: 4424
+  二寸: 3879
+er cun zai:
+  而存在: 5082
+er cun zai de:
+  而存在的: 3276
+er cuo guo:
+  而错过: 3570
+er cuo shi:
+  而错失: 3089
 er da:
-  二大: 243
-
+  二大: 6614
+  而大: 5651
+  尔达: 4895
+  而打: 4027
+  而达: 3450
+er da bu fen:
+  而大部分: 3174
+er da dao:
+  而达到: 4294
+er da dui:
+  二大队: 3485
+er da duo shu:
+  而大多数: 3771
+er da gu dong:
+  二大股东: 3261
+er da jia:
+  而大家: 3448
 er dai:
-  二大: 243
-  二代: 159
-
-er dan:
-  耳石: 2
-
-er dan hu:
-  二氮芴: 0
-
+  二代: 6795
+  而带: 4886
+  而代: 3561
+  而戴: 3286
+er dai lai de:
+  而带来的: 5366
+er dai shen fen zheng:
+  二代身份证: 3877
+er dai zhe:
+  而带着: 3314
+er dai zheng:
+  二代证: 3695
+er dan chun:
+  而单纯: 3338
+er dan sheng:
+  而诞生: 3272
 er dan wu:
-  二氮芴: 0
-
+  而耽误: 3567
+er dan wu le:
+  而耽误了: 3609
+er dan xin:
+  而担心: 3518
+er dan you:
+  而担忧: 3545
 er dang:
-  二档: 3
-
+  而当: 6445
+  二档: 3328
+er dang jia:
+  二当家: 3368
+er dang nian:
+  而当年: 3233
+er dang shi:
+  而当时: 4526
+er dang shi de:
+  而当时的: 4591
+er dang ta:
+  而当他: 3136
+  而当她: 3026
+er dang wo:
+  而当我: 3333
+er dang wo men:
+  而当我们: 3085
+er dang yi ge:
+  而当一个: 3074
+er dao:
+  二道: 5325
+  而到: 4803
+  而道: 4622
+  二到: 4218
+  儿道: 4155
 er dao fan zi:
-  二道贩子: 8
-
-er de zhu:
-  二地主: 0
-
+  二道贩子: 2791
+er dao le:
+  而到了: 4534
+er dao qu:
+  二道区: 3349
+er dao zhi:
+  而导致: 6436
+er dao zhi de:
+  而导致的: 4611
+er de:
+  儿的: 7192
+  二的: 6706
+  尔的: 6404
+  而得: 6059
+  尔德: 5601
+  耳的: 4708
+  而的: 3364
+er de chu:
+  而得出: 3341
+er de dao:
+  而得到: 4953
+er de dao de:
+  而得到的: 4783
+er de ming:
+  而得名: 4572
+er de shi hou:
+  二的时候: 3562
+er de shou:
+  儿的手: 3397
+er de xin:
+  儿的心: 3246
+er de yi:
+  而得以: 3818
 er deng:
-  二等: 201
-  尔等: 115
-
-er deng bi shu:
-  二等秘书: 4
-
-er deng bie shu:
-  二等秘书: 4
-
+  二等: 6621
+  尔等: 4638
+  儿等: 4315
+  而等: 3333
 er deng bing:
-  二等兵: 6
-
+  二等兵: 4695
+er deng dai:
+  而等待: 3233
 er deng gong:
-  二等功: 9
-
+  二等功: 3320
+er deng gong min:
+  二等公民: 3191
 er deng jiang:
-  二等奖: 28
-
-er deng mi shu:
-  二等秘书: 4
-
+  二等奖: 5906
 er deng pin:
-  二等品: 0
-
+  二等品: 2556
 er di:
-  饵敌: 0
-
-er di mian ming:
-  耳提面命: 6
-
-er di zhu:
-  二地主: 0
-
-er die:
-  二爹: 84
-  二叠: 10
-
+  儿地: 4534
+  二弟: 4104
+  二地: 3825
+  二帝: 3595
+er di er ge:
+  而第二个: 3625
+er dian:
+  二点: 6080
 er die ji:
-  二叠纪: 10
-  二叠系: 0
-
-er die jiao:
-  二踢脚: 7
-
-er die jue:
-  二踢脚: 7
-
-er die xi:
-  二叠系: 0
-
+  二叠纪: 2762
 er ding:
-  而定: 199
-
+  而定: 6818
+  耳钉: 4708
+  二丁: 3521
 er dong:
-  耳洞: 21
-
+  而动: 5249
+  耳洞: 4268
+  二栋: 3458
+  尔东: 3362
 er dong sheng:
-  尔冬升: 0
-
+  尔冬升: 3231
+er dou:
+  儿都: 5625
+er dou zheng:
+  而斗争: 3429
 er du:
-  二度: 41
-
+  二度: 6700
+  而独: 3388
+  而读: 3109
+  二读: 3103
+er du li:
+  而独立: 3736
+er du shu:
+  而读书: 3178
 er duan:
-  二段: 64
-
+  二段: 6818
+  而断: 3883
+  二端: 3021
 er duan shi:
-  二段式: 0
-
+  二段式: 2883
+er duan zan:
+  而短暂: 3085
+er duan zan de:
+  而短暂的: 3041
 er dui:
-  而对: 801
-
+  而对: 6818
+  儿对: 4593
+  二队: 4171
+er dui fang:
+  而对方: 4051
+er dui yi:
+  二对一: 3195
+er dui yu:
+  而对于: 6291
+er dui yu na xie:
+  而对于那些: 3057
+er dui yu yi xie:
+  而对于一些: 4138
+er dun:
+  尔顿: 5766
 er duo:
-  耳朵: 2704
-  二度: 41
-
-er e yang:
-  二恶英: 1
-
+  耳朵: 7453
+  尔多: 5650
+  而多: 4762
+er duo bian:
+  耳朵边: 3636
+er duo bu:
+  耳朵不: 3424
+er duo de:
+  耳朵的: 4516
+er duo dou:
+  耳朵都: 3506
+er duo he:
+  耳朵和: 3360
+er duo jiu:
+  耳朵就: 3083
+er duo li:
+  耳朵里: 5073
+er duo shang:
+  耳朵上: 4188
+er duo shi:
+  耳朵是: 3336
+er duo ting:
+  耳朵听: 4069
+er duo ye:
+  耳朵也: 3490
+er duo zai:
+  耳朵在: 3142
 er e ying:
-  二恶英: 1
-
-er er mu ran:
-  耳濡目染: 30
-
+  二恶英: 2945
+er er:
+  二二: 5924
 er er zi:
-  二儿子: 28
-
+  二儿子: 3486
+er fa:
+  而发: 5494
+  尔法: 3942
+er fa chou:
+  而发愁: 4230
+er fa chu:
+  而发出: 3565
+er fa chu de:
+  而发出的: 3496
+er fa sheng:
+  而发生: 5564
+er fa sheng de:
+  而发生的: 5636
+er fa zhan:
+  而发展: 4491
+er fan:
+  而返: 4516
+  而反: 3125
+er fan nao:
+  而烦恼: 4636
 er fang:
-  耳房: 46
-  二房: 34
-
+  二房: 4984
+  而放: 3637
+  耳放: 3610
+  耳房: 2887
 er fang dong:
-  二房东: 16
-
+  二房东: 2886
+er fang ji:
+  二纺机: 3114
+er fang qi:
+  而放弃: 5041
+er fang qi le:
+  而放弃了: 4841
 er fei:
-  而非: 761
-
+  而非: 6906
+  而飞: 4850
+  二妃: 4516
+  而费: 3295
+er fen:
+  二分: 6398
+  二份: 4516
+  而分: 4170
+er fen de:
+  二分的: 3562
+er fen dou:
+  而奋斗: 5058
+er fen dou de:
+  而奋斗的: 4883
+er fen fa:
+  二分法: 3301
 er fen ming yue:
-  二分明月: 0
-
-er fen xian:
-  二分线: 0
-
+  二分明月: 2686
+er fen shou:
+  而分手: 3059
+er fen zhi yi:
+  二分之一: 4893
+er fen zhong:
+  二分钟: 3533
 er feng:
-  耳风: 0
-
-er fou:
-  而不: 7423
-
-er fou bang ting:
-  耳不旁听: 1
-
-er fou bang yin:
-  耳不旁听: 1
-
-er fou pang ting:
-  耳不旁听: 1
-
-er fou pang yin:
-  耳不旁听: 1
-
-er fou shi:
-  而不是: 2726
-
-er fou xiu:
-  二不休: 43
-
+  而风: 4249
+er feng fu:
+  而丰富: 3769
+er feng kuang:
+  而疯狂: 3786
+er fou ding:
+  而否定: 3170
 er fu:
-  二副: 22
-  二伏: 1
-
+  尔夫: 5061
+  而复: 4772
+  而富: 3944
+  二副: 3584
+  二幅: 3562
+  二付: 3415
+  二附: 3233
+  耳福: 3116
+  二府: 3040
+  二服: 3003
+er fu chu:
+  而付出: 4080
+er fu qin:
+  而父亲: 3340
+er fu you:
+  而富有: 4542
+er fu za:
+  而复杂: 4047
+er fu za de:
+  而复杂的: 3168
+er fu ze:
+  而负责: 3316
+er fu zhong:
+  二附中: 3052
 er gai:
-  二汽: 5
-
+  而该: 4996
+  而改: 4396
+er gai bian:
+  而改变: 5436
+er gai gong si:
+  而该公司: 4230
+er gan:
+  而感: 3235
+er gan dao:
+  而感到: 5773
+er gan dao jiao ao:
+  而感到骄傲: 4076
+er gan dao zi hao:
+  而感到自豪: 4154
+er gan dong:
+  而感动: 4358
+er gang:
+  而刚: 3195
+er gang cai:
+  而刚才: 3171
+er gao:
+  而高: 4704
+  二高: 4454
+er gao gui:
+  而高贵: 3193
+er gao xing:
+  而高兴: 4249
+er gao zhong:
+  而告终: 4285
 er ge:
-  二哥: 521
-  尔格: 498
-  儿歌: 82
-
-er ge yi:
-  二合一: 8
-
+  二个: 7410
+  儿歌: 6787
+  二哥: 5241
+  而歌: 4008
+  尔格: 3463
+er ge ren:
+  二个人: 4754
+er ge xiao shi:
+  二个小时: 3275
+er ge yue:
+  二个月: 5491
+er ge zi:
+  二个字: 3783
+er gei:
+  而给: 4593
+  儿给: 4502
 er gen:
-  耳根: 142
-
+  耳根: 4556
+  而跟: 3857
+er gen ju:
+  而根据: 4627
 er gen qing jing:
-  耳根清净: 7
-
+  耳根清净: 2525
+er gen zi:
+  耳根子: 3098
+er geng:
+  而更: 5991
+  二更: 3755
+er geng duo:
+  而更多: 3348
+er geng jia:
+  而更加: 3326
+er geng zhong yao de shi:
+  而更重要的是: 3083
+er gong:
+  二宫: 4337
+  而攻: 3942
+er gong si:
+  二公司: 3783
+er gong zi:
+  二公子: 3502
+er gong zuo:
+  而工作: 4198
 er gou:
-  耳垢: 4
-
+  二狗: 3204
+  耳垢: 3199
 er gu:
-  耳鼓: 39
-
+  二股: 4101
+  耳鼓: 3465
+er gu dong:
+  二股东: 3417
+er gu du:
+  而孤独: 3091
+er gu yi:
+  而故意: 3740
+er gua:
+  耳挂: 3265
+er gua zi:
+  耳刮子: 3048
+er guan yu:
+  而关于: 3439
 er guang:
-  耳光: 445
-
-er guang zi:
-  耳光子: 4
-
+  耳光: 6573
+  而光: 4841
 er gui:
-  而归: 154
-  臑会: 0
-
+  而归: 5290
 er guo:
-  而过: 999
-
+  而过: 7006
+er guo de:
+  而过的: 3783
+er guo de shi hou:
+  而过的时候: 3356
+er guo qu:
+  而过去: 3221
+er guo shi:
+  而过时: 3222
 er guo tou:
-  二锅头: 64
-
-er hang:
-  而行: 500
-
+  二锅头: 4249
+er hai:
+  儿还: 4846
+  而还: 4261
+  洱海: 3557
+  而海: 3199
+er hai zi:
+  而孩子: 3708
 er hao:
-  二号: 329
-
-er he liao:
-  耳和髎: 0
-
-er he yao:
-  二和药: 0
-
+  二号: 6712
+  而好: 4367
+  儿好: 4205
+  而毫: 4036
+er hao lou:
+  二号楼: 3129
+er hao ren wu:
+  二号人物: 3384
+er hao xian:
+  二号线: 4151
+er he:
+  儿和: 5036
+  二合: 4944
+  而合: 4793
+  而和: 4552
+  二和: 4479
+  而喝: 3195
+er he ta:
+  而和他: 4007
 er he yi:
-  二合一: 8
-
-er he yue:
-  二和药: 0
-
-er heng:
-  而行: 500
-
+  二合一: 4783
+er hei:
+  二黑: 3492
+er hen:
+  儿很: 4289
+  而很: 3844
+er hen duo:
+  而很多: 4230
+er hong:
+  而红: 4044
 er hou:
-  而后: 846
-  尔后: 239
-
+  而后: 6980
+  尔后: 5114
+  耳后: 4268
+er hou de:
+  而后的: 3079
+er hou hui:
+  而后悔: 3295
+er hou kuai:
+  而后快: 3809
+er hou lai:
+  而后来: 3586
+er hou mian:
+  而后面: 3499
+er hou shi:
+  而后是: 3023
+er hou you:
+  而后又: 3966
+er hou zai:
+  而后在: 3192
+er hou zhe:
+  而后者: 4803
+er hou zhe de:
+  而后者的: 4690
+er hou zhe ze:
+  而后者则: 4615
+er hou zhe ze shi:
+  而后者则是: 3647
 er hu:
-  二胡: 129
-  儿戏: 99
-  二忽: 11
-  二乎: 0
-
+  二胡: 5333
+  二虎: 4556
+er hu de:
+  二胡的: 3101
+er hu lve:
+  而忽略: 4996
+er hu lve le:
+  而忽略了: 3825
+er hu shi:
+  而忽视: 4807
+er hu shi le:
+  而忽视了: 5082
+er hu xiang:
+  而互相: 3219
 er hua:
-  二话: 146
-  儿化: 8
-
-er hua bu shui:
-  二话不说: 55
-
+  二话: 5559
+  而化: 4294
+  而花: 3729
+  儿化: 2857
 er hua bu shuo:
-  二话不说: 55
-
-er hua bu tuo:
-  二话不说: 55
-
-er hua bu yue:
-  二话不说: 55
-
-er hua fou shui:
-  二话不说: 55
-
-er hua fou shuo:
-  二话不说: 55
-
-er hua fou tuo:
-  二话不说: 55
-
-er hua fou yue:
-  二话不说: 55
-
-er hua lian:
-  二花脸: 1
-
-er hua me shui:
-  二话没说: 62
-
-er hua me shuo:
-  二话没说: 62
-
-er hua me tuo:
-  二话没说: 62
-
-er hua me yue:
-  二话没说: 62
-
-er hua mei shui:
-  二话没说: 62
-
+  二话不说: 4850
 er hua mei shuo:
-  二话没说: 62
-
-er hua mei tuo:
-  二话没说: 62
-
-er hua mei yue:
-  二话没说: 62
-
+  二话没说: 4230
 er hua ming:
-  二化螟: 0
-
-er hua mo shui:
-  二话没说: 62
-
-er hua mo shuo:
-  二话没说: 62
-
-er hua mo tuo:
-  二话没说: 62
-
-er hua mo yue:
-  二话没说: 62
-
+  二化螟: 2864
 er huan:
-  耳环: 187
-  二环: 14
-
+  耳环: 6738
+  二环: 5908
+  而换: 3451
+er huan de:
+  耳环的: 3187
+er huan hu:
+  而欢呼: 3446
+er huan lu:
+  二环路: 4645
+er huan man:
+  而缓慢: 3065
+er huan nei:
+  二环内: 3570
 er huang:
-  二黄: 11
-  二簧: 10
-
+  二黄: 3313
 er huang di:
-  儿皇帝: 2
-
+  儿皇帝: 2680
+er huang zi:
+  二皇子: 3070
 er hui:
-  二回: 284
-  儿戏: 99
-  臑会: 0
-
+  二回: 5798
+  而回: 4704
+  儿会: 4261
+  而会: 4212
+er hui hen:
+  而悔恨: 3040
 er hun:
-  二婚: 8
-
-er hun tou:
-  二婚头: 1
-
-er huo liao:
-  耳和髎: 0
-
-er huo yao:
-  二和药: 0
-
-er huo yue:
-  二和药: 0
-
+  二婚: 3067
+er huo:
+  而获: 4695
+  而活: 4690
+er huo de:
+  而获得: 5038
+er huo zhe:
+  而活着: 3710
+er huo zhe de:
+  而活着的: 3534
 er ji:
-  耳机: 197
-  二级: 180
-  二极: 115
-  二期: 83
-  耳际: 51
-
+  二级: 7583
+  耳机: 7551
+  二季: 5340
+  而己: 4230
+  耳际: 4230
+  二忌: 3377
+  二极: 3211
+er ji cha kong:
+  耳机插孔: 3331
+er ji cheng shi:
+  二级城市: 3473
+er ji dai li:
+  二级代理: 3091
+er ji de:
+  耳机的: 4192
+  二级的: 3215
+er ji dong:
+  而激动: 3135
 er ji du:
-  二季度: 15
-
-er ji duo:
-  二季度: 15
-
-er ji fen hua:
-  二极分化: 0
-
-er ji gong cheng:
-  二期工程: 14
-
+  二季度: 5852
+er ji gao su huan cun:
+  二级高速缓存: 3062
+er ji gong lu:
+  二级公路: 3229
 er ji guan:
-  二极管: 108
-
-er ji qi ye:
-  二级企业: 0
-
-er ji zhun wei:
-  二级准尉: 0
-
-er ji zhun yu:
-  二级准尉: 0
-
+  二极管: 5441
+er ji hu:
+  而几乎: 3329
+er ji huan cun:
+  二级缓存: 4863
+er ji ji:
+  而积极: 3221
+er ji jia deng:
+  二级甲等: 3665
+er ji jie kou:
+  耳机接口: 3189
+er ji li:
+  耳机里: 3280
+er ji lie:
+  而激烈: 3048
+er ji mo:
+  而寂寞: 3392
+er ji shi:
+  而即使: 3363
+er ji shi chang:
+  二级市场: 5866
+er ji shi chang de:
+  二级市场的: 5573
+er ji shu chu:
+  耳机输出: 3343
+er ji ting:
+  耳机听: 3502
+er ji xian:
+  耳机线: 3258
+er ji xu:
+  而继续: 3755
+er ji xue ke:
+  二级学科: 3475
+er ji xue yuan:
+  二级学院: 3463
+er ji yi:
+  耳机一: 3159
+er ji yi shang:
+  二级以上: 3272
+er ji yu ming:
+  二级域名: 5665
+er ji zi zhi:
+  二级资质: 3197
 er jia:
-  二价: 9
-
-er jia an ji:
-  二甲胺基: 0
-
+  二甲: 5800
+  而家: 5478
+  而加: 4119
+  二价: 3257
 er jia ben:
-  二甲苯: 0
-
-er jia ben ji:
-  二甲苯基: 0
-
-er jia de:
-  二价的: 0
-
-er jia di:
-  二价的: 0
-
-er jia e ji:
-  二甲胺基: 0
-
-er jia ji jia:
-  二甲基甲: 0
-
-er jia shuang gu:
-  二甲双胍: 0
-
+  二甲苯: 4606
+er jia ji:
+  二甲基: 4780
+er jia mi:
+  二甲醚: 3055
+er jia ru:
+  而加入: 3362
 er jia shuang gua:
-  二甲双胍: 0
-
-er jia shuang hu:
-  二甲双胍: 0
-
+  二甲双胍: 2973
+er jia suan:
+  二甲酸: 3543
 er jian:
-  二间: 24
-  耳尖: 13
-
-er jian wei zai:
-  二坚为灾: 0
-
+  而建: 4817
+  而见: 3677
+  二间: 3492
+  耳尖: 3292
+  二建: 3290
+er jian ban:
+  二尖瓣: 3091
+er jian chi:
+  而坚持: 3187
+er jian dan:
+  而简单: 3799
+er jian de:
+  而建的: 3099
+er jian ding:
+  而坚定: 3451
+er jian ding de:
+  而坚定的: 3568
+er jian jian:
+  而渐渐: 3187
+er jian li de:
+  而建立的: 3192
+er jian shao:
+  而减少: 4249
 er jiang:
-  而降: 169
-
+  而将: 5396
+  而降: 5255
+  二将: 3830
+er jiang di:
+  而降低: 4300
+er jiao:
+  而叫: 3270
+er jiao ao:
+  而骄傲: 4136
 er jie:
-  二届: 171
-  二姐: 160
-  二价: 9
-
+  二届: 7045
+  二姐: 4469
+  二街: 4272
+  而解: 3094
 er jie de:
-  二价的: 0
-
-er jie di:
-  二价的: 0
-
+  二姐的: 3672
+er jie guo:
+  而结果: 3273
+er jie hun:
+  而结婚: 3309
+er jie hun de:
+  而结婚的: 3248
+er jie shou:
+  而接受: 3437
+er jie shu:
+  而结束: 3525
 er jin:
-  而今: 449
-  二进: 272
-  二斤: 74
-
+  而今: 5882
+  而尽: 4699
+  而进: 4545
+  而近: 4528
+  二进: 3732
+  二斤: 3535
+er jin de:
+  而今的: 3171
 er jin er hou:
-  而今而后: 1
-
-er jin gong:
-  二进宫: 6
-
-er jin neng hou:
-  而今而后: 1
-
-er jin wei zhi:
-  二进位制: 4
-
+  而今而后: 2218
+er jin jin:
+  而仅仅: 4020
+er jin nian:
+  而今年: 4765
+er jin ru:
+  而进入: 4418
+er jin tian:
+  而今天: 4908
+er jin wo:
+  而今我: 3003
+er jin xing:
+  而进行: 5182
+er jin xing de:
+  而进行的: 5463
+er jin yi bu:
+  而进一步: 3266
+er jin zhang:
+  而紧张: 3380
 er jin zhi:
-  二进制: 213
-
-er jin zhi ma:
-  二进制码: 3
-
+  二进制: 5653
+er jin zhi shu:
+  二进制数: 3087
 er jin zhi wei:
-  二进制位: 26
-
-er jing:
-  耳镜: 0
-
+  二进制位: 2762
+er jin zhi wen jian:
+  二进制文件: 3311
+er jing cai:
+  而精彩: 4660
+er jing chang:
+  而经常: 3465
+er jing guo:
+  而经过: 3514
+er jing shen:
+  而精神: 3419
 er jiu:
-  二舅: 72
-
+  儿就: 5221
+  二九: 4780
+  而就: 4513
+  二舅: 2959
+er jiu shi:
+  二就是: 4289
+  而就是: 3304
+er jiu zai:
+  而就在: 4526
 er ju:
-  而且: 17997
-
-er ju ben:
-  二聚体: 0
-
+  而据: 4817
+  二句: 4650
+  而居: 4576
+  二局: 4474
+  而聚: 3171
 er ju hua:
-  二聚化: 0
-
+  二句话: 4890
+er ju jue:
+  而拒绝: 4255
+er ju shi:
+  二居室: 4984
 er ju ti:
-  二聚体: 0
-
-er jue:
-  耳穴: 1
-
+  二聚体: 2832
+er ju xing:
+  而举行: 3255
+er ju you:
+  而具有: 4268
+er juan:
+  二卷: 5794
+er jue bu:
+  而绝不: 4061
+er jue bu shi:
+  而绝不是: 3485
+er jue de:
+  而觉得: 3331
+er jue ding:
+  而决定: 4025
+er jue wang:
+  而绝望: 3341
+er kai:
+  而开: 4174
+  二开: 3021
+er kai shi:
+  而开始: 4198
+er kai xin de:
+  而开心的: 3037
+er kan:
+  儿看: 4898
+  而看: 4695
+  二看: 3959
+er kang:
+  尔康: 4132
+er kao:
+  二靠: 3055
 er ke:
-  儿科: 62
-
+  儿科: 6128
+  尔克: 4813
+  而可: 4315
+  二科: 3740
+  耳科: 3265
+er ke ai:
+  而可爱: 3287
+er ke neng:
+  而可能: 4038
 er ke xue:
-  儿科学: 1
-  耳科学: 0
-
+  儿科学: 4817
+er ke yi:
+  而可以: 4076
+  而刻意: 3144
 er ke yi sheng:
-  儿科医生: 2
-
-er ke zhuan gu:
-  儿科专家: 0
-
+  儿科医生: 3299
 er ke zhuan jia:
-  儿科专家: 0
-
-er ke zhuan jie:
-  儿科专家: 0
-
+  儿科专家: 3370
 er kong:
-  耳孔: 32
-
+  而空: 4758
+  耳孔: 3040
+er ku:
+  而哭: 4198
+  而苦: 3514
+er ku ku:
+  而苦苦: 3199
+er ku nao:
+  而苦恼: 4344
+er ku qi:
+  而哭泣: 3523
 er kuai:
-  臑会: 0
-
+  二块: 4289
+er kuai le:
+  而快乐: 4383
+er kuai qian:
+  二块钱: 3182
 er kuang:
-  而况: 34
-
-er kui:
-  而归: 154
-
+  而况: 3395
+  而狂: 3342
 er kuo:
-  耳廓: 17
-
+  耳廓: 3261
+er la:
+  儿啦: 3437
 er lai:
-  而来: 2037
-  二来: 289
-  迩来: 3
-
+  而来: 7566
+  二来: 5636
+  儿来: 4984
+  尔来: 3683
+  迩来: 2119
+er lai dao:
+  而来到: 3280
+er lai de:
+  而来的: 6930
+er lai de shi:
+  而来的是: 3914
+er lai ne:
+  而来呢: 3043
 er lai zi:
-  二赖子: 0
-
+  而来自: 3722
+er lan:
+  而蓝: 3410
 er lang:
-  儿郎: 61
-
+  二郎: 5555
+  儿郎: 3432
+er lang fei:
+  而浪费: 3125
+er lang man:
+  而浪漫: 3364
 er lang shan:
-  二郎山: 3
-
+  二郎山: 3127
+er lang shen:
+  二郎神: 3261
 er lang tui:
-  二郎腿: 56
-
+  二郎腿: 3737
 er lao:
-  二老: 215
-
+  二老: 4405
+  而老: 4218
 er lao ban:
-  二老板: 9
-
+  二老板: 2872
+er le:
+  儿了: 5625
+  而乐: 4218
+er lei:
+  二类: 5446
 er leng zi:
-  二愣子: 0
-
+  二愣子: 2945
 er li:
-  而立: 267
-  耳力: 1
-
+  而立: 5968
+  而力: 4389
+  二里: 4364
+  耳里: 4294
+  儿里: 4074
+  而离: 3674
+  耳力: 3251
+  二李: 3139
+  二粒: 3111
+er li de:
+  而立的: 3644
+er li hun:
+  而离婚: 3087
+er li kai:
+  而离开: 4243
+er li mian:
+  而里面: 3018
 er li zhi nian:
-  而立之年: 22
-
-er lian ben:
-  二联体: 0
-
-er lian gao te:
-  二连浩特: 8
-
-er lian ge te:
-  二连浩特: 8
-
+  而立之年: 3981
+er lian:
+  二连: 4077
+  二联: 3828
 er lian hao te:
-  二连浩特: 8
-
-er lian ti:
-  二联体: 0
-
+  二连浩特: 4272
+er lian hao te shi:
+  二连浩特市: 3077
 er liang:
-  二两: 168
-
+  而两: 4628
+  二两: 4572
+  而亮: 3047
+er liang ge:
+  而两个: 4754
+er liang ge ren:
+  而两个人: 3627
 er liao:
-  饵料: 6
-
+  饵料: 4212
+er lie:
+  二列: 3199
 er lin suan:
-  二磷酸: 0
-
-er ling suan:
-  二磷酸: 0
-
+  二磷酸: 2982
+er ling:
+  而另: 6279
+  而令: 5182
+er ling ling:
+  二零零: 6621
+er ling ling ling:
+  二零零零: 3099
+er ling wai:
+  而另外: 4606
+er ling yi:
+  而另一: 4329
+er ling yi fang mian:
+  而另一方面: 3355
+er ling yi ge:
+  而另一个: 3299
+er ling yi wei:
+  而另一位: 3057
+er ling yi xie:
+  而另一些: 3074
+er ling yi zhong:
+  而另一种: 3385
 er liu:
-  二流: 119
-
-er liu hua mu:
-  二硫化钼: 0
-
+  二六: 5215
+  二流: 4876
+  而流: 4507
+  而留: 4469
+er liu de:
+  二流的: 3156
 er liu hua tan:
-  二硫化碳: 0
-
-er liu hua tie:
-  二硫化铁: 0
-
-er liu hua wu:
-  二硫化物: 0
-
+  二硫化碳: 2908
 er liu jian:
-  二硫键: 0
-
+  二硫键: 2722
+er liu xia:
+  而留下: 4591
 er liu zi:
-  二流子: 51
-
+  二流子: 3033
 er long:
-  耳聋: 31
-
-er long wen hei:
-  耳聋眼黒: 0
-
-er long yan hei:
-  耳聋眼黒: 0
-
+  耳聋: 4749
+  二龙: 4065
+er long shan:
+  二龙山: 3041
+er long xi zhu:
+  二龙戏珠: 3161
 er lou:
-  二楼: 575
-
-er luan shuang sheng:
-  二卵双生: 0
-
+  二楼: 6848
+er lou de:
+  二楼的: 3461
+er lu:
+  二路: 6056
+er luan:
+  而乱: 3444
 er lun:
-  而论: 260
-  二轮: 97
-  耳轮: 28
-
-er lun ying yuan:
-  二轮影院: 0
-
-er lv bei fan:
-  二律背反: 16
-
-er lv hua meng:
-  二氯化锰: 0
-
+  而论: 5023
+  二轮: 4665
+  耳轮: 3018
+er luo:
+  而落: 4364
+er luo lei:
+  而落泪: 3138
+er lv ben:
+  二氯苯: 3059
 er lv jia wan:
-  二氯甲烷: 0
-
+  二氯甲烷: 3200
 er lv yi wan:
-  二氯乙烷: 0
-
+  二氯乙烷: 3074
+er lve dai:
+  而略带: 3820
 er ma:
-  二妈: 20
-  儿马: 15
-
+  尔玛: 5905
+  二码: 3672
+  二马: 3263
+  儿马: 3070
+  二妈: 2550
+er ma lu:
+  二马路: 3150
+er ma ma:
+  而妈妈: 3219
+er mai:
+  耳麦: 5529
+  而买: 4050
+er man:
+  尔曼: 4883
+er man chang:
+  而漫长: 3179
+er man man:
+  而慢慢: 3299
+er man zu:
+  而满足: 3148
+er mang lu:
+  而忙碌: 3472
+er mang lu de:
+  而忙碌的: 3520
+er mang mu:
+  而盲目: 3518
+er mao:
+  二毛: 3452
+er mei:
+  而每: 5701
+  二枚: 5087
+  而美: 4650
+  而没: 4449
+  二妹: 3152
+  二没: 3018
+er mei ci:
+  而每次: 5393
+er mei ge:
+  而每个: 5616
+er mei guo:
+  而美国: 4989
+er mei hao:
+  而美好: 3783
+er mei li:
+  而美丽: 4789
+er mei neng:
+  而没能: 3922
+er mei tian:
+  而每天: 5285
+er mei yi ci:
+  而每一次: 4460
+er mei you:
+  而没有: 6280
+  儿没有: 3887
 er men:
-  二门: 144
-  耳门: 21
-
+  儿们: 4396
+  二门: 4218
+  耳门: 2878
 er mi:
-  尔日: 5
-  二秘: 4
-
-er mian gu:
-  二面角: 0
-
+  而密: 3043
+  二秘: 2522
+er mi ren:
+  而迷人: 3191
+er mi shi:
+  而迷失: 3074
+er mian:
+  而眠: 3618
+er mian dui:
+  而面对: 4890
 er mian jiao:
-  二面角: 0
-
-er mian jue:
-  二面角: 0
-
-er mian lu:
-  二面角: 0
-
+  二面角: 2755
 er miao:
-  鸸鹋: 0
-
+  鸸鹋: 2832
+er mie:
+  而灭: 3079
+er min:
+  而民: 3257
+er min gan:
+  而敏感: 3321
 er ming:
-  耳鸣: 36
-
-er ming diao lu:
-  饵名钓禄: 0
-
+  二名: 6318
+  耳鸣: 5949
+  而名: 4218
+  而明: 3647
+  而鸣: 3213
+er ming liang:
+  而明亮: 3328
 er mo:
-  二百: 1057
-  二万: 160
-  耳膜: 99
-  二无: 50
-
-er mo er:
-  二百二: 21
-
-er mo mo:
-  二百万: 64
-
-er mo wan:
-  二百万: 64
-
-er mo wu:
-  二百五: 104
-
+  耳膜: 4908
+  二模: 3149
+er mo sheng:
+  而陌生: 3135
 er mu:
-  耳目: 180
-
-er mu hou gua:
-  耳目喉舌: 0
-
-er mu hou she:
-  耳目喉舌: 0
-
-er mu shi cong:
-  耳目失聪: 0
-
+  耳目: 5309
+er mu qian:
+  而目前: 5748
+er mu qin:
+  而母亲: 3129
 er mu yi xin:
-  耳目一新: 34
-
-er mu zhi:
-  二拇指: 3
-
-er mu zhi yu:
-  耳目之娱: 0
-
+  耳目一新: 5255
+er mu yi xin de:
+  耳目一新的: 4337
+er na:
+  而那: 6034
+  儿那: 4579
+er na ge:
+  而那个: 4928
+er na ke:
+  而那颗: 3037
+er na shi:
+  而那时: 3207
+er na shi hou:
+  而那时候: 3032
+er na wei:
+  而那位: 3206
+er na xie:
+  而那些: 5631
+er na zhi:
+  而那只: 3139
+er na zhong:
+  而那种: 3486
 er nai:
-  而能: 172
-  二奶: 112
-
+  二奶: 5985
+er nai de:
+  二奶的: 3393
 er nan:
-  儿男: 23
-
+  二男: 4376
+  而难: 3900
+  而男: 3811
+er nan guo:
+  而难过: 3390
+er nan hai:
+  而男孩: 3992
+er nan ren:
+  而男人: 4093
+er nan xing:
+  而男性: 3506
+er nan yi:
+  而难以: 4230
+er ne:
+  儿呢: 4367
+er nei:
+  而内: 4141
+  耳内: 3556
 er neng:
-  而能: 172
-
+  而能: 4933
+er neng gou:
+  而能够: 3518
+er ni:
+  而你: 6890
+  儿你: 4677
+er ni bu:
+  而你不: 3282
+er ni bu shi:
+  而你不是: 3116
+er ni de:
+  而你的: 3900
+er ni de xin:
+  而你的心: 3157
+er ni dui:
+  而你对: 3699
+er ni hai:
+  而你还: 3258
+er ni jiu:
+  而你就: 3222
+er ni jiu shi:
+  而你就是: 3152
+er ni jiu shi wo:
+  而你就是我: 3040
+er ni mei you:
+  而你没有: 3268
+er ni men:
+  而你们: 4020
+er ni ne:
+  而你呢: 3279
+er ni qu:
+  而你去: 3136
+er ni que:
+  而你却: 3311
+er ni que bu zhi dao:
+  而你却不知道: 3004
+er ni que shi:
+  而你却是: 3156
+er ni shi:
+  而你是: 3523
+er ni shi wo de:
+  而你是我的: 3025
+er ni shuo:
+  而你说: 3272
+er ni wo:
+  而你我: 3184
+er ni xian zai:
+  而你现在: 3139
+er ni ye:
+  而你也: 3737
+er ni you:
+  而你又: 3656
+  而你有: 3219
+er ni yu:
+  而你与: 3017
+er ni zhe shi:
+  而你这时: 3067
+er ni zhi shi:
+  而你只是: 3048
+er ni zi ji:
+  而你自己: 3172
+er ni zong shi:
+  而你总是: 3055
 er nian:
-  二年: 1453
-
+  二年: 7368
+er nian de:
+  二年的: 3477
 er nian ji:
-  二年级: 153
-
-er nian ji hua:
-  二年计划: 0
-
+  二年级: 6771
+er nian ji de:
+  二年级的: 3358
+er nian ji xue sheng:
+  二年级学生: 3113
+er nian le:
+  二年了: 3083
+er nian qian:
+  二年前: 4418
+er nian qing:
+  而年轻: 3309
 er nian sheng:
-  二年生: 7
-
+  二年生: 4588
+er nian yi shang:
+  二年以上: 4376
+er nian zhi:
+  二年制: 3021
 er niang:
-  二娘: 378
-
-er nuan mu ran:
-  耳濡目染: 30
-
-er nuo mu ran:
-  耳濡目染: 30
-
+  二娘: 3335
+er nin:
+  而您: 4435
+er ning jing:
+  而宁静: 3094
+er niu qu:
+  而扭曲: 3345
+er nong:
+  而弄: 3123
+er nu li:
+  而努力: 6173
+er nu li de:
+  而努力的: 3096
+er nu li fen dou:
+  而努力奋斗: 4563
+er nu li zhe:
+  而努力着: 3321
 er nv:
-  儿女: 766
-
+  儿女: 7197
+  二女: 4895
+  而女: 4255
+er nv de:
+  儿女的: 4511
+er nv er:
+  二女儿: 3479
+er nv hai:
+  而女孩: 4485
+er nv men:
+  儿女们: 4126
 er nv qing chang:
-  儿女情长: 36
-
-er nv qing zhang:
-  儿女情长: 36
-
+  儿女情长: 4218
+er nv ren:
+  而女人: 4309
+er nv ren de:
+  而女人的: 4873
 er nv xin chang:
-  儿女心肠: 6
-
-er nv zhi zhai:
-  儿女之债: 0
-
+  儿女心肠: 1554
+er nv xing:
+  而女性: 3833
+er pai:
+  二拍: 3505
+er pan:
+  耳畔: 4893
 er pang:
-  耳房: 46
-  二房: 34
-
-er pang dong:
-  二房东: 16
-
+  耳旁: 4383
+er pang de:
+  耳旁的: 3658
 er pang feng:
-  耳旁风: 10
-
+  耳旁风: 3226
 er pao:
-  二炮: 112
-
+  二炮: 4279
+  而跑: 3479
+er pao qi:
+  而抛弃: 3096
+er peng you:
+  而朋友: 3010
 er pi:
-  二批: 74
-
-er pi lian:
-  二皮脸: 1
-
-er pou:
-  耳部: 3
-
-er pou qu shi:
-  二部曲式: 0
-
-er pou zhi:
-  二部制: 0
-
+  二批: 6080
+er pi lu qu:
+  二批录取: 3065
+er pian:
+  二片: 4249
+er pian pian:
+  而偏偏: 3221
+er piao liang:
+  而漂亮: 3077
+er piao liang de:
+  而漂亮的: 3286
+er pin ming:
+  而拼命: 3105
+er ping:
+  二平: 3050
+er ping jing:
+  而平静: 3417
+er ping jing de:
+  而平静的: 3166
+er ping shi:
+  而平时: 3111
+er po huai:
+  而破坏: 3278
+er pu tong:
+  而普通: 3795
 er qi:
-  而起: 658
-  二期: 83
-  濡湿: 63
-  二汽: 5
-
+  二期: 7212
+  而起: 6818
+  二七: 5633
+  而其: 5485
+  而泣: 4469
+  尔奇: 4396
+  尔其: 3939
+  二气: 3656
+  二汽: 3378
+  而弃: 3149
+er qi de:
+  而起的: 3617
 er qi gong cheng:
-  二期工程: 14
-
+  二期工程: 4992
+er qi lu:
+  二七路: 3109
+er qi qu:
+  二七区: 3670
+er qi shi:
+  而其实: 3109
+er qi ta:
+  而其他: 5295
+  而其它: 4337
+er qi ta de:
+  而其他的: 3079
+er qi xiang mu:
+  二期项目: 3475
+er qi zhong:
+  而其中: 5249
+er qi zhong de:
+  而其中的: 3079
+er qi zi:
+  而妻子: 3032
+er qia qia:
+  而恰恰: 3924
 er qian:
-  二千: 319
-
-er qian mo:
-  二千万: 11
-
+  二千: 6271
+  而前: 4449
+  二钱: 3098
+er qian dan:
+  二千石: 3096
+er qian ren:
+  二千人: 3839
 er qian wan:
-  二千万: 11
-
-er qiao ji ben:
-  二硝基苯: 0
-
+  二千万: 3708
+er qian yuan:
+  二千元: 3299
+er qiang:
+  而强: 3744
+er qiang ji:
+  二羟基: 3092
+er qiang lie:
+  而强烈: 3426
+er qiao:
+  二桥: 3627
+  二乔: 3072
 er qie:
-  而且: 17997
-
+  而且: 8712
+  而切: 3008
+er qie an zhao:
+  而且按照: 3099
+er qie ba:
+  而且把: 4249
+er qie bao kuo:
+  而且包括: 3441
+er qie bei:
+  而且被: 4198
+er qie bi:
+  而且比: 4322
+er qie bi jiao:
+  而且比较: 3684
+er qie bi xu:
+  而且必须: 4376
+er qie bing:
+  而且并: 3642
+er qie bu:
+  而且不: 5890
+er qie bu duan:
+  而且不断: 3133
+er qie bu guan:
+  而且不管: 3161
+er qie bu neng:
+  而且不能: 3125
+er qie bu shao:
+  而且不少: 3414
+er qie bu shi:
+  而且不是: 3279
+er qie bu yao:
+  而且不要: 3139
+er qie bu yong:
+  而且不用: 3307
+er qie bu zhi:
+  而且不止: 3111
+er qie chang chang:
+  而且常常: 3377
+er qie cheng wei:
+  而且成为: 3316
+er qie chong man:
+  而且充满: 3266
+er qie chu le:
+  而且除了: 3116
+er qie ci:
+  而且此: 4133
+er qie cong:
+  而且从: 4212
+er qie da:
+  而且大: 4464
+er qie da bu fen:
+  而且大部分: 4568
+er qie da duo:
+  而且大多: 3725
+er qie da duo shu:
+  而且大多数: 3432
+er qie da jia:
+  而且大家: 3592
+er qie dai:
+  而且带: 3428
+er qie dang:
+  而且当: 3753
+er qie dang shi:
+  而且当时: 3463
+er qie dao:
+  而且到: 3575
+er qie dou:
+  而且都: 5339
+er qie dou shi:
+  而且都是: 3241
+er qie dui:
+  而且对: 5610
+er qie dui fang:
+  而且对方: 3261
+er qie dui yu:
+  而且对于: 4396
+er qie duo shu:
+  而且多数: 3265
+er qie fei chang:
+  而且非常: 4563
+er qie gai:
+  而且该: 3974
+er qie gan jue:
+  而且感觉: 3255
+er qie gei:
+  而且给: 3503
+er qie gen:
+  而且跟: 3375
+er qie gen ben:
+  而且根本: 3402
+er qie gen ju:
+  而且根据: 3289
+er qie geng:
+  而且更: 5027
+er qie geng jia:
+  而且更加: 3174
+er qie gong si:
+  而且公司: 3516
+er qie guan xi:
+  而且关系: 3304
+er qie hai:
+  而且还: 7422
+er qie hai ba:
+  而且还把: 3191
+er qie hai bei:
+  而且还被: 3187
+er qie hai bi xu:
+  而且还必须: 3127
+er qie hai bu shi:
+  而且还不是: 3206
+er qie hai dai:
+  而且还带: 3142
+er qie hai dei:
+  而且还得: 3184
+er qie hai dui:
+  而且还对: 3301
+er qie hai gei:
+  而且还给: 3214
+er qie hai he:
+  而且还和: 3063
+er qie hai hui:
+  而且还会: 3645
+er qie hai ke neng:
+  而且还可能: 3195
+er qie hai rang:
+  而且还让: 3144
+er qie hai shi:
+  而且还是: 5555
+er qie hai wei:
+  而且还为: 3166
+er qie hai yao:
+  而且还要: 3976
+er qie hai you:
+  而且还有: 4285
+er qie hai you hen duo:
+  而且还有很多: 3192
+er qie hai you yi ge:
+  而且还有一个: 3214
+er qie hao:
+  而且好: 4052
+er qie hao xiang:
+  而且好象: 3588
+  而且好像: 3556
+er qie he:
+  而且和: 4285
+er qie hen:
+  而且很: 5458
+er qie hen duo:
+  而且很多: 4464
+er qie hen duo ren:
+  而且很多人: 4249
+er qie hen rong yi:
+  而且很容易: 5027
+er qie hen you ke neng:
+  而且很有可能: 3030
+er qie huan gei:
+  而且还给: 3214
+er qie hui:
+  而且会: 5340
+er qie ji ben:
+  而且基本: 3061
+er qie ji ben shang:
+  而且基本上: 3141
+er qie ji hu:
+  而且几乎: 4029
+er qie ji shi:
+  而且即使: 3956
+er qie jia ge:
+  而且价格: 4567
+er qie jiang:
+  而且将: 4367
+er qie jin nian:
+  而且今年: 3287
+er qie jin tian:
+  而且今天: 3444
+er qie jing chang:
+  而且经常: 3912
+er qie jing guo:
+  而且经过: 3096
+er qie jing ran:
+  而且竟然: 3096
+er qie jiu:
+  而且就: 4013
+er qie jiu suan:
+  而且就算: 3857
+er qie ju:
+  而且据: 3488
+er qie ju ran:
+  而且居然: 3347
+er qie ju you:
+  而且具有: 4444
+er qie jue de:
+  而且觉得: 3484
+er qie jue dui:
+  而且绝对: 3417
+er qie kai shi:
+  而且开始: 3157
+er qie kan:
+  而且看: 4772
+er qie ke neng:
+  而且可能: 4309
+er qie ke yi:
+  而且可以: 5776
+er qie ken ding:
+  而且肯定: 3055
+er qie li:
+  而且离: 3113
+er qie li mian:
+  而且里面: 3313
+er qie lian:
+  而且连: 3039
+er qie liang:
+  而且两: 3860
+er qie liang ge:
+  而且两个: 4198
+er qie liang ge ren:
+  而且两个人: 3321
+er qie ling:
+  而且令: 3021
+er qie mei:
+  而且每: 5480
+  而且没: 3199
+er qie mei ci:
+  而且每次: 3351
+er qie mei ge:
+  而且每个: 3004
+er qie mei guo:
+  而且美国: 3116
+er qie mei nian:
+  而且每年: 3432
+er qie mei you:
+  而且没有: 4850
+er qie mu qian:
+  而且目前: 4077
+er qie na:
+  而且那: 4513
+er qie na ge:
+  而且那个: 3353
+er qie na shi hou:
+  而且那时候: 4122
+er qie na xie:
+  而且那些: 3170
+er qie neng:
+  而且能: 5080
+er qie neng gou:
+  而且能够: 4396
+er qie ni:
+  而且你: 5460
+er qie qi:
+  而且其: 4636
+er qie qi zhong:
+  而且其中: 3927
+er qie quan bu:
+  而且全部: 3371
+er qie rang:
+  而且让: 3614
+er qie ren:
+  而且人: 3875
+er qie ren jia:
+  而且人家: 3197
+er qie ren wei:
+  而且认为: 3013
+er qie rong yi:
+  而且容易: 4205
+er qie ru guo:
+  而且如果: 4572
+er qie shen me:
+  而且什么: 3055
+er qie shen ti:
+  而且身体: 3096
+er qie shi:
+  而且是: 4742
+  而且使: 4344
+er qie shi fen:
+  而且十分: 3684
+er qie shi ge:
+  而且是个: 3582
+er qie shi hen:
+  而且是很: 3221
+er qie shi jian:
+  而且时间: 3479
+er qie shi na me:
+  而且是那么: 3128
+er qie shi wo:
+  而且是我: 3299
+er qie shi yi ge:
+  而且是一个: 3380
+er qie shi yong:
+  而且使用: 4080
+er qie shi zai:
+  而且是在: 3674
+er qie shu liang:
+  而且数量: 3039
+er qie shuang fang:
+  而且双方: 3039
+er qie shuo:
+  而且说: 4279
+er qie si hu:
+  而且似乎: 3534
+er qie su du:
+  而且速度: 3795
+er qie sui zhe:
+  而且随着: 3857
+er qie suo:
+  而且所: 3463
+er qie suo you:
+  而且所有: 3564
+er qie ta:
+  而且他: 6084
+  而且她: 5283
+  而且它: 5218
+er qie ta de:
+  而且它的: 5421
+er qie ta dui:
+  而且他对: 3138
+er qie ta hai:
+  而且她还: 5345
+  而且它还: 4749
+er qie ta men:
+  而且他们: 5073
+  而且它们: 3645
+  而且她们: 3282
+er qie ta men de:
+  而且他们的: 5611
+er qie ta men dou:
+  而且他们都: 4677
+er qie ta ye:
+  而且她也: 5175
+er qie ta you:
+  而且他有: 3170
+er qie ta zai:
+  而且他在: 3429
+er qie tai:
+  而且太: 3179
+er qie te bie:
+  而且特别: 3316
+er qie ting shuo:
+  而且听说: 3963
+er qie tong chang:
+  而且通常: 3480
+er qie tong guo:
+  而且通过: 4042
+er qie tong shi:
+  而且同时: 3065
+er qie tong yang:
+  而且同样: 3021
+er qie wan quan:
+  而且完全: 3811
+er qie wang wang:
+  而且往往: 3804
+er qie wei:
+  而且为: 4119
+er qie wei dao:
+  而且味道: 3054
+er qie wei le:
+  而且为了: 3620
+er qie wei liao:
+  而且为了: 3620
+er qie wo:
+  而且我: 6777
+er qie wo men:
+  而且我们: 5087
+er qie wo ren wei:
+  而且我认为: 3345
+er qie wo yi jing:
+  而且我已经: 3166
+er qie wu fa:
+  而且无法: 3121
+er qie wu lun:
+  而且无论: 3098
+er qie xi huan:
+  而且喜欢: 3322
+er qie xi wang:
+  而且希望: 3141
+er qie xian zai:
+  而且现在: 4803
+er qie xiang:
+  而且想: 4294
+er qie xiang dang:
+  而且相当: 3237
+er qie xiao guo:
+  而且效果: 3463
+er qie xin:
+  而且新: 3672
+er qie xu duo:
+  而且许多: 3490
+er qie xu yao:
+  而且需要: 4192
+er qie xue xiao:
+  而且学校: 3004
+er qie yao:
+  而且要: 5906
+er qie yao qiu:
+  而且要求: 3441
+er qie yao zai:
+  而且要在: 3148
+er qie ye:
+  而且也: 6478
+er qie ye bu shi:
+  而且也不是: 4559
+er qie ye hui:
+  而且也会: 3236
+er qie ye wei:
+  而且也为: 3084
+er qie yi:
+  而且一: 4813
+  而且以: 4364
+  而且已: 3712
+er qie yi ban:
+  而且一般: 3499
+er qie yi dan:
+  而且一旦: 3830
+er qie yi ding:
+  而且一定: 3859
+er qie yi ge:
+  而且一个: 3872
+er qie yi hou:
+  而且以后: 3128
+er qie yi jing:
+  而且已经: 4449
+er qie yi qian:
+  而且以前: 3109
+er qie yi xie:
+  而且一些: 3356
+er qie yi zhi:
+  而且一直: 3610
+er qie yin wei:
+  而且因为: 4294
+er qie ying gai:
+  而且应该: 3774
+er qie ying xiang:
+  而且影响: 3353
+er qie yong:
+  而且用: 4185
+er qie yong you:
+  而且拥有: 3434
+er qie yong yuan:
+  而且永远: 3286
+er qie you:
+  而且有: 6290
+  而且又: 5206
+  而且由: 3120
+er qie you de:
+  而且有的: 3622
+er qie you le:
+  而且有了: 3181
+er qie you li yu:
+  而且有利于: 3273
+er qie you shi:
+  而且有时: 3470
+er qie you shi hou:
+  而且有时候: 3059
+er qie you xi:
+  而且游戏: 3011
+er qie you xie:
+  而且有些: 4116
+er qie you you:
+  而且又有: 4908
+er qie you yu:
+  而且由于: 4871
+er qie you zhu yu:
+  而且有助于: 3057
+er qie yu:
+  而且与: 4396
+er qie yue:
+  而且越: 4103
+er qie yue lai yue:
+  而且越来越: 4559
+er qie zai:
+  而且在: 6871
+er qie zai ta:
+  而且在他: 3166
+er qie zhang:
+  而且长: 3399
+er qie zhe:
+  而且这: 6285
+er qie zhe ci:
+  而且这次: 3625
+er qie zhe ge:
+  而且这个: 4850
+er qie zhe li:
+  而且这里: 3623
+er qie zhe me:
+  而且这么: 3084
+er qie zhe xie:
+  而且这些: 4789
+er qie zhe yang:
+  而且这样: 3732
+er qie zhe zhong:
+  而且这种: 3691
+er qie zhen:
+  而且真: 3200
+er qie zheng:
+  而且正: 3506
+er qie zheng ge:
+  而且整个: 3156
+er qie zheng zai:
+  而且正在: 3459
+er qie zhi:
+  而且只: 4507
+er qie zhi chi:
+  而且支持: 3270
+er qie zhi dao:
+  而且知道: 3089
+er qie zhi jie:
+  而且直接: 3582
+er qie zhi liang:
+  而且质量: 3299
+er qie zhi shi:
+  而且只是: 3200
+er qie zhi yao:
+  而且只要: 4042
+er qie zhi you:
+  而且只有: 3961
+er qie zhong guo:
+  而且中国: 3565
+er qie zhu yao:
+  而且主要: 3555
+er qie zi ji:
+  而且自己: 4038
+er qie zong:
+  而且总: 4140
+er qie zong shi:
+  而且总是: 4413
+er qie zui:
+  而且最: 4836
+er qie zui hao:
+  而且最好: 3047
+er qie zui jin:
+  而且最近: 3284
+er qie zui zhong:
+  而且最终: 3099
+er qie zuo:
+  而且做: 4034
+er qie zuo wei:
+  而且作为: 3488
+er qin:
+  而亲: 3540
+er qing:
+  而轻: 3632
+  而清: 3574
+  二轻: 3313
 er qing bi ding:
-  二氢吡啶: 0
-
-er qing die ding:
-  二氢蝶啶: 0
-
-er qing e:
-  二氢苊: 0
-
+  二氢吡啶: 2214
 er qing ju:
-  二轻局: 2
-
-er qing niao gan:
-  二氢尿苷: 0
-
-er qing she suan:
-  二氢叶酸: 0
-
-er qing sui gan:
-  二氢尿苷: 0
-
-er qing tie ding:
-  二氢蝶啶: 0
-
-er qing xie suan:
-  二氢叶酸: 0
-
-er qing ye suan:
-  二氢叶酸: 0
-
+  二轻局: 2335
+er qing song:
+  而轻松: 3289
+er qing xi:
+  而清晰: 3436
+er qing yi:
+  而轻易: 3161
+er qiu:
+  而求: 4405
+  二球: 3415
 er qu:
-  而去: 1957
-
+  而去: 7385
+  二区: 6069
+  儿去: 4549
+  而取: 4103
+  而屈: 3270
+er qu de:
+  而去的: 4460
+er qu de shi hou:
+  而去的时候: 4754
+er qu le:
+  而去了: 4078
+er qu nian:
+  而去年: 4464
+er qu wo:
+  而去我: 4009
+er quan:
+  而全: 4591
+  二泉: 4285
 er quan ying yue:
-  二泉映月: 12
-
+  二泉映月: 3422
 er que:
-  二却: 18
-
+  而却: 3543
+er que fa:
+  而缺乏: 4154
+er que shao:
+  而缺少: 3348
 er ran:
-  濡染: 3
-
-er re xin diao:
-  耳热心跳: 1
-
-er re xin tao:
-  耳热心跳: 1
-
+  而然: 3206
+er rang:
+  而让: 5409
+er rang ni:
+  而让你: 5038
+er rang ta:
+  而让她: 4526
+er rang wo men:
+  而让我们: 4858
+er rang zi ji:
+  而让自己: 4778
+er re:
+  耳热: 3331
+er re lie:
+  而热烈: 3116
+er re qing:
+  而热情: 3008
 er re xin tiao:
-  耳热心跳: 1
-
+  耳热心跳: 2218
 er ren:
-  二人: 1965
-
+  二人: 7884
+  而人: 4778
+  二任: 4294
+er ren jiu:
+  二人就: 3170
+er ren lei:
+  而人类: 3371
+er ren men:
+  而人们: 3700
+er ren sheng:
+  而人生: 3125
+er ren shi:
+  而认识: 3393
+  二人是: 3371
 er ren shi jie:
-  二人世界: 18
-
-er ren tai:
-  二人抬: 4
-
+  二人世界: 5597
 er ren tong xin:
-  二人同心: 1
-
+  二人同心: 2468
+er ren wei:
+  而认为: 3622
+er ren ye:
+  二人也: 3574
+er ren yi:
+  二人以: 3168
+  二人已: 3111
+er ren you:
+  二人又: 3857
+er ren zhen:
+  而认真: 3109
+er ren zhi:
+  二人之: 3272
 er ren zhuan:
-  二人转: 4
-
+  二人转: 4225
+er ren zu:
+  二人组: 4230
 er ri:
-  尔日: 5
-
+  二日: 7015
+er ri ben:
+  而日本: 4708
+er ri dian:
+  二日电: 3032
+er ri you:
+  二日游: 4418
+er rong yi:
+  而容易: 3311
+er rou ruan:
+  而柔软: 3179
 er ru:
-  儿女: 766
-  而入: 390
-
+  而入: 5908
+  而如: 3282
+er ru ci:
+  而如此: 3343
+er ru guo:
+  而如果: 4627
+er ru jin:
+  而如今: 4754
 er ru mu ran:
-  耳濡目染: 30
-
-er ru qing chang:
-  儿女情长: 36
-
-er ru qing zhang:
-  儿女情长: 36
-
-er ru xin chang:
-  儿女心肠: 6
-
-er ru zhi zhai:
-  儿女之债: 0
-
-er ruan mu ran:
-  耳濡目染: 30
-
-er ruan xin guo:
-  耳软心活: 0
-
+  耳濡目染: 4135
 er ruan xin huo:
-  耳软心活: 0
-
+  耳软心活: 1545
+er ruo:
+  而若: 3582
 er sai:
-  耳塞: 21
-
+  耳塞: 5968
+er sai shi:
+  耳塞式: 3520
 er san:
-  二三: 626
-
-er san ji de:
-  二三其德: 0
-
+  而散: 4944
+  而三: 4893
+  二三: 4719
+er san ge:
+  二三个: 3341
+er san ji:
+  二三级: 3795
+er san liu:
+  二三流: 3105
+er san nian:
+  二三年: 3594
 er san qi de:
-  二三其德: 0
-
+  二三其德: 1846
+er san shi:
+  二三十: 5366
+  二三事: 5085
+er san wei:
+  二三位: 3166
+er san xian:
+  二三线: 3290
+er san yue:
+  二三月: 4444
+er sang shi:
+  而丧失: 3927
+er sao:
+  二嫂: 3235
 er se:
-  耳塞: 21
-
-er se xing:
-  二色性: 0
-
-er shai xing:
-  二色性: 0
-
+  二色: 4249
+er sen:
+  尔森: 5733
+er shan:
+  尔山: 3079
+er shan liang:
+  而善良: 3109
+er shang:
+  而上: 6896
+  而伤: 3470
+er shang de:
+  而上的: 4098
+er shang gan:
+  而伤感: 3096
+er shang hai:
+  而伤害: 3523
+er shang xin de:
+  而伤心的: 3039
+er shao:
+  二少: 4255
+  而少: 4135
+er shao ye:
+  二少爷: 3384
+er she:
+  而设: 4636
+er she de:
+  而设的: 4110
+er she hui:
+  而社会: 3804
+er she ji:
+  而设计: 5921
+er she ji de:
+  而设计的: 4279
+er she li de:
+  而设立的: 3341
+er she zhi:
+  而设置: 3927
 er shen:
-  二审: 35
-
+  二审: 5424
+  而深: 4576
+  而身: 4303
+  而神: 3695
+er shen an jian:
+  二审案件: 3045
+er shen bian:
+  而身边: 3067
+er shen chen:
+  而深沉: 3013
+er shen fa yuan:
+  二审法院: 3236
+er shen ke:
+  而深刻: 3965
+er shen ke de:
+  而深刻的: 3537
+er shen mi:
+  而神秘: 3897
+er shen mi de:
+  而神秘的: 4255
+er shen pan jue:
+  二审判决: 3001
+er shen sui:
+  而深邃: 3074
+er shen ti:
+  而身体: 3393
+er shen yuan:
+  而深远: 4054
 er sheng:
-  而生: 647
-  耳生: 7
-
+  而生: 4619
+  二生: 3764
+  而升: 3579
+  二声: 3540
+  二省: 3076
+  儿生: 3048
+er sheng chan:
+  而生产: 3807
+er sheng cun:
+  而生存: 3567
+er sheng de:
+  而生的: 3421
+er sheng dong:
+  而生动: 3490
+er sheng huo:
+  而生活: 4205
+er sheng huo de:
+  而生活的: 4092
+er sheng huo zai:
+  而生活在: 3488
+er sheng qi:
+  而生气: 3799
+er sheng xia:
+  而剩下: 3406
 er shi:
-  二十: 11516
-  而是: 7746
-  而使: 617
-  儿时: 324
-  濡湿: 63
-  尔时: 41
-  耳屎: 7
-  耳石: 2
-  饵食: 1
-
+  而是: 8573
+  二是: 7782
+  二十: 6112
+  而使: 5915
+  儿时: 5782
+  二室: 5616
+  儿是: 5409
+  二世: 5352
+  耳饰: 4912
+  而逝: 4803
+  二时: 4479
+  而视: 4364
+  二式: 4134
+  而食: 3824
+  二师: 3629
+  而失: 3446
+  尔时: 3410
+  而实: 3324
+  耳屎: 3174
+er shi ai:
+  而是爱: 3805
+er shi an:
+  而是按: 3026
+er shi an zhao:
+  而是按照: 3200
 er shi ba:
-  二十八: 521
-
-er shi ba su:
-  二十八宿: 12
-
+  二十八: 6804
+  而是把: 4511
+  二是把: 3419
+er shi ba ge:
+  二十八个: 3273
+er shi ba nian:
+  二十八年: 3811
+er shi ba ri:
+  二十八日: 4893
+er shi ba sui:
+  二十八岁: 3718
 er shi ba xiu:
-  二十八宿: 12
-
+  二十八宿: 3390
+er shi ba zhang:
+  二十八章: 4198
+er shi bai:
+  而失败: 3586
+er shi bei:
+  而是被: 4300
+er shi bi xu:
+  而是必须: 3159
+er shi bu:
+  而是不: 4300
+er shi cai qu:
+  而是采取: 3348
+er shi cai yong:
+  而是采用: 3657
+er shi cai yong le:
+  而是采用了: 3311
+er shi cong:
+  而是从: 4502
+  二是从: 3797
+er shi dai:
+  而是带: 3136
+er shi dang:
+  而是当: 3045
+er shi de:
+  而使得: 3765
+  儿时的: 3648
+  二十的: 3270
+er shi dui:
+  而是对: 4522
+er shi duo:
+  二十多: 4212
+er shi duo ge:
+  二十多个: 3466
+er shi duo nian:
+  二十多年: 3792
+er shi duo nian de:
+  二十多年的: 3336
+er shi duo nian lai:
+  二十多年来: 3669
+er shi duo nian qian:
+  二十多年前: 3243
+er shi duo sui:
+  二十多岁: 3718
+er shi duo sui de:
+  二十多岁的: 3393
 er shi er:
-  二十二: 631
-
+  二十二: 6930
+  二是二: 3159
+er shi er ge:
+  二十二个: 3316
+er shi er nian:
+  二十二年: 3927
+er shi er ren:
+  二十二人: 3206
+er shi er ri:
+  二十二日: 4749
+er shi er sui:
+  二十二岁: 3729
+er shi er sui de:
+  二十二岁的: 3747
+er shi er tiao:
+  二十二条: 3758
+er shi er zhang:
+  二十二章: 3588
+er shi fen:
+  二十分: 5285
+er shi fen zhong de:
+  二十分钟的: 4337
+er shi ge:
+  二十个: 3740
+er shi gei:
+  而是给: 3228
+er shi gen ju:
+  而是根据: 3665
+er shi geng:
+  而是更: 4107
+er shi geng jia:
+  而是更加: 3076
+er shi hao ji:
+  二十好几: 3336
+er shi he:
+  而是和: 3493
+er shi hen:
+  而是很: 3263
+er shi hui:
+  而是会: 3209
+er shi ji:
+  二十几: 5436
+  而实际: 5277
+  二世纪: 3516
+er shi ji shang:
+  而实际上: 4129
+er shi ji sui:
+  二十几岁: 4836
+er shi jian:
+  而时间: 3233
+er shi jiang:
+  而是将: 4424
+  二是将: 3406
+er shi jie:
+  而世界: 3681
+er shi jing guo:
+  而是经过: 3107
 er shi jiu:
-  二十九: 346
-
+  二十九: 6662
+er shi jiu ge:
+  二十九个: 3015
+er shi jiu nian:
+  二十九年: 3336
+er shi jiu ri:
+  二十九日: 4685
+er shi jiu sui:
+  二十九岁: 3231
+er shi ju you:
+  而是具有: 3135
+er shi jue de:
+  而是觉得: 3087
+er shi kan:
+  而是看: 3910
+  二是看: 3340
+er shi kao:
+  而是靠: 3484
+er shi ke yi:
+  二是可以: 3318
+  而是可以: 3217
+er shi lai zi:
+  而是来自: 4431
+er shi li yong:
+  而是利用: 3422
+er shi liang ge:
+  而是两个: 3747
+er shi ling:
+  而是另: 3500
 er shi liu:
-  二十六: 493
-
-er shi lu:
-  二十六: 493
-
-er shi mian ming:
-  耳提面命: 6
-
-er shi mo:
-  二十万: 214
-
+  二十六: 6804
+er shi liu ge:
+  二十六个: 3384
+er shi liu nian:
+  二十六年: 3703
+er shi liu ri:
+  二十六日: 3503
+er shi liu zhang:
+  二十六章: 3554
+er shi ming ming:
+  而是明明: 3091
+er shi na:
+  而是那: 3706
+er shi na xie:
+  而是那些: 3197
+er shi neng:
+  而是能: 3251
+er shi ni:
+  而是你: 4685
+er shi ni zi ji:
+  而是你自己: 4588
+er shi nian:
+  二十年: 6871
 er shi nian dai:
-  二十年代: 49
-
+  二十年代: 3520
+er shi nian de:
+  二十年的: 3523
+er shi nian hou:
+  二十年后: 4337
+er shi nian lai:
+  二十年来: 3407
+er shi nian le:
+  二十年了: 3096
+er shi nian qian:
+  二十年前: 4754
+er shi pa:
+  而是怕: 3199
+er shi pian:
+  二十篇: 3106
 er shi qi:
-  二十七: 498
-
+  二十七: 6673
+  而是其: 3105
+er shi qi nian:
+  二十七年: 3793
+er shi qi ren:
+  二十七人: 3938
+er shi qi ri:
+  二十七日: 4719
+er shi qi sui:
+  二十七岁: 3270
+er shi qi zhang:
+  二十七章: 3819
+er shi qu:
+  而失去: 5049
+  而是去: 3475
+er shi rang:
+  而是让: 4351
+  二是让: 3209
+er shi ren:
+  而是人: 3683
+er shi ri:
+  二十日: 5277
+er shi ru he:
+  而是如何: 3404
 er shi san:
-  二十三: 614
-
+  二十三: 6700
+er shi san ge:
+  二十三个: 3345
+er shi san nian:
+  二十三年: 3879
+er shi san ri:
+  二十三日: 4820
+er shi san sui:
+  二十三岁: 3888
+er shi san sui de shi hou:
+  二十三岁的时候: 3021
+er shi san tiao:
+  二十三条: 4611
+er shi san zhang:
+  二十三章: 4371
+er shi shi:
+  而事实: 4813
+  二十时: 3565
 er shi shi ji:
-  二十世纪: 446
-
+  二十世纪: 6060
+er shi shi ji chu:
+  二十世纪初: 3399
+er shi shi shang:
+  而事实上: 3718
+er shi shi yong:
+  而是使用: 3322
+er shi shu yu:
+  而是属于: 3125
+er shi shuo:
+  而是说: 4230
 er shi si:
-  二十四: 832
-
+  二十四: 7131
+er shi si ban:
+  二十四版: 3015
+er shi si ge:
+  二十四个: 3439
+er shi si nian:
+  二十四年: 3637
+er shi si qiao:
+  二十四桥: 3057
+er shi si ri:
+  二十四日: 4690
 er shi si shi:
-  二十四史: 23
-
+  二十四史: 3441
+er shi si sui:
+  二十四岁: 3103
+er shi si xiao:
+  二十四孝: 3347
+er shi si xiao shi:
+  二十四小时: 5049
+er shi si xiao shi de:
+  二十四小时的: 3581
+er shi si zhang:
+  二十四章: 3581
+er shi sui:
+  二十岁: 5542
+er shi sui de:
+  二十岁的: 3021
+er shi ta:
+  而是他: 4754
+  而是她: 4037
+  而是它: 3421
+  二是他: 3270
+er shi ta de:
+  而是他的: 5625
+  而是她的: 4528
+  而是它的: 3512
+er shi ta men:
+  而是他们: 3688
+er shi tai:
+  而是太: 3094
 er shi tian:
-  二十天: 64
-
+  二十天: 3470
+er shi tiao:
+  二十条: 5852
+er shi tong guo:
+  而是通过: 4496
 er shi wan:
-  二十万: 214
-
+  二十万: 5191
+er shi wei:
+  而是为: 4149
+er shi wei le:
+  而是为了: 4817
+er shi wei zi ji:
+  而是为自己: 3233
+er shi wo:
+  而是我: 5164
+er shi wo men:
+  而是我们: 4309
+er shi wo zi ji:
+  而是我自己: 4984
 er shi wu:
-  二十五: 1054
-
+  二十五: 6948
+er shi wu ge:
+  二十五个: 3195
+er shi wu nian:
+  二十五年: 4315
+er shi wu ri:
+  二十五日: 4825
 er shi wu shi:
-  二十五史: 8
-
+  二十五史: 3221
+er shi wu sui:
+  二十五岁: 4225
+er shi wu sui de:
+  二十五岁的: 4225
+er shi wu zhang:
+  二十五章: 4065
+er shi xi wang:
+  而是希望: 3650
+er shi xian:
+  而实现: 4074
+  而是先: 3802
+er shi xian zai:
+  而是现在: 3148
+er shi xiang:
+  而是想: 4243
+  而是向: 3340
+  而是像: 3338
+  二是想: 3116
+er shi xiong:
+  二师兄: 3408
+er shi xu yao:
+  而是需要: 3610
+er shi xuan ze:
+  而是选择: 3343
+er shi yao:
+  而是要: 5823
+  二是要: 4132
+er shi yao qiu:
+  而是要求: 3164
+er shi yao tong guo:
+  而是要通过: 3037
+er shi yao yong:
+  而是要用: 3018
+er shi yao zai:
+  而是要在: 3065
 er shi yi:
-  二十一: 961
-
+  二十一: 7094
+  而是一: 5698
+  而是以: 4745
+  二十亿: 3320
+er shi yi ge:
+  而是一个: 5466
+  二十一个: 4841
+er shi yi ke:
+  而是一颗: 3006
+er shi yi nian:
+  二十一年: 3703
+er shi yi ri:
+  二十一日: 3557
+er shi yi shi ji:
+  二十一世纪: 6017
+er shi yi shi ji de:
+  二十一世纪的: 3432
+er shi yi sui:
+  二十一岁: 3138
 er shi yi tiao:
-  二十一条: 18
-
+  二十一条: 3751
+er shi yi ting:
+  二室一厅: 4959
+er shi yi xie:
+  而是一些: 3257
+er shi yi zhi:
+  而是一直: 3200
+  而是一只: 3125
+er shi yi zhong:
+  而是一种: 4212
+er shi yin wei:
+  而是因为: 5644
+er shi yin wei ni:
+  而是因为你: 3065
+er shi yin wei ta:
+  而是因为他: 3565
+  而是因为她: 3061
+er shi yin wei wo:
+  而是因为我: 3050
+er shi ying gai:
+  而是应该: 3656
+er shi yong:
+  而是用: 4832
+  而使用: 4780
+er shi yong lai:
+  而是用来: 4622
+er shi you:
+  而是由: 4708
+  而是有: 4449
+er shi you yu:
+  而是由于: 3488
+  二是由于: 3373
+er shi yu:
+  而是与: 3897
+  二十余: 3786
+er shi zai:
+  而是在: 6259
+  二是在: 4272
+er shi zai yu:
+  而是在于: 3341
+er shi zhang:
+  二十章: 3936
+er shi zhao:
+  而是找: 3052
+er shi zhe:
+  而是这: 3855
+er shi zhen dui:
+  而是针对: 3191
+er shi zhen zheng:
+  而是真正: 3321
+er shi zhen zheng de:
+  而是真正的: 3268
+er shi zheng ge:
+  而是整个: 3360
+er shi zhi:
+  而是指: 4285
+er shi zhi jie:
+  而是直接: 4261
 er shi zhi tan:
-  耳食之谈: 2
-
+  耳食之谈: 1366
 er shi zhi yan:
-  耳食之言: 0
-
-er shi zhi yin:
-  耳食之言: 0
-
+  耳食之言: 1035
+er shi zhong guo:
+  而是中国: 3397
+er shi zhou nian:
+  二十周年: 3579
+er shi zi:
+  二十字: 3215
+er shi zi ji:
+  而是自己: 4212
+  而使自己: 3156
+er shi zi ji de:
+  而是自己的: 4622
+er shi zuo wei:
+  而是作为: 3275
 er shou:
-  耳熟: 81
-  二手: 64
-
+  二手: 8599
+  二首: 4820
+  而受: 4672
+  耳熟: 4098
+  而收: 3899
+  儿手: 3259
+er shou bi ji ben:
+  二手笔记本: 5466
+er shou bi ji ben dian nao:
+  二手笔记本电脑: 4187
+er shou che:
+  二手车: 7146
+er shou che de:
+  二手车的: 3191
+er shou che jiao yi:
+  二手车交易: 4657
+er shou che shi:
+  二手车市: 4772
+er shou che shi chang:
+  二手车市场: 4719
+er shou che shi chang de:
+  二手车市场的: 3136
+er shou che wang:
+  二手车网: 4063
+er shou che zhi huan:
+  二手车置换: 3371
+er shou dao:
+  而受到: 5782
+er shou de:
+  二手的: 4736
+er shou dian:
+  二手店: 3297
+er shou dian nao:
+  二手电脑: 5516
+er shou dian nao pei jian:
+  二手电脑配件: 3456
+er shou fang:
+  二手房: 7544
+er shou fang cheng jiao:
+  二手房成交: 4758
+er shou fang cheng jiao liang:
+  二手房成交量: 4376
+er shou fang chu shou:
+  二手房出售: 4793
+er shou fang de:
+  二手房的: 3341
+er shou fang jia:
+  二手房价: 3360
+er shou fang jia ge:
+  二手房价格: 4198
+er shou fang jiao yi:
+  二手房交易: 5111
+er shou fang jiao yi liang:
+  二手房交易量: 3616
+er shou fang mai:
+  二手房买: 3850
+er shou fang mai mai:
+  二手房买卖: 4768
+er shou fang shi chang:
+  二手房市场: 4559
+er shou fang shi chang de:
+  二手房市场的: 4440
+er shou fang wang:
+  二手房网: 4579
+er shou fang wu:
+  二手房屋: 3969
+er shou fang zhong jie:
+  二手房中介: 3572
+er shou fang zhuan rang:
+  二手房转让: 3176
+er shou gong cheng ji xie:
+  二手工程机械: 3819
 er shou huo:
-  二手货: 12
-
-er shou nai xiang:
-  耳熟能详: 30
-
-er shou nai yang:
-  耳熟能详: 30
-
-er shou neng xiang:
-  耳熟能详: 30
-
-er shou neng yang:
-  耳熟能详: 30
-
+  二手货: 4933
+er shou ji:
+  二手机: 3918
+er shou ji chuang:
+  二手机床: 3432
+er shou jia ju:
+  二手家具: 4212
+er shou jiao che:
+  二手轿车: 4820
+er shou jiao yi:
+  二手交易: 6860
+er shou kong tiao:
+  二手空调: 3113
+er shou lou:
+  二手楼: 3475
+er shou mai mai:
+  二手买卖: 4645
+er shou mei gui:
+  二手玫瑰: 3050
+er shou piao:
+  二手票: 3828
+er shou qi che:
+  二手汽车: 5316
+er shou shang:
+  而受伤: 3326
+er shou shang pin:
+  二手商品: 4895
+er shou shang pin fang:
+  二手商品房: 3261
+er shou she bei:
+  二手设备: 6209
 er shou shi chang:
-  二手市场: 0
-
-er shou tai xiang:
-  耳熟能详: 30
-
-er shou tai yang:
-  耳熟能详: 30
-
-er shou xiong xiang:
-  耳熟能详: 30
-
-er shou xiong yang:
-  耳熟能详: 30
-
+  二手市场: 7504
+er shou shou ji:
+  二手手机: 4780
+er shou shu:
+  二手书: 4431
+er shou wa jue ji:
+  二手挖掘机: 3963
+er shou wang:
+  二手网: 5008
+er shou wu pin:
+  二手物品: 6662
+er shou xi:
+  而熟悉: 3157
+er shou xi de:
+  而熟悉的: 3085
+er shou xin xi:
+  二手信息: 6471
+er shou yan:
+  二手烟: 3430
+er shou yi qi:
+  二手仪器: 3408
+er shou zhu fang:
+  二手住房: 3021
 er shu:
-  耳熟: 81
-  臑俞: 0
-
-er shu nai xiang:
-  耳熟能详: 30
-
-er shu nai yang:
-  耳熟能详: 30
-
+  耳熟: 4098
+  二叔: 3700
 er shu neng xiang:
-  耳熟能详: 30
-
-er shu neng yang:
-  耳熟能详: 30
-
-er shu tai xiang:
-  耳熟能详: 30
-
-er shu tai yang:
-  耳熟能详: 30
-
+  耳熟能详: 5453
+er shu neng xiang de:
+  耳熟能详的: 4444
+er shu shi:
+  而舒适: 3214
 er shu wei nve:
-  二竖为虐: 0
-
-er shu xiong xiang:
-  耳熟能详: 30
-
-er shu xiong yang:
-  耳熟能详: 30
-
+  二竖为虐: 1264
+er shu xi:
+  而熟悉: 3157
+er shu xi de:
+  而熟悉的: 3085
+er shu yu:
+  而属于: 3057
+er shuang:
+  二双: 3342
 er shui:
-  而睡: 42
-
+  二水: 4358
+  而睡: 3919
+  而水: 3805
+  而谁: 3322
+er shuo:
+  儿说: 4984
+  而说: 4383
 er si:
-  饵食: 1
-
-er si di:
-  二四滴: 0
-
-er si zhi tan:
-  耳食之谈: 2
-
-er si zhi yan:
-  耳食之言: 0
-
-er si zhi yin:
-  耳食之言: 0
-
+  而死: 6230
+  尔斯: 6034
+  二四: 5366
+  而思: 3632
+er si qu:
+  而死去: 3192
+er si wang:
+  而死亡: 4568
+er sou:
+  二艘: 3171
+er suan:
+  二酸: 4154
+er sui:
+  而随: 5307
+  二岁: 5275
+er sui yi:
+  而随意: 3204
+er sui zhe:
+  而随着: 6059
 er sun:
-  儿孙: 86
-
+  儿孙: 4559
 er sun man tang:
-  儿孙满堂: 10
-
-er sun men tang:
-  儿孙满堂: 10
-
+  儿孙满堂: 3015
+er sun men:
+  儿孙们: 3045
+er suo:
+  而所: 4066
 er suo suan:
-  二羧酸: 0
-
+  二羧酸: 2384
+er suo wei:
+  而所谓: 4285
+er suo wei de:
+  而所谓的: 4325
+er suo you:
+  而所有: 4464
+er ta:
+  而他: 6926
+  而她: 6654
+  而它: 5140
+er ta ben ren:
+  而他本人: 4685
+er ta bu:
+  而他不: 3363
+  而她不: 3191
+er ta de:
+  而他的: 4272
+  而她的: 3774
+  而它的: 3496
+er ta de qi zi:
+  而他的妻子: 3114
+er ta dui:
+  而他对: 3362
+  而她对: 3170
+er ta hai:
+  而他还: 3239
+er ta jiu:
+  而他就: 3314
+er ta men:
+  而他们: 5827
+  而它们: 3634
+  而她们: 3452
+er ta men de:
+  而他们的: 3278
+er ta que:
+  而她却: 4198
+  而他却: 3386
+er ta que shi:
+  而他却是: 3121
+er ta shi:
+  而他是: 3627
+  而她是: 3384
+er ta ye:
+  而她也: 3669
+  而他也: 3534
+er ta you:
+  而他又: 3244
+er ta zai:
+  而他在: 3592
+er ta ze:
+  而他则: 4511
+er ta zhi shi:
+  而他只是: 3148
+  而她只是: 3069
+er ta zi ji:
+  而他自己: 3406
+  而她自己: 3239
+er ta zong shi:
+  而他总是: 3098
 er tai:
-  二大: 243
-  而能: 172
-  二台: 14
-  二肽: 0
-
-er tai er qing:
-  二态二氢: 0
-
-er tai mei:
-  二肽酶: 0
-
+  二台: 4880
+  二胎: 4435
+  尔泰: 3997
 er tan:
-  耳炎: 11
-
+  而谈: 4807
 er tao:
-  耳套: 8
-
+  而逃: 5191
+  耳套: 3229
+er te:
+  尔特: 5604
+  而特: 3402
+er te bie:
+  而特别: 3520
+er ti chu:
+  而提出: 4300
+er ti gong:
+  而提供: 4124
 er ti jiao:
-  二踢脚: 7
-
-er ti jue:
-  二踢脚: 7
-
+  二踢脚: 2806
 er ti mian ming:
-  耳提面命: 6
-
+  耳提面命: 3378
 er tian:
-  二天: 3509
-
-er tian shai wang:
-  二天晒网: 0
-
+  二天: 7697
+  而天: 3690
+er tian le:
+  二天了: 3077
+er tian xia:
+  而天下: 3600
 er tiao:
-  二条: 247
-
+  二条: 6871
+er ting:
+  二厅: 5686
+  耳听: 4754
+  而停: 3684
+  而听: 3482
 er ting ba fang:
-  耳听八方: 10
-
-er ting ba feng:
-  耳听八方: 10
-
-er ting ba pang:
-  耳听八方: 10
-
-er ting ba wang:
-  耳听八方: 10
-
-er ting shi qu:
-  耳听是虚: 0
-
-er ting shi xu:
-  耳听是虚: 0
-
-er ting wei qu:
-  耳听为虚: 7
-
+  耳听八方: 2755
+er ting liu:
+  而停留: 3246
 er ting wei xu:
-  耳听为虚: 7
-
+  耳听为虚: 3111
+er ting zhi:
+  而停止: 3969
 er tong:
-  儿童: 1300
-  耳洞: 21
-  耳痛: 0
-
+  儿童: 8572
+  而同: 5453
+  二通: 3342
+  而痛: 3316
+  耳痛: 2971
+er tong bao hu:
+  儿童保护: 3320
+er tong bao jian:
+  儿童保健: 4464
 er tong bu yi:
-  儿童不宜: 8
-
+  儿童不宜: 4144
 er tong chang:
-  二重唱: 19
-
+  而通常: 3185
+er tong cheng:
+  儿童城: 3170
 er tong chuang:
-  儿童床: 2
-
+  儿童床: 3263
 er tong cun:
-  儿童村: 0
-
-er tong dou wu:
-  儿童读物: 7
-
+  儿童村: 3113
+er tong de:
+  儿童的: 5820
 er tong du wu:
-  儿童读物: 7
-
-er tong fou yi:
-  儿童不宜: 8
-
+  儿童读物: 4511
+er tong duo dong zheng:
+  儿童多动症: 3388
+er tong fa zhan:
+  儿童发展: 3395
+er tong fang:
+  儿童房: 4579
+er tong fu li:
+  儿童福利: 3479
+er tong fu li yuan:
+  儿童福利院: 3343
+er tong fu zhuang:
+  儿童服装: 4638
+er tong ge qu:
+  儿童歌曲: 6341
+er tong gong yuan:
+  儿童公园: 3125
+er tong guo:
+  而通过: 4491
+er tong he:
+  儿童和: 4309
+er tong hua:
+  儿童画: 3443
+er tong huo dong:
+  儿童活动: 3356
+er tong ji:
+  儿童及: 3304
+er tong ji jin hui:
+  儿童基金会: 3839
+er tong jia ju:
+  儿童家具: 3877
+er tong jian kang:
+  儿童健康: 4576
+er tong jiao yu:
+  儿童教育: 5325
 er tong jie:
-  儿童节: 22
-
+  儿童节: 5054
+er tong jie mu:
+  儿童节目: 3231
+er tong jin xing:
+  儿童进行: 3221
+er tong ju:
+  儿童剧: 3107
+er tong ku:
+  而痛苦: 4309
+er tong ku de:
+  而痛苦的: 4454
 er tong le yuan:
-  儿童乐园: 11
-
-er tong liao yuan:
-  儿童乐园: 11
-
-er tong luo yuan:
-  儿童乐园: 11
-
-er tong ren ge:
-  二重人格: 1
-
+  儿童乐园: 3992
+er tong lei:
+  儿童类: 4798
+er tong men:
+  儿童们: 3320
+er tong pian:
+  儿童片: 3816
+er tong piao:
+  儿童票: 3691
+er tong qi:
+  儿童期: 3193
+er tong qing shao nian:
+  儿童青少年: 3170
+er tong se qing:
+  儿童色情: 3008
+er tong shao nian:
+  儿童少年: 3465
+er tong she ying:
+  儿童摄影: 4225
+er tong shi:
+  而同时: 4559
+er tong shi dai:
+  儿童时代: 3136
+er tong shi pin:
+  儿童食品: 3287
+er tong shi qi:
+  儿童时期: 3304
+er tong shu:
+  儿童书: 3001
+er tong si wang:
+  儿童死亡: 3021
+er tong ti gong:
+  儿童提供: 3320
+er tong tu shu:
+  儿童图书: 3072
 er tong tuan:
-  儿童团: 21
-
+  儿童团: 2576
 er tong wan ju:
-  儿童玩具: 8
-
+  儿童玩具: 3861
+er tong wang:
+  儿童网: 3407
+er tong wang zhan:
+  儿童网站: 3105
 er tong wen xue:
-  儿童文学: 20
-
-er tong xing:
-  二重性: 9
-
-er tong yao yuan:
-  儿童乐园: 11
-
+  儿童文学: 5436
+er tong xiao chuan:
+  儿童哮喘: 3076
+er tong xiao hua:
+  儿童笑话: 4606
+er tong xin li:
+  儿童心理: 4513
+er tong xin li xue:
+  儿童心理学: 3368
+er tong xue:
+  儿童学: 3199
+er tong yang:
+  而同样: 3765
 er tong yi yuan:
-  儿童医院: 4
-
-er tong yue yuan:
-  儿童乐园: 11
-
-er tong zou:
-  二重奏: 3
-
+  儿童医院: 4627
+er tong yin yue:
+  儿童音乐: 4279
+er tong ying yang:
+  儿童营养: 3690
+er tong ying yu:
+  儿童英语: 4261
+er tong yong pin:
+  儿童用品: 6015
+er tong yu le:
+  儿童娱乐: 3019
+er tong zai:
+  儿童在: 4383
+er tong zhi li:
+  儿童智力: 3647
+er tong zuo yi:
+  儿童座椅: 3055
+er tou:
+  二头: 3421
+  而投: 3072
+er tou ji:
+  二头肌: 3363
+er tou ming:
+  而透明: 3538
+er tu ran:
+  而突然: 3826
+er tui:
+  而退: 5498
 er wai:
-  而外: 155
-
+  而外: 4820
+  二外: 3967
 er wan:
-  二万: 160
-
-er wang di:
-  儿皇帝: 2
-
+  二万: 5389
+  而玩: 3450
+er wan mei:
+  而完美: 3253
+er wan quan:
+  而完全: 3973
+er wan wu qian:
+  二万五千: 3050
+er wan xi:
+  而惋惜: 3001
+er wang:
+  而亡: 4783
+  二王: 3881
+  而往: 3755
+  而忘: 3755
+  而望: 3512
+er wang ji:
+  而忘记: 3953
+er wang ji le:
+  而忘记了: 4198
+er wang le:
+  而忘了: 3670
+er wang luo:
+  而网络: 3910
+er wang wang:
+  而往往: 3792
 er wei:
-  而立: 267
-  二维: 174
-
-er wei dian yong:
-  二维电泳: 0
-
-er wei zhi nian:
-  而立之年: 22
-
+  二位: 6771
+  而为: 6723
+  而未: 5817
+  二维: 5227
+  二为: 5049
+  儿为: 4645
+er wei da:
+  而伟大: 3493
+er wei de:
+  二维的: 3335
+  而为的: 3222
+er wei lai:
+  而未来: 3257
+er wei le:
+  而为了: 4511
+er wei neng:
+  而未能: 3207
+er wei ren:
+  而为人: 3039
+er wei shen me:
+  而为什么: 3050
+er wei wei:
+  而微微: 3037
+er wei yi:
+  而唯一: 4309
+er wei yi de:
+  而唯一的: 3408
+er wei zhi:
+  而为之: 3404
 er wen:
-  耳闻: 93
-
+  耳闻: 5330
+  二问: 3371
+er wen ming:
+  而闻名: 4863
 er wen mu du:
-  耳闻目睹: 21
-
+  耳闻目睹: 3513
 er wen mu jian:
-  耳闻目见: 2
-
-er wen mu xian:
-  耳闻目见: 2
-
+  耳闻目见: 1673
+er wen nuan:
+  而温暖: 3512
+er wen rou:
+  而温柔: 3297
+er wen xin:
+  而温馨: 3171
+er wo:
+  而我: 7448
+  二我: 5316
+  儿我: 5103
+  尔我: 3506
+  而卧: 3348
+er wo bu:
+  而我不: 3564
+er wo bu shi:
+  而我不是: 3395
+er wo bu xiang:
+  而我不想: 3316
+er wo cong:
+  而我从: 3228
+er wo de:
+  而我的: 4454
+er wo de ai:
+  而我的爱: 3154
+er wo de ai qing:
+  而我的爱情: 4285
+er wo de sheng huo:
+  而我的生活: 3127
+er wo de xin:
+  而我的心: 3692
+er wo de xin li:
+  而我的心里: 3077
+er wo de xin qing:
+  而我的心情: 3077
+er wo dui:
+  而我对: 3309
+er wo dui ni:
+  而我对你: 3154
+er wo dui ni de:
+  而我对你的: 3033
+er wo guo:
+  而我国: 4969
+er wo guo de:
+  而我国的: 5015
+er wo hai:
+  而我还: 3729
+er wo hai zai:
+  而我还在: 3133
+er wo he:
+  而我和: 3670
+er wo he ta:
+  而我和他: 3087
+er wo hui:
+  而我会: 3576
+er wo jiang:
+  而我将: 3159
+er wo jing ran:
+  而我竟然: 3061
+er wo jiu:
+  而我就: 3900
+er wo jiu shi:
+  而我就是: 3348
+er wo jue de:
+  而我觉得: 3527
+er wo ke yi:
+  而我可以: 3231
+er wo mei ci:
+  而我每次: 3178
+er wo mei tian:
+  而我每天: 3154
+er wo mei you:
+  而我没有: 3534
+er wo men:
+  而我们: 6712
+er wo na:
+  而我那: 3199
+er wo ne:
+  而我呢: 3661
+er wo neng:
+  而我能: 3206
+er wo neng zuo:
+  而我能做: 3099
+er wo pian pian:
+  而我偏偏: 3250
+er wo qu:
+  而我去: 3292
+er wo que:
+  而我却: 3637
+er wo que bu:
+  而我却不: 3241
+er wo que bu neng:
+  而我却不能: 3172
+er wo que bu zhi dao:
+  而我却不知道: 3244
+er wo que mei you:
+  而我却没有: 3195
+er wo que shi:
+  而我却是: 3410
+er wo que yao:
+  而我却要: 3074
+er wo que yin:
+  而我却因: 3084
+er wo que you:
+  而我却又: 3125
+er wo que zai:
+  而我却在: 3209
+er wo que zhi:
+  而我却只: 3185
+er wo ren wei:
+  而我认为: 3390
+er wo shen me:
+  而我什么: 3135
+er wo shi:
+  而我是: 4329
+er wo shi ge:
+  而我是个: 3142
+er wo shi yi ge:
+  而我是一个: 3138
+er wo shuo:
+  而我说: 3380
+er wo wei ni:
+  而我为你: 4469
+er wo wei shen me:
+  而我为什么: 3116
+er wo wei yi:
+  而我唯一: 3033
+er wo xi wang:
+  而我希望: 3333
+er wo xian zai:
+  而我现在: 3494
+er wo xiang:
+  而我想: 3534
+er wo xuan ze:
+  而我选择: 3079
+er wo xuan ze le:
+  而我选择了: 3033
+er wo yao:
+  而我要: 3492
+er wo ye:
+  而我也: 3966
+er wo ye hui:
+  而我也会: 3206
+er wo ye zai:
+  而我也在: 3368
+er wo ye zhi:
+  而我也只: 3152
+er wo yi:
+  而我已: 3142
+er wo yi ge ren:
+  而我一个人: 3191
+er wo yi jing:
+  而我已经: 3523
+er wo yi jiu:
+  而我依旧: 4376
+er wo yi ran:
+  而我依然: 3179
+er wo yong yuan:
+  而我永远: 3099
+er wo you:
+  而我又: 3642
+  而我有: 3360
+er wo zai:
+  而我在: 3386
+er wo ze:
+  而我则: 5359
+er wo zhe ge:
+  而我这个: 3342
+er wo zhen:
+  而我真: 3280
+er wo zhi:
+  而我只: 3353
+er wo zhi dao:
+  而我知道: 3047
+er wo zhi neng:
+  而我只能: 3233
+er wo zhi shi:
+  而我只是: 3430
+er wo zhi shi ge:
+  而我只是个: 3028
+er wo zhi shi yi ge:
+  而我只是一个: 3083
+er wo zhi you:
+  而我只有: 3182
+er wo zi ji:
+  而我自己: 3835
+er wo zong:
+  而我总: 3246
+er wo zong shi:
+  而我总是: 3272
 er wu:
-  二无: 50
-
-er wu wen:
-  二五眼: 4
-
-er wu yan:
-  二五眼: 4
-
-er wu yang:
-  二恶英: 1
-
-er wu ying:
-  二恶英: 1
-
+  而无: 6294
+  二五: 5080
+  二无: 3696
+  而舞: 3415
+er wu fa:
+  而无法: 5516
+er wu li:
+  而无力: 3426
+er wu lun:
+  而无论: 3594
+er wu nai:
+  而无奈: 3217
+er wu xu:
+  而无需: 4364
+  而无须: 3582
 er wu zai:
-  二五仔: 0
-
-er wu zi:
-  二五仔: 0
-
+  二五仔: 2749
+er wu zhu:
+  而无助: 3144
 er xi:
-  儿媳: 275
-  儿戏: 99
-  耳屎: 7
-
+  儿戏: 5036
+  儿媳: 4863
+  而西: 3609
+  而喜: 3199
 er xi fu:
-  儿媳妇: 170
-
-er xi fu er:
-  儿媳妇儿: 1
-
+  儿媳妇: 4376
+er xi huan:
+  而喜欢: 3623
+er xi ni:
+  而细腻: 3286
+er xi sheng:
+  而牺牲: 4418
+er xi wang:
+  而希望: 3301
+er xi yin:
+  而吸引: 3463
 er xia:
-  而下: 569
-
+  而下: 6751
+er xia de:
+  而下的: 3561
+er xia jiang:
+  而下降: 3414
 er xian:
-  二线: 64
-  二弦: 2
-
+  二线: 6547
+  而先: 3538
+  而现: 3496
+  二仙: 3473
+  而显: 3261
+  二弦: 2820
+er xian cheng shi:
+  二线城市: 3873
+er xian dai:
+  而现代: 3811
+er xian de:
+  而显得: 4454
+er xian pin pai:
+  二线品牌: 3588
+er xian ru:
+  而陷入: 3828
+er xian shen:
+  而献身: 3268
+er xian shi:
+  而现实: 4180
+er xian shi de:
+  而现实的: 3697
+er xian shi sheng huo:
+  而现实生活: 3206
+er xian zai:
+  而现在: 6712
+er xian zai de:
+  而现在的: 3414
+er xian zai ni:
+  而现在你: 3129
+er xian zai que:
+  而现在却: 3128
+er xian zai shi:
+  而现在是: 3133
+er xian zai wo:
+  而现在我: 3199
+er xian zai wo men:
+  而现在我们: 3343
 er xiang:
-  而降: 169
-
+  而降: 5255
+  二项: 4883
+  而想: 4511
+  而相: 4396
+  而像: 4367
+  儿想: 4309
+  而向: 4218
+  二相: 3510
+  而象: 3244
+  而香: 3050
+er xiang dao:
+  而想到: 3008
+er xiang hu:
+  而相互: 3424
 er xiang shi:
-  二项式: 3
-
-er xiang xing:
-  二象性: 37
-
+  二项式: 3017
+er xiang yao:
+  而想要: 4516
+er xiao:
+  而小: 5243
+  而笑: 4886
+  二小: 4820
+  儿笑: 4255
+  二校: 3076
 er xiao ji ben:
-  二硝基苯: 0
-
+  二硝基苯: 2705
+er xiao jie:
+  二小姐: 3625
+er xiao shi:
+  而消失: 4032
+er xie:
+  而写: 4389
+er xie de:
+  而写的: 4645
 er xin:
-  二心: 52
-  贰心: 3
-
+  而新: 5087
+  而心: 4444
+  而信: 3699
+  儿心: 3691
+  二心: 3665
+  贰心: 2244
+er xin de:
+  而新的: 3149
 er xin liang yi:
-  二心两意: 0
-
+  二心两意: 1557
+er xin sheng:
+  而心生: 3465
+er xin xi:
+  而欣喜: 3101
 er xing:
-  而行: 500
-  耳性: 1
-
+  而行: 6716
+  二星: 6120
+  二型: 3700
+  而性: 3695
+er xing cheng:
+  而形成: 5566
+er xing cheng de:
+  而形成的: 5820
+er xing de:
+  而行的: 3471
+er xing fen:
+  而兴奋: 3415
+er xing fu:
+  而幸福: 4162
+er xing ji:
+  二星级: 4591
+er xing zhi:
+  而行之: 3634
 er xing zhi hao:
-  二姓之好: 0
-
-er xing zi:
-  二性子: 0
-
-er xiong:
-  而能: 172
-
+  二姓之好: 768
+er xu duo:
+  而许多: 4104
+er xu yao:
+  而需要: 4249
+er xuan yi:
+  二选一: 3470
+er xuan ze:
+  而选择: 4657
 er xue:
-  耳穴: 1
-
-er xun:
-  儿孙: 86
-
-er xun man tang:
-  儿孙满堂: 10
-
-er xun men tang:
-  儿孙满堂: 10
-
-er xun mu ran:
-  耳熏目染: 2
-
+  而学: 3708
+  耳穴: 3202
+  而雪: 3163
+er xue xi:
+  而学习: 3531
+er xun su:
+  而迅速: 4168
+er xun zhao:
+  而寻找: 3010
 er ya:
-  尔雅: 157
-
+  尔雅: 4329
+  儿呀: 3805
+  而雅: 3168
+  二丫: 3052
 er yan:
-  而言: 2686
-  耳炎: 11
-
+  而言: 8155
+er yan bing:
+  而言并: 3881
+er yan de:
+  而言的: 4677
+er yan dou:
+  而言都: 4545
 er yan guan:
-  耳咽管: 0
-
+  耳咽管: 2269
+er yan jiu shi:
+  而言就是: 3139
+er yan ni:
+  而言你: 3702
+er yan qian:
+  而眼前: 3417
+er yan que shi:
+  而言却是: 3537
+er yan sheng:
+  而衍生: 3048
+er yan shi:
+  而言是: 5073
+er yan wo:
+  而言我: 4576
+er yan ye:
+  而言也: 3903
+er yan zhi shi:
+  而言只是: 3300
 er yang:
-  二氧: 113
-
-er yang hua chu:
-  二氧化硫: 6
-
+  二样: 3120
+er yang hua:
+  二氧化: 5224
 er yang hua dan:
-  二氧化氮: 1
-
+  二氧化氮: 3125
 er yang hua gui:
-  二氧化硅: 2
-
-er yang hua he:
-  二氧化硅: 2
-
-er yang hua huo:
-  二氧化硅: 2
-
+  二氧化硅: 3548
 er yang hua liu:
-  二氧化硫: 6
-
+  二氧化硫: 4534
+er yang hua liu pai fang:
+  二氧化硫排放: 3070
+er yang hua lv:
+  二氧化氯: 3452
+er yang hua lv fa sheng qi:
+  二氧化氯发生器: 3207
 er yang hua meng:
-  二氧化锰: 0
-
+  二氧化锰: 2993
+er yang hua tai:
+  二氧化钛: 3213
 er yang hua tan:
-  二氧化碳: 93
-
-er yang hua wu:
-  二氧化物: 1
-
+  二氧化碳: 5709
+er yang hua tan pai fang:
+  二氧化碳排放: 3109
+er yang hua tan qi ti:
+  二氧化碳气体: 3213
 er yao:
-  而要: 359
-
-er yao shui:
-  耳药水: 0
-
+  而要: 6288
+  二要: 5170
+  儿要: 4337
+  二药: 3609
+er yao qiu:
+  而要求: 3804
+er yao yuan:
+  而遥远: 3018
 er ye:
-  二爷: 275
-
-er ye guan:
-  耳咽管: 0
-
+  儿也: 5565
+  二页: 4765
+  而也: 3772
+  二爷: 3712
 er yi:
-  而已: 4008
-  二亿: 68
-  二台: 14
-  二汽: 5
-  饵食: 1
-  耳治: 0
-
-er yi an ji:
-  二乙胺基: 0
-
-er yi chong li:
-  饵以重利: 0
-
-er yi e ji:
-  二乙胺基: 0
-
-er yi tong li:
-  饵以重利: 0
-
-er yi xi ben:
-  二乙烯苯: 0
-
+  而已: 8252
+  而易: 6008
+  而以: 5689
+  二一: 5665
+  而一: 5611
+  而异: 5455
+  儿一: 4928
+  二亿: 3883
+  二姨: 3311
+  而意: 3287
+  而矣: 3070
+er yi a:
+  而已啊: 3508
+er yi ba:
+  而已吧: 3202
+er yi ban:
+  而一般: 4474
+er yi dan:
+  而一旦: 4749
+er yi er chun:
+  二乙二醇: 3300
+er yi ge:
+  而一个: 5175
+er yi han:
+  而遗憾: 3129
+er yi hou:
+  而以后: 3018
+er yi jing:
+  儿已经: 4032
+  而已经: 3207
+er yi ju:
+  而一举: 3156
+er yi la:
+  而已啦: 3366
+er yi le:
+  而已了: 3473
+er yi ma:
+  而已嘛: 3341
+  而已吗: 3231
+er yi qian:
+  而以前: 3321
+er yi qie:
+  而一切: 4151
+er yi wei:
+  而一味: 3189
+er yi wo:
+  而已我: 5078
+er yi xie:
+  而一些: 5099
 er yi xing:
-  二义性: 2
-
-er yi zhi tan:
-  耳食之谈: 2
-
-er yi zhi yan:
-  耳食之言: 0
-
-er yi zhi yin:
-  耳食之言: 0
-
-er yi zhong li:
-  饵以重利: 0
-
+  二义性: 2751
+er yi yang:
+  儿一样: 4549
+er yi yi:
+  而已矣: 3377
+er yi yuan:
+  二医院: 4424
+  二亿元: 3336
+er yi zhi:
+  而一直: 4205
 er yin:
-  而言: 2686
-  儿音: 7
-
-er yin ba fang:
-  耳听八方: 10
-
-er yin ba feng:
-  耳听八方: 10
-
-er yin ba pang:
-  耳听八方: 10
-
-er yin ba wang:
-  耳听八方: 10
-
-er yin shi qu:
-  耳听是虚: 0
-
-er yin shi xu:
-  耳听是虚: 0
-
-er yin wei qu:
-  耳听为虚: 7
-
-er yin wei xu:
-  耳听为虚: 7
-
+  而因: 3636
+  而饮: 3236
+er yin fa:
+  而引发: 4953
+er yin qi:
+  而引起: 5932
+er yin qi de:
+  而引起的: 3718
+er yin wei:
+  而因为: 3729
+er yin yue:
+  而音乐: 3023
+er ying:
+  而应: 5067
+er ying dang:
+  而应当: 3710
+er ying gai:
+  而应该: 4886
+er ying gai shi:
+  而应该是: 5061
+er ying xiang:
+  而影响: 5224
+er yong:
+  而用: 5577
+  二用: 4364
+er yong heng de:
+  而永恒的: 3023
+er yong you:
+  而拥有: 3928
+er yong yuan:
+  而永远: 3166
 er you:
-  而又: 2227
-
+  而又: 7326
+  而有: 7032
+  而由: 4987
+  儿有: 4622
+  儿又: 4496
+  而优: 4082
+  而忧: 3767
+er you bu:
+  而又不: 3493
+er you bu de bu:
+  而又不得不: 3910
+er you bu neng:
+  而又不能: 3259
+er you bu shi:
+  而又不失: 3150
+er you bu tong:
+  而有不同: 3235
+er you chong man:
+  而又充满: 4534
+er you de:
+  而有的: 3750
+er you de ren:
+  而有的人: 3331
+er you le:
+  而有了: 3723
+er you li:
+  而有力: 4627
+er you li de:
+  而有力的: 3584
+er you ling:
+  而又令: 3618
+er you mei li:
+  而又美丽: 4749
+er you mei you:
+  而又没有: 3392
+er you mo sheng:
+  而又陌生: 4198
+er you mo sheng de:
+  而又陌生的: 3927
+er you neng:
+  而又能: 3152
+er you qu:
+  而有趣: 3331
+er you qu de:
+  而有趣的: 4212
+er you ren:
+  而有人: 3528
+er you shang:
+  而忧伤: 3076
+er you shi:
+  而又是: 3466
+  而有时: 3353
+er you shou xi de:
+  而又熟悉的: 3116
+er you shu xi de:
+  而又熟悉的: 3116
+er you suo:
+  而有所: 3745
+er you suo bu tong:
+  而有所不同: 3656
+er you tan xing:
+  而有弹性: 4067
+er you wu nai:
+  而又无奈: 3207
+er you xi:
+  而游戏: 3253
+er you xiao de:
+  而有效的: 4657
+er you xie:
+  而有些: 5067
+er you xu:
+  而有序: 3184
+er you ya:
+  而优雅: 3237
+er you ya de:
+  而优雅的: 3437
+er you yi tian:
+  而有一天: 3099
+er you yi xie:
+  而有一些: 3123
+er you yi yi:
+  而有意义: 3099
+er you you:
+  而又有: 3257
+er you yu:
+  而由于: 4591
+er you zai:
+  而又在: 3107
 er yu:
-  耳语: 179
-  臑俞: 0
-
+  而与: 5703
+  而语: 4928
+  耳语: 4754
+  而遇: 4591
+  而愈: 3800
+  而于: 3765
+  而欲: 3417
 er yu ban:
-  耳语般: 6
-
-er yu bo:
-  耳语般: 6
-
-er yu de ren:
-  耳语的人: 0
-
-er yu di ren:
-  耳语的人: 0
-
-er yu pan:
-  耳语般: 6
-
+  耳语般: 2520
+er yu ci:
+  而与此: 3588
+er yu ci tong shi:
+  而与此同时: 3584
+er yu men:
+  而郁闷: 3159
 er yu wo zha:
-  尔虞我诈: 24
-
+  尔虞我诈: 4144
+er yu wo zha de:
+  尔虞我诈的: 3015
+er yu zhi:
+  而与之: 3118
 er yuan:
-  二元: 199
-  洱源: 0
-
-er yuan fang cheng:
-  二元方程: 0
-
-er yuan feng cheng:
-  二元方程: 0
-
+  二元: 5441
+  二院: 4474
+  而远: 4325
+  洱源: 3023
+er yuan ben:
+  而原本: 3301
+er yuan jie gou:
+  二元结构: 3529
+er yuan jing ji:
+  二元经济: 3214
 er yuan lun:
-  二元论: 37
-
-er yuan pang cheng:
-  二元方程: 0
-
-er yuan ruo suan:
-  二元弱酸: 0
-
-er yuan suan:
-  二元酸: 0
-
-er yuan wang cheng:
-  二元方程: 0
-
+  二元论: 3033
 er yuan xian:
-  洱源县: 0
-
-er yuan xuan:
-  洱源县: 0
-
+  洱源县: 2776
+er yuan yi:
+  而愿意: 3040
+er yuan zhi:
+  而远之: 3543
 er yue:
-  二月: 1130
-
-er yue bin:
-  二月份: 31
-
+  二月: 7711
+  二曰: 3399
+  而越: 3348
+er yue ba ri:
+  二月八日: 3366
+er yue de:
+  二月的: 3647
+er yue di:
+  二月底: 3406
+er yue dui:
+  儿乐队: 4699
+er yue er:
+  二月二: 5221
+er yue er ri:
+  二月二日: 4867
+er yue er shi ba:
+  二月二十八: 3824
+er yue er shi qi ri:
+  二月二十七日: 4846
 er yue fen:
-  二月份: 31
-
-er yue shui:
-  耳药水: 0
-
+  二月份: 4768
+er yue he:
+  二月河: 3421
+er yue hua:
+  二月花: 3313
+er yue jiu ri:
+  二月九日: 4898
+er yue liu ri:
+  二月六日: 3758
+er yue qi ri:
+  二月七日: 4895
+er yue san ri:
+  二月三日: 4863
+er yue shi san ri:
+  二月十三日: 4867
+er yue shi si:
+  二月十四: 3792
+er yue shi si ri:
+  二月十四日: 3864
+er yue shi wu:
+  二月十五: 3514
+er yue shi wu ri:
+  二月十五日: 4863
+er yue si ri:
+  二月四日: 3734
+er yue wu ri:
+  二月五日: 5045
+er yue ya tou:
+  二月丫头: 3241
+er yue yi ri:
+  二月一日: 4715
+er yun:
+  而云: 3144
 er zai:
-  而在: 2150
-
-er zai xu:
-  而在于: 81
-
+  而在: 7759
+  儿在: 6054
+  而再: 4908
+er zai ci:
+  而在此: 4074
+  而再次: 3187
+er zai ci qian de:
+  而在此前的: 3101
+er zai ci zhi qian:
+  而在此之前: 3171
+er zai ta:
+  而在他: 3513
+er zai wo kan lai:
+  而在我看来: 3091
+er zai xian shi:
+  而在现实: 3407
+er zai yi qi:
+  而在一起: 3496
 er zai yu:
-  而在于: 81
-
+  而在于: 5263
+er zai zhe:
+  而在这: 4126
+er zai zhe ge:
+  而在这个: 3656
+er zai zhe li:
+  而在这里: 3556
+er zai zhe zhong:
+  而在这种: 3700
+er zai zhong guo:
+  而在中国: 3598
+er zan shi:
+  而暂时: 3207
+er zao:
+  而遭: 4626
+er zao cheng:
+  而造成: 6188
+er zao dao:
+  而遭到: 3311
+er zao shou:
+  而遭受: 3949
 er ze:
-  二则: 104
-
+  二则: 4807
+er zeng jia:
+  而增加: 4636
 er zha wo yu:
-  尔诈我虞: 0
-
+  尔诈我虞: 1874
 er zhan:
-  二战: 450
-
+  二战: 6787
+  而战: 5227
+  而站: 3081
+er zhan de:
+  二战的: 3468
+er zhan dou:
+  而战斗: 3426
+er zhan hou:
+  二战后: 4272
+er zhan jie shu:
+  二战结束: 3616
+er zhan kai:
+  而展开: 4061
+er zhan qi jian:
+  二战期间: 4015
+er zhan shi:
+  二战时: 3674
+er zhan shi qi:
+  二战时期: 3837
+er zhan yi hou:
+  二战以后: 3106
+er zhan yi lai:
+  二战以来: 3099
+er zhan zhong:
+  二战中: 4144
+er zhang:
+  二章: 7286
+  而长: 4322
+er zhang fu:
+  而丈夫: 3094
+er zhao:
+  而找: 3459
+  耳罩: 3011
+er zhao ji:
+  而着急: 3035
 er zhe:
-  二者: 454
-
+  而这: 7400
+  二者: 6848
+er zhe chang:
+  而这场: 3251
+er zhe ci:
+  而这次: 3744
+er zhe de:
+  二者的: 3659
+er zhe dou:
+  二者都: 3141
+er zhe fen:
+  而这份: 3204
+er zhe ge:
+  而这个: 6185
+er zhe ge ren:
+  而这个人: 3123
+er zhe ge shi hou:
+  而这个时候: 3114
+er zhe ge shi jie:
+  而这个世界: 3063
+er zhe jian:
+  二者间: 3307
+er zhe li:
+  而这里: 4161
+er zhe li de:
+  而这里的: 4444
+er zhe shi:
+  而这时: 3364
+er zhe shi hou:
+  而这时候: 3255
+er zhe wei:
+  而这位: 3439
+er zhe xie:
+  而这些: 6350
+er zhe xie dong xi:
+  而这些东西: 3103
+er zhe xie dou shi:
+  而这些都是: 3174
+er zhe xie wen ti:
+  而这些问题: 3076
+er zhe yang:
+  而这样: 4534
+er zhe ye shi:
+  而这也是: 3392
+er zhe yi ci:
+  而这一次: 3280
+er zhe yi dian:
+  而这一点: 3443
+er zhe yi qie:
+  而这一切: 3675
+er zhe yi qie dou:
+  而这一切都: 3184
+er zhe zheng shi:
+  而这正是: 3802
+er zhe zhi jian:
+  二者之间: 3307
+er zhe zhi jian de:
+  二者之间的: 3096
+er zhe zhong:
+  而这种: 4337
 er zhen:
-  耳针: 3
-
-er zhen shang:
-  二陈汤: 1
-
-er zhen tang:
-  二陈汤: 1
-
-er zhen yang:
-  二陈汤: 1
-
+  儿真: 4212
+  而真: 3335
+  耳针: 2773
+er zhen cheng:
+  而真诚: 3074
+er zhen shi:
+  而真实: 3805
+er zhen zheng:
+  而真正: 4765
+er zhen zheng de:
+  而真正的: 3065
+er zheng:
+  而正: 4502
+er zheng ge:
+  而整个: 3855
+er zheng shi:
+  而正是: 4933
+er zheng zai:
+  而正在: 3166
+er zheng zha:
+  而挣扎: 3306
 er zhi:
-  而知: 463
-  二指: 26
-  耳治: 0
-
+  而知: 6840
+  而至: 6654
+  而只: 5279
+  二至: 4931
+  而致: 4719
+  二指: 4660
+  而止: 4576
+  而之: 3798
+  二致: 3663
+  二职: 3061
+er zhi dao:
+  儿知道: 3570
+  而知道: 3047
+er zhi de:
+  而至的: 4464
+  而值得: 3077
+er zhi hou:
+  而之后: 3295
+er zhi jie:
+  而直接: 7675
+er zhi neng:
+  而只能: 3557
+er zhi qian:
+  而之前: 3622
+er zhi shi:
+  而只是: 5061
+er zhi yao:
+  而只要: 3811
+er zhi you:
+  而只有: 4584
+er zhi yu:
+  而至于: 3189
+er zhi yuan:
+  二志愿: 3521
+er zhi zao:
+  而制造: 3570
+er zhi zhuo:
+  而执着: 3204
+er zhi zuo:
+  而制作: 3657
 er zhong:
-  儿童: 1300
-  耳中: 118
-
-er zhong bu yi:
-  儿童不宜: 8
-
-er zhong chang:
-  二重唱: 19
-
-er zhong chuang:
-  儿童床: 2
-
-er zhong cun:
-  儿童村: 0
-
-er zhong dou wu:
-  儿童读物: 7
-
-er zhong du wu:
-  儿童读物: 7
-
-er zhong fou yi:
-  儿童不宜: 8
-
-er zhong jie:
-  儿童节: 22
-
-er zhong le yuan:
-  儿童乐园: 11
-
-er zhong liao yuan:
-  儿童乐园: 11
-
-er zhong luo yuan:
-  儿童乐园: 11
-
-er zhong quan gui:
-  二中全会: 54
-
+  二种: 6518
+  二中: 6042
+  耳中: 5336
+  而终: 4928
+  而中: 4715
+  而重: 4268
+er zhong de:
+  耳中的: 5249
+er zhong dui:
+  二中队: 3055
+er zhong guo:
+  而中国: 6098
 er zhong quan hui:
-  二中全会: 54
-
-er zhong quan kuai:
-  二中全会: 54
-
-er zhong ren ge:
-  二重人格: 1
-
-er zhong tuan:
-  儿童团: 21
-
-er zhong wan ju:
-  儿童玩具: 8
-
-er zhong wen xue:
-  儿童文学: 20
-
-er zhong xing:
-  二重性: 9
-
-er zhong yao yuan:
-  儿童乐园: 11
-
-er zhong yi yuan:
-  儿童医院: 4
-
-er zhong yue yuan:
-  儿童乐园: 11
-
-er zhong zou:
-  二重奏: 3
-
-er zhou mu:
-  二周目: 0
-
-er zhu:
-  二者: 454
-
-er zhuan shou:
-  二传手: 1
-
+  二中全会: 3229
+er zhong yu:
+  而终于: 3105
+er zhong yuan:
+  二中院: 3278
+er zhong zhi:
+  而终止: 3324
+er zhou wei de:
+  而周围的: 4212
+er zhu cheng:
+  而著称: 4485
+er zhu dong:
+  而主动: 3392
+er zhu jian:
+  而逐渐: 4261
+er zhu ming:
+  而著名: 3552
+er zhuan:
+  而转: 3920
+  二转: 3430
+er zhuan yi:
+  而转移: 3166
 er zhui:
-  耳坠: 29
-
+  耳坠: 4315
+er zhui qiu:
+  而追求: 3214
 er zhui zi:
-  耳坠子: 11
-
+  耳坠子: 2018
+er zhun bei:
+  而准备: 3670
 er zi:
-  儿子: 7288
-
-er zi ban:
-  儿子般: 1
-
-er zi bo:
-  儿子般: 1
-
-er zi juan bin:
-  儿子身份: 0
-
-er zi juan fen:
-  儿子身份: 0
-
-er zi pan:
-  儿子般: 1
-
-er zi shen bin:
-  儿子身份: 0
-
-er zi shen fen:
-  儿子身份: 0
-
-er zi yuan bin:
-  儿子身份: 0
-
-er zi yuan fen:
-  儿子身份: 0
-
-er zui suan:
-  二羧酸: 0
+  儿子: 7698
+  二字: 6338
+  二子: 5227
+  而自: 5036
+  尔兹: 3707
+  而子: 3139
+er zi a:
+  儿子啊: 3508
+er zi ba:
+  儿子吧: 3054
+er zi bei:
+  儿子被: 3822
+er zi bu:
+  儿子不: 4249
+er zi chang:
+  儿子长: 3142
+er zi chu sheng:
+  儿子出生: 3128
+er zi cong:
+  儿子从: 3164
+er zi da:
+  儿子打: 3133
+er zi dao:
+  儿子到: 3222
+er zi de:
+  儿子的: 6294
+  二字的: 3239
+er zi de ming zi:
+  儿子的名字: 3161
+er zi de shou:
+  儿子的手: 3214
+er zi dou:
+  儿子都: 4243
+er zi dui:
+  儿子对: 3547
+er zi gei:
+  儿子给: 3199
+er zi hai:
+  儿子还: 4092
+er zi hao:
+  而自豪: 4454
+er zi he:
+  儿子和: 4440
+er zi hen:
+  儿子很: 3351
+er zi hui:
+  儿子会: 3430
+er zi ji:
+  而自己: 5663
+er zi ji de:
+  而自己的: 3217
+er zi jiao:
+  儿子叫: 3170
+er zi jin nian:
+  儿子今年: 3235
+er zi jiu:
+  儿子就: 3528
+er zi kan:
+  儿子看: 3804
+er zi lai:
+  儿子来: 3769
+er zi le:
+  儿子了: 3591
+er zi ma:
+  儿子吗: 3103
+er zi mai:
+  儿子买: 3322
+er zi mai le:
+  儿子买了: 3224
+er zi mei:
+  儿子没: 3324
+er zi men:
+  儿子们: 3446
+er zi ne:
+  儿子呢: 3163
+er zi neng:
+  儿子能: 3324
+er zi ni:
+  儿子你: 4400
+er zi nv er:
+  儿子女儿: 3326
+er zi qu:
+  儿子去: 3679
+er zi que:
+  儿子却: 3164
+er zi ran:
+  而自然: 4192
+er zi sha:
+  而自杀: 3328
+er zi shang:
+  儿子上: 3386
+er zi shang xue:
+  儿子上学: 3139
+er zi shen shang:
+  儿子身上: 3341
+er zi shi:
+  儿子是: 4598
+er zi shuo:
+  儿子说: 4485
+er zi si:
+  儿子死: 3004
+er zi tu ran:
+  儿子突然: 3030
+er zi wo:
+  儿子我: 3121
+  而自我: 3072
+er zi xin:
+  而自信: 3163
+er zi xin de:
+  而自信的: 3057
+er zi yao:
+  儿子要: 3362
+er zi ye:
+  儿子也: 4205
+er zi yi jing:
+  儿子已经: 3358
+er zi yi qi:
+  儿子一起: 3094
+er zi yi yang:
+  儿子一样: 3211
+er zi you:
+  儿子有: 3859
+  而自由: 3620
+  儿子又: 3304
+er zi zai:
+  儿子在: 4765
+er zi ze:
+  而自责: 3341
+er zi zuo:
+  儿子做: 3586
+er zong:
+  而总: 3997
+er zong shi:
+  而总是: 3605
+er zou:
+  而走: 5078
+  儿走: 4389
+er zou de:
+  而走的: 4405
+er zu:
+  二足: 3931
+er zui:
+  而最: 5471
+er zui da de:
+  而最大的: 3598
+er zui hou:
+  而最后: 4268
+er zui jin:
+  而最近: 4182
+er zui rang:
+  而最让: 4396
+er zui zhong:
+  而最终: 4485
+er zui zhong yao:
+  而最重要: 4912
+er zuo:
+  而做: 5434
+  而坐: 5345
+  而作: 4969
+er zuo chu:
+  而做出: 3415
+er zuo chu de:
+  而作出的: 4212
+er zuo de:
+  而作的: 3301
+er zuo tian:
+  而昨天: 3200
+er zuo wei:
+  而作为: 5182
+er zuo wei yi ge:
+  而作为一个: 4502

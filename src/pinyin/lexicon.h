@@ -28,6 +28,8 @@ public:
     static Lexicon& instance();
 
     std::vector<LexiconEntry> byPinyin(const std::string& pinyin) const;
+    // 音近容错查询（平翘舌、前后鼻音、n/l、f/h），不包含精确匹配项
+    std::vector<LexiconEntry> byFuzzyPinyin(const std::string& pinyin) const;
     std::vector<LexiconEntry> byAbbr(const std::string& abbr) const;
     std::vector<LexiconEntry> prefix(const std::string& pinyin) const;
     std::vector<std::string> byText(const std::string& word) const;
@@ -123,6 +125,7 @@ private:
 
     std::vector<Entry> entries_;
     std::unordered_map<std::string, std::vector<std::size_t>> byPinyin_;
+    std::unordered_map<std::string, std::vector<std::size_t>> fuzzyIndex_;
     std::unordered_map<std::string, std::vector<std::size_t>> byAbbr_;
     std::unordered_map<std::string, std::vector<std::size_t>> byText_;
     std::unordered_map<std::string, long long> englishFreq_;

@@ -35,6 +35,46 @@ std::vector<std::string> splitUtf8(const std::string& text) {
     return result;
 }
 
+// 将标准拼音归一化到音近容错键：平翘舌、前后鼻音、声母 n/l 与 f/h 混淆。
+// 只合并常见方言/口误混淆，精确匹配仍由 byPinyin 独立负责。
+std::string fuzzyKey(const std::string& pinyin) {
+    auto isVowel = [](char c) {
+        return c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' || c == 'v';
+    };
+    std::string out;
+    out.reserve(pinyin.size());
+    for (std::size_t i = 0; i < pinyin.size();) {
+        if (i + 1 < pinyin.size()
+            && (pinyin.compare(i, 2, "zh") == 0
+                || pinyin.compare(i, 2, "ch") == 0
+                || pinyin.compare(i, 2, "sh") == 0)) {
+            out += pinyin[i];
+            i += 2;
+            continue;
+        }
+        if (pinyin.compare(i, 3, "ing") == 0) { out += "in"; i += 3; continue; }
+        if (pinyin.compare(i, 3, "eng") == 0) { out += "en"; i += 3; continue; }
+        if (pinyin.compare(i, 3, "ang") == 0) { out += "an"; i += 3; continue; }
+        const char c = pinyin[i];
+        // 只替换声母位置的 n/f，避免误伤 an/en/in 的韵尾
+        const bool atOnset = out.empty() || !isVowel(out.back());
+        if (atOnset && c == 'n') out += 'l';
+        else if (atOnset && c == 'f') out += 'h';
+        else out += c;
+        ++i;
+    }
+    return out;
+}
+
+std::string syllablesToFuzzyKey(const std::string& syllables) {
+    std::string joined;
+    joined.reserve(syllables.size());
+    for (const char c : syllables) {
+        if (c != ' ') joined += c;
+    }
+    return fuzzyKey(joined);
+}
+
 }  // namespace
 
 Lexicon& Lexicon::instance() {
@@ -94,6 +134,7 @@ void Lexicon::load() {
 
     entries_.clear();
     byPinyin_.clear();
+    fuzzyIndex_.clear();
     byAbbr_.clear();
     byText_.clear();
     englishFreq_.clear();
@@ -117,6 +158,9 @@ void Lexicon::load() {
         entries_.push_back(std::move(entry));
         const auto& saved = entries_.back();
         byPinyin_[saved.pinyin].push_back(index);
+        if (saved.lang == 0 && !saved.syllables.empty()) {
+            fuzzyIndex_[syllablesToFuzzyKey(saved.syllables)].push_back(index);
+        }
         byAbbr_[saved.abbr].push_back(index);
         byText_[saved.text].push_back(index);
         if (saved.lang == 1) {
@@ -141,6 +185,44 @@ void Lexicon::load() {
         sortedPinyins_.push_back(pair.first);
     }
     std::sort(sortedPinyins_.begin(), sortedPinyins_.end());
+
+    // 单个容错键可能聚集上万词条。按音节数分层保留高频项，
+    // 避免单字词频远高于词组时把多音节词全部挤掉。
+    constexpr std::size_t kMaxFuzzyPerKey = 300;
+    constexpr std::size_t kMaxFuzzyPerLength = 120;
+    for (auto& pair : fuzzyIndex_) {
+        auto& indices = pair.second;
+        if (indices.size() <= kMaxFuzzyPerKey) continue;
+        std::sort(indices.begin(), indices.end(), [this](std::size_t l, std::size_t r) {
+            const Entry& a = entries_[l];
+            const Entry& b = entries_[r];
+            const auto len = [](const Entry& e) {
+                return static_cast<std::size_t>(
+                    std::count(e.syllables.begin(), e.syllables.end(), ' ')) + 1;
+            };
+            const std::size_t la = len(a);
+            const std::size_t lb = len(b);
+            if (la != lb) return la > lb;
+            return a.frequency() > b.frequency();
+        });
+        std::vector<std::size_t> kept;
+        kept.reserve(kMaxFuzzyPerKey);
+        std::size_t lastLen = 0;
+        std::size_t perLen = 0;
+        for (std::size_t index : indices) {
+            const Entry& e = entries_[index];
+            const std::size_t syllables = static_cast<std::size_t>(
+                std::count(e.syllables.begin(), e.syllables.end(), ' ')) + 1;
+            if (syllables != lastLen) {
+                lastLen = syllables;
+                perLen = 0;
+            }
+            if (perLen++ >= kMaxFuzzyPerLength) continue;
+            kept.push_back(index);
+            if (kept.size() >= kMaxFuzzyPerKey) break;
+        }
+        indices.swap(kept);
+    }
 }
 
 void Lexicon::checkExternalChange() const {
@@ -190,6 +272,41 @@ std::vector<LexiconEntry> Lexicon::byPinyin(const std::string& pinyin) const {
     }
     sortByFrequency(matches);
     const std::size_t limit = std::min<std::size_t>(matches.size(), 200);
+    for (std::size_t i = 0; i < limit; ++i) result.push_back(toPublic(*matches[i]));
+    return result;
+}
+
+std::vector<LexiconEntry> Lexicon::byFuzzyPinyin(const std::string& pinyin) const {
+    checkExternalChange();
+    std::vector<LexiconEntry> result;
+    auto it = fuzzyIndex_.find(fuzzyKey(pinyin));
+    if (it == fuzzyIndex_.end()) return result;
+
+    std::vector<const Entry*> matches;
+    matches.reserve(it->second.size());
+    for (std::size_t index : it->second) {
+        if (removed_.count(index) || entries_[index].pinyin == pinyin) continue;
+        matches.push_back(&entries_[index]);
+    }
+    // 优先给出与输入音节数一致的容错词（单字输入出单字、词组输入出词组），
+    // 同长度内再按词频排序。
+    const std::size_t targetSyllables = std::max<std::size_t>(1, (pinyin.size() + 5) / 6);
+    std::stable_sort(matches.begin(), matches.end(),
+                     [targetSyllables](const Entry* l, const Entry* r) {
+        const auto syllablesOf = [](const Entry* e) {
+            return static_cast<std::size_t>(
+                std::count(e->syllables.begin(), e->syllables.end(), ' ')) + 1;
+        };
+        const auto diffOf = [targetSyllables, syllablesOf](const Entry* e) {
+            return std::abs(static_cast<int>(syllablesOf(e))
+                            - static_cast<int>(targetSyllables));
+        };
+        const int ld = diffOf(l);
+        const int rd = diffOf(r);
+        if (ld != rd) return ld < rd;
+        return l->frequency() > r->frequency();
+    });
+    const std::size_t limit = std::min<std::size_t>(matches.size(), 60);
     for (std::size_t i = 0; i < limit; ++i) result.push_back(toPublic(*matches[i]));
     return result;
 }
@@ -437,6 +554,7 @@ bool Lexicon::addWord(const std::string& pinyin, const std::string& text) {
         entries_.push_back(std::move(entry));
         const auto& saved = entries_.back();
         byPinyin_[saved.pinyin].push_back(index);
+        fuzzyIndex_[fuzzyKey(saved.pinyin)].push_back(index);
         byAbbr_[saved.abbr].push_back(index);
         byText_[saved.text].push_back(index);
         auto low = std::lower_bound(sortedPinyins_.begin(), sortedPinyins_.end(), full);
