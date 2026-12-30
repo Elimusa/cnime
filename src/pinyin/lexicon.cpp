@@ -276,6 +276,28 @@ std::vector<LexiconEntry> Lexicon::byPinyin(const std::string& pinyin) const {
     return result;
 }
 
+std::vector<LexiconEntry> Lexicon::byPinyinMatchingBreaks(
+    const std::string& pinyin, const std::vector<std::size_t>& breaks) const {
+    checkExternalChange();
+    std::vector<LexiconEntry> result;
+    if (breaks.empty()) return byPinyin(pinyin);
+    auto it = byPinyin_.find(pinyin);
+    if (it == byPinyin_.end()) return result;
+
+    std::vector<const Entry*> matches;
+    for (const std::size_t index : it->second) {
+        if (removed_.count(index)) continue;
+        const Entry& entry = entries_[index];
+        if (entry.lang != 0) continue;
+        if (!matchesBreaks(entry.text, pinyin, breaks)) continue;
+        matches.push_back(&entry);
+    }
+    sortByFrequency(matches);
+    const std::size_t limit = std::min<std::size_t>(matches.size(), 100);
+    for (std::size_t i = 0; i < limit; ++i) result.push_back(toPublic(*matches[i]));
+    return result;
+}
+
 std::vector<LexiconEntry> Lexicon::byFuzzyPinyin(const std::string& pinyin) const {
     checkExternalChange();
     std::vector<LexiconEntry> result;
@@ -368,6 +390,30 @@ std::vector<std::string> Lexicon::byText(const std::string& word) const {
         if (!removed_.count(index)) result.push_back(entries_[index].pinyin);
     }
     return result;
+}
+
+bool Lexicon::matchesBreaks(const std::string& word, const std::string& pinyin,
+                            const std::vector<std::size_t>& breaks) const {
+    if (breaks.empty()) return true;
+    checkExternalChange();
+    auto it = byText_.find(word);
+    if (it == byText_.end()) return false;
+    for (const std::size_t index : it->second) {
+        if (removed_.count(index) || entries_[index].lang != 0) continue;
+        std::string joined;
+        std::size_t pos = 0;
+        std::size_t matched = 0;
+        std::istringstream stream(entries_[index].syllables);
+        std::string part;
+        while (std::getline(stream, part, ' ')) {
+            if (part.empty()) continue;
+            joined += part;
+            pos += part.size();
+            if (matched < breaks.size() && pos == breaks[matched]) ++matched;
+        }
+        if (joined == pinyin && matched == breaks.size()) return true;
+    }
+    return false;
 }
 
 bool Lexicon::isSyllable(const std::string& syllable) const {

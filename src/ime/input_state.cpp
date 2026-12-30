@@ -98,7 +98,14 @@ HandleResult InputState::handleComposingMode(guint keyval) {
 
 HandleResult InputState::handlePinyinMode(guint keyval, const KeyBindings& bindings) {
     if (bindings.matches(KeyAction::Backspace, keyval)) {
-        buffer_.pop_back();
+        if (!breaks_.empty() && breaks_.back() == buffer_.size()) {
+            breaks_.pop_back();
+        } else {
+            buffer_.pop_back();
+            while (!breaks_.empty() && breaks_.back() > buffer_.size()) {
+                breaks_.pop_back();
+            }
+        }
         refresh();
         return {KeyResult::Updated, {}};
     }
@@ -124,7 +131,15 @@ HandleResult InputState::handlePinyinMode(guint keyval, const KeyBindings& bindi
         return {KeyResult::Updated, {}};
     }
     if (Punctuation::isSeparator(keyval)) {
-        return {KeyResult::Swallowed, {}};  // 拼音分隔符
+        // 主动断词：在 buffer_ 当前位置记一个强制音节边界
+        constexpr std::size_t kMaxBreaks = 8;
+        if (breaks_.size() < kMaxBreaks
+            && (breaks_.empty() || breaks_.back() != buffer_.size())) {
+            breaks_.push_back(buffer_.size());
+            refresh();
+            return {KeyResult::Updated, {}};
+        }
+        return {KeyResult::Swallowed, {}};
     }
     // 有拼音缓冲时先提交当前候选，再弹标点候选
     return handlePunctuationKey(keyval, true);
@@ -157,7 +172,7 @@ HandleResult InputState::handlePunctuationKey(guint keyval, bool commitBefore) {
 
 bool InputState::startComposition() {
     if (buffer_.empty() || composing_) return false;
-    auto splits = SyllableSplitter::split(buffer_);
+    auto splits = SyllableSplitter::split(buffer_, breaks_);
     if (splits.empty()) return false;
 
     // 选最长匹配（音节数最多且覆盖完整）的切分
@@ -182,7 +197,7 @@ bool InputState::composing() const {
 
 std::string InputState::displayBuffer() const {
     if (punctuationMode_) return punctuationKey_;
-    if (!composing_) return buffer_;
+    if (!composing_) return inputWithSeparators();
     std::string result = composeWords_;
     result += "|";
     for (std::size_t i = composeIndex_; i < composeSyllables_.size(); ++i) {
@@ -268,7 +283,7 @@ bool InputState::tryPartialCommit(const std::string& text) {
     // 只处理单个汉字（UTF-8 3 字节）
     if (text.size() != 3) return false;
 
-    auto splits = SyllableSplitter::split(buffer_);
+    auto splits = SyllableSplitter::split(buffer_, breaks_);
     if (splits.empty()) return false;
     const auto& parts = splits.front();
     if (parts.size() < 2) return false;  // 单音节不做逐字
@@ -282,8 +297,13 @@ bool InputState::tryPartialCommit(const std::string& text) {
     if (!isFirstSyllableChar) return false;
 
     // 吃掉首音节，剩余拼音继续；学习该字的词频
+    const std::size_t consumed = parts.front().size();
     Pinyin::learn(parts.front(), text);
-    buffer_.erase(0, parts.front().size());
+    buffer_.erase(0, consumed);
+    breaks_.erase(std::remove_if(breaks_.begin(), breaks_.end(),
+                                 [consumed](std::size_t pos) { return pos <= consumed; }),
+                  breaks_.end());
+    for (auto& pos : breaks_) pos -= consumed;
     refresh();
     return true;
 }
@@ -312,13 +332,28 @@ void InputState::appendLetter(guint keyval) {
     buffer_ += static_cast<char>(std::tolower(static_cast<unsigned char>(keyval)));
 }
 
+std::string InputState::inputWithSeparators() const {
+    std::string result;
+    result.reserve(buffer_.size() + breaks_.size());
+    std::size_t start = 0;
+    for (const std::size_t pos : breaks_) {
+        if (pos > buffer_.size()) break;
+        result.append(buffer_, start, pos - start);
+        result += '\'';
+        start = pos;
+    }
+    result.append(buffer_, start, std::string::npos);
+    return result;
+}
+
 void InputState::refresh() {
-    candidates_ = Pinyin::candidates(buffer_, lastCommit_);
+    candidates_ = Pinyin::candidates(inputWithSeparators(), lastCommit_);
     cursor_ = 0;
 }
 
 void InputState::clear() {
     buffer_.clear();
+    breaks_.clear();
     candidates_.clear();
     cursor_ = 0;
     punctuationMode_ = false;

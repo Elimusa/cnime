@@ -57,6 +57,7 @@ private:
     HandleResult movePage(int delta, unsigned pageSize);
 
     void appendLetter(guint keyval);
+    std::string inputWithSeparators() const;  // 拼音缓冲插入主动断点 '
     void startPunctuation(const std::vector<std::string>& candidates, const std::string& key);
     void refresh();
     HandleResult commit(std::string text, bool selected);
@@ -65,6 +66,7 @@ private:
     void refreshComposition();
 
     std::string buffer_;
+    std::vector<std::size_t> breaks_;  // 主动断点在 buffer_ 中的字符偏移
     std::vector<std::string> candidates_;
     unsigned cursor_ = 0;
     std::string lastCommit_;

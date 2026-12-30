@@ -28,11 +28,17 @@ public:
     static Lexicon& instance();
 
     std::vector<LexiconEntry> byPinyin(const std::string& pinyin) const;
+    // 精确拼音下按主动断点过滤全部词条（不受 byPinyin 的条数上限影响）
+    std::vector<LexiconEntry> byPinyinMatchingBreaks(
+        const std::string& pinyin, const std::vector<std::size_t>& breaks) const;
     // 音近容错查询（平翘舌、前后鼻音、n/l、f/h），不包含精确匹配项
     std::vector<LexiconEntry> byFuzzyPinyin(const std::string& pinyin) const;
     std::vector<LexiconEntry> byAbbr(const std::string& abbr) const;
     std::vector<LexiconEntry> prefix(const std::string& pinyin) const;
     std::vector<std::string> byText(const std::string& word) const;
+    // 词条是否有某个读音的音节边界包含全部主动断点
+    bool matchesBreaks(const std::string& word, const std::string& pinyin,
+                       const std::vector<std::size_t>& breaks) const;
 
     bool isSyllable(const std::string& syllable) const;
     bool isPrefix(const std::string& prefix) const;

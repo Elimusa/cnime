@@ -188,7 +188,20 @@ void CandidateEngine::loadCustomPhrases() {
 
 std::vector<std::string> CandidateEngine::query(const std::string& input,
                                                 const std::string& context) const {
-    const std::string raw = text::toLowerAscii(input);
+    const std::string lowered = text::toLowerAscii(input);
+    // 主动分隔符 ' 表示强制音节边界，如 xi'an -> raw="xian", breaks={2}
+    std::string raw;
+    std::vector<std::size_t> breaks;
+    raw.reserve(lowered.size());
+    for (const char c : lowered) {
+        if (c == '\'') {
+            if (!raw.empty() && (breaks.empty() || breaks.back() != raw.size())) {
+                breaks.push_back(raw.size());
+            }
+        } else {
+            raw += c;
+        }
+    }
     if (raw.empty()) return {};
     for (char c : raw) {
         if (c < 'a' || c > 'z') return {};
@@ -197,12 +210,23 @@ std::vector<std::string> CandidateEngine::query(const std::string& input,
     Lexicon& lexicon = Lexicon::instance();
     Scored scored;
 
-    // 全拼精确匹配（含词频排序）
-    scoreEntries(scored, lexicon.byPinyin(raw), 300000, 100);
+    // 全拼精确匹配：有主动断点时，音节边界符合断点的词条优先。
+    const auto exact = lexicon.byPinyin(raw);
+    if (breaks.empty()) {
+        scoreEntries(scored, exact, 300000, 100);
+    } else {
+        const auto matching = lexicon.byPinyinMatchingBreaks(raw, breaks);
+        std::vector<LexiconEntry> others;
+        for (const auto& entry : exact) {
+            if (!lexicon.matchesBreaks(entry.text, raw, breaks)) others.push_back(entry);
+        }
+        scoreEntries(scored, matching, 300000, 100);
+        scoreEntries(scored, others, 140000, 40);
+    }
 
-    // 音节切分后匹配词组 + 整句组合。
+    // 音节切分后匹配词组 + 整句组合；断点作为强制音节边界传入。
     // split 按最长音节优先排序，越靠前的切分越可信，组合基础分依次递减。
-    auto splits = SyllableSplitter::split(raw);
+    auto splits = SyllableSplitter::split(raw, breaks);
     int splitRank = 0;
     for (const auto& parts : splits) {
         if (parts.size() < 2) continue;
@@ -230,14 +254,31 @@ std::vector<std::string> CandidateEngine::query(const std::string& input,
         }
     }
 
-    // 前缀匹配（正在输入长词）
-    scoreEntries(scored, lexicon.prefix(raw), (raw.size() >= 2 ? 250000 : 0), 40);
+    // 前缀匹配（正在输入长词），同样优先符合主动断点的词条
+    const auto prefixes = lexicon.prefix(raw);
+    if (breaks.empty()) {
+        scoreEntries(scored, prefixes, (raw.size() >= 2 ? 250000 : 0), 40);
+    } else {
+        std::vector<LexiconEntry> matching;
+        std::vector<LexiconEntry> others;
+        for (const auto& entry : prefixes) {
+            if (lexicon.matchesBreaks(entry.text, raw, breaks)) matching.push_back(entry);
+            else others.push_back(entry);
+        }
+        scoreEntries(scored, matching, 250000, 40);
+        scoreEntries(scored, others, 130000, 20);
+    }
 
     // 简拼
     if (settings_.abbreviation && raw.size() >= 2) {
         scoreEntries(scored, lexicon.byAbbr(raw), 200000, 40);
     }
 
+    // 英文精确单词（与输入原文一致，按精确匹配计分而非当作拼音原文兜底）
+    const long long exactEnglishFreq = lexicon.englishFrequency(raw);
+    if (exactEnglishFreq > 0) {
+        addOnce(scored, raw, 300000 + freqScore(exactEnglishFreq));
+    }
     // 英文单词（输入纯字母时一起出）
     scoreEntries(scored, lexicon.byPinyin(raw), 180000, 20);
     // 连续英文词组（thanksverymuch -> thanks very much）
@@ -261,9 +302,15 @@ std::vector<std::string> CandidateEngine::query(const std::string& input,
     // 用户自定义词组（最高优先）
     for (const auto& [full, words] : custom_full_) {
         if (full == raw) {
-            for (const auto& word : words) addOnce(scored, word, 320000);
+            for (const auto& word : words) {
+                addOnce(scored, word,
+                        breaks.empty() || lexicon.matchesBreaks(word, raw, breaks) ? 320000 : 140000);
+            }
         } else if (full.size() > raw.size() && full.compare(0, raw.size(), raw) == 0) {
-            for (const auto& word : words) addOnce(scored, word, 270000);
+            for (const auto& word : words) {
+                addOnce(scored, word,
+                        breaks.empty() || lexicon.matchesBreaks(word, raw, breaks) ? 270000 : 130000);
+            }
         }
     }
     if (settings_.abbreviation && raw.size() >= 2) {
@@ -280,9 +327,12 @@ std::vector<std::string> CandidateEngine::query(const std::string& input,
     std::vector<std::string> fuzzy;
     if (raw.size() >= 2) {
         for (const auto& entry : lexicon.byFuzzyPinyin(raw)) {
+            if (!breaks.empty() && !lexicon.matchesBreaks(entry.text, raw, breaks)) continue;
             fuzzy.push_back(entry.text);
         }
     }
+
+    addOnce(scored, raw, 0);  // 原文兜底，排最后
 
     auto byScore = [](const auto& l, const auto& r) {
         if (l.second != r.second) return l.second > r.second;
@@ -298,7 +348,6 @@ std::vector<std::string> CandidateEngine::query(const std::string& input,
     std::size_t fuzzyAdded = 0;
     for (const auto& entry : scored) {
         if (result.size() >= kMaxResults) break;
-        if (entry.first == raw) continue;  // 原文兜底放最后
         result.push_back(entry.first);
         if (result.size() == kExactHead) {
             for (const auto& item : fuzzy) {
